@@ -1,0 +1,372 @@
+$ nov26-iranian-synthesis-tested-cfr.txt
+$ DiaSim cascade: Proto-Indo-European > Proto-Indo-Iranian > Proto-Iranian > Old Persian > Middle Persian
+$ SYNTHESIS of
+$   Cantera, Alberto. 2017. "33. The phonology of Iranian." HCHIEL vol. 1, pp. 481-503 (rules C...), and
+$   Korn, Agnes. 2017. "38. The evolution of Iranian." HCHIEL vol. 1, pp. 608-624 (rules K...).
+$ This file is the DiaSim-TESTED revision of nov26-iranian-synthesis-cfr.txt (the extraction-only synthesis).
+$ It is identical to that file except for the test-driven revisions T1-T2, each marked [TEST-DRIVEN] at its
+$ rule. Everything else (C and K rules, E and S decisions) is as in the component cascades.
+$
+$ TEST-DRIVEN REVISIONS (from running iranian-synthesis-lexicon.txt, PIE > Middle Persian)
+$ T1. Cantera's OP ii̯/uu̯ (C11b) is NOT continued into Middle Persian: MP harw (Cantera p.483) vs. OP haruva-.
+$     Cantera himself says that "in Proto-Old-Persian both *ii̯, uu̯ and i̯, u̯ existed in postconsonantal
+$     position" with unknown distribution (p.499). C11b is therefore kept comment-only on the line to MP.
+$ T2. INFERRED θ > h after a vowel in Middle Persian, from Cantera's own MP forms: Phl., NP dah 'ten'
+$     < *daϑa (p.492), MMP rhy /rah/ < *raϑa- (p.491). Neither author states the change.
+$ Result: 12/15 (extraction-only synthesis: 9/15); remaining misses documented in the lexicon.
+$ Test lexicon: iranian-synthesis-lexicon.txt (PIE input, Middle Persian gold; forms cited by Cantera or Korn).
+$
+$ SYNTHESIS DECISIONS
+$ S1. The two chapters do not overlap in time: Cantera covers PIE > Proto-Iranian > Old Iranian, Korn the
+$     Old > Middle Iranian transition. Cantera's Old Persian (SW) line (his E5) is the natural join, since
+$     Korn's sound changes are stated for (South-)Western Iranian / Persian.
+$ S2. Korn's K2.1a (*tr > OP ç) is an Old Persian change: it is placed in the Old Persian block, after
+$     Cantera's C7.1 (which creates the ϑr) and before C11.
+$ S3. Korn dates the monophthongization (K1.3a) to "late Old Iranian": it follows the Old Persian stage.
+$ S4. Cantera's 4.1 "WIr. *rd → l (NP sāl < *ćarda-)" is added after Korn's rules as C4.1 (Western
+$     Iranian, attested in New Persian; Cantera gives no date).
+$ S5. Accent: Korn 1.5 says the Iranian accent is not marked in any script and the later systems are
+$     unclear. The inherited PIE accent, needed by Cantera's rules, is removed at the end (S-destress).
+$ S6. Where the two chapters cover the same change, they agree; no conflicts had to be resolved. Cantera
+$     says nothing about Middle Persian, and Korn nothing about the prehistory.
+
+$ ===================================================================================================
+$ PIE > PROTO-INDO-IRANIAN
+$ ===================================================================================================
+
+$ C2.3.1a Brugmann's Law: *o > *ō in an open syllable  $$PG: 484
+$ "*ō from IE *o in an open syllable, except in absolute final position" (*g̑ónu > *ȷ́ānu, *dóru > *dā́ru).
+$ "laryngeals in this position close the syllable" (*róth2o- > rátha-): a following CH or any CC blocks it.
+$ ORDER: before C2.1b (e, o > a); precedes *h3e > *(H)o (E4). FIRST rule of the cascade: it must precede C7.2a,
+$ which removes the h2 of *róth2o- and would wrongly open the syllable (found by DiaSim testing: *róth2o-
+$ gave *rā́ϑa-).
+[+syl,-cons,+back,-hi,-lo,-long] > [+long] / __ [-syl] [+syl]
+
+$ C7.2a Voiceless stop + h2 > voiceless aspirate  $$PG: 491
+$ "they arise mostly from the contact of a voiceless stop + h2" (*róth2o- > raϑa-, *pn̥th2és > paϑō,
+$ *pl̥th2ú- > pərəθu-). All his examples are prevocalic; *ph2tér- does NOT give an aspirate (OI pitā́),
+$ hence the context __ [+syl].
+$ ORDER: before the laryngeal merger (E3).
+{p χ;t χ;k χ} > {pʰ;tʰ;kʰ} / __ [+syl]
+
+$ C6.3b Voiced stop + h2 > voiced aspirate (TENTATIVE)  $$PG: 490
+$ Cantera lists "(*bh2)", "(*dh2)", "(*gh2)" among the sources of Ir. b, d, g, i.e. with the IIr aspirates.
+{b χ;d χ;ɡ χ} > {bʰ;dʰ;ɡʰ} / __ [+syl]
+
+$ C5 Merger of the three laryngeals  $$PG: 486
+$ "in Proto-Iranian all three seem to have merged into one". Placed here by E3.
+{h;χ;xʷ} > {ɦ;ɦ;ɦ}
+
+$ C8.1a Secondary palatalization of velars and labiovelars before front vowels  $$PG: 492
+$ "secondary palatalization of old velars and labiovelars before front vowels ... not only before i but
+$ also before a when the latter goes back to IE *e. That means that this palatalization happened before the
+$ merger of *e and *o into a." Output: *č *ǰ *ǰh (E2).
+$ ORDER: before C6.3 (velar merger) and C2.1b.
+{k;kʷ;ɡ;ɡʷ;ɡʰ;ɡʷʰ} > {t͡ʃ;t͡ʃ;d͡ʒ;d͡ʒ;d͡ʒʰ;d͡ʒʰ} / __ [+syl,-cons,-back,-lo]
+
+$ C6.3 Merger of velars and labiovelars  $$PG: 490
+$ "IE *k, *ku̯, IIr. *k" (*kók̑so- > kaša-); likewise *g/gu̯, *gh/gu̯h > *g, *gh.
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ}
+
+$ C2.1b IE *e, *o (and *ē, *ō) > IIr *a (*ā)  $$PG: 483, 484
+$ "Preservation of IIr. *a < IE *e, *o" (*bhéreti > *bhárati); ā < *ē, *ō (2.3).
+[+syl,-cons,-hi,-lo] > [+lo,-back,+front,-round,-lab]
+
+$ C2.3.1d Compensatory lengthening: *-mm# after a short vowel > *-ām#  $$PG: 484
+$ "simplification of the group mm in a final syllable after a short vowel (Schindler 1973):
+$ *dhg̑hóm-m 'earth', IIr. *ȷ́hzām". (The metathesis *dhg̑h- > *ȷ́hz- is not encoded.)
+[+syl,-cons,-long] m m > [+long] m ∅ / __ #
+
+$ C2.1c-i Early assimilation *m̥ > *n̥ before t  $$PG: 483
+$ "*k̑m̥tóm 'hundred' (with early assimilation to *n̥ before t)".
+{m̩;ˈm̩} > {n̩;ˈn̩} / __ t
+
+$ C5.3.6a Syllabic nasal + H before vowel > aN  $$PG: 489
+$ "*n̥HV > anV: *tn̥Hú- 'thin' ... tanuk". Cantera gives the same for nasals and liquids ("RHV > arV");
+$ for m̥ it is the parallel case (*N̥HC > āC covers both, 5.3.6.1). The H is lost by C5.3.4.
+$ ORDER: before C2.1c, which would otherwise turn n̥ (between C and H) into a.
+{n̩;m̩;ˈn̩;ˈm̩} > {a n;a m;ˈa n;ˈa m} / __ ɦ [+syl]
+
+$ C2.1c Syllabic nasals > a  $$PG: 483, 485
+$ "*n̥ between consonants, in absolute Anlaut before a consonant, or after consonant before pause
+$ (*n̥ → a / [C, #]_ [C, #])" (*k̑m̥tóm > *ćatám; *ń̥-g̑n̥h1to- > *áȷ́aHta-; *Hnéh3mn̥ > *Hnā́ma).
+$ "The same applies for *m̥, but only between consonants" (*h2m̥bhí > *abhí). m̥ before pause: C2.1d.
+$ NOTE: *N̥HC > āC (5.3.6.1) follows from this rule (n̥ before H) plus C5.3.5 (aH > ā).
+{n̩;ˈn̩} > {a;ˈa} / {[-syl];#} __ {[-syl];#}
+{m̩;ˈm̩} > {a;ˈa} / [-syl] __ [-syl]
+
+$ C4.3 *l̥ > *r̥  $$PG: 486
+$ Syllabic r̥ and l̥ "Both merged into *r̥ in Proto-Iranian". Placed in IIr because Cantera's own IIr form
+$ *pr̥h1ú- (< *pl̥h1ú-) already has r̥. Non-syllabic l stays distinct from r in PIr (4.2).
+{l̩;ˈl̩} > {r̩;ˈr̩}
+
+$ C5.3.1a IIr i-epenthesis after an interconsonantal or final laryngeal  $$PG: 487, 488
+$ "i-epenthesis was most likely already an Indo-Iranian phenomenon (H → Hi /C_C)"; "we probably have to
+$ reconstruct already in Indo-Iranian an epenthetic vowel i following the laryngeal: ... PIr. *pHitár-m̥"
+$ (2.2.1). Also before pause (5.3.3: final -h2 > -i). Whether the i survives is decided post-PIr (C5.3.1b).
+$ NOTE: only after a NON-syllabic consonant: CR̥HC (r̥ syllabic) is handled by C5.3.6.2.
+∅ > i / [-syl] ɦ __ {[-syl];#}
+
+$ C9.4.5 s > z before a voiced obstruent  $$PG: 496
+$ "z is an allophone of s (< IE *s) in contact with a voiced consonant (*mn̥s-dháH- 'wisdom', Av.
+$ mazdā-)". Encoded for the preceding-s case, the one his examples show.
+s > z / __ [-son,+cons,+voi]
+
+$ C9.4.3 "Thorn" groups: tautosyllabic dental + dorsal > dorsal + s (TENTATIVE)  $$PG: 495
+$ "in these groups the dental has evolved to *s in Proto-Iranian or even probably already in
+$ Proto-Indo-Iranian. When the dorsal is palatal, then the result of the group is *š. With other voiceless
+$ dorsals the result is *xš" (*tketlo-/*kþetlo- > Av. xšaϑra-). Encoded as metathesis to dorsal + s, which
+$ RUKI (C9.4.2), C9.4.1 and C7.1 then turn into š / xš.
+{t c;t k} > {c s;k s}
+
+$ C9.4.2 RUKI: s > š after i, u (incl. diphthong second elements), r, and velars, labiovelars, palatals
+$ $$PG: 495
+$ "s > š after i, u (including instances where these are the second element of diphthongs), r, and an IE
+$ occlusive velar, labiovelar or palatal ... (when the stop is a voiced aspirate, the outcome is ž)".
+$ z (from C9.4.5) behaves alike. Word-final position is included (*u̯ōku̯s > Av. vāxš).
+$ ORDER: before C8.2 (palatals still plosive) and before C9.3 (the double-dental s "does not undergo the
+$ palatalization", 9.3).
+{s;z} > {ʃ;ʒ} / {[+hi,-cons];r;r̩;ˈr̩;k;ɡ;ɡʰ;kʰ;c;ɟ;ɟʰ} __
+
+$ C8.2 Primary palatals > affricates  $$PG: 492
+$ "the first series (*ć, *ȷ́, *ȷ́h) is widely held to have been composed of affricates" in PIr; "it is
+$ not to be excluded that these sounds were affricates already in Indo-Iranian". Output per E2.
+{c;ɟ;ɟʰ} > {t͡s;d͡z;d͡zʰ}
+
+$ C6.1a Bartholomae's Law: voiced aspirate + voiceless stop > voiced stop + voiced aspirate  $$PG: 490
+$ "the sequence of voiced aspirated stop + voiceless stop produces in Indo-Iranian a group of two voiced
+$ stops, and the aspiration is transferred from the first stop to the second one [DhT > DDh]".
+{bʰ t;dʰ t;ɡʰ t;d͡zʰ t;d͡ʒʰ t} > {b dʰ;d dʰ;ɡ dʰ;d͡z dʰ;d͡ʒ dʰ}
+
+~Proto-Indo-Iranian
+
+$ ===================================================================================================
+$ PROTO-INDO-IRANIAN > PROTO-IRANIAN
+$ ===================================================================================================
+
+$ C5.3.6b-c Syllabic liquid + H before vowel > ar  $$PG: 489
+$ "*r̥HV > arV: *gu̯r̥Hí- 'mountain', Av. gairi-" and "l̥HV > ar" (*pl̥h1ú- > Av. pouru°). Iranian only
+$ ("In Iranian, the treatment of the group RH is similar to that of NH ... but not in Indo-Aryan").
+$ The H is lost by C5.3.4.
+{r̩;ˈr̩} > {a r;ˈa r} / __ ɦ [+syl]
+
+$ C5.3.6.2 R̥HC: accent and labial context  $$PG: 489
+$ "When the resonant is in a stressed syllable, the result is always arC" (*tŕ̥h2u̯a- > tauruua-).
+$ "After a labial consonant (p, b, m, u̯) or before a syllable with u̯, H disappears without trace"
+$ (*pl̥h1nó- > pərəna-, *(u̯)r̥Hdhu̯ó- > ərəδβa-). "Elsewhere ... It is often the same as under the accent"
+$ (*dhl̥Hghó- > darəγa-, *str̥h3tós > starəta-), i.e. arC.
+$ ORDER: stressed case first; labial cases before the elsewhere case.
+{ˈr̩ ɦ} > {ˈa r} / __ [-syl]
+ɦ > ∅ / [+lab,-syl] r̩ __ [-syl]
+ɦ > ∅ / r̩ __ w
+ɦ > ∅ / r̩ __ [-syl] w
+{r̩ ɦ} > {a r} / __ [-syl]
+
+$ C9.3a Double dental law: dental + t > st  $$PG: 494
+$ "*tt > st: *cit-ti- > Av. cisti-"; "dt > st: *ped-tí > OP pasti-; *u̯id-tó- > vista-". Iranian (vs. Indic
+$ tt). The new s escapes RUKI (ordered after C9.4.2).
+{t;d} > {s;s} / __ t
+
+$ C9.3b *sć > *s  $$PG: 494
+$ "A further secondary source for Proto-Iranian *s is *sć /sts/ (Av. sand- < *sćand-) ... the formant -sa-
+$ of the inchoative from IE *sk̑e-".
+t͡s > ∅ / s __
+
+$ C9.4.1 *ćš > *š; *ć/*ȷ́ + t > *št; *ȷ́h + t > *žd  $$PG: 494, 495
+$ "the Iranian result of the IIr. group *ćs (IE *k̑s ...) > Ir. š" (*kok̑so- > kaša-); "The groups of an
+$ affricate *ć, *ȷ́ (from IE *k̑, *g̑(h)) + t evolve in Iranian to št" (*h2/3oćtóH > ašta; *h2eg̑tlo- >
+$ aštrā-); 9.5.1 "*ȷ́ht > žd, according to Bartholomae's law" (OAv. gərəždā).
+$ (After RUKI, IIr *ćs is t͡s ʃ.)  ORDER: after C6.1a (ȷ́ht already ȷ́ dh).
+t͡s > ∅ / __ ʃ
+d͡z > ∅ / __ ʒ
+{t͡s;d͡z} > {ʃ;ʃ} / __ t
+d͡z > ʒ / __ dʰ
+
+$ C7.2b Voiceless aspirates > voiceless fricatives, except after a sibilant  $$PG: 491
+$ "The voiceless aspirated stops *ph, *th, *kh are the second source of the Iranian voiceless fricatives";
+$ 6: "only the loss of the voiceless aspirates can be attributed to Proto-Iranian". "The presence of s/š
+$ also blocks the development of the fricative" (*sti-sth2-é- > Av. hišta-).
+{pʰ;tʰ;kʰ} > {p;t;k} / {s;ʃ} __
+{pʰ;tʰ;kʰ} > {f;θ;x}
+
+~Proto-Iranian
+
+$ ===================================================================================================
+$ POST-PROTO-IRANIAN, COMMON TO ALL IRANIAN LANGUAGES
+$ ===================================================================================================
+
+$ C5.3.1b-C5.3.3 Fate of the IIr i after a laryngeal  $$PG: 487, 488
+$ Initial syllable: "H → i /#C_C′" (pretonic, Lipp) and "H → ø / #C_CC" or post-tonic; "in middle
+$ syllables H → ø unconditionally"; "in final syllables ... H → i /C_C#" and "H → ø /C_C(C)V(#)";
+$ absolute final -H > -i (5.3.3). With the IIr i already inserted, "→ i" = delete H, keep i, and "→ ø" =
+$ delete both.
+$ ORDER: the keep-i rules first; the deletion of the remaining H + i after them.
+ɦ > ∅ / # [-syl] __ i [-syl] [+syl,+stres]
+ɦ > ∅ / [-syl] __ i [-syl] #
+ɦ > ∅ / [-syl] __ i #
+i > ∅ / [-syl] ɦ __ [-syl]
+ɦ > ∅ / [-syl] __ [-syl]
+
+$ C5.3.5 VH before consonant or pause > V̄  $$PG: 484, 485, 489
+$ "After a vowel and before a consonant (or pause) the laryngeal disappears, causing lengthening of the
+$ preceding vowel" (*meh2ter- > mātar-); i, u + H > ī, ū (2.4: *gu̯riH-u̯eh2- > grīuuā-, *bhuh2mi- > būmi-).
+$ Dated "after the separation of Indo-Aryan from the Iranian languages" (2.3.1b); his PIr forms *maHtar-,
+$ *ȷ́aHta- still have H.
+[+syl,-cons,-long] ɦ > [+long] ∅ / __ {[-syl];#}
+
+$ C5.3.4 H > ∅ between consonant and vowel  $$PG: 489
+$ "After a consonant and before a vowel the laryngeals disappear [H→ø /C_V] without leaving any vocalic
+$ trace after the working of Brugmann's law".
+$ ORDER: after C5.3.1b (his PIr *pHitár- still has the H before the epenthetic i).
+ɦ > ∅ / [-syl] __ [+syl]
+
+$ C2.1d / C3.2 / C4.3 Final syllabic r̥, m̥ > ar, am  $$PG: 483, 485, 486
+$ "(r̥, m̥ → ar, am /_#): *i̯ēku̯ŕ̥ 'liver', Av. yākar; *ph2tér-m̥ ... Av. pitarəm". "Although we are not sure
+$ if these developments took place already in Proto-Iranian, they are common to all" (3.2). Placed after
+$ PIr because his PIr form *pHitár-m̥ keeps the m̥.
+$ NOTE: *dék̑m̥ > IIr *dáća, Av. dasa contradicts the m̥ rule; Cantera himself says "m could be the result of
+$ analogy" in the acc. sg. (3.2). Encoded as stated.
+{r̩;m̩;ˈr̩;ˈm̩} > {a r;a m;ˈa r;ˈa m} / __ #
+
+$ C9.4.4 s > š after a labial  $$PG: 495, 496
+$ "In all Iranian languages (but not in Indo-Aryan), s also becomes š after a labial (p, b, bh ...)"
+$ (IIr *drapsa- > Av. drafša-); "seems to have occurred independently in the individual Iranian languages".
+$ Not in some three-consonant groups (Av. xrafstra-): not encoded.
+s > ʃ / {p;b;bʰ} __
+
+$ C6.1b Iranian Bartholomae's Law with a sibilant  $$PG: 490, 496
+$ "only in Iranian does Bartholomae's law apply also to the group voiced aspirated stop + s: OAv. aogəžā
+$ < *au̯ghsa; Av. diβža- < IIr. *dhibhsa-"; 9.5.2.2 "*bhš (< IE *bhs) evolves to *bž". Applies to s/š.
+$ ORDER: after C9.4.2 and C9.4.4 (the sibilant is already š), before C6.1c (aspirates still present).
+{s;ʃ} > {z;ʒ} / [-son,+cons,+voi,+sg] __
+
+$ C6.1c Loss of aspiration of the voiced aspirates  $$PG: 490
+$ "The voiced aspirated plosives lost their aspiration in all Iranian languages" (*bhéreti > baraiti).
+[-son,+cons,+voi,+sg] > [-sg]
+
+$ C7.1 Spirantization of voiceless stops before a consonant, not after a sibilant  $$PG: 491
+$ "an initial plosive consonant is spirantized when directly preceding another consonant (K → X /_C):
+$ *protm̥mó- > fratəma-; *trei̯es > ϑraiiō; *ku̯etu̯ores > caϑβārō; *ku̯eku̯ló- > caxra-. This evolution does
+$ not occur after s/š". "we do not have certain evidence that ... K → X /_C took place already in
+$ Proto-Iranian": placed post-PIr. Avestan pt preservation (7.1.1) comment-only.
+$ NOTE: the left context [-strid] excludes s, š (and affricates).
+{p;t;k} > {f;θ;x} / {[-strid];#} __ [-syl]
+
+$ C9.1 s > h  $$PG: 493, 494
+$ "In most positions this s becomes the aspirate h" (*h1ésmi > Av. ahmi; *h1sénti > həṇti; *mah1as- >
+$ māh-), but "this change does not go back to Proto-Iranian" and it "occurred before the development of
+$ ć /ʦ/ to s". s "remains ... in contact with voiceless occlusives and affricates"; before n it is kept
+$ in some languages; before r see C9.2.3. Encoded: before a vowel, m, w, j or pause, after a vowel,
+$ sonorant, laryngeal or word boundary.
+s > h / {[+syl];[+son];ɦ;#} __ {[+syl];m;w;j;#}
+
+$ C7.2.2 h > x before initial u̯  $$PG: 491
+$ "IE *s, Ir. *h before u̯ in initial position (h → x /#_ u̯): *su̯ei̯d- > Av. xvīsat̰".
+h > x / # __ w
+
+$ ===================================================================================================
+$ OLD PERSIAN (SOUTH-WESTERN) DEVELOPMENTS  (E5)
+$ ===================================================================================================
+
+$ C9.2.3 OP: s lost before r  $$PG: 494
+$ "In Old Persian, s regularly disappears in this position: OP rau̯tah- 'river' ... OI srótas-".
+s > ∅ / __ r
+
+$ C8.2.1-2 SW: *ć > ϑ, *ȷ́ > (δ >) d  $$PG: 492, 493
+$ "in Old Persian the voiceless alveolar palatal evolves to /ϑ/" (OP daϑama 'tenth'); "In the SW, /ʣ/
+$ evolves to [δ], but due to the lack of a phoneme /δ/ it merged with /d/" (OP adāna 'knew').
+$ (Elsewhere ć ȷ́ > s z: not this line.)
+{t͡s;d͡z} > {θ;d}
+
+$ C4 Neutralization of l and r  $$PG: 485
+$ "in most Iranian languages as well the opposition between r and l was neutralized, for instance in
+$ Avestan and Old Persian". Encoded for the OP line; NP/Parthian/Ossetic l-words (4.2) are comment-only.
+l > r
+
+$ K2.1a [Korn] SW Iranian: *ϑr (< PIE *tr) > OP ç  $$PG: 611
+$ "The SWIr. isogloss PIE *tr > OP ç > s(s) (vs. NWIr. ϑr > hr)". (In Old Iranian the *tr is already
+$ ϑr: Cantera C7.1.)
+{θ r} > {ç}
+
+$ C11a OP: *ϑi̯, *či̯ > šy  $$PG: 498, 499
+$ "The changes *či̯ > šy-, *ti̯ > *ϑi̯ > šy, and *tu̯ > ϑu̯ seem to require direct contiguity of the consonant
+$ and the non-syllabic glide" (OP ašiyavam < *ači̯au̯am; °maršiyu- < *mr̥ϑi̯u-). (*ti̯ > ϑi̯ and *tu̯ > ϑu̯
+$ are C7.1.)  ORDER: before C11b.
+{θ;t͡ʃ} > {ʃ;ʃ} / __ j
+
+$ C11b OP: postconsonantal i̯, u̯ > ii̯, uu̯  $$PG: 498, 499
+$ "In Old Persian, i̯, u̯ regularly became ii̯, uu̯ after a consonant, independently of the context"
+$ (OP aniya-, haruva-, ϑuvām).
+$ [TEST-DRIVEN T1] not applied on the line to Middle Persian:
+$ ∅ > i / [+cons] __ j
+$ ∅ > u / [+cons] __ w
+
+$ C5.2 Loss of the remaining laryngeals; contraction of V-H-V (INFERRED)  $$PG: 486, 487
+$ Laryngeals survive "initially and between vowels" until (shortly before) the historical languages;
+$ "Orthographic long vowels that go back to two short vowels with a laryngeal between them" (OAv. dāt̰ <
+$ *dah1at). Cantera gives no OP statement; final loss of ɦ is INFERRED from the historical forms (OP has
+$ no laryngeal), the contraction a-H-a > ā from the Avestan evidence he cites.
+[+syl,+lo,-long] ɦ [+syl,+lo,-long] > [+long] ∅ ∅
+ɦ > ∅
+
+$ C2.3.2 OP: final a > ā  $$PG: 484
+$ "In Old Persian, every final a was lengthened to ā" ("this neutralization does not go back to PIr").
+[+syl,+lo,-long] > [+long] / __ #
+
+=Old Persian
+
+$ ===================================================================================================
+$ OLD PERSIAN > MIDDLE PERSIAN (Korn, with Cantera 4.1)
+$ ===================================================================================================
+
+$ K1.3a Late Old Iranian monophthongization  $$PG: 609
+$ "the monophthongization of aw(a) and ay(a) to ō and ē, respectively, in late Old Iranian (Werba 2006)".
+$ Both readings of "aw(a)": the diphthong before a consonant or pause, and aya/awa (TENTATIVE).
+[+syl,+lo,-long] j [+syl,+lo,-long] > [-lo,+long] ∅ ∅
+[+syl,+lo,-long] w [+syl,+lo,-long] > [-lo,+back,-front,+round,+lab,+long] ∅ ∅
+[+syl,+lo,-long] j > [-lo,+long] ∅ / __ {[-syl];#}
+[+syl,+lo,-long] w > [-lo,+back,-front,+round,+lab,+long] ∅ / __ {[-syl];#}
+
+$ K2.2a OP *ǰ > MP z  $$PG: 611
+$ "Arm. words such as ǰatuk 'sorcerer' (OIr. *yātuka-) indicate that the sound changes OP *ǰ > MP z and
+$ (the necessarily subsequent change) OP *y- > MP ǰ- preceded the voicing of the stops".
+$ ORDER: before K2.2b (else the new ǰ- would become z) and before K1.3c.
+d͡ʒ > z
+
+$ K2.2b OP *y- > MP ǰ-  $$PG: 611
+j > d͡ʒ / # __
+
+$ K1.3b Voiced stops > fricatives after a vowel (Western Iranian)  $$PG: 609
+$ "the first change affected the voiced stops, which yielded fricatives (b, d, g > β, δ, γ, maybe also
+$ ǰ > ž). This change operated in postvocalic position in Western Iranian". (ǰ > ž: "maybe", and ǰ is
+$ already z by K2.2a in the Persian line; not encoded.)
+$ ORDER: before K1.3c, so that the newly voiced stops do not become fricatives.
+{b;d;ɡ} > {β;ð;ɣ} / [+syl] __
+
+$ K1.3c Voicing of postvocalic voiceless stops (Western Iranian except Balochi)  $$PG: 609
+$ "postvocalic voiceless stops become voiced (-p, -t, -k > -b, -d, -g, and perhaps -č > -ǰ ...) in Western
+$ Iranian (with the exception of Balochi) and in Khotanese". (-č > -ǰ: "perhaps"; not encoded.)
+{p;t;k} > {b;d;ɡ} / [+syl] __
+
+$ T2 [TEST-DRIVEN, INFERRED] θ > h after a vowel (Middle Persian)
+$ Evidence: Cantera's MP forms dah < *daϑa (p.492), rah < *raϑa- (p.491). Not stated by Cantera or Korn.
+θ > h / [+syl] __
+
+$ K1.3d Loss of final syllables (Western Iranian)  $$PG: 609, 610, 613
+$ "Western Iranian, which is also characterized by a loss of final syllables (cf. 1.5 and 3.2)"; 3.2 "The
+$ widespread loss of final syllables in MIr."; 3.1 pidar, mādar < OIr. acc., pid, mād < nom. Formalized by E2.
+$ ORDER: after K1.3c (pitaram > pidaram > pidar).
+{m;h} > {∅;∅} / [+syl] ([-syl])* [-syl] [+syl] __ #
+[+syl] > ∅ / [+syl] ([-syl])* [-syl] __ #
+
+$ K2.1b OP ç > MP s  $$PG: 611
+$ "PIE *tr > OP ç > s(s)".
+ç > s
+
+$ C4.1 [Cantera] Western Iranian *rd > l (S4)  $$PG: 485
+$ "Later in many Iranian languages l reappears, mostly due to secondary developments: WIr. *rd → l
+$ (NP sāl < *ćarda-)".
+{r d} > {l}
+
+$ S-destress Removal of the inherited PIE accent (S5)
+[+syl,+stres] > [-stres,-prim]

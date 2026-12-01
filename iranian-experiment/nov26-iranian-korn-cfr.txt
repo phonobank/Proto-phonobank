@@ -1,0 +1,86 @@
+$ nov26-iranian-korn-cfr.txt
+$ DiaSim cascade: Old Iranian (Persian line) > Middle Persian
+$ Source: Korn, Agnes. 2017. "38. The evolution of Iranian." In Klein, Joseph & Fritz (eds.), Handbook of
+$   Comparative and Historical Indo-European Linguistics, vol. 1, pp. 608-624 (printed pages).
+$ Test lexicon (Korn's own forms): iranian-korn-lexicon.txt (Old Iranian input, Middle Persian gold).
+$
+$ SCOPE
+$ Korn's chapter is mostly about morphology, morphosyntax and typology (sections 3-4). Its sound changes
+$ are confined to 1.3-1.5 and 2.1-2.2 (pp. 609-611), and most are stated for Western Iranian or for
+$ Middle Iranian generally, with Persian the only language attested in all three periods (1.1). The
+$ cascade therefore follows the Persian line: (Old) Persian > Middle Persian. Changes Korn states only
+$ for other languages (Balochi, Khotanese, Ossetic, Pashto, Eastern Iranian dental affricates, Median
+$ *hw- > f-) are comment-only at the end.
+$
+$ CONVENTIONS
+$ - Identifiers: K + Korn's section number (+ letter). $$PG: = printed page of vol. 1.
+$ - Input = Old Iranian forms as Korn writes them (pitaram, mātā, *yātuka-, mana), phonemic,
+$   unaccented; transcription as in nov26-iranian-cantera-cfr.txt (ǰ = d͡ʒ, č = t͡ʃ, ϑ = θ, y = j).
+$
+$ EXECUTIVE DECISIONS
+$ E1. OP ç (Korn: "PIE *tr > OP ç > s(s)") is written ç. Its phonetic value is not given by Korn; ç is a
+$     placeholder symbol that only has to stay distinct until it becomes s (K2.1b).
+$ E2. "Loss of final syllables" (1.3, 3.2) is formalized as: in a word of two or more syllables, a final
+$     -m or -h (the OIr ending consonants in Korn's examples: acc. -am, obl. pl. -ānām; nom. -ah) is lost,
+$     then the final vowel. This yields his pidar < pitaram, pid < pitā, -ān < -ānām and man < mana. A final
+$     -r is kept (pitar- > pidar). Monosyllables are exempt.
+$ E3. Korn's relative chronology is followed literally: OP ǰ > MP z, then y- > ǰ- (2.2, from Armenian
+$     loanwords), both before the voicing of the stops; voiced stops become fricatives before voiceless stops
+$     become voiced (1.3: "the first change affected the voiced stops").
+$ E4. The "widespread tendency in MIr. to reduce consonant clusters with compensatory lengthening"
+$     (1.3) is a tendency, not a stated law; comment-only.
+
+$ K2.1a SW Iranian: *ϑr (< PIE *tr) > OP ç  $$PG: 611
+$ "The SWIr. isogloss PIE *tr > OP ç > s(s) (vs. NWIr. ϑr > hr)". (In Old Iranian the *tr is already
+$ ϑr: Cantera C7.1.)
+{θ r} > {ç}
+
+$ K1.3a Late Old Iranian monophthongization  $$PG: 609
+$ "the monophthongization of aw(a) and ay(a) to ō and ē, respectively, in late Old Iranian (Werba 2006)".
+$ Both readings of "aw(a)": the diphthong before a consonant or pause, and aya/awa (TENTATIVE).
+[+syl,+lo,-long] j [+syl,+lo,-long] > [-lo,+long] ∅ ∅
+[+syl,+lo,-long] w [+syl,+lo,-long] > [-lo,+back,-front,+round,+lab,+long] ∅ ∅
+[+syl,+lo,-long] j > [-lo,+long] ∅ / __ {[-syl];#}
+[+syl,+lo,-long] w > [-lo,+back,-front,+round,+lab,+long] ∅ / __ {[-syl];#}
+
+$ K2.2a OP *ǰ > MP z  $$PG: 611
+$ "Arm. words such as ǰatuk 'sorcerer' (OIr. *yātuka-) indicate that the sound changes OP *ǰ > MP z and
+$ (the necessarily subsequent change) OP *y- > MP ǰ- preceded the voicing of the stops".
+$ ORDER: before K2.2b (else the new ǰ- would become z) and before K1.3c.
+d͡ʒ > z
+
+$ K2.2b OP *y- > MP ǰ-  $$PG: 611
+j > d͡ʒ / # __
+
+$ K1.3b Voiced stops > fricatives after a vowel (Western Iranian)  $$PG: 609
+$ "the first change affected the voiced stops, which yielded fricatives (b, d, g > β, δ, γ, maybe also
+$ ǰ > ž). This change operated in postvocalic position in Western Iranian". (ǰ > ž: "maybe", and ǰ is
+$ already z by K2.2a in the Persian line; not encoded.)
+$ ORDER: before K1.3c, so that the newly voiced stops do not become fricatives.
+{b;d;ɡ} > {β;ð;ɣ} / [+syl] __
+
+$ K1.3c Voicing of postvocalic voiceless stops (Western Iranian except Balochi)  $$PG: 609
+$ "postvocalic voiceless stops become voiced (-p, -t, -k > -b, -d, -g, and perhaps -č > -ǰ ...) in Western
+$ Iranian (with the exception of Balochi) and in Khotanese". (-č > -ǰ: "perhaps"; not encoded.)
+{p;t;k} > {b;d;ɡ} / [+syl] __
+
+$ K1.3d Loss of final syllables (Western Iranian)  $$PG: 609, 610, 613
+$ "Western Iranian, which is also characterized by a loss of final syllables (cf. 1.5 and 3.2)"; 3.2 "The
+$ widespread loss of final syllables in MIr."; 3.1 pidar, mādar < OIr. acc., pid, mād < nom. Formalized by E2.
+$ ORDER: after K1.3c (pitaram > pidaram > pidar).
+{m;h} > {∅;∅} / [+syl] ([-syl])* [-syl] [+syl] __ #
+[+syl] > ∅ / [+syl] ([-syl])* [-syl] __ #
+
+$ K2.1b OP ç > MP s  $$PG: 611
+$ "PIE *tr > OP ç > s(s)".
+ç > s
+
+$ COMMENT-ONLY (Korn 1.2-2.1, pp. 609-611)
+$ K1.2 Median *hw- > f- ("remains questionable").
+$ K1.3e Cluster reduction with compensatory lengthening (MP tārīg, Khot. ttāra- vs. Av. tąϑra-; Khot. ṣvīda-
+$   < *xšwifta-): a tendency, E4.
+$ K1.4 Ossetic glottalized stops; Balochi loss of fricatives and new retroflexes; retroflexes in Khotanese,
+$   Pashto, Yidgha; dental affricates ʦ ʣ for č ǰ in many Eastern languages, some Fārs dialects and Zazaki.
+$ K1.5 Accent: not marked in any script; WIr final-syllable loss attributed to a penultimate accent; NP
+$   final accent on nominals. Not modelled.
+$ K2.1 NWIr ϑr > hr; NWIr *k̑, *g̑(h) > s, z (Kurdish, Balochi): not the Persian line.
