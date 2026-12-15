@@ -1,0 +1,63 @@
+$= Proto-Algonquian
+$ idx-7.17-Shawnee-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Shawnee
+$ Extracted from: Index Diachronica, section 7.17 "Proto-Algonquian to Shawnee" - https://chridd.nfshost.com/diachronica/all#Shawnee
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from bin Muzaffar, Towhid, Computer Simulation of Shawnee Historical Phonology, plus “other corrections based on a few other papers plus my limited knowledge of comparative Algonquian”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 27 in the Index; 22 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.17-1: we → o
+w e > o
+$ NOTE (Index): θ r / ! _O
+$ IDX7.17-2 UNCONVERTED (class letter H has no fixed definition): r → s / H_
+$ IDX7.17-3: r → ∅ / n_
+r > ∅ / n __
+$ IDX7.17-4: N → ∅ / _O
+[+nas,-syl] > ∅ / __ [-son]
+$ IDX7.17-5: {h,s,tʃ,θ} → ʔ / _O
+{h;s;t͡ʃ;θ} > {ʔ;ʔ;ʔ;ʔ} / __ [-son]
+$ IDX7.17-6: r → ʃ / _O
+r > ʃ / __ [-son]
+$ IDX7.17-7 UNCONVERTED (contains '”'): e → i / #(C)_ “(but remains e in a few cases?)”
+$ IDX7.17-8: iː → i / _j
+iː > i / __ j
+$ IDX7.17-9 UNCONVERTED (modifier without base: ː): j → ∅ / C_i(ː)
+$ IDX7.17-10: je → i / C_
+j e > i / [-syl] __
+$ IDX7.17-11: j → ∅ / {tʃ,ʃ}_eː
+j > ∅ / {t͡ʃ;ʃ} __ eː
+$ IDX7.17-12: j → ∅ / {tʃ,ʃ,w}_aː
+j > ∅ / {t͡ʃ;ʃ;w} __ aː
+$ IDX7.17-13: w → ∅ / t_i
+w > ∅ / t __ i
+$ IDX7.17-14: wa → o / #_
+w a > o / # __
+$ IDX7.17-15: V[-long] → ∅ / _{ʃp,ʃk}
+[+syl,-long] > ∅ / __ {ʃ p;ʃ k}
+$ IDX7.17-16: V[-long] → ∅ / C_ʔC
+[+syl,-long] > ∅ / [-syl] __ ʔ [-syl]
+$ IDX7.17-17: V[-long] → ∅ / _hV
+[+syl,-long] > ∅ / __ h [+syl]
+$ IDX7.17-18: Vː → V[-long] / _#
+[+syl,+long] > [-long] / __ #
+$ IDX7.17-19: Vː → V[-long] / _{ʔC,ʃp,ʃk,hV}
+[+syl,+long] > [-long] / __ {ʔ [-syl];ʃ p;ʃ k;h [+syl]}
+$ IDX7.17-20: ʔ → ∅ / C{v,l,s}_C
+ʔ > ∅ / [-syl] {v;l;s} __ [-syl]
+$ IDX7.17-21: ʔ → ∅ / _CC
+ʔ > ∅ / __ [-syl] [-syl]
+$ IDX7.17-22: ∅ → ʔ / C{v,d}_{ʃp,ʃk,hV}
+∅ > ʔ / [-syl] {v;d} __ {ʃ p;ʃ k;h [+syl]}
+$ IDX7.17-23: ∅ → h / #_V
+∅ > h / # __ [+syl]
+$ IDX7.17-24: s → θ
+s > θ
+$ IDX7.17-25: r → l
+r > l
+$ IDX7.17-26 UNCONVERTED (contains '”'): ∅ → i / #C_jVː “(for some speakers)”
+$ IDX7.17-27 UNCONVERTED (contains '”'): ʃ → s “(for many speakers)”
+
+~Shawnee

@@ -1,0 +1,28 @@
+$= Proto-Pai
+$ idx-45.1.2-Paipai-cfr.txt
+$ DiaSim minicascade: Proto-Pai to Paipai
+$ Extracted from: Index Diachronica, section 45.1.2 "Proto-Pai to Paipai" - https://chridd.nfshost.com/diachronica/all#Paipai
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wares, Alan C. (1954?), “Three Pai Dialects of Lower California”. Summer Institute of Linguistics Bartholomew Collection of Unpublished Materials
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 7 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX45.1.2-1: b → β
+b > β
+$ IDX45.1.2-2: xʷ → w / tʃ_
+xʷ > w / t͡ʃ __
+$ IDX45.1.2-3: kʷ xʷ → k x / _#
+{kʷ;xʷ} > {k;x} / __ #
+$ IDX45.1.2-4: ʃ ɬ → ʂ l
+{ʃ;ɬ} > {ʂ;l}
+$ IDX45.1.2-5 UNCONVERTED (environment without exactly one _): i → ə / unstressed
+$ IDX45.1.2-6: n → ∅ / _t
+n > ∅ / __ t
+$ IDX45.1.2-7: ʔ → ∅ / _ɲ
+ʔ > ∅ / __ ɲ
+$ IDX45.1.2-8: aw aj → o e
+{a w;a j} > {o;e}
+
+~Paipai

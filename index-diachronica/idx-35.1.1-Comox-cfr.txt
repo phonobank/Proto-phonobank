@@ -1,0 +1,34 @@
+$= Proto-Central Salish
+$ idx-35.1.1-Comox-cfr.txt
+$ DiaSim minicascade: Proto-Central Salish to Comox
+$ Extracted from: Index Diachronica, section 35.1.1 "Proto-Central Salish to Comox" - https://chridd.nfshost.com/diachronica/all#Comox
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 5 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX35.1.1-1 UNCONVERTED (optional element in output): ts(ʼ) → θ(ʼ)
+$ IDX35.1.1-2: l(ʲ) → w / _u
+{lʲ;l} > {w;w} / __ u
+$ IDX35.1.1-3: l(ʲ) → w / u_
+{lʲ;l} > {w;w} / u __
+$ IDX35.1.1-4 UNCONVERTED (environment without exactly one _): l(ʲ) → j / else
+$ IDX35.1.1-5: s → ∅ / #_C
+s > ∅ / # __ [-syl]
+$ IDX35.1.1-6: s → ∅ / #_{wa,wi}
+s > ∅ / # __ {w a;w i}
+$ IDX35.1.1-7: w j → ɡ dʒ / _V
+{w;j} > {ɡ;d͡ʒ} / __ [+syl]
+$ IDX35.1.1-8 UNCONVERTED (index digit): V3ʔ → V3(ː)ʔ / _#
+$ IDX35.1.1-9 UNCONVERTED (unequal numbers of inputs and outputs): ʔ → ∅ V3_RV
+$ IDX35.1.1-10 UNCONVERTED (unequal numbers of inputs and outputs): ʔ → ∅ V3R_V
+$ IDX35.1.1-11 UNCONVERTED (contains '~'): {a3~ə3} → {ə3,a3}
+$ IDX35.1.1-12 UNCONVERTED (contains '~'): {a3~i3} → i3
+$ IDX35.1.1-13 UNCONVERTED (contains '~'): {a1~i1} → {a1,ə1}
+$ IDX35.1.1-14 UNCONVERTED (contains '~'): {i3~ə3} → ə3
+$ IDX35.1.1-15 UNCONVERTED (contains '~'): {i3~ə1} → {ə1,i1,i3}
+$ IDX35.1.1-16 UNCONVERTED (contains '~'): {i1~ə1} → i1
+
+~Comox

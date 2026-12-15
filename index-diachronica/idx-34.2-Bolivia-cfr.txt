@@ -1,0 +1,44 @@
+$= Proto-Quechumaran
+$ idx-34.2-Bolivia-cfr.txt
+$ DiaSim minicascade: Proto-Quechumaran to Bolivia
+$ Extracted from: Index Diachronica, section 34.2 "Proto-Quechumaran to Bolivia" - https://chridd.nfshost.com/diachronica/all#Bolivia
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. Language 44(3):528 – 555
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 15 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX34.2-1: qh → h / _r
+q h > h / __ r
+$ IDX34.2-2: ph th kh qh → pʰ tʰ kʰ qʰ
+{p h;t h;k h;q h} > {pʰ;tʰ;kʰ;qʰ}
+$ IDX34.2-3: {k,q} → h / _{C,#}
+{k;q} > {h;h} / __ {[-syl];#}
+$ IDX34.2-4: ts {tsh,tʃh} → tʃ tʃʰ
+{t͡s;t͡s h;t͡ʃ h} > {t͡ʃ;t͡ʃʰ;t͡ʃʰ}
+$ IDX34.2-5: tʃ → ʃ / _q
+t͡ʃ > ʃ / __ q
+$ IDX34.2-6: tʃʼ → tʃ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): t͡ʃʼ > t͡ʃ
+$ IDX34.2-7: ʈʂ → s / _K
+ʈ͡ʂ > s / __ [+cons,+hi,+back,-syl]
+$ IDX34.2-8: ʈʂ → tʃ / _V
+ʈ͡ʂ > t͡ʃ / __ [+syl]
+$ IDX34.2-9: ʈʂʼ → tʃʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): ʈ͡ʂʼ > t͡ʃʼ
+$ IDX34.2-10 UNCONVERTED (optional element in output): ɸ(ʼ) ɸh → p(ʼ) pʰ
+$ IDX34.2-11: ʃ → s
+ʃ > s
+$ IDX34.2-12: ʂ → h / _{a,i}
+ʂ > h / __ {a;i}
+$ IDX34.2-13: ʂ → ∅ / _u
+ʂ > ∅ / __ u
+$ IDX34.2-14: χ → qʰ / #_
+χ > qʰ / # __
+$ IDX34.2-15: j → ∅ / i_{a,u}
+j > ∅ / i __ {a;u}
+$ IDX34.2-16: j → ∅ / u_ʎ
+j > ∅ / u __ ʎ
+
+~Bolivia

@@ -1,0 +1,23 @@
+$= Proto-Vanikoro
+$ idx-10.3.10.2-Tanema-cfr.txt
+$ DiaSim minicascade: Proto-Vanikoro to Tanema
+$ Extracted from: Index Diachronica, section 10.3.10.2 "Proto-Vanikoro to Tanema" - https://chridd.nfshost.com/diachronica/all#Tanema
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. Oceanic Linguistics 46(II):456 – 498
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 3 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.10.2-1: p → v / _#
+p > v / __ #
+$ IDX10.3.10.2-2: pʷ w → b ∅
+{pʷ;w} > {b;∅}
+$ IDX10.3.10.2-3 UNCONVERTED (variable outcome {..} in output): t → {∅,t} / #_
+$ IDX10.3.10.2-4: t → s / _u
+t > s / __ u
+$ IDX10.3.10.2-5 UNCONVERTED (contains '!'): r → l / ! _#
+$ IDX10.3.10.2-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): c *R → ∅ {l,∅}
+$ IDX10.3.10.2-7 UNCONVERTED (variable outcome {..} in output): s → {s,d,c}
+
+~Tanema

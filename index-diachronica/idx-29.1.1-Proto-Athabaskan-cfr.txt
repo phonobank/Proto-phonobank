@@ -1,0 +1,21 @@
+$= Proto-Athabaskan-Eyak
+$ idx-29.1.1-Proto-Athabaskan-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan-Eyak to Proto-Athabaskan
+$ Extracted from: Index Diachronica, section 29.1.1 "Proto-Athabaskan-Eyak to Proto-Athabaskan" - https://chridd.nfshost.com/diachronica/all#Proto-Athabaskan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2015), “Na-Dene languages”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Na-Dene_languages&oldid=666126262>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 1 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1-1 UNCONVERTED (variable outcome {..} in output): ɬ → {ɬ,l}
+$ IDX29.1.1-2 UNCONVERTED (variable outcome {..} in output): ʃ → {ʂ,ʐ}
+$ IDX29.1.1-3 UNCONVERTED (variable outcome {..} in output): {s,dz} → {s,z}
+$ IDX29.1.1-4: k kʼ kʷ kʷʼ ɡ ɡʷ → kʲ kʲʼ tʂ tʂʼ ɡʲ ɖʐ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {k;kʼ;kʷ;kʷʼ;ɡ;ɡʷ} > {kʲ;kʲʼ;t͡ʂ;t͡ʂʼ;ɡʲ;ɖ͡ʐ}
+$ IDX29.1.1-5 UNCONVERTED (variable outcome {..} in output): x xʷ → {xʲ,j} {ʂ,ʐ}
+$ IDX29.1.1-6 UNCONVERTED (contains '?'): Qʷ → Qʷ → Q ?
+$ IDX29.1.1-7 UNCONVERTED (variable outcome {..} in output): χ(ʷ) → {χ,ʁ}
+
+~Proto-Athabaskan

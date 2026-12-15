@@ -1,0 +1,19 @@
+$= Common Germanic
+$ idx-17.7.2-West-Germanic-cfr.txt
+$ DiaSim minicascade: Common Germanic to West Germanic
+$ Extracted from: Index Diachronica, section 17.7.2 "Common Germanic to West Germanic" - https://chridd.nfshost.com/diachronica/all#West-Germanic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Siride
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 1 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2-1 UNCONVERTED (contains '”'): β ð ɣ → b d ɡ / {#,”V}_
+$ IDX17.7.2-2 UNCONVERTED (variable outcome {..} in output): z → {r,∅}
+$ IDX17.7.2-3 UNCONVERTED (contains '!'): C → Cː / _j ! C = r
+$ IDX17.7.2-4 UNCONVERTED (contains '%'): i u → e o / _%{a,o}
+$ IDX17.7.2-5: oː → uː / _#
+oː > uː / __ #
+
+~West-Germanic

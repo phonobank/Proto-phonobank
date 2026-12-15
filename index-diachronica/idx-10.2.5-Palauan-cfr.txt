@@ -1,0 +1,67 @@
+$= Proto-Malayo-Polynesian
+$ idx-10.2.5-Palauan-cfr.txt
+$ DiaSim minicascade: Proto-Malayo-Polynesian to Palauan
+$ Extracted from: Index Diachronica, section 10.2.5 "Proto-Malayo-Polynesian to Palauan" - https://chridd.nfshost.com/diachronica/all#Palauan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Blust, Robert (2009), “Palauan Historical Phonology: Whence the Intrusive Velar Nasal?”. Oceanic Linguistics 48(2):307 – 336
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 32 in the Index; 22 converted to DiaSim rules; 10 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.2.5-1: aj aw uj → e o i
+{a j;a w;u j} > {e;o;i}
+$ IDX10.2.5-2: ∅ → w / u_V
+∅ > w / u __ [+syl]
+$ IDX10.2.5-3: ∅ → j / i_V
+∅ > j / i __ [+syl]
+$ IDX10.2.5-4: ə → ∅ / #_
+ə > ∅ / # __
+$ IDX10.2.5-5 UNCONVERTED (contains '”'): ∅ → ə / C_C “(for certain consonant combinations, which the paper doesn’t specify)”
+$ IDX10.2.5-6: h → ∅
+h > ∅
+$ IDX10.2.5-7 UNCONVERTED (contains '”'): ə → {e,o} / stressed; “(result of /e/ or /o/ unpredictable)”
+$ IDX10.2.5-8: p → w
+p > w
+$ IDX10.2.5-9: wa → o / #_ when unstressed
+w a > o / # __ w h e n u n s t r e s s e d
+$ IDX10.2.5-10 UNCONVERTED (environment without exactly one _): V → ə / unstressed
+$ IDX10.2.5-11: {aw,əw} → o / _#
+{a w;ə w} > {o;o} / __ #
+$ IDX10.2.5-12: wə → u / #_
+w ə > u / # __
+$ IDX10.2.5-13: j l → r j
+{j;l} > {r;j}
+$ IDX10.2.5-14: ə → ∅ / _j
+ə > ∅ / __ j
+$ IDX10.2.5-15: j → ∅ / C_i
+j > ∅ / [-syl] __ i
+$ IDX10.2.5-16: ə → ∅ / _#
+ə > ∅ / __ #
+$ IDX10.2.5-17 UNCONVERTED (contains '”'): ə → ∅ “(sporadic)”
+$ IDX10.2.5-18 UNCONVERTED (contains '!'): t → ð / ! adjacent to S
+$ IDX10.2.5-19: s → t
+s > t
+$ IDX10.2.5-20 UNCONVERTED (feature not mapped: [+dental]): ʀ → r / _C[+dental]
+$ IDX10.2.5-21: ʀ → s
+ʀ > s
+$ IDX10.2.5-22: d → r
+d > r
+$ IDX10.2.5-23 UNCONVERTED (contains '”'): ɖ → ɽ “(only one example)”
+$ IDX10.2.5-24 UNCONVERTED (unequal numbers of inputs and outputs): ɲ → n (except possibly to n when #_)
+$ IDX10.2.5-25: n dz → l r
+{n;d͡z} > {l;r}
+$ IDX10.2.5-26: rl → lː
+r l > lː
+$ IDX10.2.5-27: ɟ → k / _C#
+ɟ > k / __ [-syl] #
+$ IDX10.2.5-28: ɟ → s
+ɟ > s
+$ IDX10.2.5-29: ŋ → ∅ / C_#
+ŋ > ∅ / [-syl] __ #
+$ IDX10.2.5-30 UNCONVERTED (contains '”'): t → {s,ð} / “unpredictably, to eliminate sV(C)t and tV(C)s sequences”
+$ IDX10.2.5-31: ∅ → ŋ / #_V
+∅ > ŋ / # __ [+syl]
+$ IDX10.2.5-32 UNCONVERTED (not exactly one arrow (chain or prose)): q → χ (→ ʕ)
+
+~Palauan

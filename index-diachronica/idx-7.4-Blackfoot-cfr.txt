@@ -1,0 +1,104 @@
+$= Proto-Algonquian
+$ idx-7.4-Blackfoot-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Blackfoot
+$ Extracted from: Index Diachronica, section 7.4 "Proto-Algonquian to Blackfoot" - https://chridd.nfshost.com/diachronica/all#Blackfoot
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Proulx, Paul (1989), “A Sketch of Blackfoot Historical Phonology”. International Journal of American Linguistics, 55:43 – 82
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 57 in the Index; 34 converted to DiaSim rules; 23 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.4-1 UNCONVERTED (environment without exactly one _): {θ,tʃ,ʃ,r} → t / unless adjacent to another consonant
+$ IDX7.4-2 UNCONVERTED (contains '!'): ∅ → x / _s ! _C{C,#}
+$ IDX7.4-3 UNCONVERTED (contains '!'): j → s / ! C_
+$ IDX7.4-4 UNCONVERTED (contains '!'): h → ∅ / ! _C
+$ IDX7.4-5: {ʃ,tʃ} → s / #_
+{ʃ;t͡ʃ} > {s;s} / # __
+$ IDX7.4-6 UNCONVERTED (variable outcome {..} in output): {ʔθ,ʔr} → {ʔ,j,∅}
+$ IDX7.4-7: nr → s
+n r > s
+$ IDX7.4-8: h → x / _{p,k}
+h > x / __ {p;k}
+$ IDX7.4-9: hkw → ʔk
+h k w > ʔ k
+$ IDX7.4-10: nθ hs → sːt sː
+{n θ;h s} > {sː t;sː}
+$ IDX7.4-11: m → ʔ / _p
+m > ʔ / __ p
+$ IDX7.4-12: nkw → ʔː
+n k w > ʔː
+$ IDX7.4-13: {n,s} → x / _t
+{n;s} > {x;x} / __ t
+$ IDX7.4-14: ntʃ → ʔt
+n t͡ʃ > ʔ t
+$ IDX7.4-15 UNCONVERTED (variable outcome {..} in output): ns sk → {x,s} {x,sː}
+$ IDX7.4-16 UNCONVERTED (variable outcome {..} in output): θp tʃp ʃp → {x,sː} ʔp sːp
+$ IDX7.4-17: ʃ → x / _k
+ʃ > x / __ k
+$ IDX7.4-18: x → sː / {i,#e,ja,ke}_
+x > sː / {i;# e;j a;k e} __
+$ IDX7.4-19 UNCONVERTED (modifier without base: ː): x → sː / e(ː)_s
+$ IDX7.4-20 UNCONVERTED (modifier without base: ː): ∅ → s / {i(ː),#e}_t
+$ IDX7.4-21 UNCONVERTED (modifier without base: ː): t → ts / _{i,e(ː),a}
+$ IDX7.4-22 UNCONVERTED (modifier without base: ː): ∅ → s / k_i(ː)
+$ IDX7.4-23: sːː → sː
+sːː > sː
+$ IDX7.4-24: e → i / {#,k}_
+e > i / {#;k} __
+$ IDX7.4-25: {a,e,i} → o / _kʷ
+{a;e;i} > {o;o;o} / __ kʷ
+$ IDX7.4-26: ∅ → j / {oːw,iːj}_i#
+∅ > j / {oː w;iː j} __ i #
+$ IDX7.4-27: w → j / {r,k}_i#
+w > j / {r;k} __ i #
+$ IDX7.4-28: ∅ → i / r_w
+∅ > i / r __ w
+$ IDX7.4-29: w → ∅ / C_
+w > ∅ / [-syl] __
+$ IDX7.4-30 UNCONVERTED (optional element in output): {jiː,ja,ahi} {owaː,awa,awe} awi {iːwa,eːwa,aji,aje,ani} → i oː o(ji) iː / C_C
+$ IDX7.4-31: hi → ∅ / aː_
+h i > ∅ / aː __
+$ IDX7.4-32: ∅ → i / #_jC
+∅ > i / # __ j [-syl]
+$ IDX7.4-33: ∅ → i / C_jV#
+∅ > i / [-syl] __ j [+syl] #
+$ IDX7.4-34: a → o / _w
+a > o / __ w
+$ IDX7.4-35: eLwi → iː
+e [+son,+cons,-nas,-syl] w i > iː
+$ IDX7.4-36 UNCONVERTED (environment without exactly one _): i(ː)wi → iː / medially
+$ IDX7.4-37: i(ː)wi → i / _#
+{iː w i;i w i} > {i;i} / __ #
+$ IDX7.4-38: j → s
+j > s
+$ IDX7.4-39: w → j / _i
+w > j / __ i
+$ IDX7.4-40: {iː,ij,j} → j / C_B
+{iː;i j;j} > {j;j;j} / [-syl] __ [+syl,+back]
+$ IDX7.4-41: iji → iː
+i j i > iː
+$ IDX7.4-42: w → ∅ / {a,o}_iC
+w > ∅ / {a;o} __ i [-syl]
+$ IDX7.4-43: on → u / _iC
+o n > u / __ i [-syl]
+$ IDX7.4-44 UNCONVERTED (braces inside a list item): tem {k,p}en → mː nː
+$ IDX7.4-45 UNCONVERTED (contains '?'): ket → tː (→ sː?)
+$ IDX7.4-46 UNCONVERTED (contains '?'): ke(h) → tː ?
+$ IDX7.4-47 UNCONVERTED (optional element outside the environment): {k(ʷ)es,keθ} → sː
+$ IDX7.4-48 UNCONVERTED (class letter U has no fixed definition): e → ∅ / O_ in #U (not universal)
+$ IDX7.4-49 UNCONVERTED (contains '”'): {me,ne} → ∅ / #_O “(followed by truncation of following x)”
+$ IDX7.4-50: {we,wiː} → o / #_
+{w e;w iː} > {o;o} / # __
+$ IDX7.4-51 UNCONVERTED (contains '“'): tsi → ∅ / $_OO “(before a prefix; the first obstruent of the follow[ing] cluster then becomes ʔ)
+$ IDX7.4-52 UNCONVERTED (contains '!'): aː → aa / W_ ! when _{C{C,ː},#}
+$ IDX7.4-53 UNCONVERTED (environment without exactly one _): aː → a / else
+$ IDX7.4-54: oː → o
+oː > o
+$ IDX7.4-55 UNCONVERTED (contains '!'): a → i / ! at word boundaries
+$ IDX7.4-56: e → a / _#
+e > a / __ #
+$ IDX7.4-57: {eː,iː} → i
+{eː;iː} > {i;i}
+
+~Blackfoot

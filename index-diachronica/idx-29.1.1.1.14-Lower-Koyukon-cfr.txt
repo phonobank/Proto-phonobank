@@ -1,0 +1,21 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.14-Lower-Koyukon-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Lower Koyukon
+$ Extracted from: Index Diachronica, section 29.1.1.1.14 "Proto-Athabaskan to Lower Koyukon" - https://chridd.nfshost.com/diachronica/all#Lower-Koyukon
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 2 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.14-1: e a ɑ ʊ → a o ŏ ŭ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : o?): {e;a;ɑ;ʊ} > {a;o;ŏ;ŭ}
+$ IDX29.1.1.1.14-2 UNCONVERTED (unknown character 'Ł'): TS {TŠ,TŠʷ} → TŁ TS
+$ IDX29.1.1.1.14-3 UNCONVERTED (contains '’'): C’ → C / _$
+$ IDX29.1.1.1.14-4 UNCONVERTED (unequal numbers of inputs and outputs): Vˀ → V[+low tone]
+$ IDX29.1.1.1.14-5 UNCONVERTED (contains '?'): w (→ b?) → m
+$ IDX29.1.1.1.14-6: ə → ∅ / {R,F}_#
+ə > ∅ / {[+son,-syl];[-son,+cont]} __ #
+
+~Lower-Koyukon

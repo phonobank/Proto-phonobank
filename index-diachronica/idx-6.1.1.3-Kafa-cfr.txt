@@ -1,0 +1,41 @@
+$= North Omotic
+$ idx-6.1.1.3-Kafa-cfr.txt
+$ DiaSim minicascade: North Omotic to Kafa
+$ Extracted from: Index Diachronica, section 6.1.1.3 "North Omotic to Kafa" - https://chridd.nfshost.com/diachronica/all#Kafa
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 18 in the Index; 10 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.1.1.3-1 UNCONVERTED (contains '$'): b → w / _$#
+$ IDX6.1.1.3-2: p → f / V_
+p > f / [+syl] __
+$ IDX6.1.1.3-3: z zː → j dʒː
+{z;zː} > {j;d͡ʒː}
+$ IDX6.1.1.3-4 UNCONVERTED (contains '!'): s → ʃ / !V_
+$ IDX6.1.1.3-5: tsʼ → tʃʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > t͡ʃʼ
+$ IDX6.1.1.3-6 UNCONVERTED (index digit): x1 → k
+$ IDX6.1.1.3-7 UNCONVERTED (index digit): x2 → k / #_
+$ IDX6.1.1.3-8 UNCONVERTED (index digit): x2 → ∅ / V_V
+$ IDX6.1.1.3-9 UNCONVERTED (index digit): {s3,ʒ} → ʃ / #_
+$ IDX6.1.1.3-10: {ts,ʒ} → tʃ / V_
+{t͡s;ʒ} > {t͡ʃ;t͡ʃ} / [+syl] __
+$ IDX6.1.1.3-11 UNCONVERTED (index digit): s3 → ʃ / V_V
+$ IDX6.1.1.3-12 UNCONVERTED (contains '$'): s3 → s / V_$#
+$ IDX6.1.1.3-13: tsʼ → tʃʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > t͡ʃʼ
+$ IDX6.1.1.3-14: ɲ → n
+ɲ > n
+$ IDX6.1.1.3-15: h2 → w / #_
+χ > w / # __
+$ IDX6.1.1.3-16: l → d / #_VC
+l > d / # __ [+syl] [-syl]
+$ IDX6.1.1.3-17: l → n / #_Vb
+l > n / # __ [+syl] b
+$ IDX6.1.1.3-18: dʼ → tʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʼ > tʼ
+
+~Kafa

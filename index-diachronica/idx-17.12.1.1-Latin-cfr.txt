@@ -1,0 +1,179 @@
+$= Proto-Indo-European
+$ idx-17.12.1.1-Latin-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Latin
+$ Extracted from: Index Diachronica, section 17.12.1.1 "Proto-Indo-European to Latin" - https://chridd.nfshost.com/diachronica/all#Latin
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ramat, Anna Giacrole and Paolo Ramat, The Indo-European Languages, and other sources
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 101 in the Index; 65 converted to DiaSim rules; 36 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.12.1.1-1: e o → i u / _ŋ
+{e;o} > {i;u} / __ ŋ
+$ IDX17.12.1.1-2: e → o / _ɫ
+e > o / __ ɫ
+$ IDX17.12.1.1-3: o → u / _{mb,mk,ɫ}
+o > u / __ {m b;m k;ɫ}
+$ IDX17.12.1.1-4: o → e / w_{r,s,t}
+o > e / w __ {r;s;t}
+$ IDX17.12.1.1-5: oː → uː / _r
+oː > uː / __ r
+$ IDX17.12.1.1-6 UNCONVERTED (not exactly one arrow (chain or prose)): aj → ai → eː (in rustic dialects)
+$ IDX17.12.1.1-7 UNCONVERTED (not exactly one arrow (chain or prose)): aj → ai → ae
+$ IDX17.12.1.1-8 UNCONVERTED (not exactly one arrow (chain or prose)): oj → oi → oe → uː
+$ IDX17.12.1.1-9 UNCONVERTED (unequal numbers of inputs and outputs): aw → oː (in rustic dialects)
+$ IDX17.12.1.1-10: aw → au
+a w > a u
+$ IDX17.12.1.1-11 UNCONVERTED (not exactly one arrow (chain or prose)): {ew,ow} → ou → uː
+$ IDX17.12.1.1-12 UNCONVERTED (contains '%'): V → i / %(C)(C)_% when unstressed
+$ IDX17.12.1.1-13 UNCONVERTED (contains '%'): V → o / %(C)(C)V_% when unstressed
+$ IDX17.12.1.1-14 UNCONVERTED (contains '%'): V → e / %(C)(C)_%r when unstressed (with some exceptions)
+$ IDX17.12.1.1-15 UNCONVERTED (contains '%'): V → {i,u} / %(C)(C)_%P when unstressed
+$ IDX17.12.1.1-16 UNCONVERTED (contains '%'): a o → e u / %(C)(C)_C(C)% when unstressed
+$ IDX17.12.1.1-17 UNCONVERTED (contains '%'): a → e → i / %(C)(C)_ŋ when unstressed
+$ IDX17.12.1.1-18 UNCONVERTED (contains '%'): a → e → u / %(C)(C)_ɫ when unstressed
+$ IDX17.12.1.1-19 UNCONVERTED (contains '%'): e → u / %(C)(C)_ɫ when unstressed
+$ IDX17.12.1.1-20 UNCONVERTED (contains '%'): ai → ei → iː / %(C)(C)_ when unstressed
+$ IDX17.12.1.1-21 UNCONVERTED (contains '%'): ei oi ou → iː eː uː / %(C)(C)_ when unstressed
+$ IDX17.12.1.1-22: {i,o} → e / _#
+{i;o} > {e;e} / __ #
+$ IDX17.12.1.1-23 UNCONVERTED (# inside the environment): {i,e} → ∅ / _# (sometimes)
+$ IDX17.12.1.1-24: a → e / _C(C)#
+a > e / __ [-syl] ( [-syl] ) #
+$ IDX17.12.1.1-25: e → i / _{s,t}#
+e > i / __ {s;t} #
+$ IDX17.12.1.1-26 UNCONVERTED (contains '!'): o → u / _C(C)# ! {u,w}_
+$ IDX17.12.1.1-27 UNCONVERTED (not exactly one arrow (chain or prose)): {ai,ei,oi} → ei → iː / _(C)(C)#
+$ IDX17.12.1.1-28: Vː → V[-long] / _{m,(n)t,l,r}#
+[+syl,+long] > [-long] / __ {m;( n ) t;l;r} #
+$ IDX17.12.1.1-29: Vː → V[-long] / _#
+[+syl,+long] > [-long] / __ #
+$ IDX17.12.1.1-30: j → i / C_
+j > i / [-syl] __
+$ IDX17.12.1.1-31: w → u / t_
+w > u / t __
+$ IDX17.12.1.1-32: e → o / _w
+e > o / __ w
+$ IDX17.12.1.1-33: e → o / w_
+e > o / w __
+$ IDX17.12.1.1-34: w → ∅ / s_o
+w > ∅ / s __ o
+$ IDX17.12.1.1-35: m̩ n̩ → em en
+{m̩;n̩} > {e m;e n}
+$ IDX17.12.1.1-36: n̩ː → n
+n̩ː > n
+$ IDX17.12.1.1-37: l̩ l̩ː r̩ r̩ː → ol l or r
+{l̩;l̩ː;r̩;r̩ː} > {o l;l;o r;r}
+$ IDX17.12.1.1-38: bʱ → h / #_ (in rustic dialects)
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): bʱ > h / # __ ( i n r u s t i c d i a l e c t͡s )
+$ IDX17.12.1.1-39: {bʱ,dʱ,ɡʷʱ} → f / #_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡʷʱ} > {f;f;f} / # __
+$ IDX17.12.1.1-40: h → ∅ / b_
+h > ∅ / b __
+$ IDX17.12.1.1-41: t → k / _l
+t > k / __ l
+$ IDX17.12.1.1-42: t → ∅ / C_#
+t > ∅ / [-syl] __ #
+$ IDX17.12.1.1-43: t → d / V_
+t > d / [+syl] __
+$ IDX17.12.1.1-44: dw → b
+d w > b
+$ IDX17.12.1.1-45: d → ∅ / Vː_#
+d > ∅ / [+syl,+long] __ #
+$ IDX17.12.1.1-46: d → ∅ / C_
+d > ∅ / [-syl] __
+$ IDX17.12.1.1-47 UNCONVERTED (contains '”'): d → l “in many dialects”
+$ IDX17.12.1.1-48: dʱ → b / rV_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʱ > b / r [+syl] __
+$ IDX17.12.1.1-49: dʱ → b / _Vr
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʱ > b / __ [+syl] r
+$ IDX17.12.1.1-50: dʱ → b / _l
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʱ > b / __ l
+$ IDX17.12.1.1-51: dʱ → b / uː_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʱ > b / uː __
+$ IDX17.12.1.1-52: dʱ → d
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʱ > d
+$ IDX17.12.1.1-53: ḱ ɡ́ → k ɡ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {ḱ;ɡ́} > {k;ɡ}
+$ IDX17.12.1.1-54: ɡʱ → ɡ / ŋ_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): ɡʱ > ɡ / ŋ __
+$ IDX17.12.1.1-55: ɡ → ∅ / _h
+ɡ > ∅ / __ h
+$ IDX17.12.1.1-56: kʷ → ∅ / C_C
+kʷ > ∅ / [-syl] __ [-syl]
+$ IDX17.12.1.1-57: kʷ → k / _{o,i,C}
+kʷ > k / __ {o;i;[-syl]}
+$ IDX17.12.1.1-58: ɡʷ(ʱ) → ɡu / ŋ_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): {ɡʷʱ;ɡʷ} > {ɡ u;ɡ u} / ŋ __
+$ IDX17.12.1.1-59: w → ∅ / ɡV_{l,r}
+w > ∅ / ɡ [+syl] __ {l;r}
+$ IDX17.12.1.1-60: ɡʷ → v
+ɡʷ > v
+$ IDX17.12.1.1-61: ɡʷʱ → f / _r
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): ɡʷʱ > f / __ r
+$ IDX17.12.1.1-62: ɡʷʱ → v / V_V
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): ɡʷʱ > v / [+syl] __ [+syl]
+$ IDX17.12.1.1-63 UNCONVERTED (not exactly one arrow (chain or prose)): s → z → r / V_V
+$ IDX17.12.1.1-64 UNCONVERTED (not exactly one arrow (chain or prose)): s → θ → f / #_r
+$ IDX17.12.1.1-65 UNCONVERTED (not exactly one arrow (chain or prose)): s → θ → b / _r
+$ IDX17.12.1.1-66: s → z / _C[+voiced]
+s > z / __ [-syl,+voi]
+$ IDX17.12.1.1-67: V → Vː / _zC[+voiced]
+[+syl] > [+long] / __ z [-syl,+voi]
+$ IDX17.12.1.1-68: z → ∅ / _C[+voiced]
+z > ∅ / __ [-syl,+voi]
+$ IDX17.12.1.1-69 UNCONVERTED (contains '…'): p…kʷ → kʷ…kʷ
+$ IDX17.12.1.1-70 UNCONVERTED (contains '…'): V1…V2 → V2…V2 (rare)
+$ IDX17.12.1.1-71 UNCONVERTED (contains '”'): V → Vː / _S[+voiced]{S[-voiced],F[-voiced]}; “(i, e, and o sometimes bypass this)”
+$ IDX17.12.1.1-72: S[+voiced] → S[-voiced] / _{S[-voiced],F[-voiced]}
+[-son,-cont,-delrel,+voi] > [-voi] / __ {[-son,-cont,-delrel,-voi];[-son,+cont,-voi]}
+$ IDX17.12.1.1-73: S[-voiced] → S[+voiced] / _N
+[-son,-cont,-delrel,-voi] > [+voi] / __ [+nas,-syl]
+$ IDX17.12.1.1-74: s → z / _{N,l,r}
+s > z / __ {[+nas,-syl];l;r}
+$ IDX17.12.1.1-75: V → Vː / _z{l,r}
+[+syl] > [+long] / __ z {l;r}
+$ IDX17.12.1.1-76: z → ∅ / _{l,r}
+z > ∅ / __ {l;r}
+$ IDX17.12.1.1-77: S → f / _f
+[-son,-cont,-delrel] > f / __ f
+$ IDX17.12.1.1-78: {t,d} → s / _s
+{t;d} > {s;s} / __ s
+$ IDX17.12.1.1-79: {p,b} {t,d} → m n / _{m,n}
+{p;b;t;d} > {m;m;n;n} / __ {m;n}
+$ IDX17.12.1.1-80: {k,ɡ} → ŋ / _n
+{k;ɡ} > {ŋ;ŋ} / __ n
+$ IDX17.12.1.1-81: mː → n / {W,Vː}_
+mː > n / {[-syl,-cons,+son];[+syl,+long]} __
+$ IDX17.12.1.1-82: {d,n,r} → l / _l
+{d;n;r} > {l;l;l} / __ l
+$ IDX17.12.1.1-83: n → r / _r
+n > r / __ r
+$ IDX17.12.1.1-84 UNCONVERTED (not exactly one arrow (chain or prose)): s → z → l / l_
+$ IDX17.12.1.1-85 UNCONVERTED (not exactly one arrow (chain or prose)): s → z → r / r_
+$ IDX17.12.1.1-86: n → l / l_
+n > l / l __
+$ IDX17.12.1.1-87: V → Vː / _{t,d}t
+[+syl] > [+long] / __ {t;d} t
+$ IDX17.12.1.1-88 UNCONVERTED (not exactly one arrow (chain or prose)): {t,d}t → tst → sː
+$ IDX17.12.1.1-89: ∅ → t / sː_r
+$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): ∅ > t / sː __ r
+$ IDX17.12.1.1-90: ∅ → p / m_{s,t,l}
+∅ > p / m __ {s;t;l}
+$ IDX17.12.1.1-91: sː → s / _#
+sː > s / __ #
+$ IDX17.12.1.1-92: sː → s / {W,Vː}_
+sː > s / {[-syl,-cons,+son];[+syl,+long]} __
+$ IDX17.12.1.1-93 UNCONVERTED (not exactly one arrow (chain or prose)): l → r → _Vl
+$ IDX17.12.1.1-94 UNCONVERTED (contains '”'): l → r / lV_ “(in suffixes with l if root already has l)”
+$ IDX17.12.1.1-95 UNCONVERTED (contains '…'): r…r → r…∅
+$ IDX17.12.1.1-96 UNCONVERTED (contains '…'): {n,d}…r → r…r
+$ IDX17.12.1.1-97 UNCONVERTED (contains '”'): Vː → V / _C(C)# “(irregular: often before -m, -t, -nt, but never before ?s)”
+$ IDX17.12.1.1-98 UNCONVERTED (variable outcome {..} in output): V → {Vː,V[+nas]} / _n{f,s}
+$ IDX17.12.1.1-99: n → ∅ / V[+nas]_
+n > ∅ / [+syl,+nas] __
+$ IDX17.12.1.1-100 UNCONVERTED (index digit): C1C2C3C4 → (C3)C4
+$ IDX17.12.1.1-101 UNCONVERTED (index digit): C1C2C3 → C1C3
+
+~Latin

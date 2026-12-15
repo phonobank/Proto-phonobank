@@ -1,0 +1,17 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.16-Upper-Kuskokwim-Kolchan-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Upper Kuskokwim Kolchan
+$ Extracted from: Index Diachronica, section 29.1.1.1.16 "Proto-Athabaskan to Upper Kuskokwim Kolchan" - https://chridd.nfshost.com/diachronica/all#Upper-Kuskokwim-Kolchan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 1 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.16-1 UNCONVERTED (unknown character 'Š'): TŠ TŠʷ K Q → TS TṢ TŠ K
+$ IDX29.1.1.1.16-2: e a {ɑ,ʊ} → a o ŭ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : u?): {e;a;ɑ;ʊ} > {a;o;ŭ;ŭ}
+$ IDX29.1.1.1.16-3 UNCONVERTED (modifier without base: ˀ): Vˀ → V[-glottalized]
+
+~Upper-Kuskokwim-Kolchan

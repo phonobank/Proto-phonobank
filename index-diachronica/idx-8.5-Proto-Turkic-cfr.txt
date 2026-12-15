@@ -1,0 +1,59 @@
+$= Proto-Altaic
+$ idx-8.5-Proto-Turkic-cfr.txt
+$ DiaSim minicascade: Proto-Altaic to Proto-Turkic
+$ Extracted from: Index Diachronica, section 8.5 "Proto-Altaic to Proto-Turkic" - https://chridd.nfshost.com/diachronica/all#Proto-Turkic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2011), “Altaic languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Altaic_languages&oldid=453651228>, citing Sarostin, Sergei A., Anna V. Dybo, and Oleg A. Mudrak (2003), Etymological Dictionary of the Altaic Languages. Leiden: Brill Academic Publishers
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 28 in the Index; 14 converted to DiaSim rules; 14 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include clusters.
+$ IDX8.5-1 UNCONVERTED (variable outcome {..} in output): a ø → {a,ʌ} a / P_Ca
+$ IDX8.5-2 UNCONVERTED (variable outcome {..} in output): a e i u æ ø y → a {a,ʌ,e} {ɯ,i} {u,o} {ia,ja,ɛ} {ia,ja} ɯ / _Ca
+$ IDX8.5-3 UNCONVERTED (modifier without base: ʲ): y → i / {r(ʲ),l(ʲ)}_e
+$ IDX8.5-4: e → ja / #_C{e,i}
+e > j a / # __ [-syl] {e;i}
+$ IDX8.5-5: ø → ʌ / P_Ce
+ø > ʌ / [+lab,-syl] __ [-syl] e
+$ IDX8.5-6 UNCONVERTED (modifier without base: ʲ): i → e / {r(ʲ),l(ʲ)}_e
+$ IDX8.5-7 UNCONVERTED (variable outcome {..} in output): a {e,i} o u æ ø y → {ɛ,a} ɛ {ø,o} {y,u} {ia,ja,ɛ} {ia,ja} {y,ø} / _Ci
+$ IDX8.5-8: æ → a / P_Co
+æ > a / [+lab,-syl] __ [-syl] o
+$ IDX8.5-9: æ → ʌ / P_Cu
+æ > ʌ / [+lab,-syl] __ [-syl] u
+$ IDX8.5-10 UNCONVERTED (variable outcome {..} in output): a e i æ ø y → {o,ja,aj} {ʌ,ɜ} ɯ {ia,ja} {o,u} {u,o} / _Co
+$ IDX8.5-11 UNCONVERTED (variable outcome {..} in output): e i æ ø y → {ɛ,a,ʌ} {ɯ,i} {e,a} {u,o} ɯ / _Cu
+$ IDX8.5-12 UNCONVERTED (variable outcome {..} in output): {pʰ,ŋ} → {∅,j} / #_
+$ IDX8.5-13: pʰ → p
+pʰ > p
+$ IDX8.5-14 UNCONVERTED (modifier without base: ʲ): tʰ → d / #_(V){lʲ,r(ʲ)}
+$ IDX8.5-15: tʰ → t
+tʰ > t
+$ IDX8.5-16: {t,tʃ} → d / #_
+{t;t͡ʃ} > {d;d} / # __
+$ IDX8.5-17: k → ɡ / _(V)r
+k > ɡ / __ ( [+syl] ) r
+$ IDX8.5-18: kʰ → k
+kʰ > k
+$ IDX8.5-19: ʃ → tʃ / #_a
+ʃ > t͡ʃ / # __ a
+$ IDX8.5-20: ʃ → s
+ʃ > s
+$ IDX8.5-21: m n(ʲ) → b j / #_
+{m;nʲ;n} > {b;j;j} / # __
+$ NOTE (Index): Loss of syllable pitch
+$ NOTE (Index): The wiki at Firespeaker.org gives the following alternate list of sound changes from Proto-Altaic to (Pre-)Proto-Turkic.
+$ NOTE (Index): Pogostick Man, from Firespeaker.org wiki contributors (2014), “Turkic sound changes”. <http://wiki.firespeaker.org/Turkic_sound_changes>
+$ IDX8.5-22 UNCONVERTED (contains '+'/'-' outside feature brackets): {ʒ,dʒ} → j / #_ (marked as to Pre-Proto-Turkic)
+$ IDX8.5-23 UNCONVERTED (contains '?'): {d,n} → j / #_ (?) (marked as to Pre-Proto-Turkic)
+$ IDX8.5-24: {N,l,r,ʃ,z} → ∅ / #_
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl];l;r;ʃ;z} > {∅;∅;∅;∅;∅} / # __
+$ IDX8.5-25 UNCONVERTED (not exactly one arrow (chain or prose)): p → ɸ → h / #_
+$ IDX8.5-26 UNCONVERTED (contains '”'): d ɡ → t k (may have been part of a more sweeping merger; Firespeaker calls it “lenis-fortis”)
+$ IDX8.5-27 UNCONVERTED (modifier without base: ʲ): {d,n}ʲ sʲ → j ʃ / #_
+$ IDX8.5-28: rʲ → z
+rʲ > z
+
+~Proto-Turkic

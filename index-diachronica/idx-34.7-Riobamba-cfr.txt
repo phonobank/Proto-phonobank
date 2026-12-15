@@ -1,0 +1,59 @@
+$= Proto-Quechumaran
+$ idx-34.7-Riobamba-cfr.txt
+$ DiaSim minicascade: Proto-Quechumaran to Riobamba
+$ Extracted from: Index Diachronica, section 34.7 "Proto-Quechumaran to Riobamba" - https://chridd.nfshost.com/diachronica/all#Riobamba
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. Language 44(3):528 – 555
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 25 in the Index; 21 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX34.7-1: q → k
+q > k
+$ IDX34.7-2 UNCONVERTED (contains '!'): qh → kʰ / _i ! _i{ʃ,tʃ}
+$ IDX34.7-3: qh → k
+q h > k
+$ IDX34.7-4: pʼ tʼ kʼ qʼ → p t k q
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;tʼ;kʼ;qʼ} > {p;t;k;q}
+$ IDX34.7-5: p → b / m_
+p > b / m __
+$ IDX34.7-6: t(ʰ) → d / n_
+{tʰ;t} > {d;d} / n __
+$ IDX34.7-7: tʼ → tʰ / #_i
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): tʼ > tʰ / # __ i
+$ IDX34.7-8: k → h / _#
+k > h / __ #
+$ IDX34.7-9: k → ɡ / _{L,j}
+k > ɡ / __ {[+son,+cons,-nas,-syl];j}
+$ IDX34.7-10: kh → kʰ / #_{i,u}
+k h > kʰ / # __ {i;u}
+$ IDX34.7-11: kh → k
+k h > k
+$ IDX34.7-12: k ts → ɡ dz / n_
+{k;t͡s} > {ɡ;d͡z} / n __
+$ IDX34.7-13: h → ∅ / ts_
+h > ∅ / t͡s __
+$ IDX34.7-14: tʃh → ʃ
+t͡ʃ h > ʃ
+$ IDX34.7-15: tʃʼ → tʃ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): t͡ʃʼ > t͡ʃ
+$ IDX34.7-16: ʈʂ → s / _K
+ʈ͡ʂ > s / __ [+cons,+hi,+back,-syl]
+$ IDX34.7-17: ʈʂ → tʃ / _V
+ʈ͡ʂ > t͡ʃ / __ [+syl]
+$ IDX34.7-18: ʈʂʼ → ts
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): ʈ͡ʂʼ > t͡s
+$ IDX34.7-19: ɸ → pʰ / _V
+ɸ > pʰ / __ [+syl]
+$ IDX34.7-20: ɸ → b / _j
+ɸ > b / __ j
+$ IDX34.7-21 UNCONVERTED (feature not mapped: [+alveolar]): s → ʃ / _C[+alveolar]
+$ IDX34.7-22: ʂ → ʃ
+ʂ > ʃ
+$ IDX34.7-23 UNCONVERTED (unequal numbers of inputs and outputs): χ → kʰ #_
+$ IDX34.7-24 UNCONVERTED (contains '!'): ɲ → n / ! h_i
+$ IDX34.7-25: ʎ → ʒ / _{a,u}
+ʎ > ʒ / __ {a;u}
+
+~Riobamba

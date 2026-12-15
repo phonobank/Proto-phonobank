@@ -1,0 +1,22 @@
+$= Proto-Western Southern Athabaskan
+$ idx-29.1.1.1.28-San-Carlos-cfr.txt
+$ DiaSim minicascade: Proto-Western Southern Athabaskan to San Carlos
+$ Extracted from: Index Diachronica, section 29.1.1.1.28 "Proto-Western Southern Athabaskan to San Carlos" - https://chridd.nfshost.com/diachronica/all#San-Carlos
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. American Anthropologist 40:75 – 87
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 3 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.28-1: x(ʲ) {j,ɣ} → h ∅ / _#
+{xʲ;x;j;ɣ} > {h;h;∅;∅} / __ #
+$ IDX29.1.1.1.28-2: xʲʔ jʔ → h ʔ / _#
+{xʲ ʔ;j ʔ} > {h;ʔ} / __ #
+$ IDX29.1.1.1.28-3: {x,ɣ}ʔ → ɡ
+$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): {x;ɣ} ʔ > ɡ
+$ IDX29.1.1.1.28-4 UNCONVERTED (unequal numbers of inputs and outputs): Vnˀ → V[+ nas] / _#
+$ IDX29.1.1.1.28-5 UNCONVERTED (modifier without base: ⁿ): n → ⁿd
+$ IDX29.1.1.1.28-6 UNCONVERTED (optional element outside the environment): {s,z}(ʔ) {ʃ,ʒ}(ʔ) {ɬ,ɮ}(ʔ) → s ʃ ɬ / _#
+
+~San-Carlos

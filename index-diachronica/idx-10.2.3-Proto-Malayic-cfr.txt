@@ -1,0 +1,37 @@
+$= Proto-Malayo-Polynesian
+$ idx-10.2.3-Proto-Malayic-cfr.txt
+$ DiaSim minicascade: Proto-Malayo-Polynesian to Proto-Malayic
+$ Extracted from: Index Diachronica, section 10.2.3 "Proto-Malayo-Polynesian to Proto-Malayic" - https://chridd.nfshost.com/diachronica/all#Proto-Malayic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   TinyMusic, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. Oceanic Linguistics 44(2):357 – 388
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 8 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.2.3-1: j → t / _#
+j > t / __ #
+$ IDX10.2.3-2: j → d
+j > d
+$ IDX10.2.3-3: z → j
+z > j
+$ IDX10.2.3-4: w → ∅ / #_
+w > ∅ / # __
+$ IDX10.2.3-5: R → r
+[+son,-syl] > r
+$ IDX10.2.3-6 UNCONVERTED (# inside the environment): h → ʔ / _# (sometimes)
+$ IDX10.2.3-7 UNCONVERTED (environment without exactly one _): h → ∅ / else
+$ IDX10.2.3-8: {iw,uj} → i / _#
+{i w;u j} > {i;i} / __ #
+$ NOTE (Index): A:
+$ IDX10.2.3-9: — aj aw → i u / _#  [— in the Index: belongs with the preceding note]
+{a j;a w} > {i;u} / __ #
+$ NOTE (Index): B:
+$ IDX10.2.3-10: — aj aw → aj aw / _#  [— in the Index: belongs with the preceding note]
+{a j;a w} > {a j;a w} / __ #
+$ IDX10.2.3-11 UNCONVERTED (index digit): C1C2 → C2
+$ IDX10.2.3-12 UNCONVERTED (feature not mapped: []): C[+ A POA]C[+ B POA] → C[+ B POA]C[+ B POA]
+$ IDX10.2.3-13 UNCONVERTED (feature not mapped: []): C[+ voice] → C[- voice] / _#
+$ IDX10.2.3-14 UNCONVERTED (more than one slash): H → {∅,h} / _əNS / #_
+
+~Proto-Malayic

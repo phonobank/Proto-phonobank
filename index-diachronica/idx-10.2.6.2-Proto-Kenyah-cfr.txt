@@ -1,0 +1,35 @@
+$= Proto-North Sarawak
+$ idx-10.2.6.2-Proto-Kenyah-cfr.txt
+$ DiaSim minicascade: Proto-North Sarawak to Proto-Kenyah
+$ Extracted from: Index Diachronica, section 10.2.6.2 "Proto-North Sarawak to Proto-Kenyah" - https://chridd.nfshost.com/diachronica/all#Proto-Kenyah
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Blust, Robert (2007), “Òma Lóngh Historical Phonology”. Oceanic Linguistics 46(1):1 – 53
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 10 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.2.6.2-1: d → l / #_ (sporadic)
+d > l / # __ ( s p o r a d i c )
+$ IDX10.2.6.2-2: ʀ →h / V_V(C)#
+ʀ > h / [+syl] __ [+syl] ( [-syl] ) #
+$ IDX10.2.6.2-3: ʀ → h / _#
+ʀ > h / __ #
+$ IDX10.2.6.2-4: ɻ → ∅
+ɻ > ∅
+$ IDX10.2.6.2-5: s → h / _#
+s > h / __ #
+$ IDX10.2.6.2-6: i u → e o / _h#
+{i;u} > {e;o} / __ h #
+$ IDX10.2.6.2-7: h → ∅ / _#
+h > ∅ / __ #
+$ IDX10.2.6.2-8: S → S[-voice] / _#
+[-son,-cont,-delrel] > [-voi] / __ #
+$ IDX10.2.6.2-9: l → n / _#
+l > n / __ #
+$ IDX10.2.6.2-10: s → t / _VsVC
+s > t / __ [+syl] s [+syl] [-syl]
+$ IDX10.2.6.2-11 UNCONVERTED (contains '”'): CV → ∅ / _NCVC “(in reduplications)”
+$ NOTE (Index): Word-initial nasals assimilate to the POA of a following consonant
+
+~Proto-Kenyah

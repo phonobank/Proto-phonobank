@@ -1,0 +1,25 @@
+$= Proto-Mayan
+$ idx-27.7-Mamean-cfr.txt
+$ DiaSim minicascade: Proto-Mayan to Mamean
+$ Extracted from: Index Diachronica, section 27.7 "Proto-Mayan to Mamean" - https://chridd.nfshost.com/diachronica/all#Mamean
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Proto-Mayan language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&oldid=571518268>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 4 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX27.7-1: ŋ → x
+ŋ > x
+$ IDX27.7-2: t → tʃ
+t > t͡ʃ
+$ IDX27.7-3 UNCONVERTED (class letter in output): CVʔVC → CVʔC
+$ IDX27.7-4 UNCONVERTED (variable outcome {..} in output): r → {t,j}
+$ IDX27.7-5: tʃ → ʈʂ
+t͡ʃ > ʈ͡ʂ
+$ IDX27.7-6 UNCONVERTED (optional element in output): tʲ(ʼ) → t(ʼ)
+$ IDX27.7-7 UNCONVERTED (optional element in output): tʲ(ʼ) → ts(ʼ)
+$ IDX27.7-8: r t tʃ ʃ → t tʃ ʈʂ ʂ
+{r;t;t͡ʃ;ʃ} > {t;t͡ʃ;ʈ͡ʂ;ʂ}
+
+~Mamean

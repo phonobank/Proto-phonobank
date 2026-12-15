@@ -1,0 +1,27 @@
+$= Proto-Western Southern Athabaskan
+$ idx-29.1.1.1.26-Mescalero-cfr.txt
+$ DiaSim minicascade: Proto-Western Southern Athabaskan to Mescalero
+$ Extracted from: Index Diachronica, section 29.1.1.1.26 "Proto-Western Southern Athabaskan to Mescalero" - https://chridd.nfshost.com/diachronica/all#Mescalero
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. American Anthropologist 40:75 – 87
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 6 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.26-1: d → ∅
+d > ∅
+$ IDX29.1.1.1.26-2: xʲ j → ʃ ∅ / _#
+{xʲ;j} > {ʃ;∅} / __ #
+$ IDX29.1.1.1.26-3: {xʲ,j}ʔ → ∅ / _#
+$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): {xʲ;j} ʔ > ∅ / __ #
+$ IDX29.1.1.1.26-4: {x,ɣ} → ∅ / _(ʔ)#
+{x;ɣ} > {∅;∅} / __ ( ʔ ) #
+$ IDX29.1.1.1.26-5 UNCONVERTED (unequal numbers of inputs and outputs): Vnʔ → V[+ nas] / _#
+$ IDX29.1.1.1.26-6 UNCONVERTED (modifier without base: ⁿ): n → ⁿd
+$ IDX29.1.1.1.26-7: ʔ → ∅ / {s,ʃ,ɬ}_#
+ʔ > ∅ / {s;ʃ;ɬ} __ #
+$ IDX29.1.1.1.26-8: z(ʔ) ʒ(ʔ) ɮ(ʔ) → dz dʒ dɮ / _#
+{z ʔ;z;ʒ ʔ;ʒ;ɮ ʔ;ɮ} > {d͡z;d͡z;d͡ʒ;d͡ʒ;d ɮ;d ɮ} / __ #
+
+~Mescalero

@@ -1,0 +1,36 @@
+$= Proto-Indo-European
+$ idx-17.7-Common-Germanic-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Common Germanic
+$ Extracted from: Index Diachronica, section 17.7 "Proto-Indo-European to Common Germanic" - https://chridd.nfshost.com/diachronica/all#Common-Germanic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Siride
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 10 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7-1: bʱ dʱ ɡʱ → β ð ɣ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡʱ} > {β;ð;ɣ}
+$ IDX17.7-2: b d ɡ → p t k
+{b;d;ɡ} > {p;t;k}
+$ IDX17.7-3: p t k → f θ x
+{p;t;k} > {f;θ;x}
+$ IDX17.7-4 UNCONVERTED (contains '”'): f θ s x → β ð z ɣ “(Except initially or following IE stress)”
+$ IDX17.7-5 UNCONVERTED (feature not mapped: [+short]): {i,j} {u,w} → j w / V[+short]C_
+$ IDX17.7-6: {i,j} {u,w} → ij uw
+{i;j;u;w} > {i j;i j;u w;u w}
+$ IDX17.7-7: aː → oː
+aː > oː
+$ IDX17.7-8: e → i
+e > i
+$ IDX17.7-9: eː → æː
+eː > æː
+$ IDX17.7-10: o → a
+o > a
+$ IDX17.7-11: ei oi → iː ai
+{e i;o i} > {iː;a i}
+$ IDX17.7-12 UNCONVERTED (contains '?'): eːi {oːi,aːi} → eː oː (?)
+$ IDX17.7-13: eu ou → iu au
+{e u;o u} > {i u;a u}
+
+~Common-Germanic

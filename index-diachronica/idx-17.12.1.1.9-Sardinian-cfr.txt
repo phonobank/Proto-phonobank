@@ -1,0 +1,71 @@
+$= Latin
+$ idx-17.12.1.1.9-Sardinian-cfr.txt
+$ DiaSim minicascade: Latin to Sardinian
+$ Extracted from: Index Diachronica, section 17.12.1.1.9 "Latin to Sardinian" - https://chridd.nfshost.com/diachronica/all#Sardinian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   qwed117, “mainly” from http://www.sardegnacultura.it/documenti/7_25_20060427093224.pdf
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 35 in the Index; 23 converted to DiaSim rules; 12 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.12.1.1.9-1 UNCONVERTED (unequal numbers of inputs and outputs): Vː → V[- long]
+$ IDX17.12.1.1.9-2: e → i / C_V
+e > i / [-syl] __ [+syl]
+$ IDX17.12.1.1.9-3: i → j / V_V
+i > j / [+syl] __ [+syl]
+$ IDX17.12.1.1.9-4: i → j / _V
+i > j / __ [+syl]
+$ IDX17.12.1.1.9-5: {b,v,w} → ∅ / V_V
+{b;v;w} > {∅;∅;∅} / [+syl] __ [+syl]
+$ IDX17.12.1.1.9-6: au ai → o e
+{a u;a i} > {o;e}
+$ IDX17.12.1.1.9-7: h → ∅ / {#,C}_
+h > ∅ / {#;[-syl]} __
+$ IDX17.12.1.1.9-8: m → ∅ / _#
+m > ∅ / __ #
+$ IDX17.12.1.1.9-9 UNCONVERTED (contains '”'): ∅ → i / _s (“[m]ainly Logudorese”)
+$ IDX17.12.1.1.9-10: nd {lː,ld} → ɳɖ ɖː / V_V
+{n d;lː;l d} > {ɳ ɖ;ɖː;ɖː} / [+syl] __ [+syl]
+$ IDX17.12.1.1.9-11: t → k / s_l (sporadic)
+t > k / s __ l ( s p o r a d i c )
+$ IDX17.12.1.1.9-12: l → ∅ / rk_ (sporadic)
+l > ∅ / r k __ ( s p o r a d i c )
+$ IDX17.12.1.1.9-13: r → l / _C (sporadic)
+r > l / __ [-syl] ( s p o r a d i c )
+$ IDX17.12.1.1.9-14: l → r / C_ (sporadic)
+l > r / [-syl] __ ( s p o r a d i c )
+$ IDX17.12.1.1.9-15 UNCONVERTED (contains '”'): {i,j} → dʒ / Vr_V (“dialectal”)
+$ IDX17.12.1.1.9-16: v → b / #_
+v > b / # __
+$ IDX17.12.1.1.9-17 UNCONVERTED (contains '”'): S[- voice] → S[+ voice] / V_”V
+$ IDX17.12.1.1.9-18 UNCONVERTED (contains '”'): kw ɡw → pː bː / #_ (“[o]nly Logudorese”)
+$ IDX17.12.1.1.9-19: w → ∅ / #k_V
+w > ∅ / # k __ [+syl]
+$ IDX17.12.1.1.9-20: k → ts / _i
+k > t͡s / __ i
+$ IDX17.12.1.1.9-21: {p,k}s → sː
+$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): {p;k} s > sː
+$ IDX17.12.1.1.9-22: o → u / _k (possibly restricted in occurrence)
+o > u / __ k ( p o s s i b l y r e s t r i c t e d i n o c c u r r e n c e )
+$ IDX17.12.1.1.9-23 UNCONVERTED (contains '?'): k → ∅ / _t ?
+$ IDX17.12.1.1.9-24 UNCONVERTED (contains '”'): l{i,j} → lː → {ts,dz,ldz,dʒ,lː} (“varies”)
+$ IDX17.12.1.1.9-25: e → ∅ / u_#
+e > ∅ / u __ #
+$ IDX17.12.1.1.9-26: t → d / V_rV
+t > d / [+syl] __ r [+syl]
+$ IDX17.12.1.1.9-27: sk → sː
+s k > sː
+$ IDX17.12.1.1.9-28: {i,j} → ɡ / #_e
+{i;j} > {ɡ;ɡ} / # __ e
+$ IDX17.12.1.1.9-29: d → ∅ / V_{i,j}
+d > ∅ / [+syl] __ {i;j}
+$ IDX17.12.1.1.9-30 UNCONVERTED (braces inside a list item): n{i,j} t{i,j} → ndʒ ts / _V
+$ IDX17.12.1.1.9-31 UNCONVERTED (contains '”'): d → r / V_V (“[s]ome Campidanese”)
+$ IDX17.12.1.1.9-32 UNCONVERTED (contains '”'): b d ɡ → β ð ɣ / “except in Nuorese”
+$ IDX17.12.1.1.9-33: ɡn → nː
+ɡ n > nː
+$ IDX17.12.1.1.9-34 UNCONVERTED (more than one slash): r → urː / #_e / Logudorese
+$ IDX17.12.1.1.9-35 UNCONVERTED (more than one slash): r → arː / #_(j)B / Logudorese
+
+~Sardinian

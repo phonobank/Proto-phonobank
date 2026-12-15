@@ -1,0 +1,22 @@
+$= Proto-Tupí-Guaraní
+$ idx-18.4.5-Guarayo-cfr.txt
+$ DiaSim minicascade: Proto-Tupí-Guaraní to Guarayo
+$ Extracted from: Index Diachronica, section 18.4.5 "Proto-Tupí-Guaraní to Guarayo" - https://chridd.nfshost.com/diachronica/all#Guarayo
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In Tupi Studies I, from Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 2 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.4.5-1: m p → ŋ k / _w
+{m;p} > {ŋ;k} / __ w
+$ IDX18.4.5-2 UNCONVERTED (unknown character 'ı'): t → tʃ / _{i,ı̃}
+$ IDX18.4.5-3 UNCONVERTED (variable outcome {..} in output): {b,k} r → ∅ {r,∅} / _#
+$ IDX18.4.5-4 UNCONVERTED (variable outcome {..} in output): ʔ ts → {ʔ,∅} {ts,tʃ}
+$ IDX18.4.5-5 UNCONVERTED (class letter in output): {Vm,Vŋ} Vn → V[+nas] {Vr,V[+nas]} / _#
+$ IDX18.4.5-6 UNCONVERTED (unknown character 'ı'): aN eN iN ɨN uN → ã ẽ ı̃ ɨ̃ ũ / _#
+$ IDX18.4.5-7: õ → o
+õ > o
+
+~Guarayo

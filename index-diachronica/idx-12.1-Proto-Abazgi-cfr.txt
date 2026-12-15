@@ -1,0 +1,77 @@
+$= Proto-Northwest Caucasian
+$ idx-12.1-Proto-Abazgi-cfr.txt
+$ DiaSim minicascade: Proto-Northwest Caucasian to Proto-Abazgi
+$ Extracted from: Index Diachronica, section 12.1 "Proto-Northwest Caucasian to Proto-Abazgi" - https://chridd.nfshost.com/diachronica/all#Proto-Abazgi
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2014), “Proto-Northwest Caucasian language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&oldid=596995618>, presumably citing Starostin, Sergei A. and Sergei L. Nikolayev (1994), A North Caucasian Etymological Dictionary
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 44 in the Index; 20 converted to DiaSim rules; 24 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX12.1-1: {pʷ,pʲ} {p(ʲ)ː,bˤ} bʷ pʷʲ bʷʲ → p b f tsʲ dzʲ
+{pʷ;pʲ;pʲː;pː;bˤ;bʷ;pʷʲ;bʷʲ} > {p;p;b;b;b;f;t͡sʲ;d͡zʲ}
+$ IDX12.1-2: mˤ → m
+mˤ > m
+$ IDX12.1-3: rʲ → r
+rʲ > r
+$ IDX12.1-4 UNCONVERTED (optional element in output): tʷː tʷʲ(ʼ) → d(w) tʷ(ʼ)
+$ IDX12.1-5 UNCONVERTED (unequal numbers of inputs and outputs): tsʲː → dzʲ (marked as dubious in the source)
+$ IDX12.1-6: sʷʲ zʲ → sʲ z
+{sʷʲ;zʲ} > {sʲ;z}
+$ IDX12.1-7 UNCONVERTED (optional element in output): tsʷː tsʷʲ → tsʷ (tʃ)
+$ IDX12.1-8 UNCONVERTED (contains '~'): zʷʲ tsʷʲʼ dzʷʲ → dzʲ~zʲ tʃʼ dʒ~ʒ
+$ IDX12.1-9 UNCONVERTED (optional element in output): tʃ(ʼ) dʒ → tsʲ(ʼ) dzʲ
+$ IDX12.1-10 UNCONVERTED (contains '~'): ʃ(~ʃː) ʒ → sʲ sʲ
+$ IDX12.1-11 UNCONVERTED (contains '~'): tɕː → dzʲ(~tɕ)
+$ IDX12.1-12 UNCONVERTED (unequal numbers of inputs and outputs): ɕ(ː) ʑ → ʃ ʒ (the change of singleton *ɕ to ʃ is marked as dubious)
+$ IDX12.1-13 UNCONVERTED (contains '~'): tʃʷ(ʼ) tʃʷː dʒʷ → tʃ(ʼ) zʷ dzʷ~zʷ
+$ IDX12.1-14 UNCONVERTED (unequal numbers of inputs and outputs): ʃʷ ʃʷː ʒʷ → sʷ ʃ zʲ (this final change is marked as dubious)
+$ IDX12.1-15 UNCONVERTED (contains '~'): tɕʷ(ʼ) tɕʷː → tʃ(ʼ) dʒ~ʒ
+$ IDX12.1-16: ɕʷ ɕʷː ʑʷ → ʃʷ ʃ ʒʷ
+{ɕʷ;ɕʷː;ʑʷ} > {ʃʷ;ʃ;ʒʷ}
+$ IDX12.1-17 UNCONVERTED (variable outcome {..} in output): tɬ tɬː tɬʼ dɮ → x ts {x,tsʼ} l
+$ IDX12.1-18: ɬː → x
+ɬː > x
+$ IDX12.1-19: tɬʲ tɬʲʼ dɮʲ → xʲ ɕ ɣʲ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): {t ɬʲ;t ɬʲʼ;d ɮʲ} > {xʲ;ɕ;ɣʲ}
+$ IDX12.1-20 UNCONVERTED (contains '~'): ɬʲ(~ɬʲʷː) ɮʲ → ɕ ʑ
+$ IDX12.1-21: lʲ → r / #_
+lʲ > r / # __
+$ IDX12.1-22 UNCONVERTED (contains '~'): lʲ → l~ɣʲ
+$ IDX12.1-23 UNCONVERTED (optional element in output): tɬʷ(ː) tɬʼ dɮʷ → tsʷ tsʼ(ʷ) l
+$ IDX12.1-24: ɬʷ(ː) → ʃ
+{ɬʷː;ɬʷ} > {ʃ;ʃ}
+$ IDX12.1-25: tɬʷʲ tɬʷʲː tɬʷʲʼ dɮʷʲ → tʃʷ ʒʷ tʃʷʼ dʒʷ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): {t ɬʷʲ;t ɬʷʲː;t ɬʷʲʼ;d ɮʷʲ} > {t͡ʃʷ;ʒʷ;t͡ʃʷʼ;d͡ʒʷ}
+$ IDX12.1-26 UNCONVERTED (contains '~'): ɬʷʲ(~ɬʷː) → ʃ
+$ IDX12.1-27: ɮʷʲ → ʒ
+ɮʷʲ > ʒ
+$ IDX12.1-28: kʷː → ɡʷ
+kʷː > ɡʷ
+$ IDX12.1-29: kʷʲʼ → kʷʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k???): kʷʲʼ > kʷʼ
+$ IDX12.1-30 UNCONVERTED (unequal numbers of inputs and outputs): xʷʲ ɣʷʲ → sʷ zʷ (*ɣʷʲ is marked as dubious)
+$ IDX12.1-31 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): q qː ɢ → (ħ) q ɣ (*ɢ is marked as *G in the document)
+$ IDX12.1-32: χ(ʲ) ʁ(ʲ) → ħ ʕ
+{χʲ;χ;ʁʲ;ʁ} > {ħ;ħ;ʕ;ʕ}
+$ IDX12.1-33: qʲː ɢʲ → q ɣʲ
+{qʲː;ɢʲ} > {q;ɣʲ}
+$ IDX12.1-34: qʷ qʷː ɢʷ → ħʷ qʷ ɣʷ
+{qʷ;qʷː;ɢʷ} > {ħʷ;qʷ;ɣʷ}
+$ IDX12.1-35: χʷ ʁʷ → ħʷ ʕʷ
+{χʷ;ʁʷ} > {ħʷ;ʕʷ}
+$ IDX12.1-36 UNCONVERTED (optional element in output): qʷʲ ɢʷʰ → ħ(ʷ) ɣ(ʷ)
+$ IDX12.1-37 UNCONVERTED (contains '?'): qʷʲʼ → ʕʷ (qʷʼ?)
+$ IDX12.1-38 UNCONVERTED (optional element in output): χʷʲ ʁʷʲ → ħ(ʷ) ʕ(ʷ)
+$ IDX12.1-39 UNCONVERTED (unequal numbers of inputs and outputs): qˤː qˤʼ → ʕ ħ (this latter is marked as dubious)
+$ IDX12.1-40: ʁʕ → ʕ
+ʁ ʕ > ʕ
+$ IDX12.1-41 UNCONVERTED (contains '?'): qˤʲ qˤʲː qˤʲʼ → q ʔ ħ(?)
+$ IDX12.1-42: χˤʲ ʁˤʲ → ħ ʕ
+{χˤʲ;ʁˤʲ} > {ħ;ʕ}
+$ IDX12.1-43 UNCONVERTED (contains '?'): qˤʷ qˤʷː qˤʷʼ χˤʷ ʁˤʷ → ħʷ ʕʷ qʷ(ʼ) ħʷ (ħʷ?)
+$ IDX12.1-44: qˤʷʲ qˤʷʲ qˤʷʲʼ ʁˤʷʲ → qʷ ʕʷ ħʷ ʕʷ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q????): {qˤʷʲ;qˤʷʲ;qˤʷʲʼ;ʁˤʷʲ} > {qʷ;ʕʷ;ħʷ;ʕʷ}
+
+~Proto-Abazgi

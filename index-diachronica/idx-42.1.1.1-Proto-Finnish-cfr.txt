@@ -1,0 +1,50 @@
+$= Proto-Finnic
+$ idx-42.1.1.1-Proto-Finnish-cfr.txt
+$ DiaSim minicascade: Proto-Finnic to Proto-Finnish
+$ Extracted from: Index Diachronica, section 42.1.1.1 "Proto-Finnic to Proto-Finnish" - https://chridd.nfshost.com/diachronica/all#Proto-Finnish
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Tropylium, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http://www.sgr.fi/sust/sust253/sust253_kallio.pdf>; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. Mémoires de la Société Finno-Ougrienne 253. <http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 24 in the Index; 13 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX42.1.1.1-1 UNCONVERTED (class letter U has no fixed definition): j w → i U / V_{C,#}
+$ IDX42.1.1.1-2: i → ∅ / {VC,ks}_ at the ends of a suffix
+i > ∅ / {[+syl] [-syl];k s} __ a t t h e e n d s o f a s u f f i x
+$ IDX42.1.1.1-3 UNCONVERTED (contains '%'): e → ∅ / C[+coronal]_%
+$ IDX42.1.1.1-4: pː tː tsː kː → pˑ tˑ tsˑ kˑ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pː;tː;t͡sː;kː} > {pˑ;tˑ;t͡sˑ;kˑ}
+$ IDX42.1.1.1-5: p t ts s k → b d s z ɡ
+{p;t;t͡s;s;k} > {b;d;s;z;ɡ}
+$ IDX42.1.1.1-6 UNCONVERTED (contains '!'): b d ɡ → β ð ɣ / ! N_
+$ IDX42.1.1.1-7 UNCONVERTED (contains '~'): ɣ → j~ʋ
+$ IDX42.1.1.1-8 UNCONVERTED (class letter U has no fixed definition): βi → U / _#
+$ IDX42.1.1.1-9: f → ʋ / #_
+f > ʋ / # __
+$ IDX42.1.1.1-10: ʋ → ∅ / #_{o,u,y}
+ʋ > ∅ / # __ {o;u;y}
+$ IDX42.1.1.1-11: j → ∅ / _i (*)
+$ DIASIM-REJECTED (Error: Invalid bounds of window entered for minPlacesInParenWindow()): j > ∅ / __ i (  )
+$ IDX42.1.1.1-12: ∅ → ʋ / #_{yː,øː,oː}
+∅ > ʋ / # __ {yː;øː;oː}
+$ IDX42.1.1.1-13 UNCONVERTED (environment without exactly one _): oi → o / unstressed
+$ IDX42.1.1.1-14: Vː → V[-long] / _i
+[+syl,+long] > [-long] / __ i
+$ IDX42.1.1.1-15: {kt,pt} {kts,pts} → tː tːs
+{k t;p t;k t͡s;p t͡s} > {tː;tː;tː s;tː s}
+$ IDX42.1.1.1-16 UNCONVERTED (unequal numbers of inputs and outputs): xk → kː (even across word boundaries)
+$ IDX42.1.1.1-17 UNCONVERTED (optional element outside the environment): (t(ː))sn kx(tx) rn ln → sː xː rː lː
+$ IDX42.1.1.1-18 UNCONVERTED (optional element outside the environment): {p,t,k}({p,t,k})n {p,t,k}({p,t,k})m → nː mː
+$ IDX42.1.1.1-19: {p,t,k} → ∅ / _st
+{p;t;k} > {∅;∅;∅} / __ s t
+$ IDX42.1.1.1-20: {ks,nts} nt → s t / _#
+{k s;n t͡s;n t} > {s;s;t} / __ #
+$ IDX42.1.1.1-21: ts tsˑ tsː → s θˑ θː
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): {t͡s;t͡sˑ;t͡sː} > {s;θˑ;θː}
+$ IDX42.1.1.1-22 UNCONVERTED (optional element outside the environment): {z,x(ː)} → h
+$ IDX42.1.1.1-23 UNCONVERTED (contains '@'): e → @ / h_ (suffixal)
+$ IDX42.1.1.1-24: {p,k} → h / _t
+{p;k} > {h;h} / __ t
+
+~Proto-Finnish

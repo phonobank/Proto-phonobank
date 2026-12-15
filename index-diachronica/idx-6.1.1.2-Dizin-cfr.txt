@@ -1,0 +1,34 @@
+$= North Omotic
+$ idx-6.1.1.2-Dizin-cfr.txt
+$ DiaSim minicascade: North Omotic to Dizin
+$ Extracted from: Index Diachronica, section 6.1.1.2 "North Omotic to Dizin" - https://chridd.nfshost.com/diachronica/all#Dizin
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 8 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.1.1.2-1: pʼ → b
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): pʼ > b
+$ IDX6.1.1.2-2: z → d / Vj_
+z > d / [+syl] j __
+$ IDX6.1.1.2-3: tsʼ → ʒ / V_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > ʒ / [+syl] __
+$ IDX6.1.1.2-4 UNCONVERTED (index digit): x1 → k
+$ IDX6.1.1.2-5 UNCONVERTED (index digit): x2 → k / _#
+$ IDX6.1.1.2-6 UNCONVERTED (index digit): x2 → ∅ / V_V
+$ IDX6.1.1.2-7 UNCONVERTED (variable outcome {..} in output): ʒ → {tʃ,ts}
+$ IDX6.1.1.2-8: ts → tʃ / _i
+t͡s > t͡ʃ / __ i
+$ IDX6.1.1.2-9: sx → tʃ
+s x > t͡ʃ
+$ IDX6.1.1.2-10 UNCONVERTED (index digit): s1 → ʃ
+$ IDX6.1.1.2-11: ʔ → ∅
+ʔ > ∅
+$ IDX6.1.1.2-12: {h1,h2} → h
+{h;χ} > {h;h}
+$ IDX6.1.1.2-13: dʼ → tʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʼ > tʼ
+
+~Dizin

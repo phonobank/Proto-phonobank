@@ -1,0 +1,36 @@
+$= Proto-Akanic
+$ idx-30.2.1.1-Akan-cfr.txt
+$ DiaSim minicascade: Proto-Akanic to Akan
+$ Extracted from: Index Diachronica, section 30.2.1.1 "Proto-Akanic to Akan" - https://chridd.nfshost.com/diachronica/all#Akan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Stewart, John M. (2002), “The potential of proto-Potou-Akanic-Bantu as a pilot Proto-Niger-Congo, and the reconstructions updated”. JALL 23:197 – 224
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 9 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX30.2.1.1-1: l l̃ → j j̃ / #_
+{l;l̃} > {j;j̃} / # __
+$ IDX30.2.1.1-2 UNCONVERTED (feature not mapped: [+dorsal]): C[+dorsal] → Cʷ / _V[+round]
+$ IDX30.2.1.1-3 UNCONVERTED (feature not mapped: [+dorsal]): V → V[-round] / #C[+dorsal]_C[-labial]
+$ IDX30.2.1.1-4 UNCONVERTED (class letter in output): jV[+nas] → jV[-nas] / #_
+$ IDX30.2.1.1-5: f → j / #_V[-nas]
+f > j / # __ [+syl,-nas]
+$ IDX30.2.1.1-6: f → j̃ / #_V[+nas]
+f > j̃ / # __ [+syl,+nas]
+$ IDX30.2.1.1-7: {p,ʋ̃} c k͜p → f s p / #_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?p): {p;ʋ̃;c;k͡p} > {f;f;s;p} / # __
+$ IDX30.2.1.1-8: n → ŋ / #(C)V_
+n > ŋ / # ( [-syl] ) [+syl] __
+$ IDX30.2.1.1-9 UNCONVERTED (contains '’'): N → S (I’m not sure what’s going on here in the paper, but here it is presented anyway for your enjoyment)
+$ IDX30.2.1.1-10: V → ∅ / #(C)VC[-coronal]_
+[+syl] > ∅ / # ( [-syl] ) [+syl] [-syl,-cor] __
+$ IDX30.2.1.1-11: ʋ l → w ɹ / #(C)V_
+{ʋ;l} > {w;ɹ} / # ( [-syl] ) [+syl] __
+$ IDX30.2.1.1-12: V[+high] → V[+nas] / #(C)_N
+[+syl,+hi] > [+nas] / # ( [-syl] ) __ [+nas,-syl]
+$ IDX30.2.1.1-13: i → ∅ / #C_a
+i > ∅ / # [-syl] __ a
+$ IDX30.2.1.1-14 UNCONVERTED (unknown character 'ı'): ı̃ → ∅ / #_ã
+
+~Akan

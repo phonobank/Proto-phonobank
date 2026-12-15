@@ -1,0 +1,28 @@
+$= Ancient Egyptian
+$ idx-6.2.2.1.3-Coptic-cfr.txt
+$ DiaSim minicascade: Ancient Egyptian to Coptic
+$ Extracted from: Index Diachronica, section 6.2.2.1.3 "Ancient Egyptian to Coptic" - https://chridd.nfshost.com/diachronica/all#Coptic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 7 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.2.1.3-1: n → l / #_Vb
+n > l / # __ [+syl] b
+$ IDX6.2.2.1.3-2: n → l / #_(V){s,ʃ,h}V{m,b}#
+n > l / # __ ( [+syl] ) {s;ʃ;h} [+syl] {m;b} #
+$ IDX6.2.2.1.3-3: n → l / #_V{m,b}{s,ʃ,h}
+n > l / # __ [+syl] {m;b} {s;ʃ;h}
+$ IDX6.2.2.1.3-4: n → l / #_Vk
+n > l / # __ [+syl] k
+$ IDX6.2.2.1.3-5: n → l / mV_C
+n > l / m [+syl] __ [-syl]
+$ IDX6.2.2.1.3-6: n → l / CV_m
+n > l / [-syl] [+syl] __ m
+$ IDX6.2.2.1.3-7 UNCONVERTED (contains '?'): r → l / #(C)_c(C)# ?
+$ IDX6.2.2.1.3-8: r → l / #o_#
+r > l / # o __ #
+
+~Coptic

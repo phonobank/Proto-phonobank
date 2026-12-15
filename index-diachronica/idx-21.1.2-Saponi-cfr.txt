@@ -1,0 +1,20 @@
+$= Proto-Far West
+$ idx-21.1.2-Saponi-cfr.txt
+$ DiaSim minicascade: Proto-Far West to Saponi
+$ Extracted from: Index Diachronica, section 21.1.2 "Proto-Far West to Saponi" - https://chridd.nfshost.com/diachronica/all#Saponi
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. IRIAN: Bulletin of Irian Jaya XXI:1 – 17
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 2 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX21.1.2-1 UNCONVERTED (contains '~'): p d → p~f n / #_
+$ IDX21.1.2-2: ti → s / #_V
+t i > s / # __ [+syl]
+$ IDX21.1.2-3 UNCONVERTED (contains '~'): b → β~m / #_V[+ low]
+$ IDX21.1.2-4 UNCONVERTED (contains '~'): p b d k → p~f w ɾ ɡ~ɣ / V_V
+$ IDX21.1.2-5: iiɛ Vdiɛ → dzɛ ɾɛ
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {i i ɛ;[+syl] d i ɛ} > {d͡z ɛ;ɾ ɛ}
+
+~Saponi

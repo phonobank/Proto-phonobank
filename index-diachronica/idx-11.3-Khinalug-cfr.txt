@@ -1,0 +1,27 @@
+$= Proto-Northeast Caucasian
+$ idx-11.3-Khinalug-cfr.txt
+$ DiaSim minicascade: Proto-Northeast Caucasian to Khinalug
+$ Extracted from: Index Diachronica, section 11.3 "Proto-Northeast Caucasian to Khinalug" - https://chridd.nfshost.com/diachronica/all#Khinalug
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&oldid=351133322>, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson 207 – 251
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 4 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX11.3-1 UNCONVERTED (variable outcome {..} in output): b d → {b,v} z
+$ NOTE (Index): The development of *tsʼ is unclear; in the user page there’s a slash but it might be a typo for an apostrophe
+$ IDX11.3-2: {tsː,st} {tsːʼ,dz} → ts tsʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s??): {t͡sː;s t;t͡sːʼ;d͡z} > {t͡s;t͡s;t͡sʼ;t͡sʼ}
+$ IDX11.3-3 UNCONVERTED (optional element outside the environment): {tʃ(ː),dʒ} → tʃʼ
+$ IDX11.3-4 UNCONVERTED (variable outcome {..} in output): tɬ tɬː tɬʼ tɬːʼ dɮ → k {k,xʲ} {kʼ,ɡ} {kʼ,kː} kʼ
+$ IDX11.3-5 UNCONVERTED (variable outcome {..} in output): kː kʼ ɡ → k {kʼ,ɡ} {kʼ,kː}
+$ IDX11.3-6: {qːʼ,ɢ} → qʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q??): {qːʼ;ɢ} > {qʼ;qʼ}
+$ IDX11.3-7: sː ɬ(ː) xː → h xʲ x
+{sː;ɬː;ɬ;xː} > {h;xʲ;xʲ;x}
+$ IDX11.3-8: r → n / _C
+r > n / __ [-syl]
+$ IDX11.3-9 UNCONVERTED (variable outcome {..} in output): r → {r,∅}
+
+~Khinalug

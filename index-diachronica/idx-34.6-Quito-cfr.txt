@@ -1,0 +1,53 @@
+$= Proto-Quechumaran
+$ idx-34.6-Quito-cfr.txt
+$ DiaSim minicascade: Proto-Quechumaran to Quito
+$ Extracted from: Index Diachronica, section 34.6 "Proto-Quechumaran to Quito" - https://chridd.nfshost.com/diachronica/all#Quito
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. Language 44(3):528 – 555
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 21 in the Index; 19 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX34.6-1: q → h / {r,s}_
+q > h / {r;s} __
+$ IDX34.6-2: pʼ kʼ qʼ → p k q
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;kʼ;qʼ} > {p;k;q}
+$ IDX34.6-3: p → b / m_
+p > b / m __
+$ IDX34.6-4: t(ʰ) → d / n_
+{tʰ;t} > {d;d} / n __
+$ IDX34.6-5: tʼ → tʰ / #_i
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): tʼ > tʰ / # __ i
+$ IDX34.6-6: tʼ → t
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): tʼ > t
+$ IDX34.6-7: k → ɡ / _#
+k > ɡ / __ #
+$ IDX34.6-8: k → ɡ / n_
+k > ɡ / n __
+$ IDX34.6-9: k → ɡ / _{L,j}
+k > ɡ / __ {[+son,+cons,-nas,-syl];j}
+$ IDX34.6-10: kʼ → h / j_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): kʼ > h / j __
+$ IDX34.6-11 UNCONVERTED (contains '!'): ts → dz / ! #_
+$ IDX34.6-12: h → ∅ / ts_
+h > ∅ / t͡s __
+$ IDX34.6-13: tʃ → ʃ / _q
+t͡ʃ > ʃ / __ q
+$ IDX34.6-14: tʃh → ʃ
+t͡ʃ h > ʃ
+$ IDX34.6-15: tʃʼ → tʃ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): t͡ʃʼ > t͡ʃ
+$ IDX34.6-16: ʈʂ → ʃ / _K
+ʈ͡ʂ > ʃ / __ [+cons,+hi,+back,-syl]
+$ IDX34.6-17: ʈʂ → tʃ / _V
+ʈ͡ʂ > t͡ʃ / __ [+syl]
+$ IDX34.6-18: ɸ → p / r_
+ɸ > p / r __
+$ IDX34.6-19: {ɸʼ,ɸh} → ɸ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): {ɸʼ;ɸ h} > {ɸ;ɸ}
+$ IDX34.6-20: ʂ → ʃ
+ʂ > ʃ
+$ IDX34.6-21 UNCONVERTED (unequal numbers of inputs and outputs): χ → h #_
+
+~Quito

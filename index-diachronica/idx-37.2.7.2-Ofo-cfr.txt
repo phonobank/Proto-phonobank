@@ -1,0 +1,38 @@
+$= Proto-Ohio-Valley
+$ idx-37.2.7.2-Ofo-cfr.txt
+$ DiaSim minicascade: Proto-Ohio-Valley to Ofo
+$ Extracted from: Index Diachronica, section 37.2.7.2 "Proto-Ohio-Valley to Ofo" - https://chridd.nfshost.com/diachronica/all#Ofo
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wolff, Hans (1950), “Comparative Siouan I”. International Journal of American Linguistics 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” International Journal of American Linguistics 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. International Journal of American Linguistics 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 15 in the Index; 9 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.
+$ IDX37.2.7.2-1 UNCONVERTED (variable outcome {..} in output): p → {p,b,m,w} / _C
+$ IDX37.2.7.2-2: s {ç,x} → f s
+{s;ç;x} > {f;s;s}
+$ IDX37.2.7.2-3: w → ∅ / #_ (sporadic)
+w > ∅ / # __ ( s p o r a d i c )
+$ IDX37.2.7.2-4: m → w / #_
+m > w / # __
+$ IDX37.2.7.2-5: L j → t tʃ
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+son,+cons,-nas,-syl];j} > {t;t͡ʃ}
+$ IDX37.2.7.2-6 UNCONVERTED (variable outcome {..} in output): ã → {an,õ}
+$ IDX37.2.7.2-7: ʔ → ∅ / C_
+ʔ > ∅ / [-syl] __
+$ IDX37.2.7.2-8 UNCONVERTED (index digit): sr kr → ft kV0lV0
+$ IDX37.2.7.2-9: m → ∅ / #_n
+m > ∅ / # __ n
+$ IDX37.2.7.2-10 UNCONVERTED (class letter in output): ∅ → V / k_m
+$ IDX37.2.7.2-11: k → ∅ / #t_
+k > ∅ / # t __
+$ IDX37.2.7.2-12 UNCONVERTED (contains '”'): sk → f / ”V_
+$ IDX37.2.7.2-13: x → s / _k
+x > s / __ k
+$ IDX37.2.7.2-14 UNCONVERTED (contains '”'): kx → sk / ”V_
+$ IDX37.2.7.2-15: kx → s
+k͡x > s
+
+~Ofo

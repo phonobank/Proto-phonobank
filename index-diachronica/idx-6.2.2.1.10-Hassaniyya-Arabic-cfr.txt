@@ -1,0 +1,29 @@
+$= Classical Arabic
+$ idx-6.2.2.1.10-Hassaniyya-Arabic-cfr.txt
+$ DiaSim minicascade: Classical Arabic to Hassāniyya Arabic
+$ Extracted from: Index Diachronica, section 6.2.2.1.10 "Classical Arabic to Hassāniyya Arabic" - https://chridd.nfshost.com/diachronica/all#Hassāniyya-Arabic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://en.wikipedia.org/wiki/Hass%C4%81n%C4%ABya
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 4 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Words borrowed directly from CA/MSA seem to be immune to these changes. Also, unless otherwise noted, changes also apply to geminate consonants.
+$ IDX6.2.2.1.10-1: dˤ q → ðˤ ɡ
+{dˤ;q} > {ðˤ;ɡ}
+$ IDX6.2.2.1.10-2 UNCONVERTED (contains '’'): f θ → v z̪ (the article isn’t exactly clear on what this second phone is)
+$ IDX6.2.2.1.10-3 UNCONVERTED (contains ';'): ʔ → {∅,j,w} / depending on the environment; again, the article is unclear
+$ IDX6.2.2.1.10-4 UNCONVERTED (unequal numbers of inputs and outputs): x → χ (conjectured based upon the following but not outright stated in the article)
+$ IDX6.2.2.1.10-5 UNCONVERTED (not exactly one arrow (chain or prose)): ɣː → ʁː → qː
+$ IDX6.2.2.1.10-6 UNCONVERTED (variable outcome {..} in output): ɣ → {ʁ,q}
+$ IDX6.2.2.1.10-7: V[-long] → ∅ / C_{C,#} (except for the feminine marker)
+[+syl,-long] > ∅ / [-syl] __ {[-syl];#} ( e x c e p t f o r t h e f e m i n i n e m a r k e r )
+$ IDX6.2.2.1.10-8 UNCONVERTED (unequal numbers of inputs and outputs): aj aw → eː(ʲ) oː(ʷ) (sometimes, the article is unclear)
+$ NOTE (Index): The conditioning on these next two changes is conjectured based upon the source:
+$ IDX6.2.2.1.10-9: — j w → i u / #_CV  [— in the Index: belongs with the preceding note]
+{j;w} > {i;u} / # __ [-syl] [+syl]
+$ IDX6.2.2.1.10-10: — j w → iː uː / #_CC  [— in the Index: belongs with the preceding note]
+{j;w} > {iː;uː} / # __ [-syl] [-syl]
+
+~Hassaniyya-Arabic

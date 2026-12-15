@@ -1,0 +1,58 @@
+$= Proto-Northern Iroquoian
+$ idx-37.1.2.1-Cayuga-cfr.txt
+$ DiaSim minicascade: Proto-Northern Iroquoian to Cayuga
+$ Extracted from: Index Diachronica, section 37.1.2.1 "Proto-Northern Iroquoian to Cayuga" - https://chridd.nfshost.com/diachronica/all#Cayuga
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 30 in the Index; 14 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2.1-1: ∅ → a / w_j
+∅ > a / w __ j
+$ IDX37.1.2.1-2 UNCONVERTED (contains '”'): ”V(C)(C)CaCV → V(C)”(C)CaCV / _#
+$ IDX37.1.2.1-3: h → ∅ / _nh
+h > ∅ / __ n h
+$ IDX37.1.2.1-4 UNCONVERTED (modifier without base: ʷ): ʔ → ∅ / _nk(ʷ)
+$ IDX37.1.2.1-5 UNCONVERTED (modifier without base: ʷ): n → t / _k(ʷ)
+$ IDX37.1.2.1-6 UNCONVERTED (contains '!'): ts → hs / V_ ! _{h,i,j,r}
+$ IDX37.1.2.1-7 UNCONVERTED (contains '!'): ts → s / ! _{h,i,j,r}
+$ IDX37.1.2.1-8 UNCONVERTED (modifier without base: ʷ): ns → ts / _k(ʷ)
+$ IDX37.1.2.1-9 UNCONVERTED (contains '”'): V → Vː / _C[-glottal] “in even-numbered syllables when accented or immediately before the accent”
+$ NOTE (Index): “[A]ccented short vowels in odd-numbered penults lose their accent” “[W]ords with no accent acquire a new accent on the vowel of the last non-final even syllable of the word”
+$ IDX37.1.2.1-10 UNCONVERTED (contains '”'): Vʔ → ʔV / “in odd-numbered unaccented non-final syllables;” ! {ʔ,h}_
+$ IDX37.1.2.1-11: j → ∅ / ts_
+j > ∅ / t͡s __
+$ IDX37.1.2.1-12: h → ∅ / s_w
+h > ∅ / s __ w
+$ IDX37.1.2.1-13: r → n / _(h)j
+r > n / __ ( h ) j
+$ IDX37.1.2.1-14 UNCONVERTED (modifier without base: ː): r → w / {o(ː),õ(ː)}_{a(ː),e(ː),ẽ(ː),i(ː)}
+$ IDX37.1.2.1-15 UNCONVERTED (modifier without base: ː): r → j / {e(ː),ẽ(ː),i(ː)}_{a(ː),o(ː),õ(ː)}
+$ IDX37.1.2.1-16 UNCONVERTED (class letter H has no fixed definition): r → ∅ / VH_
+$ IDX37.1.2.1-17 UNCONVERTED (class letter H has no fixed definition): r → ∅ / _H
+$ IDX37.1.2.1-18: r → ∅ / w_
+r > ∅ / w __
+$ IDX37.1.2.1-19: r → ∅ / V_V
+r > ∅ / [+syl] __ [+syl]
+$ IDX37.1.2.1-20 UNCONVERTED (contains '”'): V1”V2 ”V1ːV2 → ”V1V2 ”V1[-long]V2
+$ IDX37.1.2.1-21 UNCONVERTED (modifier without base: ː): e(ː) → ẽ / _ẽ(ː)
+$ IDX37.1.2.1-22 UNCONVERTED (modifier without base: ː): o(ː) → õ / _õ(ː)
+$ IDX37.1.2.1-23 UNCONVERTED (contains '”'): ”V0V0 → V0ː[-accent]
+$ IDX37.1.2.1-24: R → ∅ / ʔ_#
+[+son,-syl] > ∅ / ʔ __ #
+$ IDX37.1.2.1-25: C → ∅ / {s,k}_#
+[-syl] > ∅ / {s;k} __ #
+$ IDX37.1.2.1-26: Ch → ∅ / _s#
+[-syl] h > ∅ / __ s #
+$ IDX37.1.2.1-27: h → ∅ / Vː_#
+h > ∅ / [+syl,+long] __ #
+$ IDX37.1.2.1-28: t → h / _t
+t > h / __ t
+$ IDX37.1.2.1-29: ths → tsh
+t h s > t͡s h
+$ IDX37.1.2.1-30: ∅ → h / {t,k}_n
+∅ > h / {t;k} __ n
+
+~Cayuga

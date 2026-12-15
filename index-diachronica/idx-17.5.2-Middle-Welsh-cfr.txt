@@ -1,0 +1,78 @@
+$= Proto-Celtic
+$ idx-17.5.2-Middle-Welsh-cfr.txt
+$ DiaSim minicascade: Proto-Celtic to Middle Welsh
+$ Extracted from: Index Diachronica, section 17.5.2 "Proto-Celtic to Middle Welsh" - https://chridd.nfshost.com/diachronica/all#Middle-Welsh
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Dewrad & Pogostick Man, the latter citing Willis (David), “Old and Middle Welsh”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 38 in the Index; 27 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.5.2-1: kʷ → p
+kʷ > p
+$ IDX17.5.2-2 UNCONVERTED (class letter in output (feature removal not expressible)): Vː → V / _#
+$ IDX17.5.2-3: ei → eː
+e i > eː
+$ IDX17.5.2-4 UNCONVERTED (unequal numbers of inputs and outputs): st → sː (with some exceptions)
+$ IDX17.5.2-5: ai → ɛ
+a i > ɛ
+$ IDX17.5.2-6: s → ∅ / V_V
+s > ∅ / [+syl] __ [+syl]
+$ IDX17.5.2-7 UNCONVERTED (environment without exactly one _): V → ə / _(C)#, also in proclitics
+$ IDX17.5.2-8: s → ∅ / x_
+s > ∅ / x __
+$ IDX17.5.2-9: {au,eu,ou} → ∅
+{a u;e u;o u} > {∅;∅;∅}
+$ IDX17.5.2-10: uː {oi,ɔː} → yː uː
+{uː;o i;ɔː} > {yː;uː;uː}
+$ IDX17.5.2-11: j → ð / V_
+j > ð / [+syl] __
+$ IDX17.5.2-12: i u → e o / _Ca
+{i;u} > {e;o} / __ [-syl] a
+$ IDX17.5.2-13: yː → ɨ
+yː > ɨ
+$ IDX17.5.2-14: p t k {b,m} d ɡ → b d ɡ v ð ɣ / _V
+{p;t;k;b;m;d;ɡ} > {b;d;ɡ;v;v;ð;ɣ} / __ [+syl]
+$ IDX17.5.2-15: aː → ɔː
+aː > ɔː
+$ IDX17.5.2-16 UNCONVERTED (contains '…'): a o → ei {ɨ,ei} / _(C…)j(C…)#
+$ IDX17.5.2-17 UNCONVERTED (contains '…'): a → {ɨ,ei} / _(C…)j(C…)#
+$ IDX17.5.2-18 UNCONVERTED (contains '…'): V → ɨ / _(C…)j(C…)#
+$ IDX17.5.2-19 UNCONVERTED (contains '…'): {a,o} → e / _(C…)i(ː)
+$ IDX17.5.2-20 UNCONVERTED (contains '…'): {a,e,o} → ei / _(C…)j
+$ IDX17.5.2-21: V → ∅ / _#
+[+syl] > ∅ / __ #
+$ IDX17.5.2-22: mb nd ŋɡ → mː nː ŋː
+{m b;n d;ŋ ɡ} > {mː;nː;ŋː}
+$ IDX17.5.2-23: e → i / _N
+e > i / __ [+nas,-syl]
+$ IDX17.5.2-24 UNCONVERTED (contains '$'): $ → h / V_ (what $ is is unclear)
+$ IDX17.5.2-25 UNCONVERTED (feature bracket without a phone): V → ∅ / _[+intertonic]
+$ IDX17.5.2-26: pː tː kː → f θ x
+{pː;tː;kː} > {f;θ;x}
+$ IDX17.5.2-27: p t k → f θ x / {r,l}_
+{p;t;k} > {f;θ;x} / {r;l} __
+$ IDX17.5.2-28: ɣ → i / _C
+ɣ > i / __ [-syl]
+$ IDX17.5.2-29: xt → iθ
+x t > i θ
+$ IDX17.5.2-30: ɣ → i / C_V
+ɣ > i / [-syl] __ [+syl]
+$ IDX17.5.2-31: ɛː → ui
+ɛː > u i
+$ IDX17.5.2-32 UNCONVERTED (environment without exactly one _): ɔː → au / when stressed
+$ IDX17.5.2-33: l → ɬ / _t
+l > ɬ / __ t
+$ IDX17.5.2-34: w → ɡw / #_
+w > ɡ w / # __
+$ IDX17.5.2-35: mp nt ŋk → m̥ n̥ ŋ̊
+{m p;n t;ŋ k} > {m̥;n̥;ŋ̊}
+$ IDX17.5.2-36: ɔ → ə / #_sC
+ɔ > ə / # __ s [-syl]
+$ IDX17.5.2-37: l r → ɬ r̥ / #_
+{l;r} > {ɬ;r̥} / # __
+$ IDX17.5.2-38: ɣ → ə / _#
+ɣ > ə / __ #
+
+~Middle-Welsh

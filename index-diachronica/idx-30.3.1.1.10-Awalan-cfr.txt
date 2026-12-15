@@ -1,0 +1,22 @@
+$= Proto-Vhe
+$ idx-30.3.1.1.10-Awalan-cfr.txt
+$ DiaSim minicascade: Proto-Vhe to Awalan
+$ Extracted from: Index Diachronica, section 30.3.1.1.10 "Proto-Vhe to Awalan" - https://chridd.nfshost.com/diachronica/all#Awalan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Capo, Hounkpati B.C. (1991), A Comparative Phonology of Gbe
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 4 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX30.3.1.1.10-1: a → e / _{i,j}
+a > e / __ {i;j}
+$ IDX30.3.1.1.10-2: {o,ɔ} ə → u i / _i
+{o;ɔ;ə} > {u;u;i} / __ i
+$ IDX30.3.1.1.10-3: t d → tʃ dʒ / _{u,i}
+{t;d} > {t͡ʃ;d͡ʒ} / __ {u;i}
+$ IDX30.3.1.1.10-4: s {k,ts} {ɡ,dz} → ʃ tʃ dʒ / _i
+{s;k;t͡s;ɡ;d͡z} > {ʃ;t͡ʃ;t͡ʃ;d͡ʒ;d͡ʒ} / __ i
+$ IDX30.3.1.1.10-5 UNCONVERTED (variable outcome {..} in output): χ ʁ → ʃ {ʒ,j} / _{u,i,j}
+
+~Awalan

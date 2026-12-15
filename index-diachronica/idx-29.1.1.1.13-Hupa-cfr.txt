@@ -1,0 +1,24 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.13-Hupa-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Hupa
+$ Extracted from: Index Diachronica, section 29.1.1.1.13 "Proto-Athabaskan to Hupa" - https://chridd.nfshost.com/diachronica/all#Hupa
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Sapir, Edward (1936), ”Reflexes of Proto-Athabaskan in Several Languages (Hupa, Navaho, Chipewyan, Sarcee)”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 4 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: First, part of the list of correspondences was cut off; second, it is sometimes difficult to read Sapir’s handwriting; and third, I’m hoping I made the correct inferences about his notation.
+$ IDX29.1.1.1.13-1 UNCONVERTED (variable outcome {..} in output): h → {h,∅}
+$ IDX29.1.1.1.13-2: q ʀ → x w
+{q;ʀ} > {x;w}
+$ IDX29.1.1.1.13-3 UNCONVERTED (optional element in output): {qʷ,xʷ} qʷʼ ɢʷ ɣʷ → x(ʷ) q(ʷ)ʼ ɢ(ʷ) w
+$ IDX29.1.1.1.13-4: z → s
+z > s
+$ IDX29.1.1.1.13-5: {ʃ,ʒ} → w
+{ʃ;ʒ} > {w;w}
+$ IDX29.1.1.1.13-6: xʲ → w
+xʲ > w
+
+~Hupa

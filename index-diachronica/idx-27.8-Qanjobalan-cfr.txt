@@ -1,0 +1,20 @@
+$= Proto-Mayan
+$ idx-27.8-Qanjobalan-cfr.txt
+$ DiaSim minicascade: Proto-Mayan to Q’anjob’alan
+$ Extracted from: Index Diachronica, section 27.8 "Proto-Mayan to Q’anjob’alan" - https://chridd.nfshost.com/diachronica/all#Q’anjob’alan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Proto-Mayan language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&oldid=571518268>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 3 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX27.8-1 UNCONVERTED (optional element in output): q(ʼ) → k(ʼ)
+$ IDX27.8-2: ŋ → n
+ŋ > n
+$ IDX27.8-3: r → j
+r > j
+$ IDX27.8-4: Vː → V[-long]
+[+syl,+long] > [-long]
+
+~Qanjobalan

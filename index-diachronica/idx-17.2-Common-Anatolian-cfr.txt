@@ -1,0 +1,31 @@
+$= Proto-Indo-European
+$ idx-17.2-Common-Anatolian-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Common Anatolian
+$ Extracted from: Index Diachronica, section 17.2 "Proto-Indo-European to Common Anatolian" - https://chridd.nfshost.com/diachronica/all#Common-Anatolian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Alces, from http://www.unc.edu/~melchert/anathistphon.pdf (link is dead)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 4 converted to DiaSim rules; 10 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.2-1 UNCONVERTED (contains '”'): eh2 → æː / “tautosyllabic”
+$ IDX17.2-2: ei eu → ɛː uː
+{e i;e u} > {ɛː;uː}
+$ IDX17.2-3 UNCONVERTED (modifier without base: ʱ): Dʱ → D
+$ IDX17.2-4 UNCONVERTED (class letter H has no fixed definition): H → R / VR_V
+$ IDX17.2-5: h1 → ∅
+h > ∅
+$ IDX17.2-6 UNCONVERTED (contains '”'): h3 → ∅ / “medially”
+$ IDX17.2-7 UNCONVERTED (class letter in output): T h2 → D h3 / _#
+$ IDX17.2-8 UNCONVERTED (class letter in output): T h2 → D h3 / V[-stress]_V[-stress]
+$ IDX17.2-9 UNCONVERTED (contains '”'): T h2 → D h3 / ”Vː
+$ IDX17.2-10 UNCONVERTED (contains '”'): T h2 → D h3 / ”W
+$ IDX17.2-11 UNCONVERTED (contains '”'): t → z / j “(allophonic)”
+$ IDX17.2-12: r → ∅ / #_ (unclear)
+r > ∅ / # __ ( u n c l e a r )
+$ IDX17.2-13: j → ∅ / #_e (not widely attested)
+j > ∅ / # __ e ( n o t w i d e l y a t t e s t e d )
+$ IDX17.2-14 UNCONVERTED (unequal numbers of inputs and outputs): {{h1,h3}s,s{h1,h3}} → sː (contested)
+
+~Common-Anatolian

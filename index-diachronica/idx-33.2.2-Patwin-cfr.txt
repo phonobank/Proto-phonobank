@@ -1,0 +1,18 @@
+$= Proto-Wintuan
+$ idx-33.2.2-Patwin-cfr.txt
+$ DiaSim minicascade: Proto-Wintuan to Patwin
+$ Extracted from: Index Diachronica, section 33.2.2 "Proto-Wintuan to Patwin" - https://chridd.nfshost.com/diachronica/all#Patwin
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Shepherd, Alice (2005), “Proto-Wintun”. UC Publications in Linguistics. <http://escholarship.org/uc/item/8dq1f3jj>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 2 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX33.2.2-1: tʃ tʃʰ tʃʼ → t tʰ tʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): {t͡ʃ;t͡ʃʰ;t͡ʃʼ} > {t;tʰ;tʼ}
+$ IDX33.2.2-2 UNCONVERTED (optional element in output): k(ʰ) kʼ q(ʰ) qʼ → tʃ(h) tʃʼ kʰ kʼ
+$ IDX33.2.2-3: x χ → s h
+{x;χ} > {s;h}
+
+~Patwin

@@ -1,0 +1,37 @@
+$= Proto-Naish
+$ idx-36.3.1.2-Mosuo-Na-cfr.txt
+$ DiaSim minicascade: Proto-Naish to Mosuo (Na)
+$ Extracted from: Index Diachronica, section 36.3.1.2 "Proto-Naish to Mosuo (Na)" - https://chridd.nfshost.com/diachronica/all#Mosuo-Na
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Jacques, Guillaume, and Alexis Michaud (2011), “Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze”. Diachronica 28:4 (2011), 468 – 498
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 7 converted to DiaSim rules; 10 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX36.3.1.2-1 UNCONVERTED (contains '%'): a → e / {R,T}_%
+$ IDX36.3.1.2-2 UNCONVERTED (contains '%'): a → wɤ / {K,ŋ}w_%
+$ IDX36.3.1.2-3 UNCONVERTED (contains '!'): a → i / ! K_%
+$ IDX36.3.1.2-4: iN → æ / {P,C}r_
+i [+nas,-syl] > æ / {[+lab,-syl];[-syl]} r __
+$ IDX36.3.1.2-5: {iN,u} i → i ɯ / T_
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {i [+nas,-syl];u;i} > {i;i;ɯ} / [-son,-cont,-delrel,-voi] __
+$ IDX36.3.1.2-6: i → ɯ / {R,Kr}_
+i > ɯ / {[+son,-syl];[+cons,+hi,+back,-syl] r} __
+$ IDX36.3.1.2-7: i → v̩ / m_
+i > v̩ / m __
+$ IDX36.3.1.2-8: u o → v̩ u
+{u;o} > {v̩;u}
+$ IDX36.3.1.2-9: B → ɔ / {qʰ,(N)q}_
+[+syl,+back] > ɔ / {qʰ;( [+nas,-syl] ) q} __
+$ IDX36.3.1.2-10 UNCONVERTED (contains '%'): V% → high rising
+$ IDX36.3.1.2-11: {Np,mb} → b / _V
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl] p;m b} > {b;b} / __ [+syl]
+$ IDX36.3.1.2-12 UNCONVERTED (unequal numbers of inputs and outputs): {r,s}pʰ {r,s}{(N)p,(m)b} → pʰ p b / _V (the paper implies similar developments occurred with stops at other POAs)
+$ IDX36.3.1.2-13 UNCONVERTED (braces inside a list item): {r,s}k {r,s}Nk → k ʁ / _V
+$ IDX36.3.1.2-14 UNCONVERTED (braces inside a list item): S{b,ɡ} Sk → ∅ h
+$ IDX36.3.1.2-15 UNCONVERTED (contains '%'): n̥ → l̥ / %_V
+$ IDX36.3.1.2-16 UNCONVERTED (unknown character 'Ṽ'): N̥V → hṼ
+$ IDX36.3.1.2-17 UNCONVERTED (contains '%'): l̥ → ɬ / %_V
+
+~Mosuo-Na

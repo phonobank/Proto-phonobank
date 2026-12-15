@@ -1,0 +1,25 @@
+$= Proto-Tupí-Guaraní
+$ idx-18.4.4-Guarani-cfr.txt
+$ DiaSim minicascade: Proto-Tupí-Guaraní to Guaraní
+$ Extracted from: Index Diachronica, section 18.4.4 "Proto-Tupí-Guaraní to Guaraní" - https://chridd.nfshost.com/diachronica/all#Guaraní
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In Tupi Studies I, from Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 4 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.4.4-1: m p → ŋ k / _w
+{m;p} > {ŋ;k} / __ w
+$ IDX18.4.4-2 UNCONVERTED (unknown character 'ı'): t → tʃ / _{i,ı̃}
+$ IDX18.4.4-3: k → ∅
+k > ∅
+$ IDX18.4.4-4 UNCONVERTED (variable outcome {..} in output): ts → {tʃ,∅}
+$ IDX18.4.4-5: {b,r} → ∅ / _#
+{b;r} > {∅;∅} / __ #
+$ IDX18.4.4-6: u → ∅ / k_w
+u > ∅ / k __ w
+$ IDX18.4.4-7 UNCONVERTED (class letter in output): V{m,n} → V[+nas] / _#
+$ IDX18.4.4-8 UNCONVERTED (class letter in output): Vŋ → V[+nas]
+
+~Guarani

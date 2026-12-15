@@ -1,0 +1,15 @@
+$= Proto-Maidun
+$ idx-46.17-Nisenian-Vowel-Shift-cfr.txt
+$ DiaSim minicascade: Proto-Maidun to Nisenian Vowel Shift
+$ Extracted from: Index Diachronica, section 46.17 "Proto-Maidun to Nisenian Vowel Shift" - https://chridd.nfshost.com/diachronica/all#Nisenian-Vowel-Shift
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Ultan, Russell (1964), “Proto-Maidun Phonology”. International Journal of American Linguistics, Vol. 30, No. 4 (Oct., 1964), 355 – 370.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 1 in the Index; 1 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX46.17-1: u i e a → y e a o
+{u;i;e;a} > {y;e;a;o}
+
+~Nisenian-Vowel-Shift

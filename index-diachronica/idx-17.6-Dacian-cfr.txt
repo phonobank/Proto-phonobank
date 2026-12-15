@@ -1,0 +1,28 @@
+$= Proto-Indo-European
+$ idx-17.6-Dacian-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Dacian
+$ Extracted from: Index Diachronica, section 17.6 "Proto-Indo-European to Dacian" - https://chridd.nfshost.com/diachronica/all#Dacian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Dacian language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Dacian_language&oldid=582406161>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 5 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.6-1: o → a
+o > a
+$ IDX17.6-2 UNCONVERTED (environment without exactly one _): e → je / in open syllables, when stressed
+$ IDX17.6-3 UNCONVERTED (environment without exactly one _): e → ja / in closed syllables, when stressed
+$ IDX17.6-4: eː → aː
+eː > aː
+$ IDX17.6-5: oi wo wj ow → ai wa vi aw
+{o i;w o;w j;o w} > {a i;w a;v i;a w}
+$ IDX17.6-6 UNCONVERTED (contains '”'): ei → {ei,i} (“PIE *ei evolution is not well reconstructed yet”)
+$ IDX17.6-7: bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → b d ɡ́ ɡ ɡʷ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡ́ʱ;ɡʱ;ɡʷʱ} > {b;d;ɡ́;ɡ;ɡʷ}
+$ IDX17.6-8: ḱ ɡ́ → ts dz
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {ḱ;ɡ́} > {t͡s;d͡z}
+$ IDX17.6-9 UNCONVERTED (contains '?'): {kʷ,kw} {ɡʷ,ɡw} → tʃ dʒ (→ s~z z ?) / _E
+$ IDX17.6-10 UNCONVERTED (environment without exactly one _): {kʷ,kw} {ɡʷ,ɡw} → k ɡ / else
+
+~Dacian

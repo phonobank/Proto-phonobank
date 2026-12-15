@@ -1,0 +1,51 @@
+$= Proto-rGyalrongic
+$ idx-36.3.2.2.8-Wassu-cfr.txt
+$ DiaSim minicascade: Proto-rGyalrongic to Wassu
+$ Extracted from: Index Diachronica, section 36.3.2.2.8 "Proto-rGyalrongic to Wassu" - https://chridd.nfshost.com/diachronica/all#Wassu
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 19 in the Index; 17 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Initials:
+$ IDX36.3.2.2.8-1: pr b → br p
+{p r;b} > {b r;p}
+$ IDX36.3.2.2.8-2: d KT → l kt
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {d;[+cons,+hi,+back,-syl] [-son,-cont,-delrel,-voi]} > {l;k t}
+$ IDX36.3.2.2.8-3 UNCONVERTED (contains '.'): k kr kj ɡ → k. k.r ts. ɡ
+$ IDX36.3.2.2.8-4: ɡ ç → ∅ zɡ / _r
+{ɡ;ç} > {∅;z ɡ} / __ r
+$ IDX36.3.2.2.8-5: Pç çl → ʃ ʃn
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+lab,-syl] ç;ç l} > {ʃ;ʃ n}
+$ IDX36.3.2.2.8-6 UNCONVERTED (contains '.'): ts dzl NTS → {tʃ.,j} tsl m
+$ IDX36.3.2.2.8-7: s → ʃ / _n
+s > ʃ / __ n
+$ IDX36.3.2.2.8-8: ŋ → j
+ŋ > j
+$ IDX36.3.2.2.8-9: Nnj çnj → mn ʃn
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl] n j;ç n j} > {m n;ʃ n}
+$ NOTE (Index): Rhymes:
+$ IDX36.3.2.2.8-10: uk → o
+u k > o
+$ IDX36.3.2.2.8-11: o → ə / _n
+o > ə / __ n
+$ IDX36.3.2.2.8-12: t → ∅ / a_
+t > ∅ / a __
+$ IDX36.3.2.2.8-13: an ap → ai ie
+{a n;a p} > {a i;i e}
+$ IDX36.3.2.2.8-14: aj → ui
+a j > u i
+$ IDX36.3.2.2.8-15: ew → i
+e w > i
+$ IDX36.3.2.2.8-16: it ik → o i
+{i t;i k} > {o;i}
+$ IDX36.3.2.2.8-17: is → eu
+i s > e u
+$ IDX36.3.2.2.8-18: im iŋ → wa ie
+{i m;i ŋ} > {w a;i e}
+$ IDX36.3.2.2.8-19: ij → e
+i j > e
+
+~Wassu

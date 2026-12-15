@@ -1,0 +1,59 @@
+$= Proto-Northern Iroquoian
+$ idx-37.1.2.2-Huron-cfr.txt
+$ DiaSim minicascade: Proto-Northern Iroquoian to Huron
+$ Extracted from: Index Diachronica, section 37.1.2.2 "Proto-Northern Iroquoian to Huron" - https://chridd.nfshost.com/diachronica/all#Huron
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 25 in the Index; 20 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2.2-1 UNCONVERTED (contains '”'): s → ʃ / ! _{n,t,k(ʷ),w} “or when part of the affricate /ts/”
+$ IDX37.1.2.2-2: ts → ʃ / _r
+t͡s > ʃ / __ r
+$ IDX37.1.2.2-3 UNCONVERTED (contains '!'): ts → s / ! _{i,j}
+$ IDX37.1.2.2-4: n → ∅ / t(h)_
+n > ∅ / t ( h ) __
+$ IDX37.1.2.2-5: n → ∅ / _s
+n > ∅ / __ s
+$ IDX37.1.2.2-6 UNCONVERTED (contains '”'): n → ∅ / _i “(in pronominal prefixes only)”
+$ IDX37.1.2.2-7: k → i / #_n
+k > i / # __ n
+$ IDX37.1.2.2-8: k → ∅ / _n
+k > ∅ / __ n
+$ IDX37.1.2.2-9 UNCONVERTED (class letter in output): n hn sC → t th Ch / s_
+$ IDX37.1.2.2-10: k → h / _{t,ts,s,ʃ}
+k > h / __ {t;t͡s;s;ʃ}
+$ IDX37.1.2.2-11: k → x / {#,R,ʔ,V}_{V,ʔ,R,#}
+k > x / {#;[+son,-syl];ʔ;[+syl]} __ {[+syl];ʔ;[+son,-syl];#}
+$ IDX37.1.2.2-12: kʷ → xʷ / V_V
+kʷ > xʷ / [+syl] __ [+syl]
+$ IDX37.1.2.2-13: t → k / _(h)w
+t > k / __ ( h ) w
+$ IDX37.1.2.2-14 UNCONVERTED (modifier without base: ʷ): t → ∅ / _k(ʷ)
+$ IDX37.1.2.2-15: j → ∅ / ts_
+j > ∅ / t͡s __
+$ IDX37.1.2.2-16: j → ∅ / #_V
+j > ∅ / # __ [+syl]
+$ IDX37.1.2.2-17: j → ∅ / V_{V,#}
+j > ∅ / [+syl] __ {[+syl];#}
+$ IDX37.1.2.2-18: {r,w} → ∅ / _j
+{r;w} > {∅;∅} / __ j
+$ IDX37.1.2.2-19: w → ∅ / #_
+w > ∅ / # __
+$ IDX37.1.2.2-20: w → ∅ / _{r,#}
+w > ∅ / __ {r;#}
+$ IDX37.1.2.2-21: h → ∅ / #_w
+h > ∅ / # __ w
+$ IDX37.1.2.2-22: ∅ → k / s_(h)w
+∅ > k / s __ ( h ) w
+$ IDX37.1.2.2-23: ∅ → a / CC_ʔ
+∅ > a / [-syl] [-syl] __ ʔ
+$ NOTE (Index): “Some known changes in dialects other than pre-Wyandot:”
+$ IDX37.1.2.2-24: r → h / ʃ_
+r > h / ʃ __
+$ IDX37.1.2.2-25: t → k / _r
+t > k / __ r
+
+~Huron

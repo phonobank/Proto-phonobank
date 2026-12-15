@@ -1,0 +1,55 @@
+$= Proto-Northern Iroquoian
+$ idx-37.1.2.6-Tuscarora-cfr.txt
+$ DiaSim minicascade: Proto-Northern Iroquoian to Tuscarora
+$ Extracted from: Index Diachronica, section 37.1.2.6 "Proto-Northern Iroquoian to Tuscarora" - https://chridd.nfshost.com/diachronica/all#Tuscarora
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 29 in the Index; 12 converted to DiaSim rules; 17 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2.6-1: ts → tʃ / _{h,i,j}
+t͡s > t͡ʃ / __ {h;i;j}
+$ IDX37.1.2.6-2: ths → tʃ
+t h s > t͡ʃ
+$ IDX37.1.2.6-3: j → ∅ / tʃ_
+j > ∅ / t͡ʃ __
+$ IDX37.1.2.6-4 UNCONVERTED (modifier without base: ˀ): t → ˀt
+$ IDX37.1.2.6-5 UNCONVERTED (contains '”'): ”V → ”Vː / _n in “penultimate syllables only”
+$ IDX37.1.2.6-6 UNCONVERTED (contains '!'): n → t / ! _{h,kʷ,V[+nas]}
+$ IDX37.1.2.6-7 UNCONVERTED (contains '”'): ”V → ”Vː / _{k(ʷ),(ˀ)t}{s,R,H} (“penultimate syllables only”)
+$ IDX37.1.2.6-8 UNCONVERTED (contains '”'): ”V → ”Vː / _RR
+$ IDX37.1.2.6-9 UNCONVERTED (optional element outside the environment): {ẽ(ː),õ(ː)} → ə̃(ː)
+$ IDX37.1.2.6-10: ts → θ
+t͡s > θ
+$ IDX37.1.2.6-11 UNCONVERTED (modifier without base: ˀ): ˀt → tʔ / _ˀt
+$ IDX37.1.2.6-12 UNCONVERTED (modifier without base: ˀ): ˀt → ∅ / _t
+$ IDX37.1.2.6-13 UNCONVERTED (modifier without base: ˀ): ˀt → ʔ / _r
+$ IDX37.1.2.6-14 UNCONVERTED (modifier without base: ˀ): ˀt → ʔn / V_{V,w,j}
+$ IDX37.1.2.6-15 UNCONVERTED (modifier without base: ˀ): ˀt → n / {#,C}_{V,w,j}
+$ IDX37.1.2.6-16 UNCONVERTED (modifier without base: ˀ): ˀt → t
+$ IDX37.1.2.6-17: h → ∅ / _nh
+h > ∅ / __ n h
+$ IDX37.1.2.6-18: h → ∅ / #_w
+h > ∅ / # __ w
+$ IDX37.1.2.6-19: h → ∅ / k_{s,ts,tʃ}
+h > ∅ / k __ {s;t͡s;t͡ʃ}
+$ IDX37.1.2.6-20: h → ∅ / Vː_#
+h > ∅ / [+syl,+long] __ #
+$ IDX37.1.2.6-21: w → ∅ / _jh
+w > ∅ / __ j h
+$ IDX37.1.2.6-22: n → t / _kʷ
+n > t / __ kʷ
+$ IDX37.1.2.6-23: ∅ → t / hs_r
+∅ > t / h s __ r
+$ IDX37.1.2.6-24 UNCONVERTED (modifier without base: ː): ∅ → j / k_e(ː)
+$ NOTE (Index): r becomes a trill
+$ IDX37.1.2.6-25 UNCONVERTED (optional element in output): e(ː) → ɛ(ː)
+$ IDX37.1.2.6-26 UNCONVERTED (contains '”'): ə̃(ː) → ɨ̃(ː) / ! “when both short and stressed”
+$ IDX37.1.2.6-27 UNCONVERTED (contains '”'): a(ː) o(ː) → ɔ(ː) u(ː) / ! “when both short and unstressed”
+$ IDX37.1.2.6-28 UNCONVERTED (optional element in output): t k(ʷ) → d ɡ(ʷ) / _{V,R}
+$ IDX37.1.2.6-29: n r w j → n̥ r̥ w̥ j̊ / _{#,O}
+{n;r;w;j} > {n̥;r̥;w̥;j̊} / __ {#;[-son]}
+
+~Tuscarora

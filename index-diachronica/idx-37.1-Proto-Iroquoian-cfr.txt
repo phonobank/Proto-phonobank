@@ -1,0 +1,46 @@
+$= Proto-Siouan-Iroquoian
+$ idx-37.1-Proto-Iroquoian-cfr.txt
+$ DiaSim minicascade: Proto-Siouan-Iroquoian to Proto-Iroquoian
+$ Extracted from: Index Diachronica, section 37.1 "Proto-Siouan-Iroquoian to Proto-Iroquoian" - https://chridd.nfshost.com/diachronica/all#Proto-Iroquoian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Chafe, Wallace L. (1964), “Another Look at Siouan and Iroquoian”. American Anthropologist New Series, 66:852 – 862; and from cedh aumdmanh’s Iroquoian changes
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 20 in the Index; 12 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1-1 UNCONVERTED (unknown character 'ı'): w → ∅ / _{o,õ,ı̃}
+$ IDX37.1-2: m → w / _ã
+m > w / __ ã
+$ IDX37.1-3 UNCONVERTED (unknown character 'ı'): t → ts / _{i,ı̃}
+$ IDX37.1-4: tʰ → ts / _i
+tʰ > t͡s / __ i
+$ IDX37.1-5 UNCONVERTED (environment without exactly one _): tʰ → n / else
+$ IDX37.1-6: ã → ẽ
+ã > ẽ
+$ IDX37.1-7: e → i / r_ʔ
+e > i / r __ ʔ
+$ IDX37.1-8: r → ts / _i
+r > t͡s / __ i
+$ IDX37.1-9 UNCONVERTED (unknown character 'ı'): ı̃ → i
+$ IDX37.1-10: k → ∅ / t_
+k > ∅ / t __
+$ IDX37.1-11: kʰ → r
+kʰ > r
+$ IDX37.1-12: m → n
+m > n
+$ IDX37.1-13 UNCONVERTED (contains '!'): p → ∅ / C_ ! s_
+$ IDX37.1-14 UNCONVERTED (environment without exactly one _): p → kʷ / else
+$ IDX37.1-15 UNCONVERTED (contains ';'): pʰ → ʍ (this is a bit of a guess; the paper proper has 〈hw〉 here)
+$ IDX37.1-16: ʃ θ → s t
+{ʃ;θ} > {s;t}
+$ NOTE (Index): The paper is unclear about what happened to /u/.
+$ IDX37.1-17: x → ∅ / _k
+x > ∅ / __ k
+$ IDX37.1-18 UNCONVERTED (contains '!'): x → h / _C ! C_C
+$ IDX37.1-19: x → k
+x > k
+$ IDX37.1-20: ʔ → ∅ / C_
+ʔ > ∅ / [-syl] __
+
+~Proto-Iroquoian

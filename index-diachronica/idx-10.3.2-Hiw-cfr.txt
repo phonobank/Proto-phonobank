@@ -1,0 +1,46 @@
+$= Proto-Oceanic
+$ idx-10.3.2-Hiw-cfr.txt
+$ DiaSim minicascade: Proto-Oceanic to Hiw
+$ Extracted from: Index Diachronica, section 10.3.2 "Proto-Oceanic to Hiw" - https://chridd.nfshost.com/diachronica/all#Hiw
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from François, Alexander (2005), “Unraveling the history of the vowels of seventeen north Vanuatu languages”, and François, Alexander (2010), “Phonotactics and the prestopped velar lateral of Hiw”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 22 in the Index; 9 converted to DiaSim rules; 13 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.2-1: p pʷ {c,*j} k q → β βʷ s ɣ ∅
+{p;pʷ;c;j;k;q} > {β;βʷ;s;s;ɣ;∅}
+$ IDX10.3.2-2 UNCONVERTED (environment without exactly one _): β b m → βʷ bʷ mʷ / typically near *u
+$ IDX10.3.2-3: dr *r → d r
+{d r;r} > {d;r}
+$ IDX10.3.2-4: C → ∅ / _#
+[-syl] > ∅ / __ #
+$ IDX10.3.2-5: ɲ → n
+ɲ > n
+$ IDX10.3.2-6: b d ɡ → p t k
+{b;d;ɡ} > {p;t;k}
+$ IDX10.3.2-7: βʷ bʷ mʷ → w kʷ ŋʷ
+{βʷ;bʷ;mʷ} > {w;kʷ;ŋʷ}
+$ IDX10.3.2-8: l → j
+l > j
+$ IDX10.3.2-9 UNCONVERTED (not exactly one arrow (chain or prose)): s → h → ∅ (sporadic)
+$ IDX10.3.2-10: r → ɡʟ
+r > ɡ ʟ
+$ IDX10.3.2-11 UNCONVERTED (contains '”'): ”V[+ high(er)] → ∅ / _CV
+$ IDX10.3.2-12 UNCONVERTED (contains '”'): ”V → ə / _CV
+$ NOTE (Index): ”ə sometimes assimilates to a following vowel
+$ IDX10.3.2-13 UNCONVERTED (feature not mapped: [+mid]): a → e / _CV[+ mid] (sporadic)
+$ IDX10.3.2-14: a → e / _Ci (sporadic)
+a > e / __ [-syl] i ( s p o r a d i c )
+$ IDX10.3.2-15 UNCONVERTED (unequal numbers of inputs and outputs): a(C)V[+ high] a(C)V[+ mid] aCa → ɔ(C) a(C) {ɔ,a}(C)ə
+$ IDX10.3.2-16 UNCONVERTED (unequal numbers of inputs and outputs): e(C){V[- low]} e(C)a → e(C) e(C)ə
+$ IDX10.3.2-17 UNCONVERTED (unequal numbers of inputs and outputs): i(C)V[+ high] i(C)V[+ mid] i(C)a → i(C) i(C)ə {e,i}(C)ə
+$ IDX10.3.2-18 UNCONVERTED (unequal numbers of inputs and outputs): o(C)V[+ high] o(C)V[+ mid] o(C)a → ɵ(C) o(C) ɔ(C)ə
+$ IDX10.3.2-19 UNCONVERTED (unequal numbers of inputs and outputs): u(C)V[+ high] u(C)e u(C)o u(C)a → {u,i}(C) u(C)ə e(C)ə {u,ɵ}(C)ə
+$ IDX10.3.2-20 UNCONVERTED (contains '!'): u → ʉ / ! Cw_
+$ IDX10.3.2-21 UNCONVERTED (unequal numbers of inputs and outputs): {e,i} → ɪ (sporadic)
+$ IDX10.3.2-22 UNCONVERTED (index digit): V0V0 → V0
+$ NOTE (Index): “[W]hen pretonic u was lost, its labialness was usually absorbed onto the previous consonant”
+
+~Hiw

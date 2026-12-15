@@ -1,0 +1,27 @@
+$= Proto-Utupua
+$ idx-10.3.9.3-Tanibili-cfr.txt
+$ DiaSim minicascade: Proto-Utupua to Tanibili
+$ Extracted from: Index Diachronica, section 10.3.9.3 "Proto-Utupua to Tanibili" - https://chridd.nfshost.com/diachronica/all#Tanibili
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. Oceanic Linguistics 46(II):456 – 498
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 3 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): PU *p seems to have remained; PU *w is listed as having both ∅ and w as reflexes although the latter may just be an epenthetic glide between vowels of unlike rounding
+$ IDX10.3.9.3-1 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): {s,*R} → ∅
+$ IDX10.3.9.3-2: p t {r,l} → ∅ s j / _u
+{p;t;r;l} > {∅;s;j;j} / __ u
+$ IDX10.3.9.3-3: pʷ bw → p b
+{pʷ;b w} > {p;b}
+$ IDX10.3.9.3-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): t → {t,r,kʷ} / #_ (I’m not kidding. That’s what’s listed as the reflexes.)
+$ IDX10.3.9.3-5 UNCONVERTED (variable outcome {..} in output): k → {k,∅} / #_
+$ IDX10.3.9.3-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): t k → {t,r,kʷ,∅} ∅ / V_V
+$ IDX10.3.9.3-7 UNCONVERTED (variable outcome {..} in output): k → {∅,j} / _#
+$ IDX10.3.9.3-8: dr → ɟ / _i
+d r > ɟ / __ i
+$ IDX10.3.9.3-9 UNCONVERTED (variable outcome {..} in output): d c ɲ → ɟ {s,∅} n
+$ IDX10.3.9.3-10 UNCONVERTED (contains '?'): {r,l} → l (occasionally → ∅?)
+
+~Tanibili

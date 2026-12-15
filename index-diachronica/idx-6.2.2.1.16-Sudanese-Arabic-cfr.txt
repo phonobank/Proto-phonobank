@@ -1,0 +1,16 @@
+$= Classical Arabic
+$ idx-6.2.2.1.16-Sudanese-Arabic-cfr.txt
+$ DiaSim minicascade: Classical Arabic to Sudanese Arabic
+$ Extracted from: Index Diachronica, section 6.2.2.1.16 "Classical Arabic to Sudanese Arabic" - https://chridd.nfshost.com/diachronica/all#Sudanese-Arabic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://en.wikipedia.org/wiki/Sudanese_Arabic
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 2 in the Index; 1 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.2.1.16-1: dʒ q → ɡʲ ɢ
+{d͡ʒ;q} > {ɡʲ;ɢ}
+$ IDX6.2.2.1.16-2 UNCONVERTED (variable outcome {..} in output): u(ː) → {ɵ,o}(ː)
+
+~Sudanese-Arabic

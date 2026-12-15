@@ -1,0 +1,23 @@
+$= Proto-Philippine
+$ idx-10.1.2.6-Ilocano-cfr.txt
+$ DiaSim minicascade: Proto-Philippine to Ilocano
+$ Extracted from: Index Diachronica, section 10.1.2.6 "Proto-Philippine to Ilocano" - https://chridd.nfshost.com/diachronica/all#Ilocano
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. Archipel 9(1):29 – 42; and from other changes and information from this document
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 3 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.1.2.6-1 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *D → d
+$ IDX10.1.2.6-2 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): {z,*Z,*j} → d / V_V
+$ IDX10.1.2.6-3: *j → ɡ
+j > ɡ
+$ IDX10.1.2.6-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): R → {ɡ,r} / _#
+$ IDX10.1.2.6-5 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): R → r
+$ IDX10.1.2.6-6: {q,h} → ∅
+{q;h} > {∅;∅}
+$ IDX10.1.2.6-7: iw → uj
+i w > u j
+
+~Ilocano

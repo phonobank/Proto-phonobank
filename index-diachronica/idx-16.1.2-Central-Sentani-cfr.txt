@@ -1,0 +1,36 @@
+$= Proto-Tabla-Sentani
+$ idx-16.1.2-Central-Sentani-cfr.txt
+$ DiaSim minicascade: Proto-Tabla-Sentani to Central Sentani
+$ Extracted from: Index Diachronica, section 16.1.2 "Proto-Tabla-Sentani to Central Sentani" - https://chridd.nfshost.com/diachronica/all#Central-Sentani
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Gregerson, Kenneth, and Margaret Hartzler (1987), “Towards a Reconstruction of Proto-Tabla-Sentani Phonology”. Oceanic Linguistics, Vol. 26, No. 1/2 (Summer – Winter, 1987), 1 – 29.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 9 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX16.1.2-1: p k → b ɡ / V_V
+{p;k} > {b;ɡ} / [+syl] __ [+syl]
+$ IDX16.1.2-2 UNCONVERTED (variable outcome {..} in output): p b t → f p {s,h} / #_
+$ IDX16.1.2-3 UNCONVERTED (environment without exactly one _): d → l / medially
+$ IDX16.1.2-4: N → m / _#
+[+nas,-syl] > m / __ #
+$ IDX16.1.2-5: e → i / _(C)i
+e > i / __ ( [-syl] ) i
+$ IDX16.1.2-6: e → æ / {P,K}_
+e > æ / {[+lab,-syl];[+cons,+hi,+back,-syl]} __
+$ IDX16.1.2-7: e → æ / _P
+e > æ / __ [+lab,-syl]
+$ IDX16.1.2-8: e → ə / _C{a,ə,u} (seems to have become a in a few instances)
+e > ə / __ [-syl] {a;ə;u} ( s e e m s t o h a v e b e c o m e a i n a f e w i n s t a n c e s )
+$ IDX16.1.2-9: ə → o / _(C)o
+ə > o / __ ( [-syl] ) o
+$ IDX16.1.2-10 UNCONVERTED (feature not mapped: [+palatal]): ə → e / _{C[+palatal],E}
+$ IDX16.1.2-11 UNCONVERTED (contains '!'): ə → æ / ! _{B,K,H}
+$ IDX16.1.2-12: a → æ / _(C)e
+a > æ / __ ( [-syl] ) e
+$ IDX16.1.2-13: a → æ / i(C)_
+a > æ / i ( [-syl] ) __
+$ IDX16.1.2-14 UNCONVERTED (unequal numbers of inputs and outputs): o → e (sporadic, highly unusual)
+
+~Central-Sentani

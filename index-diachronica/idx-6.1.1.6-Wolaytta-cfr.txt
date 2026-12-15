@@ -1,0 +1,29 @@
+$= North Omotic
+$ idx-6.1.1.6-Wolaytta-cfr.txt
+$ DiaSim minicascade: North Omotic to Wolaytta
+$ Extracted from: Index Diachronica, section 6.1.1.6 "North Omotic to Wolaytta" - https://chridd.nfshost.com/diachronica/all#Wolaytta
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 5 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.1.1.6-1: b → w / V_V
+b > w / [+syl] __ [+syl]
+$ IDX6.1.1.6-2: p → f
+p > f
+$ IDX6.1.1.6-3 UNCONVERTED (index digit): x1 → k
+$ IDX6.1.1.6-4 UNCONVERTED (index digit): x2 → ∅ / V_V
+$ IDX6.1.1.6-5 UNCONVERTED (contains '$'): x2 s3 → k ʃ / V_$#
+$ IDX6.1.1.6-6 UNCONVERTED (index digit): s → s3 / V_(V)
+$ IDX6.1.1.6-7 UNCONVERTED (index digit): s1 → ʃ
+$ IDX6.1.1.6-8 UNCONVERTED (index digit): s2 → s / V_
+$ IDX6.1.1.6-9: ɲ → n
+ɲ > n
+$ IDX6.1.1.6-10: l → n / #_VN
+l > n / # __ [+syl] [+nas,-syl]
+$ IDX6.1.1.6-11: dʼ → tʼ / #_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʼ > tʼ / # __
+
+~Wolaytta

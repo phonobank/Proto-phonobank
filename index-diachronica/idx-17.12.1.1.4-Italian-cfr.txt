@@ -1,0 +1,52 @@
+$= Vulgar Latin
+$ idx-17.12.1.1.4-Italian-cfr.txt
+$ DiaSim minicascade: Vulgar Latin to Italian
+$ Extracted from: Index Diachronica, section 17.12.1.1.4 "Vulgar Latin to Italian" - https://chridd.nfshost.com/diachronica/all#Italian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Dewrad, from Boyd-Bownam, P. From Latin to Romance in Sound Charts
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 23 in the Index; 15 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Dewrad says, “It should be noted that due to my source they are not in any sort of chronological order, nor do they indicate some of the more sporadic changes.”
+$ IDX17.12.1.1.4-1: r → ∅ / a_ju#
+r > ∅ / a __ j u #
+$ IDX17.12.1.1.4-2 UNCONVERTED (environment without exactly one _): tVk → dʒ / unstressed
+$ IDX17.12.1.1.4-3 UNCONVERTED (contains '.'): au → u / #_ (sporadically, e.g. audire → udire)
+$ IDX17.12.1.1.4-4: au → o
+a u > o
+$ IDX17.12.1.1.4-5: k ɡ → tʃ dʒ / _E
+{k;ɡ} > {t͡ʃ;d͡ʒ} / __ [+syl,+front]
+$ IDX17.12.1.1.4-6 UNCONVERTED (environment without exactly one _): kVl → kːj / unstressed
+$ IDX17.12.1.1.4-7: kt → tː
+k t > tː
+$ IDX17.12.1.1.4-8 UNCONVERTED (contains '!'): ɛ → jɛ / unstressed ! _{dʒ,ʎ,ɲ}
+$ IDX17.12.1.1.4-9: ɡ → ∅ / a_V
+ɡ > ∅ / a __ [+syl]
+$ IDX17.12.1.1.4-10: j → dʒ / #_
+j > d͡ʒ / # __
+$ IDX17.12.1.1.4-11: j → dʒ / V_V
+j > d͡ʒ / [+syl] __ [+syl]
+$ IDX17.12.1.1.4-12: {dj,ɡj} lj {nj,ɡn} → dʒ ʎ ɲ
+{d j;ɡ j;l j;n j;ɡ n} > {d͡ʒ;d͡ʒ;ʎ;ɲ;ɲ}
+$ IDX17.12.1.1.4-13 UNCONVERTED (contains '!'): ɔ → uo / stressed ! j_ or _{dʒ,L}
+$ IDX17.12.1.1.4-14: b → v / V_
+b > v / [+syl] __
+$ IDX17.12.1.1.4-15: l → j / #C_
+l > j / # [-syl] __
+$ IDX17.12.1.1.4-16: C → Cː / V_jV
+[-syl] > [+long] / [+syl] __ j [+syl]
+$ IDX17.12.1.1.4-17: sj → dʒ
+s j > d͡ʒ
+$ IDX17.12.1.1.4-18: {t,d,k,m,n,s} → ∅ / _#
+{t;d;k;m;n;s} > {∅;∅;∅;∅;∅;∅} / __ #
+$ IDX17.12.1.1.4-19 UNCONVERTED (# inside the environment): r → ∅ / _# (in polysyllables only)
+$ IDX17.12.1.1.4-20 UNCONVERTED (contains '”'): taːte → ”ta / _#
+$ IDX17.12.1.1.4-21: t k → d ɡ / V_r
+{t;k} > {d;ɡ} / [+syl] __ r
+$ IDX17.12.1.1.4-22 UNCONVERTED (nested or unclosed braces): {skj,stj,sːj → ʃ
+$ IDX17.12.1.1.4-23: tj ks w → ts sː ɡw
+{t j;k s;w} > {t͡s;sː;ɡ w}
+
+~Italian

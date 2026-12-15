@@ -1,0 +1,60 @@
+$= Proto-Northern Iroquoian
+$ idx-37.1.2.3-Onondaga-cfr.txt
+$ DiaSim minicascade: Proto-Northern Iroquoian to Onondaga
+$ Extracted from: Index Diachronica, section 37.1.2.3 "Proto-Northern Iroquoian to Onondaga" - https://chridd.nfshost.com/diachronica/all#Onondaga
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 33 in the Index; 13 converted to DiaSim rules; 20 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2.3-1 UNCONVERTED (contains '”'): s → ʃ / ! n_ “or when part of the unit affricate /ts/”
+$ IDX37.1.2.3-2 UNCONVERTED (contains '!'): ts → hs / V_V ! _i
+$ IDX37.1.2.3-3 UNCONVERTED (contains '!'): ts → s / ! _{h,i,j}
+$ IDX37.1.2.3-4 UNCONVERTED (modifier without base: ʷ): ns → ts / _k(ʷ)
+$ IDX37.1.2.3-5: n → ∅ / _s
+n > ∅ / __ s
+$ IDX37.1.2.3-6 UNCONVERTED (contains '”'): ”V(ː)(C)(C)Vː → V[-long](C)”(C)CV[-long] / _#
+$ IDX37.1.2.3-7 UNCONVERTED (contains '”'): ara → aː / “unaccented syllables only”
+$ IDX37.1.2.3-8: jh → hj
+j h > h j
+$ IDX37.1.2.3-9 UNCONVERTED (modifier without base: ʷ): n → t / _k(ʷ)
+$ IDX37.1.2.3-10 UNCONVERTED (contains '”'): ”V(C)(C)CaCV → V(C)”(C)CaCV / _#
+$ IDX37.1.2.3-11: ʃ → s
+ʃ > s
+$ IDX37.1.2.3-12: n → ∅ / h_r
+n > ∅ / h __ r
+$ IDX37.1.2.3-13: h → ∅ / w_j
+h > ∅ / w __ j
+$ IDX37.1.2.3-14 UNCONVERTED (class letter in output): Vw → Vː / _{r,j}
+$ IDX37.1.2.3-15 UNCONVERTED (contains '”'): ”V → ”Vː / _C(R)V
+$ IDX37.1.2.3-16: hs → sh / C_
+h s > s h / [-syl] __
+$ IDX37.1.2.3-17: hts → tsh / C_V
+h t͡s > t͡s h / [-syl] __ [+syl]
+$ IDX37.1.2.3-18 UNCONVERTED (contains '”'): V → Vː / _”C[-glottal](R)V{ː,H} in “even numbered syllables only”
+$ IDX37.1.2.3-19 UNCONVERTED (contains '”'): V → Vː / _KRV “in the second syllable of a word”
+$ IDX37.1.2.3-20 UNCONVERTED (contains '”'): V → V[+high tone] / _$”V
+$ IDX37.1.2.3-21 UNCONVERTED (optional element in output): a(ː) o(ː) õ(ː) → æ(ː) e(ː) ẽ(ː) / r_
+$ IDX37.1.2.3-22 UNCONVERTED (class letter in output): Vr → Vː / _C
+$ IDX37.1.2.3-23 UNCONVERTED (class letter in output): rV → Vː / C_
+$ IDX37.1.2.3-24 UNCONVERTED (modifier without base: ː): r → j / {e(ː),ẽ(ː),i(ː)}_V
+$ IDX37.1.2.3-25 UNCONVERTED (modifier without base: ː): r → w / {o(ː),õ(ː)}_V
+$ IDX37.1.2.3-26: r → ∅
+r > ∅
+$ IDX37.1.2.3-27: h → ∅ / _sn
+h > ∅ / __ s n
+$ IDX37.1.2.3-28: h → ∅ / _{k,t,ts,s}#
+h > ∅ / __ {k;t;t͡s;s} #
+$ IDX37.1.2.3-29: k → h / _k
+k > h / __ k
+$ IDX37.1.2.3-30 UNCONVERTED (optional element in output): õ(ː) → ũ(ː)
+$ NOTE (Index): “Allophonic changes:”
+$ IDX37.1.2.3-31: ts → tʃ / _{(h)i,(h)j}
+t͡s > t͡ʃ / __ {( h ) i;( h ) j}
+$ IDX37.1.2.3-32: s → ʃ / _{hi,hj}
+s > ʃ / __ {h i;h j}
+$ IDX37.1.2.3-33 UNCONVERTED (optional element in output): t tʃ k(ʷ) → d dʒ ɡ(ʷ) / _{V,R}
+
+~Onondaga

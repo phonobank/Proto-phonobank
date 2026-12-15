@@ -1,0 +1,32 @@
+$= Proto-rGyalrongic
+$ idx-36.3.2.2.5-Trung-cfr.txt
+$ DiaSim minicascade: Proto-rGyalrongic to Trung
+$ Extracted from: Index Diachronica, section 36.3.2.2.5 "Proto-rGyalrongic to Trung" - https://chridd.nfshost.com/diachronica/all#Trung
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 7 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: These changes are likely very incomplete. The source did not have much to say about this language.
+$ NOTE (Index): Initials:
+$ IDX36.3.2.2.5-1: kr → dz
+k r > d͡z
+$ IDX36.3.2.2.5-2: z → k
+z > k
+$ IDX36.3.2.2.5-3 UNCONVERTED (feature not mapped: []): C[+ sibilant]w → s
+$ IDX36.3.2.2.5-4: dʒ → tsh
+d͡ʒ > t͡s h
+$ NOTE (Index): Rhymes:
+$ IDX36.3.2.2.5-5: un → ial
+u n > i a l
+$ IDX36.3.2.2.5-6 UNCONVERTED (optional element in output): an → a(i)
+$ IDX36.3.2.2.5-7: i → əi / _#
+i > ə i / __ #
+$ IDX36.3.2.2.5-8: i → iə / _m
+i > i ə / __ m
+$ IDX36.3.2.2.5-9: it → u
+i t > u
+
+~Trung

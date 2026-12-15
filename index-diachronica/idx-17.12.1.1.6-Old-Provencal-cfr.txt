@@ -1,0 +1,328 @@
+$= Vulgar Latin
+$ idx-17.12.1.1.6-Old-Provencal-cfr.txt
+$ DiaSim minicascade: Vulgar Latin to Old Provençal
+$ Extracted from: Index Diachronica, section 17.12.1.1.6 "Vulgar Latin to Old Provençal" - https://chridd.nfshost.com/diachronica/all#Old-Provençal
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Grandgent, Charles Hall (1905), An outline of the phonology and morphology of old Provençal, Revised Edition
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 219 in the Index; 76 converted to DiaSim rules; 143 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Use at your own peril. Trying to put a chronology to this is sort of like what I imagine undergoing a root canal would be like, as is figuring out the conditioning on a lot of these things because of the convention Grandgent uses. Nevertheless, I have triedâand probably largely failed. In any case the sections regarding the development of the vowels are placed first, because the source does that and other Romance changes posted here do similarly, and the grouping of the consonants is in large part informed by the surce. Also, I use % here to denote a syllable boundary because I didn’t want to have to open yet another window so I could throw a sigma into my document.
+$ NOTE (Index): Stress shift: Secondary stress shifts to two syllables away from the penult. If the secondary tonic precedes the tonic, that vowel is considered stressed for the purpose of subsequent sound changes, and at some point the intervening vowel drops. Vowel changes assume the changes in Vulgar Latin as listed elsewhere in this thread.
+$ IDX17.12.1.1.6-1 UNCONVERTED (contains '’'): VN → Vː / _S (except for the prefixes con-, in-); I’m assuming this change happened in Vulgar Latin and then vowel length went to quality
+$ NOTE (Index): STRESSED VOWELS
+$ IDX17.12.1.1.6-2: — ɪ → e  [— in the Index: belongs with the preceding note]
+ɪ > e
+$ IDX17.12.1.1.6-3 UNCONVERTED (unequal numbers of inputs and outputs): — ʊ → o (this change seems to have happened later, hence is listed separately)
+$ IDX17.12.1.1.6-4: — ɔ → y / _{u,P,k,ɡ,i} (in northwestern dialects)  [— in the Index: belongs with the preceding note]
+ɔ > y / __ {u;[+lab,-syl];k;ɡ;i} ( i n n o r t h w e s t e r n d i a l e c t͡s )
+$ IDX17.12.1.1.6-5 UNCONVERTED (unknown character ','): — ɔ → ɥe / _{u,P,k,ɡ,i} (in western dialects, Limousin, and Auvergne)
+$ IDX17.12.1.1.6-6: — ɔ → ɥo / _{u,P,k,ɡ,i} (in Languedoc)  [— in the Index: belongs with the preceding note]
+ɔ > ɥ o / __ {u;[+lab,-syl];k;ɡ;i} ( i n [+son,+cons,-nas,-syl] a n g u e d o c )
+$ IDX17.12.1.1.6-7 UNCONVERTED (variable outcome {..} in output): — ɔ → {ɥe,ɥo,ɔ} / _{u,P,k,ɡ,i} (in southern dialects)
+$ IDX17.12.1.1.6-8 UNCONVERTED (unknown character ','): — a → a / _N (Rouergue, Limousin, Auvergne, Dauphiné)
+$ IDX17.12.1.1.6-9 UNCONVERTED (unknown character ','): — a → a / _# in monosyllables and oxytones (Rouergue, Limousin, Auvergne, Dauphiné)
+$ IDX17.12.1.1.6-10 UNCONVERTED (contains '’'): — a → å (I have no idea what is going on here. Grandgent seems to distinguish an open and close /a/, and I have listed his open a as /å/, which seems to have been distinct from /ɔ/, but beyond this section it doesn’t really seem to matter very much)
+$ IDX17.12.1.1.6-11 UNCONVERTED (environment without exactly one _): — å ɛ ɔ → a e o / _N (in Limousin and neighboring regions, the last two particularly in Limousin, Languedoc, and Gascon, though when _ɲ this change may have been blocked)
+$ IDX17.12.1.1.6-12 UNCONVERTED (contains '”'): — ɛ ɔ → jɛ wɔ (intermittent, “least common in the southwest”)
+$ IDX17.12.1.1.6-13 UNCONVERTED (contains '?'): — e → i / _V (and possibly V_?)
+$ IDX17.12.1.1.6-14 UNCONVERTED (contains '…'): — e → i / _(C…)i{C(C…)V,#}
+$ IDX17.12.1.1.6-15 UNCONVERTED (contains '←'): — ɛ → jɛ / _{u,i,ʎ,rʲ,ʃ,ʒ,j,tʃ,dʒ} (except in some northern and western dialects, or if this u ← l or if this i ← ð)
+$ IDX17.12.1.1.6-16: — ju → jeu  [— in the Index: belongs with the preceding note]
+j u > j e u
+$ IDX17.12.1.1.6-17: — o → y / _{tʃ,dʒ,it,id} (did not occur in Dauphiné)  [— in the Index: belongs with the preceding note]
+$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): o > y / __ {t͡ʃ;d͡ʒ;i t;i d} ( d i d n o t o c c u r i n [-son,-cont,-delrel,+voi] a u p h i n é )
+$ IDX17.12.1.1.6-18: — o → y / _ɲ (in northern and western dialects)  [— in the Index: belongs with the preceding note]
+o > y / __ ɲ ( i n n o r t h e r n a n d w e s t e r n d i a l e c t͡s )
+$ IDX17.12.1.1.6-19 UNCONVERTED (unknown character ','): — o → y / _i# (in Bordeaux, Auvergne, and some of Languedoc)
+$ IDX17.12.1.1.6-20 UNCONVERTED (unequal numbers of inputs and outputs): — ɔ → {ɔ,we} (in southwestern dialects)
+$ IDX17.12.1.1.6-21: — u → y  [— in the Index: belongs with the preceding note]
+u > y
+$ IDX17.12.1.1.6-22 UNCONVERTED (unequal numbers of inputs and outputs): — o → u (during the literary period)
+$ NOTE (Index): UNSTRESSED VOWELS
+$ IDX17.12.1.1.6-23: — E → ∅ / _e  [— in the Index: belongs with the preceding note]
+[+syl,+front] > ∅ / __ e
+$ IDX17.12.1.1.6-24: — B → ∅ / _o  [— in the Index: belongs with the preceding note]
+[+syl,+back] > ∅ / __ o
+$ IDX17.12.1.1.6-25 UNCONVERTED (unequal numbers of inputs and outputs): — E → j (presumably in the vicinity of another vowel)
+$ IDX17.12.1.1.6-26 UNCONVERTED (more than one slash): — V → ∅ (though /a/ seemed to resist this)
+$ NOTE (Index): INITIAL-SYLLABLE VOWELS
+$ IDX17.12.1.1.6-27 UNCONVERTED (contains '〈'): — {a,œ,e,i} → e (here, 〈œ〉 denotes the reflex of the Latin vowel written this way, not a front rounded vowel)
+$ IDX17.12.1.1.6-28: — u → o  [— in the Index: belongs with the preceding note]
+u > o
+$ IDX17.12.1.1.6-29 UNCONVERTED (contains '…'): — au → a / _(C…)u
+$ IDX17.12.1.1.6-30: — V → ∅ / _r (seemed to be an intermittent change)  [— in the Index: belongs with the preceding note]
+[+syl] > ∅ / __ r ( s e e m e d t o b e a n i n t e r m i t t e n t c h a n g e )
+$ NOTE (Index): — Lots and lots of analogical formations INTERTONIC VOWELS
+$ IDX17.12.1.1.6-31 UNCONVERTED (more than one slash): — V → ∅ (again, /a/ seemed to resist this change, which was itself generally blocked by analogy)
+$ NOTE (Index): PENULT VOWELS
+$ IDX17.12.1.1.6-32 UNCONVERTED (contains '”'): — V → ∅ / “penult of paroxytones”, though /a/ often remained “as an indistinct e”, probably /ə/
+$ NOTE (Index): — V often remained when {tʃ,dʒ,j}_, especially if CC_, or when {(k)s,sː,sj}_ — V is retained when P_C[+dental]
+$ IDX17.12.1.1.6-33 UNCONVERTED (unequal numbers of inputs and outputs): — CVK → CVj (intermittent if C was a resonant)
+$ IDX17.12.1.1.6-34 UNCONVERTED (contains '+'/'-' outside feature brackets): — V → ∅ / lv_r (dialect-dependent)
+$ IDX17.12.1.1.6-35 UNCONVERTED (contains '…'): — e → i / _(C…)i(C…)#
+$ NOTE (Index): FINAL VOWELS — (Again, /a/ seems to be a persistent exception to these)
+$ IDX17.12.1.1.6-36 UNCONVERTED (contains '…'): — V → ∅ / R_(C…)
+$ NOTE (Index): — Grandgent remarks that /i/ was probably the last vowel to drop out
+$ IDX17.12.1.1.6-37 UNCONVERTED (contains '”'): — a → o in most dialects except Gascon and Languedoc; final -as remained in “Limousin and some others”
+$ NOTE (Index): — /i/ and /u/ remain when ”V_ (then u is subject to the changes listed above—u → y, &c.)
+$ IDX17.12.1.1.6-38: — e u → e o / _nt#  [— in the Index: belongs with the preceding note]
+{e;u} > {e;o} / __ n t #
+$ NOTE (Index): — -os remains “in the extreme east” — Final -i remains “as late as the 12th century” in some regions (Aude, Tarn, Aveyron, Corrèze, and some pockets of Haute-Garrone) — Epenthesis of /e/ in 2sg “of some verbs”
+$ IDX17.12.1.1.6-39 UNCONVERTED (contains '”'): — V → “indistinct e” (probably /ə/) if dropping it would create ugly consonant clusters:
+$ NOTE (Index): —— C_L, P_C[+dental], C_tʃ, C_k, C_m, C_n where “originally separated by the vowel of the penult” (proparoxytones) —— Ḱ_r (paroxytones) —— Where the cluster would be unwieldy otherwise, apocope happened —— Final /(m)bj mnj pj mj/ “required a supporting vowel” (dialect-dependent)
+$ IDX17.12.1.1.6-40 UNCONVERTED (contains '”'): — V → e “in many late words”
+$ IDX17.12.1.1.6-41 UNCONVERTED (unknown character ','): K → ∅ / _l (not always, but this was a general change)
+$ IDX17.12.1.1.6-42: v → b / r_ (sporadic)
+v > b / r __ ( s p o r a d i c )
+$ IDX17.12.1.1.6-43: h → ∅
+h > ∅
+$ IDX17.12.1.1.6-44: d → ∅ / V_V (seems to have happened in the north and northeast at some point)
+d > ∅ / [+syl] __ [+syl] ( s e e m s t o h a v e h a p p e n e d i n t h e n o r t h a n d n o r t h e a s t a t͡s o m e p o i n t )
+$ IDX17.12.1.1.6-45: b d ɡ → β ð ɣ / V_V
+{b;d;ɡ} > {β;ð;ɣ} / [+syl] __ [+syl]
+$ IDX17.12.1.1.6-46 UNCONVERTED (unequal numbers of inputs and outputs): βj → j (in forms of habeo and debeo)
+$ IDX17.12.1.1.6-47: k ɡ → tʃ dʒ / _E
+{k;ɡ} > {t͡ʃ;d͡ʒ} / __ [+syl,+front]
+$ IDX17.12.1.1.6-48 UNCONVERTED (unequal numbers of inputs and outputs): tʃ → ts (sometimes)
+$ IDX17.12.1.1.6-49 UNCONVERTED (contains '”'): ɡ → ∅ / V_(VC…)”V
+$ IDX17.12.1.1.6-50 UNCONVERTED (contains '”'): j → ∅ / V_”E
+$ IDX17.12.1.1.6-51 UNCONVERTED (environment without exactly one _): N → ∅ / _#, in polysyllables
+$ IDX17.12.1.1.6-52: kʷ ɡʷ → k ɡ / _B
+{kʷ;ɡʷ} > {k;ɡ} / __ [+syl,+back]
+$ IDX17.12.1.1.6-53: rs → sː
+r s > sː
+$ IDX17.12.1.1.6-54: sː → s / Vː_
+sː > s / [+syl,+long] __
+$ IDX17.12.1.1.6-55 UNCONVERTED (contains '?'): p t k s → b d ɡ z / V_V (this b → v?)
+$ IDX17.12.1.1.6-56: ∅ → i / #_sC
+∅ > i / # __ s [-syl]
+$ IDX17.12.1.1.6-57 UNCONVERTED (contains '”'): w → v → ∅ / _u (“restored by analogy in many words”)
+$ IDX17.12.1.1.6-58 UNCONVERTED (contains '”'): w → v → ∅ / _”o
+$ IDX17.12.1.1.6-59 UNCONVERTED (not exactly one arrow (chain or prose)): w → v → β
+$ IDX17.12.1.1.6-60: β → w / V_C
+β > w / [+syl] __ [-syl]
+$ IDX17.12.1.1.6-61 UNCONVERTED (contains '?'): w → ∅ / C_B (when from earlier B?)
+$ IDX17.12.1.1.6-62: k → ∅ / _s{C,#} (the latter in polysyllables only)
+k > ∅ / __ s {[-syl];#} ( t h e l a t t e r i n p o l y s y l l a b l e s o n l y )
+$ IDX17.12.1.1.6-63: {d,ɡ} → ∅ / _j
+{d;ɡ} > {∅;∅} / __ j
+$ NOTE (Index): Loan phonemes: — Loaned /b/ did not lenite — Loaned /k/ did not palatalize
+$ IDX17.12.1.1.6-64: — Loaned w → ɡw  [— in the Index: belongs with the preceding note]
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+son,+cons,-nas,-syl] o a n e d;w} > {ɡ w;ɡ w}
+$ IDX17.12.1.1.6-65 UNCONVERTED (contains '?'): Original z (/ts/?) → dj → j
+$ NOTE (Index): Greek /k/ shows up variously as /k ɡ/
+$ IDX17.12.1.1.6-66: pʰ → f
+pʰ > f
+$ NOTE (Index): Some reanalysis of initials as medials if a prefixed form was reanalyzed as a single morpheme
+$ IDX17.12.1.1.6-67 UNCONVERTED (optional element in output): (s)k ɡ → (s)tʃ dʒ / #_a (in the north and northeast)
+$ IDX17.12.1.1.6-68 UNCONVERTED (not exactly one arrow (chain or prose)): tʃ → ts → s / #_
+$ IDX17.12.1.1.6-69: j → dʒ / #_ (but not in Béarn)
+$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): j > d͡ʒ / # __ ( b u t n o t i n [+syl,+back] é a r n )
+$ IDX17.12.1.1.6-70 UNCONVERTED (unequal numbers of inputs and outputs): f → h (in Béarn and Gascon)
+$ IDX17.12.1.1.6-71 UNCONVERTED (unequal numbers of inputs and outputs): β → b (in Béarn, Gascon, and Languedoc)
+$ IDX17.12.1.1.6-72 UNCONVERTED (not exactly one arrow (chain or prose)): β → v (though sometimes → ɡw instead if analogy interfered)
+$ IDX17.12.1.1.6-73 UNCONVERTED (unequal numbers of inputs and outputs): kʷ ɡʷ → kw ɡw (in western dialects)
+$ IDX17.12.1.1.6-74 UNCONVERTED (unequal numbers of inputs and outputs): kʷ ɡʷ → k ɡ (else)
+$ IDX17.12.1.1.6-75: ∅ → k / #s_l
+∅ > k / # s __ l
+$ IDX17.12.1.1.6-76: i → e / #_sC
+i > e / # __ s [-syl]
+$ IDX17.12.1.1.6-77 UNCONVERTED (variable outcome {..} in output): b {d,dz,dʒ} z ʒ ɡ → p {t,ts,tʃ} s ʃ k / _(s)#
+$ IDX17.12.1.1.6-78 UNCONVERTED (unequal numbers of inputs and outputs): tʃs → {ts,tʃ} (varies)
+$ IDX17.12.1.1.6-79: j → i / _(s)#
+j > i / __ ( s ) #
+$ IDX17.12.1.1.6-80: ð → ∅ / _#
+ð > ∅ / __ #
+$ IDX17.12.1.1.6-81: ð → t / _s#
+ð > t / __ s #
+$ IDX17.12.1.1.6-82: β → u / V_(s)#
+β > u / [+syl] __ ( s ) #
+$ IDX17.12.1.1.6-83 UNCONVERTED (variable outcome {..} in output): β → {∅,f} / C_(s)# (the latter is rare)
+$ IDX17.12.1.1.6-84 UNCONVERTED (unknown character ','): n → ∅ / V_# (did not occur in extreme western areas, some northern areas, the southeast, and the east)
+$ IDX17.12.1.1.6-85 UNCONVERTED (# inside the environment): n → ∅ / _s# (except for eastern and southeastern dialects)
+$ IDX17.12.1.1.6-86 UNCONVERTED (contains '?'): n → ∅ / r_(s)#?
+$ IDX17.12.1.1.6-87: kː → tʃ / _a (in the east and northeast)
+kː > t͡ʃ / __ a ( i n t h e e a s t a n d n o r t h e a s t )
+$ IDX17.12.1.1.6-88 UNCONVERTED (unequal numbers of inputs and outputs): lː → l (in the south)
+$ NOTE (Index): rː~r stuff—not sure what was going on here, but it seems like this distinction lingered on into the literary period, but the two may have been in the process of merging
+$ IDX17.12.1.1.6-89 UNCONVERTED (not exactly one arrow (chain or prose)): mn → mpn → nː (dialectal)
+$ IDX17.12.1.1.6-90 UNCONVERTED (class letter in output (feature removal not expressible)): Cː → C
+$ IDX17.12.1.1.6-91: ɡ → k / B_ (your guess is probably better than mine)
+ɡ > k / [+syl,+back] __ ( y o u r g u e s s i s p r o b a b l y b e t t e r t h a n m i n e )
+$ IDX17.12.1.1.6-92 UNCONVERTED (contains '”'): ɡ → {k,j} / V_ (if /j/ resulted, it dropped after /i/; forms with k are “most persistent in the west” and more common overall)
+$ IDX17.12.1.1.6-93: l → w / V_s
+l > w / [+syl] __ s
+$ IDX17.12.1.1.6-94 UNCONVERTED (contains '?'): ms ns → mps nts (sporadic?)
+$ IDX17.12.1.1.6-95 UNCONVERTED (# inside the environment): {p,b} → ∅ / R_s# (unless blocked by analogy)
+$ IDX17.12.1.1.6-96 UNCONVERTED (unknown character ','): ts → s / _# (Provence, Limousin, some Languedoc and Gascon)
+$ IDX17.12.1.1.6-97 UNCONVERTED (environment without exactly one _): β → ∅ / when pretonic and immediately adjacent to a back vowel
+$ IDX17.12.1.1.6-98: β → b / V_V (in western and some central dialects)
+β > b / [+syl] __ [+syl] ( i n w e s t e r n a n d s o m e c e n t r a l d i a l e c t͡s )
+$ IDX17.12.1.1.6-99 UNCONVERTED (unequal numbers of inputs and outputs): β → v (otherwise)
+$ IDX17.12.1.1.6-100: tʃ → i / _C
+t͡ʃ > i / __ [-syl]
+$ IDX17.12.1.1.6-101: tʃ → i / C_
+t͡ʃ > i / [-syl] __
+$ IDX17.12.1.1.6-102 UNCONVERTED (not exactly one arrow (chain or prose)): tʃ → jdz → jz / V_V (in the south and northwest)
+$ IDX17.12.1.1.6-103 UNCONVERTED (not exactly one arrow (chain or prose)): tʃ → dz → z / V_V (otherwise)
+$ IDX17.12.1.1.6-104: ð → i / C_
+ð > i / [-syl] __
+$ IDX17.12.1.1.6-105 UNCONVERTED (contains '!'): ð → i / _C ! _s#
+$ IDX17.12.1.1.6-106 UNCONVERTED (not exactly one arrow (chain or prose)): ð → z (except in some northern and eastern dialects where → ∅)
+$ IDX17.12.1.1.6-107 UNCONVERTED (contains ';'): ɡ → j / _a (in the north and east; further → dʒ in the north)
+$ IDX17.12.1.1.6-108 UNCONVERTED (more than one slash): ɡ → ɡ / _{o,u/y}
+$ IDX17.12.1.1.6-109 UNCONVERTED (contains '”'): ɡ → j → dʒ / “[b]etween the last two vowels of a proparoxytone”, though it dropped early in some dialects
+$ IDX17.12.1.1.6-110: dʒ → j
+d͡ʒ > j
+$ IDX17.12.1.1.6-111 UNCONVERTED (# inside the environment): l → u / _s# (in many dialects)
+$ IDX17.12.1.1.6-112: s → r / _n (in a few dialects)
+s > r / __ n ( i n a f e w d i a l e c t͡s )
+$ IDX17.12.1.1.6-113 UNCONVERTED (contains '”'): j → dʒ / _”E (in the west)
+$ IDX17.12.1.1.6-114 UNCONVERTED (contains '”'): j → ∅ / _”E (else)
+$ IDX17.12.1.1.6-115: j → i / _C
+j > i / __ [-syl]
+$ IDX17.12.1.1.6-116: j → dʒ / V_V (did not occur in the northeast and some northern dialects)
+j > d͡ʒ / [+syl] __ [+syl] ( d i d n o t o c c u r i n t h e n o r t h e a s t a n d s o m e n o r t h e r n d i a l e c t͡s )
+$ IDX17.12.1.1.6-117: β → u / _l
+β > u / __ l
+$ IDX17.12.1.1.6-118 UNCONVERTED (braces inside a list item): {t,d}l {k,ɡ}l → lː ʎ
+$ IDX17.12.1.1.6-119: ∅ → b / m_l
+∅ > b / m __ l
+$ IDX17.12.1.1.6-120: p j → b i / _l
+{p;j} > {b;i} / __ l
+$ IDX17.12.1.1.6-121 UNCONVERTED (not exactly one arrow (chain or prose)): p k tʃ b ɡ β j → b ɡ i {b,u,u→y→i} ∅ {u,u→y→i} i / _r
+$ IDX17.12.1.1.6-122 UNCONVERTED (not exactly one arrow (chain or prose)): {t,d} → ð → i / _r
+$ IDX17.12.1.1.6-123: ð → ∅ / au_
+ð > ∅ / a u __
+$ IDX17.12.1.1.6-124: ∅ → d / z_r
+∅ > d / z __ r
+$ IDX17.12.1.1.6-125: ∅ → b / m_r
+∅ > b / m __ r
+$ IDX17.12.1.1.6-126: ∅ → t / s_r
+∅ > t / s __ r
+$ IDX17.12.1.1.6-127 UNCONVERTED (not exactly one arrow (chain or prose)): βw tw → wː dw → ɡʷ ɡʷ → ɡ ɡ
+$ IDX17.12.1.1.6-128 UNCONVERTED (not exactly one arrow (chain or prose)): {d,k}w → ɡʷ → ɡ
+$ IDX17.12.1.1.6-129 UNCONVERTED (contains '?'): (kʷ → ɡʷ → ɡ ?)
+$ IDX17.12.1.1.6-130 UNCONVERTED (not exactly one arrow (chain or prose)): {l,r}w {n,ŋk,ŋɡ}w → lɡʷ ŋɡʷ → lɡ ŋɡ
+$ IDX17.12.1.1.6-131 UNCONVERTED (not exactly one arrow (chain or prose)): pw → upw → up → ub
+$ IDX17.12.1.1.6-132 UNCONVERTED (contains '?'): w → ∅ / s_ ?
+$ IDX17.12.1.1.6-133 UNCONVERTED (unequal numbers of inputs and outputs): βj → {udʒ,uj} (in northern dialects)
+$ IDX17.12.1.1.6-134: β → u / _j (in western dialects)
+β > u / __ j ( i n w e s t e r n d i a l e c t͡s )
+$ IDX17.12.1.1.6-135 UNCONVERTED (variable outcome {..} in output): β → {b,v} / _j (in southern and eastern dialects)
+$ IDX17.12.1.1.6-136: ktj klj → is ʎ
+{k t j;k l j} > {i s;ʎ}
+$ IDX17.12.1.1.6-137 UNCONVERTED (optional element outside the environment): {tʃ(ː),kʷ}j → ts
+$ IDX17.12.1.1.6-138 UNCONVERTED (contains '?'): dVɡ (n)dVɡ → dʒ(?) ndʒ
+$ IDX17.12.1.1.6-139 UNCONVERTED (not exactly one arrow (chain or prose)): l{tj,tʃj} ldʒ → lts ldz → uts udz → us uz
+$ IDX17.12.1.1.6-140 UNCONVERTED (braces inside a list item): lː{j,Vdʒ} lnj → ʎ ɲ
+$ IDX17.12.1.1.6-141 UNCONVERTED (not exactly one arrow (chain or prose)): lvj → lbj → ubj
+$ IDX17.12.1.1.6-142 UNCONVERTED (# inside the environment): j → ∅ / n_# (in many dialects)
+$ IDX17.12.1.1.6-143: nj → ɲ
+n j > ɲ
+$ IDX17.12.1.1.6-144 UNCONVERTED (variable outcome {..} in output): mbj → {mbj,mdʒ,ndʒ}
+$ IDX17.12.1.1.6-145 UNCONVERTED (unequal numbers of inputs and outputs): mnj → ɲ (Limousin, as well as extreme eastern and southwest dialects)
+$ IDX17.12.1.1.6-146 UNCONVERTED (unequal numbers of inputs and outputs): mnj → ndʒ (else)
+$ IDX17.12.1.1.6-147 UNCONVERTED (variable outcome {..} in output): mj → {mj,ɲ}
+$ IDX17.12.1.1.6-148 UNCONVERTED (not exactly one arrow (chain or prose)): {ntʃj,ndj} → nts → ns
+$ IDX17.12.1.1.6-149 UNCONVERTED (variable outcome {..} in output): {ndj,ndʒj} ndʒ → ɲ {ɲ,ndʒ}
+$ IDX17.12.1.1.6-150: p → b / _rj
+p > b / __ r j
+$ IDX17.12.1.1.6-151 UNCONVERTED (not exactly one arrow (chain or prose)): ptj → ts → s
+$ IDX17.12.1.1.6-152 UNCONVERTED (not exactly one arrow (chain or prose)): pj → ptʃ → tʃ (except in western and some southern dialects)
+$ IDX17.12.1.1.6-153 UNCONVERTED (contains '?'): rtʃj → rts (→ rs ?)
+$ IDX17.12.1.1.6-154: rdj rVɡ → rdz rdʒ
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {r d j;r [+syl] ɡ} > {r d͡z;r d͡ʒ}
+$ IDX17.12.1.1.6-155 UNCONVERTED (not exactly one arrow (chain or prose)): rdʒ → {rdʒ,rdz(→ rz)}
+$ IDX17.12.1.1.6-156 UNCONVERTED (not exactly one arrow (chain or prose)): rtj → rts → rs
+$ IDX17.12.1.1.6-157: rːVɡ rːj → rdʒ ir
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {rː [+syl] ɡ;rː j} > {r d͡ʒ;i r}
+$ IDX17.12.1.1.6-158 UNCONVERTED (not exactly one arrow (chain or prose)): rtVɡ → {rdʒ,rts(→ rs)}
+$ IDX17.12.1.1.6-159 UNCONVERTED (not exactly one arrow (chain or prose)): rtj → rts → rs
+$ IDX17.12.1.1.6-160 UNCONVERTED (variable outcome {..} in output): v → {v,b} / r_j
+$ IDX17.12.1.1.6-161 UNCONVERTED (not exactly one arrow (chain or prose)): rj → rʲ → ir / V_V
+$ IDX17.12.1.1.6-162 UNCONVERTED (not exactly one arrow (chain or prose)): rj → rʲ → r / _#
+$ IDX17.12.1.1.6-163 UNCONVERTED (not exactly one arrow (chain or prose)): {sːj,stʃj,stj} → ʃ → is (except in the west or extreme east, where the outcome was some flavor of (i)(t)ʃ)
+$ IDX17.12.1.1.6-164 UNCONVERTED (not exactly one arrow (chain or prose)): sj → ʒ → (i)(d)ʒ (in some northeastern, northern, and western dialects)
+$ IDX17.12.1.1.6-165 UNCONVERTED (not exactly one arrow (chain or prose)): sj → ʒ → {r,z} (rare)
+$ IDX17.12.1.1.6-166 UNCONVERTED (not exactly one arrow (chain or prose)): sj → ʒ → iz (the usual outcome)
+$ IDX17.12.1.1.6-167: tVɡ trj → dʒ ir
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {t [+syl] ɡ;t r j} > {d͡ʒ;i r}
+$ IDX17.12.1.1.6-168 UNCONVERTED (not exactly one arrow (chain or prose)): tːj → ts → s
+$ IDX17.12.1.1.6-169 UNCONVERTED (contains '”'): tj → tʃ → dj → djʒ (?) → dz (in the north and west) or idz (in the south and east)—medial (i)dz became (i)z; i-less forms “prevail in the literary language” and seem to have become common if the dz follows the stress
+$ IDX17.12.1.1.6-170: l → u / _{t,s} (Languedoc)
+l > u / __ {t;s} ( [+son,+cons,-nas,-syl] a n g u e d o c )
+$ IDX17.12.1.1.6-171: l → u / _{d,s} (Rouergue)
+l > u / __ {d;s} ( [+son,-syl] o u e r g u e )
+$ IDX17.12.1.1.6-172: l → u / _{t,d,s} (else)
+l > u / __ {t;d;s} ( e l s e )
+$ IDX17.12.1.1.6-173 UNCONVERTED (not exactly one arrow (chain or prose)): ndt ndtʃ ntʃ nkt nf → n{d,t} {nts,ndz(→ nz),ndʒ} n(t)s {ɲ,(i)nt,ntʃ} {nf,fː(→ f)}
+$ IDX17.12.1.1.6-174 UNCONVERTED (variable outcome {..} in output): nt nd → {∅,n} ∅ / _# (in some Languedoc and Gascon areas)
+$ IDX17.12.1.1.6-175 UNCONVERTED (# inside the environment): nd → n / _# (in western areas and for some speakers of Limousin)
+$ IDX17.12.1.1.6-176: d → t / n_#
+d > t / n __ #
+$ IDX17.12.1.1.6-177 UNCONVERTED (not exactly one arrow (chain or prose)): rtʃ rdtʃ → r(t)s {rdz(→ rz),rts,rdʒ}
+$ IDX17.12.1.1.6-178 UNCONVERTED (variable outcome {..} in output): rdɡ → r{ɡ,dʒ} / _a
+$ IDX17.12.1.1.6-179: t → ∅ / rd_
+t > ∅ / r d __
+$ IDX17.12.1.1.6-180: t → ∅ / r_m (sometimes)
+t > ∅ / r __ m ( s o m e t i m e s )
+$ IDX17.12.1.1.6-181 UNCONVERTED (unequal numbers of inputs and outputs): stʃ → s (in some northern and northeastern dialects)
+$ IDX17.12.1.1.6-182 UNCONVERTED (unequal numbers of inputs and outputs): stʃ → (i)(t)ʃ (for western and extreme eastern regions)
+$ IDX17.12.1.1.6-183 UNCONVERTED (unequal numbers of inputs and outputs): stʃ → is (otherwise)
+$ IDX17.12.1.1.6-184 UNCONVERTED (contains '?'): k → ∅ / s_b (sporadic?)
+$ IDX17.12.1.1.6-185 UNCONVERTED (contains '?'): {p,t} → ∅ / s_m (sporadic?)
+$ IDX17.12.1.1.6-186: p → ∅ / s_t
+p > ∅ / s __ t
+$ IDX17.12.1.1.6-187 UNCONVERTED (variable outcome {..} in output): stɡ → s{ɡ,dʒ}
+$ IDX17.12.1.1.6-188: bk → pts / _a
+b k > p t͡s / __ a
+$ IDX17.12.1.1.6-189 UNCONVERTED (variable outcome {..} in output): b → {∅,u} / _rɡ
+$ IDX17.12.1.1.6-190: b → ∅ / _s{t,k}
+b > ∅ / __ s {t;k}
+$ IDX17.12.1.1.6-191 UNCONVERTED (variable outcome {..} in output): b → {∅,b} / _t
+$ IDX17.12.1.1.6-192: b → ∅ / _ts
+b > ∅ / __ t͡s
+$ IDX17.12.1.1.6-193: β → u / _k
+β > u / __ k
+$ IDX17.12.1.1.6-194 UNCONVERTED (not exactly one arrow (chain or prose)): βtʃ → u{ts,dz} → u{s,z}
+$ IDX17.12.1.1.6-195 UNCONVERTED (unequal numbers of inputs and outputs): βt βd → pt bd (in the west)
+$ IDX17.12.1.1.6-196 UNCONVERTED (unequal numbers of inputs and outputs): βt βd → ut ud (else)
+$ IDX17.12.1.1.6-197 UNCONVERTED (unequal numbers of inputs and outputs): ktʃ → (i)tʃ (in western and extreme eastern dialects)
+$ IDX17.12.1.1.6-198 UNCONVERTED (not exactly one arrow (chain or prose)): ktʃ → its → is (else)
+$ IDX17.12.1.1.6-199 UNCONVERTED (variable outcome {..} in output): tʃ k → {i,s} {∅,k} / _m
+$ IDX17.12.1.1.6-200 UNCONVERTED (unequal numbers of inputs and outputs): kt ɡd → it id (in the north, northeast, and southwest)
+$ IDX17.12.1.1.6-201 UNCONVERTED (unequal numbers of inputs and outputs): {tʃ,k}t ɡd → tʃ dʒ (else)
+$ IDX17.12.1.1.6-202 UNCONVERTED (unequal numbers of inputs and outputs): dtʃ → ts (in Auvergne and some western areas)
+$ IDX17.12.1.1.6-203 UNCONVERTED (unequal numbers of inputs and outputs): dtʃ → dʒ (for some southeastern and southwestern speakers)
+$ IDX17.12.1.1.6-204 UNCONVERTED (not exactly one arrow (chain or prose)): dtʃ → dz → z (else)
+$ IDX17.12.1.1.6-205: ɡ → ∅ / _m
+ɡ > ∅ / __ m
+$ IDX17.12.1.1.6-206 UNCONVERTED (not exactly one arrow (chain or prose)): ɡn{d,t} → ŋn{d,t} → ɲ{d,t} → {(i)nd,ɲd,ndʒ} or t(ʃ)
+$ IDX17.12.1.1.6-207 UNCONVERTED (not exactly one arrow (chain or prose)): ɡn → ŋn → ɲ
+$ IDX17.12.1.1.6-208: ksk → stʃ / _a (in the north and northeast)
+k s k > s t͡ʃ / __ a ( i n t h e n o r t h a n d n o r t h e a s t )
+$ IDX17.12.1.1.6-209: k → ∅ / _sk (else)
+k > ∅ / __ s k ( e l s e )
+$ IDX17.12.1.1.6-210 UNCONVERTED (not exactly one arrow (chain or prose)): ks → ʃ → s / _m
+$ IDX17.12.1.1.6-211: ksː → is
+k sː > i s
+$ IDX17.12.1.1.6-212: p → ∅ / _f
+p > ∅ / __ f
+$ IDX17.12.1.1.6-213: pk → ptʃ / _a
+p k > p t͡ʃ / __ a
+$ NOTE (Index): The outcome of ps varied; some dialects preserved it, while others changed it to (i)ʃ (typical of the west), us (the east), or is
+$ IDX17.12.1.1.6-214 UNCONVERTED (contains '”'): pt → {ut,it} “in a few words”
+$ IDX17.12.1.1.6-215 UNCONVERTED (contains '”'): p → ∅ / _t “except in parts of Languedoc and Gascony”
+$ IDX17.12.1.1.6-216 UNCONVERTED (not exactly one arrow (chain or prose)): td → tː → t
+$ IDX17.12.1.1.6-217 UNCONVERTED (variable outcome {..} in output): jd → {dʒ,id}
+$ NOTE (Index): Some dialects dropped all final k, while others only dropped it when B_#, changing it to i when {a,E}_#
+$ IDX17.12.1.1.6-218: {d,l} → ∅ / _#
+{d;l} > {∅;∅} / __ #
+$ IDX17.12.1.1.6-219 UNCONVERTED (contains '”'): t → ∅ / _# ! “in the preterit of verbs”, though it tended to drop “in strong preterits”
+$ NOTE (Index): The outcome of final nt was usually n, but in the extreme north and some areas of the south, the full cluster was kept as part of the ending -ant; further, “in some dialects the n fell after o, u”
+
+~Old-Provencal

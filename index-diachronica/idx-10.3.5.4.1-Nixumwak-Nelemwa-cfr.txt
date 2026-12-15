@@ -1,0 +1,43 @@
+$= Proto-Northern
+$ idx-10.3.5.4.1-Nixumwak-Nelemwa-cfr.txt
+$ DiaSim minicascade: Proto-Northern to Nixumwak-Nêlêmwa
+$ Extracted from: Index Diachronica, section 10.3.5.4.1 "Proto-Northern to Nixumwak-Nêlêmwa" - https://chridd.nfshost.com/diachronica/all#Nixumwak-Nêlêmwa
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. Oceanic Linguistics 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. Oceanic Linguistics 34(1):44 – 72
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 20 in the Index; 9 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.5.4.1-1 UNCONVERTED (environment without exactly one _): V → ∅ / _#, often
+$ IDX10.3.5.4.1-2: k → c / V_V
+k > c / [+syl] __ [+syl]
+$ IDX10.3.5.4.1-3: k → c / _#
+k > c / __ #
+$ IDX10.3.5.4.1-4: t → k
+t > k
+$ IDX10.3.5.4.1-5: t̪ → t
+t̪ > t
+$ IDX10.3.5.4.1-6: k → ∅ / _{o,a}
+k > ∅ / __ {o;a}
+$ IDX10.3.5.4.1-7 UNCONVERTED (variable outcome {..} in output): cʰ → {ʃ,jʰ}
+$ IDX10.3.5.4.1-8: kʰ → h / _a
+kʰ > h / __ a
+$ IDX10.3.5.4.1-9 UNCONVERTED (optional element in output): pw p t ʈ k c → (v)w v r l ɣ j / V_V
+$ IDX10.3.5.4.1-10: pw → w
+p w > w
+$ IDX10.3.5.4.1-11: ʈ → t
+ʈ > t
+$ IDX10.3.5.4.1-12 UNCONVERTED (unknown character 'Ṽ'): VnV → ṼlṼ
+$ IDX10.3.5.4.1-13 UNCONVERTED (modifier without base: ⁿ): ⁿS → N / _#
+$ IDX10.3.5.4.1-14 UNCONVERTED (unequal numbers of inputs and outputs): SN → N[- voice]
+$ IDX10.3.5.4.1-15 UNCONVERTED (environment without exactly one _): pwʰ pʰ tʰ kʰ → fw f rʰ x / in Nelemwa
+$ IDX10.3.5.4.1-16 UNCONVERTED (class letter in output): uCu → iCi
+$ IDX10.3.5.4.1-17 UNCONVERTED (contains '?'): V[+ mid] → a / near nasals?
+$ IDX10.3.5.4.1-18 UNCONVERTED (contains '”'): u i → o e / “in monosyllabic forms almost always”
+$ IDX10.3.5.4.1-19 UNCONVERTED (contains '”'): ”V → Vː (usually)
+$ NOTE (Index): /ɨ ə/ gained
+$ IDX10.3.5.4.1-20: ŋ → n
+ŋ > n
+
+~Nixumwak-Nelemwa

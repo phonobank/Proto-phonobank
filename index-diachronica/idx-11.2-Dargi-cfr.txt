@@ -1,0 +1,21 @@
+$= Proto-Northeast Caucasian
+$ idx-11.2-Dargi-cfr.txt
+$ DiaSim minicascade: Proto-Northeast Caucasian to Dargi
+$ Extracted from: Index Diachronica, section 11.2 "Proto-Northeast Caucasian to Dargi" - https://chridd.nfshost.com/diachronica/all#Dargi
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&oldid=351133322>, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson 207 – 251
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 2 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): *b is “[p]rone to change to *m”
+$ IDX11.2-1: {tsː,st} tsːʼ dz stː → ts z tsː s
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s??): {t͡sː;s t;t͡sːʼ;d͡z;s tː} > {t͡s;t͡s;z;t͡sː;s}
+$ IDX11.2-2 UNCONVERTED (variable outcome {..} in output): tʃ tʃː dʒ → {tsʼ,tʃʼ} ʒ ts
+$ IDX11.2-3 UNCONVERTED (contains '?'): tɬ tɬː tɬʼ tɬːʼ → k {xʲː,kː} kʰ {ɡ,q}(?)
+$ IDX11.2-4: qːʼ → ʕ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q??): qːʼ > ʕ
+$ IDX11.2-5 UNCONVERTED (variable outcome {..} in output): ʃ ʃː ɬ ɬː → {s,ʃ} ʃ xʲ {xʲ,ʃ}
+
+~Dargi

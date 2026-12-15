@@ -1,0 +1,26 @@
+$= Proto-Pai
+$ idx-45.1.3-Tipai-cfr.txt
+$ DiaSim minicascade: Proto-Pai to Tipai
+$ Extracted from: Index Diachronica, section 45.1.3 "Proto-Pai to Tipai" - https://chridd.nfshost.com/diachronica/all#Tipai
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wares, Alan C. (1954?), “Three Pai Dialects of Lower California”. Summer Institute of Linguistics Bartholomew Collection of Unpublished Materials
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 4 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX45.1.3-1 UNCONVERTED (contains '”'): kʷ xʷ → q χ / _# (the paper calls these “back velars”)
+$ IDX45.1.3-2: b → p
+b > p
+$ IDX45.1.3-3 UNCONVERTED (environment without exactly one _): i → ə / unstressed
+$ IDX45.1.3-4: u → o / _K
+u > o / __ [+cons,+hi,+back,-syl]
+$ IDX45.1.3-5: t → ∅ / n_
+t > ∅ / n __
+$ IDX45.1.3-6: tʃ → ∅ / _xʷ
+t͡ʃ > ∅ / __ xʷ
+$ IDX45.1.3-7 UNCONVERTED (unequal numbers of inputs and outputs): ɲj → n ∅ / ʔ_
+$ IDX45.1.3-8 UNCONVERTED (contains '?'): Vː → V (sporadic? conditioned?)
+$ NOTE (Index): Contrastive stress lost?
+
+~Tipai

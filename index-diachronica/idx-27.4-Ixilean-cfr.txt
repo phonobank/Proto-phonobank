@@ -1,0 +1,21 @@
+$= Proto-Mayan
+$ idx-27.4-Ixilean-cfr.txt
+$ DiaSim minicascade: Proto-Mayan to Ixilean
+$ Extracted from: Index Diachronica, section 27.4 "Proto-Mayan to Ixilean" - https://chridd.nfshost.com/diachronica/all#Ixilean
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Proto-Mayan language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&oldid=571518268>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 3 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX27.4-1: ŋ → x
+ŋ > x
+$ IDX27.4-2: t → tʃ
+t > t͡ʃ
+$ IDX27.4-3 UNCONVERTED (class letter in output): CVʔVC → CVʔC
+$ IDX27.4-4 UNCONVERTED (variable outcome {..} in output): r → {t,j}
+$ IDX27.4-5: tʃ → ʈʂ
+t͡ʃ > ʈ͡ʂ
+
+~Ixilean

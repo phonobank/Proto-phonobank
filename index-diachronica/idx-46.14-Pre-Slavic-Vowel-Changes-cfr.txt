@@ -1,0 +1,33 @@
+$= Pre-Slavic
+$ idx-46.14-Pre-Slavic-Vowel-Changes-cfr.txt
+$ DiaSim minicascade: Pre-Slavic Vowel Changes
+$ Extracted from: Index Diachronica, section 46.14 "Pre-Slavic Vowel Changes" - https://chridd.nfshost.com/diachronica/all#Pre-Slavic-Vowel-Changes
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Macska
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 8 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): “PIE *a and *o with their variants have merged in the Balto-Slavic period; below they’re written both as *a.”
+$ IDX46.14-1: eː → æ
+eː > æ
+$ IDX46.14-2: en an → ẽ ã
+{e n;a n} > {ẽ;ã}
+$ IDX46.14-3: ej → i
+e j > i
+$ IDX46.14-4: ew → ju
+e w > j u
+$ IDX46.14-5 UNCONVERTED (contains '”'): i → ı̆ [ə?] → {e,a} (strong)/∅ (weak) “in modern languages”
+$ IDX46.14-6: iː → i
+iː > i
+$ IDX46.14-7: a aː → o a
+{a;aː} > {o;a}
+$ IDX46.14-8 UNCONVERTED (contains '”'): aj → {æ2,i2} “(reduced)”
+$ IDX46.14-9: aw → u
+a w > u
+$ IDX46.14-10 UNCONVERTED (contains '”'): u → ŭ [ɤ?] → {e,o,ɤ,a} (strong)/∅ (weak) “in modern languages”
+$ IDX46.14-11: uː → ɨ
+uː > ɨ
+
+~Pre-Slavic-Vowel-Changes

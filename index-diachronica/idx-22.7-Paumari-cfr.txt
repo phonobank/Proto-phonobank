@@ -1,0 +1,20 @@
+$= Proto-Arawá
+$ idx-22.7-Paumari-cfr.txt
+$ DiaSim minicascade: Proto-Arawá to Paumarí
+$ Extracted from: Index Diachronica, section 22.7 "Proto-Arawá to Paumarí" - https://chridd.nfshost.com/diachronica/all#Paumarí
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. Anthropological Linguistics 46(1):1 – 83
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 2 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX22.7-1 UNCONVERTED (environment without exactly one _): e → a / medially
+$ IDX22.7-2 UNCONVERTED (variable outcome {..} in output): e → {a,i} / #_
+$ IDX22.7-3: pʰ → p / #_
+pʰ > p / # __
+$ IDX22.7-4 UNCONVERTED (environment without exactly one _): pʰ t → ɸ ʔ / medial
+$ IDX22.7-5: ts(ʰ) → s
+{t͡sʰ;t͡s} > {s;s}
+
+~Paumari

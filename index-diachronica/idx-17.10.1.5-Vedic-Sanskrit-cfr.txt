@@ -1,0 +1,28 @@
+$= Proto-Indo-Aryan
+$ idx-17.10.1.5-Vedic-Sanskrit-cfr.txt
+$ DiaSim minicascade: Proto-Indo-Aryan to Vedic Sanskrit
+$ Extracted from: Index Diachronica, section 17.10.1.5 "Proto-Indo-Aryan to Vedic Sanskrit" - https://chridd.nfshost.com/diachronica/all#Vedic-Sanskrit
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Tropylium, from Kobayashi, Masato (2004), Historical Phonology of Old Indo-Aryan Consonants
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 5 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.10.1.5-1 UNCONVERTED (# inside the environment): {s,ʂ} → h / _#C[- voice]
+$ IDX17.10.1.5-2 UNCONVERTED (# inside the environment): {s,ʂ} → r / _#C[+ voice]
+$ IDX17.10.1.5-3: l → r
+l > r
+$ IDX17.10.1.5-4 UNCONVERTED (optional element in output): ɖ(ʱ) → ɭ(ʱ)
+$ IDX17.10.1.5-5: sɕ ɕʂ → ɕː ʂː
+{s ɕ;ɕ ʂ} > {ɕː;ʂː}
+$ IDX17.10.1.5-6 UNCONVERTED (contains '.'): sː ʂː ɕː → t.s t.ʂ t.C
+$ IDX17.10.1.5-7 UNCONVERTED (contains '.'): t.ʂ t.ɕ → kʂ cʰː
+$ IDX17.10.1.5-8: cʰː → cʰ / C_
+cʰː > cʰ / [-syl] __
+$ IDX17.10.1.5-9: bzʱ → ps
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : z?): b zʱ > p s
+$ IDX17.10.1.5-10: {pʂ,cʂ,ɟʐʱ,ɡʐʱ} → kʂ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): {p ʂ;c ʂ;ɟ ʐʱ;ɡ ʐʱ} > {k ʂ;k ʂ;k ʂ;k ʂ}
+
+~Vedic-Sanskrit

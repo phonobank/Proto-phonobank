@@ -1,0 +1,24 @@
+$= Proto-Arawá
+$ idx-22.2-Banawa-Jamamadi-cfr.txt
+$ DiaSim minicascade: Proto-Arawá to Banawá-Jamamadi
+$ Extracted from: Index Diachronica, section 22.2 "Proto-Arawá to Banawá-Jamamadi" - https://chridd.nfshost.com/diachronica/all#Banawá-Jamamadi
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   chris_notts & Pogostick Man, the latter citing Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. Anthropological Linguistics 46(1):1 – 83
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 4 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX22.2-1 UNCONVERTED (unknown character 'ɓ'): ɓ → b / #_
+$ IDX22.2-2 UNCONVERTED (unknown character 'ɓ'): ɓ → ɸ / medially
+$ IDX22.2-3: p(ʰ) → ɸ
+{pʰ;p} > {ɸ;ɸ}
+$ IDX22.2-4 UNCONVERTED (unknown character 'ɗ'): {tʰ,ɗ} → t
+$ IDX22.2-5: kʰ ɡ → k w
+{kʰ;ɡ} > {k;w}
+$ IDX22.2-6: {ts(ʰ),tʃ} dz → s ɟ
+{t͡sʰ;t͡s;t͡ʃ;d͡z} > {s;s;s;ɟ}
+$ IDX22.2-7: ʔ → ∅
+ʔ > ∅
+
+~Banawa-Jamamadi

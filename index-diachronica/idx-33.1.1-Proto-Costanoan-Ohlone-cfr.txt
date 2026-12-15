@@ -1,0 +1,35 @@
+$= Proto-Utian
+$ idx-33.1.1-Proto-Costanoan-Ohlone-cfr.txt
+$ DiaSim minicascade: Proto-Utian to Proto-Costanoan (Ohlone)
+$ Extracted from: Index Diachronica, section 33.1.1 "Proto-Utian to Proto-Costanoan (Ohlone)" - https://chridd.nfshost.com/diachronica/all#Proto-Costanoan-Ohlone
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   CatDoom, from Callaghan, Catherine A. (1983), “Proto-Utian Derivational Verb Morphology”. Proceedings of the 1982 Conference on Far Western American Indian Languages, Occasional Papers on Linguistics Number 11; and Callaghan, Catherine A. (1988), “Proto-Utian Stems” in In Honor of Mary Haas
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 8 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX33.1.1-1: ʃ → h
+ʃ > h
+$ IDX33.1.1-2 UNCONVERTED (contains '!'): i$Ci → e$Ce / _C ! _ɾ
+$ IDX33.1.1-3 UNCONVERTED (contains '!'): ɨ$Cɨ → e$Ce / _C ! _ɾ
+$ IDX33.1.1-4 UNCONVERTED (contains '…'): e → i / _(C…)u
+$ IDX33.1.1-5: k → ʂ / _i
+k > ʂ / __ i
+$ IDX33.1.1-6: k → ʂ / i_
+k > ʂ / i __
+$ IDX33.1.1-7: k → s̪ / _{ɨ,u}
+k > s̪ / __ {ɨ;u}
+$ IDX33.1.1-8: k → s̪ / {ɨ,u}_
+k > s̪ / {ɨ;u} __
+$ IDX33.1.1-9 UNCONVERTED (contains '!'): l → ɾ / ! _$ or o_
+$ IDX33.1.1-10: tʃ → ʂ / _#
+t͡ʃ > ʂ / __ #
+$ IDX33.1.1-11 UNCONVERTED (contains '!'): o → a / ! o(C…)_ or _(C…){o,i}
+$ IDX33.1.1-12: ɨ → e / CC_#
+ɨ > e / [-syl] [-syl] __ #
+$ IDX33.1.1-13 UNCONVERTED (variable outcome {..} in output): ɨ → {e,i} / CC_
+$ IDX33.1.1-14: ɨ → i
+ɨ > i
+
+~Proto-Costanoan-Ohlone

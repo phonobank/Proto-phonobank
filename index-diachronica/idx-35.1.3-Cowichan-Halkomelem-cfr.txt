@@ -1,0 +1,28 @@
+$= Proto-Central Salish
+$ idx-35.1.3-Cowichan-Halkomelem-cfr.txt
+$ DiaSim minicascade: Proto-Central Salish to Cowichan Halkomelem
+$ Extracted from: Index Diachronica, section 35.1.3 "Proto-Central Salish to Cowichan Halkomelem" - https://chridd.nfshost.com/diachronica/all#Cowichan-Halkomelem
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 2 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX35.1.3-1 UNCONVERTED (optional element in output): ts(ʼ) tʃ(ʼ) → θ(ʼ) ts(ʼ)
+$ IDX35.1.3-2: s → ʃ / _xʷ
+s > ʃ / __ xʷ
+$ IDX35.1.3-3: xʲ → ʃ
+xʲ > ʃ
+$ IDX35.1.3-4 UNCONVERTED (index digit): V3h → V3ː / _C
+$ IDX35.1.3-5 UNCONVERTED (index digit): V03ʔ(V0) → {V03ː,V03ʔV0}
+$ IDX35.1.3-6 UNCONVERTED (index digit): V3ʔR → {V3ʔR,V3ːRʔ} / _V
+$ IDX35.1.3-7 UNCONVERTED (index digit): a3 u3 {a1,u1} i1 → ɛ3 a3 ə1 {i1,ə1}
+$ IDX35.1.3-8 UNCONVERTED (contains '~'): {a3~ə3} → ə3
+$ IDX35.1.3-9 UNCONVERTED (contains '~'): {a3~i3} → a3
+$ IDX35.1.3-10 UNCONVERTED (contains '~'): {a1~i1} → ə1
+$ IDX35.1.3-11 UNCONVERTED (contains '~'): {i3~e3} → {ə3,i3}
+$ IDX35.1.3-12 UNCONVERTED (contains '~'): {i3~ə1} → ə1
+$ IDX35.1.3-13 UNCONVERTED (contains '~'): {i1~ə1} → ə1
+
+~Cowichan-Halkomelem

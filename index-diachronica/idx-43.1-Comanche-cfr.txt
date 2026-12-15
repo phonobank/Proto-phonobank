@@ -1,0 +1,22 @@
+$= Proto-Uto-Aztecan
+$ idx-43.1-Comanche-cfr.txt
+$ DiaSim minicascade: Proto-Uto-Aztecan to Comanche
+$ Extracted from: Index Diachronica, section 43.1 "Proto-Uto-Aztecan to Comanche" - https://chridd.nfshost.com/diachronica/all#Comanche
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Radius Solis, from from Voegelin, Charles F., Florence M. Voegelin, & Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. International Journal of American Linguistics 28: Memoir 17
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 4 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX43.1-1: p t ts s → v r ∅ h
+{p;t;t͡s;s} > {v;r;∅;h}
+$ IDX43.1-2: ∅ → h / Vu_k
+∅ > h / [+syl] u __ k
+$ IDX43.1-3: s → ∅ / Vn_
+s > ∅ / [+syl] n __
+$ IDX43.1-4: {ŋ,l} → n
+{ŋ;l} > {n;n}
+$ IDX43.1-5 UNCONVERTED (environment without exactly one _): {w,j} → ∅ / medial
+
+~Comanche

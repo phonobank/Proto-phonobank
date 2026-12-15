@@ -1,0 +1,78 @@
+$= Proto-Altaic
+$ idx-8.3-Proto-Mongolic-cfr.txt
+$ DiaSim minicascade: Proto-Altaic to Proto-Mongolic
+$ Extracted from: Index Diachronica, section 8.3 "Proto-Altaic to Proto-Mongolic" - https://chridd.nfshost.com/diachronica/all#Proto-Mongolic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2011), “Altaic languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Altaic_languages&oldid=453651228>, citing Sarostin, Sergei A., Anna V. Dybo, and Oleg A. Mudrak (2003), Etymological Dictionary of the Altaic Languages. Leiden: Brill Academic Publishers
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 45 in the Index; 18 converted to DiaSim rules; 27 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include clusters.
+$ IDX8.3-1 UNCONVERTED (variable outcome {..} in output): a → {a,i} / _Ce
+$ IDX8.3-2 UNCONVERTED (variable outcome {..} in output): a → {a,e} / _Ci
+$ IDX8.3-3 UNCONVERTED (variable outcome {..} in output): a → {a,i,e} / _Co
+$ IDX8.3-4 UNCONVERTED (variable outcome {..} in output): a → {a,o,u} / _Cu
+$ IDX8.3-5 UNCONVERTED (variable outcome {..} in output): e o u æ ø y → {a,e} {o,u} {a,o,u a {a,o,u} {o,u,i} / _Ca
+$ IDX8.3-6 UNCONVERTED (variable outcome {..} in output): a e i o u æ ø y → {a,i} {e,ja} {e,i} {ø,y,o} {o,u,y} {i,a,e} {e,ø} {ø,y,o,u} / _Ce
+$ IDX8.3-7: i → e / P_Ci
+i > e / [+lab,-syl] __ [-syl] i
+$ IDX8.3-8 UNCONVERTED (variable outcome {..} in output): a e u æ ø y → {a,e} {e,i} {y,ø} {i,e} {i,e,ø} {ø,y,o,u} / _Ci
+$ IDX8.3-9 UNCONVERTED (variable outcome {..} in output): e → {y,ø} / P_Co
+$ IDX8.3-10 UNCONVERTED (variable outcome {..} in output): e → {y,ø} / C_Po
+$ IDX8.3-11: e → o / P_Cu
+e > o / [+lab,-syl] __ [-syl] u
+$ IDX8.3-12: e → o / C_Pu
+e > o / [-syl] __ [+lab,-syl] u
+$ IDX8.3-13 UNCONVERTED (variable outcome {..} in output): a e o i æ ø y → {a,i,e} {a,e} u {o,u} e {ø,y,o,u} {o,u} / _Co
+$ IDX8.3-14 UNCONVERTED (variable outcome {..} in output): a e {o,u} æ ø y → {a,o,u} {e,a} {o,u} {a,o,u} {e,i,u} {i,o,u,y,ø} / _Cu
+$ IDX8.3-15 UNCONVERTED (contains '!'): b → h / medially, ! {r(ʲ),l(ʲ)}_ or _ɡ
+$ IDX8.3-16 UNCONVERTED (variable outcome {..} in output): pʰ → {h,j} / #_
+$ IDX8.3-17 UNCONVERTED (variable outcome {..} in output): pʰ → {b,h} / medially
+$ IDX8.3-18 UNCONVERTED (class letter U has no fixed definition): pʰ → b / #_U[+high pitch]
+$ IDX8.3-19 UNCONVERTED (unequal numbers of inputs and outputs): p → h (sporadic)
+$ IDX8.3-20: p → b
+p > b
+$ IDX8.3-21: tʰ → d / _#
+tʰ > d / __ #
+$ IDX8.3-22: t(ʰ) d → tʃ dʒ / _i
+{tʰ;t;d} > {t͡ʃ;t͡ʃ;d͡ʒ} / __ i
+$ IDX8.3-23 UNCONVERTED (environment without exactly one _): tʰ → t / else
+$ IDX8.3-24: tʃ → dʒ / #_i
+t͡ʃ > d͡ʒ / # __ i
+$ IDX8.3-25 UNCONVERTED (environment without exactly one _): tʃ → d / #
+$ IDX8.3-26: tʃʰ → tʃ
+t͡ʃʰ > t͡ʃ
+$ IDX8.3-27 UNCONVERTED (contains '!'): ɡ → h / ! {C,V}_h
+$ IDX8.3-28 UNCONVERTED (contains '!'): k → ɡ / ! #_
+$ IDX8.3-29: kʰ → ɡ / {C,V}_h
+kʰ > ɡ / {[-syl];[+syl]} __ h
+$ IDX8.3-30 UNCONVERTED (environment without exactly one _): kʰ → k / else
+$ IDX8.3-31: z → s
+z > s
+$ IDX8.3-32: ʃ → tʃ / #_a
+ʃ > t͡ʃ / # __ a
+$ IDX8.3-33 UNCONVERTED (environment without exactly one _): ʃ → s / else
+$ IDX8.3-34: nʲ → dʒ / #_
+nʲ > d͡ʒ / # __
+$ IDX8.3-35 UNCONVERTED (variable outcome {..} in output): nʲ → {j,n} / else
+$ IDX8.3-36: ŋ → ɡ / #_u
+ŋ > ɡ / # __ u
+$ IDX8.3-37: ŋ → n / #_{a,o,e}
+ŋ > n / # __ {a;o;e}
+$ IDX8.3-38 UNCONVERTED (variable outcome {..} in output): ŋ → {∅,j} / #_
+$ IDX8.3-39 UNCONVERTED (variable outcome {..} in output): ŋ → {m,n,ŋ,h}
+$ IDX8.3-40: rʲ → r
+rʲ > r
+$ IDX8.3-41 UNCONVERTED (variable outcome {..} in output): l → {n,l} / #_
+$ IDX8.3-42: lʲ → dʒ / #_i
+lʲ > d͡ʒ / # __ i
+$ IDX8.3-43: lʲ → d / #_
+lʲ > d / # __
+$ IDX8.3-44: lʲ → l
+lʲ > l
+$ IDX8.3-45 UNCONVERTED (variable outcome {..} in output): j → {j,h}
+$ NOTE (Index): Loss of syllable pitch and length
+
+~Proto-Mongolic

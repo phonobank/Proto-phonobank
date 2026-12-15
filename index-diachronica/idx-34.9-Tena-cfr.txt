@@ -1,0 +1,52 @@
+$= Proto-Quechumaran
+$ idx-34.9-Tena-cfr.txt
+$ DiaSim minicascade: Proto-Quechumaran to Tena
+$ Extracted from: Index Diachronica, section 34.9 "Proto-Quechumaran to Tena" - https://chridd.nfshost.com/diachronica/all#Tena
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. Language 44(3):528 – 555
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 20 in the Index; 19 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX34.9-1: q(h) → k
+{q h;q} > {k;k}
+$ IDX34.9-2: pʼ tʼ kʼ qʼ → p t k q
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;tʼ;kʼ;qʼ} > {p;t;k;q}
+$ IDX34.9-3: p → b / m_
+p > b / m __
+$ IDX34.9-4: t(ʰ) → d / n_
+{tʰ;t} > {d;d} / n __
+$ IDX34.9-5: tʰ → t
+tʰ > t
+$ IDX34.9-6: k → ɡ / n_
+k > ɡ / n __
+$ IDX34.9-7: k → ɡ / _{L,j}
+k > ɡ / __ {[+son,+cons,-nas,-syl];j}
+$ IDX34.9-8: h → ∅ / ts_
+h > ∅ / t͡s __
+$ IDX34.9-9: tʃ → ʃ / _C
+t͡ʃ > ʃ / __ [-syl]
+$ IDX34.9-10: tʃh → ʃ
+t͡ʃ h > ʃ
+$ IDX34.9-11: tʃʼ → tʃ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): t͡ʃʼ > t͡ʃ
+$ IDX34.9-12: ʈʂ → ʃ / _K
+ʈ͡ʂ > ʃ / __ [+cons,+hi,+back,-syl]
+$ IDX34.9-13: ʈʂ → tʃ / _V
+ʈ͡ʂ > t͡ʃ / __ [+syl]
+$ IDX34.9-14: ʈʂʼ → tʃ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): ʈ͡ʂʼ > t͡ʃ
+$ IDX34.9-15 UNCONVERTED (unknown character ','): ɸ(ʼ,ʰ) → p
+$ IDX34.9-16: ʂ → ʃ
+ʂ > ʃ
+$ IDX34.9-17: h → ∅ / #_
+h > ∅ / # __
+$ IDX34.9-18: χ → k / #_
+χ > k / # __
+$ IDX34.9-19: ɲ → n / _i
+ɲ > n / __ i
+$ IDX34.9-20: w → ∅ / #_i
+w > ∅ / # __ i
+
+~Tena

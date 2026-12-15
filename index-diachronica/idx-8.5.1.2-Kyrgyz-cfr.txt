@@ -1,0 +1,29 @@
+$= Proto-Kypchak
+$ idx-8.5.1.2-Kyrgyz-cfr.txt
+$ DiaSim minicascade: Proto-Kypchak to Kyrgyz
+$ Extracted from: Index Diachronica, section 8.5.1.2 "Proto-Kypchak to Kyrgyz" - https://chridd.nfshost.com/diachronica/all#Kyrgyz
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Firespeaker.org wiki contributors (2014), “Turkic sound changes”. <http://wiki.firespeaker.org/Turkic_sound_changes>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 5 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX8.5.1.2-1 UNCONVERTED (contains '?'): j → ∅ / _l (sporadic?)
+$ IDX8.5.1.2-2 UNCONVERTED (contains '?'): b → m / V_V (sporadic?)
+$ IDX8.5.1.2-3 UNCONVERTED (braces inside a list item): {u,ɯ}w {i,y}w aw {æ,e}w → uː yː oː øː
+$ IDX8.5.1.2-4: ɣ → ∅ / V_V
+ɣ > ∅ / [+syl] __ [+syl]
+$ IDX8.5.1.2-5 UNCONVERTED (unequal numbers of inputs and outputs): æ Vh {ʕ,h} → ɑː Vː ∅ (seems to have largely been confined to loanwords from Persian)
+$ IDX8.5.1.2-6: j → dʒ / #_
+j > d͡ʒ / # __
+$ IDX8.5.1.2-7: x → q
+x > q
+$ IDX8.5.1.2-8: nj → jn
+n j > j n
+$ IDX8.5.1.2-9 UNCONVERTED (contains '?'): ∅ → U / #_{l,r} (not sure what 〈U〉 represents here; maybe just some sort of back vowel?)
+$ IDX8.5.1.2-10: e → i / _ɡ
+e > i / __ ɡ
+$ IDX8.5.1.2-11 UNCONVERTED (contains '?'): e → i / k_y (maybe they mean k_j?)
+
+~Kyrgyz

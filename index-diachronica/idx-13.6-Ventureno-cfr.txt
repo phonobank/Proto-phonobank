@@ -1,0 +1,18 @@
+$= Proto-Chumash
+$ idx-13.6-Ventureno-cfr.txt
+$ DiaSim minicascade: Proto-Chumash to Ventureño
+$ Extracted from: Index Diachronica, section 13.6 "Proto-Chumash to Ventureño" - https://chridd.nfshost.com/diachronica/all#Ventureño
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   CatDoom, from Klar, Kathryn (1977), Topics in Historical Chumash Grammar. <http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 2 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX13.6-1: ʔ → ∅ / _#
+ʔ > ∅ / __ #
+$ IDX13.6-2: pʼ kʼ qʼ → p k q
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;kʼ;qʼ} > {p;k;q}
+$ IDX13.6-3 UNCONVERTED (modifier without base: ˀ): ˀm ˀn ˀl ˀj → m n l j
+
+~Ventureno

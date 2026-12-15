@@ -1,0 +1,45 @@
+$= Proto-Quechumaran
+$ idx-34.8-Santiago-cfr.txt
+$ DiaSim minicascade: Proto-Quechumaran to Santiago
+$ Extracted from: Index Diachronica, section 34.8 "Proto-Quechumaran to Santiago" - https://chridd.nfshost.com/diachronica/all#Santiago
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. Language 44(3):528 – 555
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 18 in the Index; 14 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX34.8-1: pʼ tʼ tʃʼ kʼ qʼ → p t tʃ k q
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;tʼ;t͡ʃʼ;kʼ;qʼ} > {p;t;t͡ʃ;k;q}
+$ IDX34.8-2: h → ∅ / {p,t,k}_
+h > ∅ / {p;t;k} __
+$ IDX34.8-3: {k,q} → h / _{C,#}
+{k;q} > {h;h} / __ {[-syl];#}
+$ IDX34.8-4 UNCONVERTED (contains '?'): k → c / j_ (?)
+$ IDX34.8-5: ts(h) → tʃ
+{t͡s h;t͡s} > {t͡ʃ;t͡ʃ}
+$ IDX34.8-6: tʃ → ʃ / _q
+t͡ʃ > ʃ / __ q
+$ IDX34.8-7: ʈʂ → ʃ / _K
+ʈ͡ʂ > ʃ / __ [+cons,+hi,+back,-syl]
+$ IDX34.8-8: ʈʂ → tʃ / _V
+ʈ͡ʂ > t͡ʃ / __ [+syl]
+$ IDX34.8-9 UNCONVERTED (unknown character ','): ɸ(ʼ,ʰ) → p
+$ IDX34.8-10 UNCONVERTED (contains '!'): ʃ → s / ! i_i or _S
+$ IDX34.8-11: ʂ → ∅ / _{a,i}
+ʂ > ∅ / __ {a;i}
+$ IDX34.8-12: ʂ → h / _u
+ʂ > h / __ u
+$ IDX34.8-13: h → ∅ / #_
+h > ∅ / # __
+$ IDX34.8-14: ʎ → ʒ / _{a,u}
+ʎ > ʒ / __ {a;u}
+$ IDX34.8-15: w → ∅ / V_V
+w > ∅ / [+syl] __ [+syl]
+$ IDX34.8-16 UNCONVERTED (contains '%'): w → m / _%N
+$ IDX34.8-17: j → ∅ / i_{a,u}
+j > ∅ / i __ {a;u}
+$ IDX34.8-18: j → ∅ / u_ʎ
+j > ∅ / u __ ʎ
+
+~Santiago

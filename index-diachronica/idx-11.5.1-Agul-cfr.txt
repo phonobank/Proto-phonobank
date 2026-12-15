@@ -1,0 +1,23 @@
+$= Proto-Lezgic
+$ idx-11.5.1-Agul-cfr.txt
+$ DiaSim minicascade: Proto-Lezgic to Agul
+$ Extracted from: Index Diachronica, section 11.5.1 "Proto-Lezgic to Agul" - https://chridd.nfshost.com/diachronica/all#Agul
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&oldid=351133322>, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson 207 – 251
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 3 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX11.5.1-1 UNCONVERTED (variable outcome {..} in output): b d → {b,w} {d,z}
+$ IDX11.5.1-2 UNCONVERTED (variable outcome {..} in output): {ts,st} tsː tsːʼ stː dz → {s,ts} {ts,tʃ} tː s z
+$ IDX11.5.1-3: tʃːʼ → tʃː
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t????): t͡ʃːʼ > t͡ʃː
+$ IDX11.5.1-4 UNCONVERTED (variable outcome {..} in output): tɬ tɬː tɬʼ tɬːʼ dɮ → xʲ x kʼ kː {,j,xʲ}
+$ IDX11.5.1-5: qːʼ → qː
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q??): qːʼ > qː
+$ IDX11.5.1-6: ɬ(ː) xː → xʲ x
+{ɬː;ɬ;xː} > {xʲ;xʲ;x}
+$ IDX11.5.1-7 UNCONVERTED (variable outcome {..} in output): m → {m,b}
+
+~Agul

@@ -1,0 +1,22 @@
+$= Proto-Siouan
+$ idx-37.2.5-Proto-Crow-Hidatsa-cfr.txt
+$ DiaSim minicascade: Proto-Siouan to Proto-Crow-Hidatsa
+$ Extracted from: Index Diachronica, section 37.2.5 "Proto-Siouan to Proto-Crow-Hidatsa" - https://chridd.nfshost.com/diachronica/all#Proto-Crow-Hidatsa
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wolff, Hans (1950), “Comparative Siouan I”. International Journal of American Linguistics 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” International Journal of American Linguistics 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. International Journal of American Linguistics 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 1 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/.
+$ IDX37.2.5-1: s ç {tʲ,x} → ts x ʃ
+{s;ç;tʲ;x} > {t͡s;x;ʃ;ʃ}
+$ IDX37.2.5-2 UNCONVERTED (more than one slash): m → w (Crow seems to have gained a phonemic /m/ after this, however)
+$ IDX37.2.5-3 UNCONVERTED (modifier without base: ʲ): L(ʲ) → r
+$ IDX37.2.5-4 UNCONVERTED (unknown character 'ı'): ã ı̃ ũ → a i u
+$ NOTE (Index): Phonemic vowel length was gained somehow.
+$ IDX37.2.5-5 UNCONVERTED (index digit): wt → wV0tV0
+$ IDX37.2.5-6 UNCONVERTED (environment without exactly one _): t → ∅ / _k, when medial
+
+~Proto-Crow-Hidatsa

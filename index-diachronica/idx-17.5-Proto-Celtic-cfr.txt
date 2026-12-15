@@ -1,0 +1,55 @@
+$= Proto-Indo-European
+$ idx-17.5-Proto-Celtic-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Proto-Celtic
+$ Extracted from: Index Diachronica, section 17.5 "Proto-Indo-European to Proto-Celtic" - https://chridd.nfshost.com/diachronica/all#Proto-Celtic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   dhokarena56, from Matasović (2009), Etymological Dictionary of Proto-Celtic (ed. Lubotsky).
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 25 in the Index; 14 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): “PIE Dialectal”
+$ IDX17.5-1: — h1e h2e h3e → e a o  [— in the Index: belongs with the preceding note]
+{h e;χ e;xʷ e} > {e;a;o}
+$ IDX17.5-2: — eh1 eh2 eh3 → eː aː oː  [— in the Index: belongs with the preceding note]
+{e h;e χ;e xʷ} > {eː;aː;oː}
+$ IDX17.5-3 UNCONVERTED (contains '!'): — H → a / C_C ! #_
+$ IDX17.5-4: — SS → sː  [— in the Index: belongs with the preceding note]
+$ DIASIM-REJECTED (Tried to parse illegitimate phone symbol : s?): [-son,-cont,-delrel] [-son,-cont,-delrel] > sː
+$ IDX17.5-5 UNCONVERTED (class letter H has no fixed definition): — ∅ → a / CR_HC
+$ IDX17.5-6 UNCONVERTED (class letter H has no fixed definition): — H → ∅ / V_C when pretonic
+$ IDX17.5-7 UNCONVERTED (class letter H has no fixed definition): — H → a / #R_C
+$ IDX17.5-8 UNCONVERTED (unknown character 'Ḱ'): — Ḱ → K
+$ NOTE (Index): Early Proto-Celtic
+$ IDX17.5-9: — ɡʷ → b  [— in the Index: belongs with the preceding note]
+ɡʷ > b
+$ IDX17.5-10: — h → ∅ / C_  [— in the Index: belongs with the preceding note]
+h > ∅ / [-syl] __
+$ IDX17.5-11 UNCONVERTED (environment without exactly one _): — ∅ → i / C{l,r}S
+$ IDX17.5-12 UNCONVERTED (contains '”'): — e → a / _Ra (short a only), though “[t]he e was often restored by analogy”
+$ IDX17.5-13: — ∅ → a / C_RC  [— in the Index: belongs with the preceding note]
+∅ > a / [-syl] __ [+son,-syl] [-syl]
+$ IDX17.5-14 UNCONVERTED (contains '”'): — H → ∅ / “if not in a syllabic position”
+$ IDX17.5-15 UNCONVERTED (contains '…'): — p…kʷ → kʷ…kʷ
+$ IDX17.5-16: — eː → iː  [— in the Index: belongs with the preceding note]
+eː > iː
+$ IDX17.5-17 UNCONVERTED (environment without exactly one _): — oː → uː / in U#
+$ IDX17.5-18: — Vː → V[-long] / _RC  [— in the Index: belongs with the preceding note]
+[+syl,+long] > [-long] / __ [+son,-syl] [-syl]
+$ IDX17.5-19 UNCONVERTED (index digit): — C1C2 → xC2 / if C2 was a plosive or s
+$ IDX17.5-20: — p → b / _{r,l}  [— in the Index: belongs with the preceding note]
+p > b / __ {r;l}
+$ NOTE (Index): Late Proto-Celtic
+$ IDX17.5-21: — p → w / B_N  [— in the Index: belongs with the preceding note]
+p > w / [+syl,+back] __ [+nas,-syl]
+$ IDX17.5-22: — p → f  [— in the Index: belongs with the preceding note]
+p > f
+$ IDX17.5-23: — oː ej → aː eː  [— in the Index: belongs with the preceding note]
+{oː;e j} > {aː;eː}
+$ IDX17.5-24: — e → o / _w  [— in the Index: belongs with the preceding note]
+e > o / __ w
+$ IDX17.5-25: — u → o / _wO  [— in the Index: belongs with the preceding note]
+u > o / __ w [-son]
+
+~Proto-Celtic

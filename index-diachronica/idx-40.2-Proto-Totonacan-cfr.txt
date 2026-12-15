@@ -1,0 +1,25 @@
+$= Proto-Totozoquean
+$ idx-40.2-Proto-Totonacan-cfr.txt
+$ DiaSim minicascade: Proto-Totozoquean to Proto-Totonacan
+$ Extracted from: Index Diachronica, section 40.2 "Proto-Totozoquean to Proto-Totonacan" - https://chridd.nfshost.com/diachronica/all#Proto-Totonacan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Brown, Cecil H., David Beck, Grzegorz Kondrak, James K. Watters, and SÃ¸ren Wichmann, “Linking proto-Totonacan and proto-Mixe-Zoquean”. <http://www.ualberta.ca/~dbeck/TzEILNXI.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 5 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX40.2-1: ʔ → ∅
+ʔ > ∅
+$ IDX40.2-2: nʲ tʲ kʲ k → l tʃ k q
+{nʲ;tʲ;kʲ;k} > {l;t͡ʃ;k;q}
+$ IDX40.2-3 UNCONVERTED (contains '!'): h → ∅ / ! #_
+$ IDX40.2-4: j → t
+j > t
+$ IDX40.2-5: o o̰ → u ṵ
+{o;o̰} > {u;ṵ}
+$ IDX40.2-6: {ə,ɔ} {ə̰,ɔ̰} → a a̰
+{ə;ɔ;ə̰;ɔ̰} > {a;a;a̰;a̰}
+$ IDX40.2-7 UNCONVERTED (unequal numbers of inputs and outputs): {e,ɨ} {ḛ ɨ̰} → i ḭ
+
+~Proto-Totonacan

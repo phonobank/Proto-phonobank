@@ -1,0 +1,25 @@
+$= Proto-Arawá
+$ idx-22.4-Jarawara-cfr.txt
+$ DiaSim minicascade: Proto-Arawá to Jarawara
+$ Extracted from: Index Diachronica, section 22.4 "Proto-Arawá to Jarawara" - https://chridd.nfshost.com/diachronica/all#Jarawara
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   chris_notts & Pogostick Man, the latter citing Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. Anthropological Linguistics 46(1):1 – 83
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 4 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX22.4-1 UNCONVERTED (unknown character 'ɓ'): ɓ → b / #_
+$ IDX22.4-2 UNCONVERTED (unknown character 'ɓ'): ɓ → f / medially
+$ IDX22.4-3 UNCONVERTED (unknown character 'ɗ'): ɗ → t
+$ IDX22.4-4: p(ʰ) {tʰ,d} → ɸ t
+{pʰ;p;tʰ;d} > {ɸ;ɸ;t;t}
+$ IDX22.4-5: kʰ ɡ → k w
+{kʰ;ɡ} > {k;w}
+$ IDX22.4-6: dz → ɟ
+d͡z > ɟ
+$ IDX22.4-7 UNCONVERTED (optional element outside the environment): {ts(ʰ),tʃ} → s
+$ IDX22.4-8: ʔ → ∅
+ʔ > ∅
+
+~Jarawara

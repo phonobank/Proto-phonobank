@@ -1,0 +1,24 @@
+$= Proto-Ohio-Valley
+$ idx-37.2.7.3-Tutelo-cfr.txt
+$ DiaSim minicascade: Proto-Ohio-Valley to Tutelo
+$ Extracted from: Index Diachronica, section 37.2.7.3 "Proto-Ohio-Valley to Tutelo" - https://chridd.nfshost.com/diachronica/all#Tutelo
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wolff, Hans (1950), “Comparative Siouan I”. International Journal of American Linguistics 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” International Journal of American Linguistics 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. International Journal of American Linguistics 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 2 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text. Changes appended with an asterisk are putative; there was a seeming lack of material for this language, so I’ve attempted to do some tracking work from the examples given in the text.
+$ IDX37.2.7.3-1 UNCONVERTED (variable outcome {..} in output): p → {p,b,m,w} / _C
+$ IDX37.2.7.3-2: L → l
+[+son,+cons,-nas,-syl] > l
+$ IDX37.2.7.3-3 UNCONVERTED (modifier without base: ᵑ): k → ᵑk / _ʔ
+$ IDX37.2.7.3-4: ʔ → ∅ / C_
+ʔ > ∅ / [-syl] __
+$ IDX37.2.7.3-5 UNCONVERTED (index digit): mn → mV0nV0 / #_ (in morphemes)
+$ IDX37.2.7.3-6 UNCONVERTED (index digit): sn → sV0nV0
+$ IDX37.2.7.3-7 UNCONVERTED (class letter in output): ∅ → V / k_m
+$ IDX37.2.7.3-8 UNCONVERTED (contains '”'): s → ʃ / ”V_k
+
+~Tutelo

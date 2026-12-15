@@ -1,0 +1,28 @@
+$= Proto-Central Salish
+$ idx-35.1.14-Sqamish-cfr.txt
+$ DiaSim minicascade: Proto-Central Salish to Sqamish
+$ Extracted from: Index Diachronica, section 35.1.14 "Proto-Central Salish to Sqamish" - https://chridd.nfshost.com/diachronica/all#Sqamish
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 3 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX35.1.14-1: n → ∅ / mʔ_
+n > ∅ / m ʔ __
+$ IDX35.1.14-2: lʲ → j
+lʲ > j
+$ IDX35.1.14-3: xʲ → ʃ
+xʲ > ʃ
+$ IDX35.1.14-4 UNCONVERTED (class letter in output): ʔR → Rʔ / V3_V
+$ IDX35.1.14-5 UNCONVERTED (index digit): u1 → {u1,ə1}
+$ IDX35.1.14-6 UNCONVERTED (contains '~'): {u3~ə3} → ə3
+$ IDX35.1.14-7 UNCONVERTED (contains '~'): {a3~ə3} → {a3,ə3}
+$ IDX35.1.14-8 UNCONVERTED (contains '~'): {a3~i3} → i3
+$ IDX35.1.14-9 UNCONVERTED (contains '~'): {a1~i1} → i1
+$ IDX35.1.14-10 UNCONVERTED (contains '~'): {i3~e3} → {ə3,i3}
+$ IDX35.1.14-11 UNCONVERTED (contains '~'): {i3~ə1} → i3
+$ IDX35.1.14-12 UNCONVERTED (contains '~'): {i1~ə1} → {i1,∅}
+
+~Sqamish

@@ -1,0 +1,27 @@
+$= Proto-rGyalrongic
+$ idx-36.3.2.2.3-Pati-cfr.txt
+$ DiaSim minicascade: Proto-rGyalrongic to Pati
+$ Extracted from: Index Diachronica, section 36.3.2.2.3 "Proto-rGyalrongic to Pati" - https://chridd.nfshost.com/diachronica/all#Pati
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 5 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: These changes are likely very incomplete. The source did not have much to say about this language.
+$ NOTE (Index): Initials:
+$ IDX36.3.2.2.3-1: d → l
+d > l
+$ IDX36.3.2.2.3-2 UNCONVERTED (contains '.'): ts dʒ NTS → {s,tʃ.} tʃ. m
+$ IDX36.3.2.2.3-3: s → ʃ / _n
+s > ʃ / __ n
+$ NOTE (Index): Rhymes:
+$ IDX36.3.2.2.3-4: n → ∅ / a_
+n > ∅ / a __
+$ IDX36.3.2.2.3-5: im it ik is ij → em u e es e
+{i m;i t;i k;i s;i j} > {e m;u;e;e s;e}
+$ IDX36.3.2.2.3-6: uk → o
+u k > o
+
+~Pati

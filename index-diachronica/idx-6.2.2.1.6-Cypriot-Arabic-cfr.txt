@@ -1,0 +1,72 @@
+$= Classical Arabic
+$ idx-6.2.2.1.6-Cypriot-Arabic-cfr.txt
+$ DiaSim minicascade: Classical Arabic to Cypriot Arabic
+$ Extracted from: Index Diachronica, section 6.2.2.1.6 "Classical Arabic to Cypriot Arabic" - https://chridd.nfshost.com/diachronica/all#Cypriot-Arabic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Borg, Alexander (1985), Cypriot Arabic
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 38 in the Index; 18 converted to DiaSim rules; 20 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Changes may not be in chronological order.
+$ IDX6.2.2.1.6-1 UNCONVERTED (feature not mapped: []): S[+ voice] → S[- voice]
+$ IDX6.2.2.1.6-2: q → k
+q > k
+$ IDX6.2.2.1.6-3 UNCONVERTED (unequal numbers of inputs and outputs): S → [+ voice] / {V,R}_V
+$ IDX6.2.2.1.6-4 UNCONVERTED (unequal numbers of inputs and outputs): S → [+ voice] / V_R
+$ NOTE (Index): {θ,ð} {f,v} {x,ɣ} voicing neutralized “in contact with other fricatives”
+$ IDX6.2.2.1.6-5 UNCONVERTED (class letter in output): S → F / _S
+$ IDX6.2.2.1.6-6: f θ → p t / F_
+{f;θ} > {p;t} / [-son,+cont] __
+$ IDX6.2.2.1.6-7: k x → c ç / _{j,E}
+{k;x} > {c;ç} / __ {j;[+syl,+front]}
+$ IDX6.2.2.1.6-8: {l,n}j → jː
+$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): {l;n} j > jː
+$ IDX6.2.2.1.6-9 UNCONVERTED (environment without exactly one _): j → c / {O,r}
+$ IDX6.2.2.1.6-10 UNCONVERTED (contains '$'): j → ∅ / Ck_$
+$ IDX6.2.2.1.6-11: nx → xː
+n x > xː
+$ IDX6.2.2.1.6-12 UNCONVERTED (contains '!'): ∅ → F / N_{O,r} ! m_f
+$ IDX6.2.2.1.6-13: {ðˤ,dˤ} → ð
+{ðˤ;dˤ} > {ð;ð}
+$ IDX6.2.2.1.6-14: tˤ sˤ → s t
+{tˤ;sˤ} > {s;t}
+$ IDX6.2.2.1.6-15: ʔ h → ∅ x
+{ʔ;h} > {∅;x}
+$ IDX6.2.2.1.6-16 UNCONVERTED (contains '$'): ∅ → i / #al$_z
+$ IDX6.2.2.1.6-17: dʒ → z
+d͡ʒ > z
+$ IDX6.2.2.1.6-18: ɣ ħ → ʕ x
+{ɣ;ħ} > {ʕ;x}
+$ IDX6.2.2.1.6-19 UNCONVERTED (contains '%'): w → v / _%
+$ IDX6.2.2.1.6-20: wː → v
+wː > v
+$ IDX6.2.2.1.6-21: j(ː) → ∅ / V_E
+{jː;j} > {∅;∅} / [+syl] __ [+syl,+front]
+$ IDX6.2.2.1.6-22: uː iː → oː eː / _ʕ
+{uː;iː} > {oː;eː} / __ ʕ
+$ IDX6.2.2.1.6-23: uː iː → oː eː / ʕ_
+{uː;iː} > {oː;eː} / ʕ __
+$ IDX6.2.2.1.6-24 UNCONVERTED (modifier without base: ˤ): i → a / Cˤ_{q,ɣ,ʕ}
+$ IDX6.2.2.1.6-25 UNCONVERTED (modifier without base: ˤ): i → a / {q,ɣ,ʕ}_Cˤ
+$ IDX6.2.2.1.6-26 UNCONVERTED (environment without exactly one _): a → i / _C(C), when stressed
+$ IDX6.2.2.1.6-27: u → o / _{ʕ,ɣ,x,r}
+u > o / __ {ʕ;ɣ;x;r}
+$ IDX6.2.2.1.6-28: u → o / {ʕ,ɣ,x,r}_
+u > o / {ʕ;ɣ;x;r} __
+$ IDX6.2.2.1.6-29 UNCONVERTED (contains '%'): {u,a,i} → ∅ / _%, when stressed (short only)
+$ NOTE (Index): Epenthesis in medial CCC clusters, often so that the syllable break is between the second and third consonants
+$ IDX6.2.2.1.6-30: uː iː → u i
+{uː;iː} > {u;i}
+$ IDX6.2.2.1.6-31 UNCONVERTED (feature not mapped: [+dorsal]): a → a / _C[+ dorsal]
+$ IDX6.2.2.1.6-32 UNCONVERTED (modifier without base: ː): a → e / _(C)(C)i(ː)
+$ IDX6.2.2.1.6-33 UNCONVERTED (contains '!'): aː → a / ! _#
+$ IDX6.2.2.1.6-34 UNCONVERTED (variable outcome {..} in output): a → {u,o} / P_
+$ IDX6.2.2.1.6-35 UNCONVERTED (variable outcome {..} in output): a → {u,o} / _P
+$ IDX6.2.2.1.6-36 UNCONVERTED (environment without exactly one _): a → ∅ / _t, in the feminine ending
+$ IDX6.2.2.1.6-37: aːʔ → e / E(C)(C)_#
+aː ʔ > e / [+syl,+front] ( [-syl] ) ( [-syl] ) __ #
+$ IDX6.2.2.1.6-38 UNCONVERTED (modifier without base: ˤ): aː → a / {Cˤ,w}_#
+
+~Cypriot-Arabic

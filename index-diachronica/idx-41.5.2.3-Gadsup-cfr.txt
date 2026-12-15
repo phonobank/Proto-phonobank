@@ -1,0 +1,21 @@
+$= Proto-Kainantu
+$ idx-41.5.2.3-Gadsup-cfr.txt
+$ DiaSim minicascade: Proto-Kainantu to Gadsup
+$ Extracted from: Index Diachronica, section 41.5.2.3 "Proto-Kainantu to Gadsup" - https://chridd.nfshost.com/diachronica/all#Gadsup
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http://www.ethnologue.com/17/subgroups/gorokan/>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 2 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX41.5.2.3-1: N → ∅ / _N
+[+nas,-syl] > ∅ / __ [+nas,-syl]
+$ IDX41.5.2.3-2 UNCONVERTED (unequal numbers of inputs and outputs): N → [+ same POA] / _C
+$ IDX41.5.2.3-3: nw nr → mb nd
+{n w;n r} > {m b;n d}
+$ IDX41.5.2.3-4 UNCONVERTED (class letter Y has no fixed definition): {D,Y} → ∅ / _n
+$ IDX41.5.2.3-5 UNCONVERTED (unequal numbers of inputs and outputs): YO[+ voice] YO[- voice] → Y t
+$ IDX41.5.2.3-6 UNCONVERTED (unequal numbers of inputs and outputs): DO[+ voice] DO[- voice] → nd nt
+
+~Gadsup

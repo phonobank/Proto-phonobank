@@ -1,0 +1,25 @@
+$= Pre-Proto-Bantu
+$ idx-30.1.2-Proto-Manenguba-cfr.txt
+$ DiaSim minicascade: Pre-Proto-Bantu to Proto-Manenguba
+$ Extracted from: Index Diachronica, section 30.1.2 "Pre-Proto-Bantu to Proto-Manenguba" - https://chridd.nfshost.com/diachronica/all#Proto-Manenguba
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hedinger, Robert (1987), The Manenguba Languages (Bantu A.15, Mbo Cluster) of Cameroon
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 2 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: In Hedinger’s notation, an apostrophe indicates a lenis consonant in Pre-Proto-Bantu.
+$ NOTE (Index): *ɟ may have turned into one of {c,(n)z}?
+$ IDX30.1.2-1 UNCONVERTED (contains '’'): ’p ’t ’d/d2 c {’ɟ} ’k ɡ → f l ɟ s ∅ {w,∅} {k,w} / in C1 position
+$ IDX30.1.2-2 UNCONVERTED (feature not mapped: []): N[+ lenis] → N[- lenis] / in C1 position
+$ IDX30.1.2-3 UNCONVERTED (contains '’'): p t ’t {’d,d2} c k ’k → b d l {l,∅} ɟ ɡ ∅ / in C2 position
+$ IDX30.1.2-4 UNCONVERTED (contains '’'): ’m m ’n n {’ɲ,ɲ} ŋ → m {ᵐb,m} n {ⁿd,n} ɲ {ᵑɡ,ŋ} / in C2 position
+$ IDX30.1.2-5: {u,o} {ɛ,e,i} → w j / C_a in noun roots
+{u;o;ɛ;e;i} > {w;w;j;j;j} / [-syl] __ a i n n o u n r o o t͡s
+$ IDX30.1.2-6: {u,o} {ɛ,e,i} → w j / C_(a) in verb roots
+{u;o;ɛ;e;i} > {w;w;j;j;j} / [-syl] __ ( a ) i n v e r b r o o t͡s
+$ IDX30.1.2-7 UNCONVERTED (contains '$'): {u,o} {ɛ,e,i} → w j / C_$V in noun class prefixes
+$ IDX30.1.2-8 UNCONVERTED (contains '?'): f → h (perhaps not in all languages?)
+
+~Proto-Manenguba

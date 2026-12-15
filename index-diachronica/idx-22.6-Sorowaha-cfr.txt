@@ -1,0 +1,24 @@
+$= Proto-Arawá
+$ idx-22.6-Sorowaha-cfr.txt
+$ DiaSim minicascade: Proto-Arawá to Sorowahá
+$ Extracted from: Index Diachronica, section 22.6 "Proto-Arawá to Sorowahá" - https://chridd.nfshost.com/diachronica/all#Sorowahá
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. Anthropological Linguistics 46(1):1 – 83
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 3 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX22.6-1: e → ɨ / _#
+e > ɨ / __ #
+$ IDX22.6-2 UNCONVERTED (environment without exactly one _): e → a / else
+$ IDX22.6-3 UNCONVERTED (optional element outside the environment): {p(ʰ),ɓ} → h
+$ IDX22.6-4 UNCONVERTED (unknown character 'ɗ'): ɗ → d / #_
+$ IDX22.6-5 UNCONVERTED (nested or unclosed braces): {tʰ,ɗ → t
+$ IDX22.6-6: kʰ → k
+kʰ > k
+$ IDX22.6-7: ts(ʰ) → s
+{t͡sʰ;t͡s} > {s;s}
+$ IDX22.6-8 UNCONVERTED (contains '?'): ʔ → ∅ / #_, possibly everywhere?
+
+~Sorowaha

@@ -1,0 +1,18 @@
+$= Proto-Mayan
+$ idx-27.9-Tzeltalan-cfr.txt
+$ DiaSim minicascade: Proto-Mayan to Tzeltalan
+$ Extracted from: Index Diachronica, section 27.9 "Proto-Mayan to Tzeltalan" - https://chridd.nfshost.com/diachronica/all#Tzeltalan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Proto-Mayan language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&oldid=571518268>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 2 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX27.9-1 UNCONVERTED (optional element in output): q(ʼ) → k(ʼ)
+$ IDX27.9-2: ŋ → n
+ŋ > n
+$ IDX27.9-3: aː eː oː → ɨ i u
+{aː;eː;oː} > {ɨ;i;u}
+
+~Tzeltalan

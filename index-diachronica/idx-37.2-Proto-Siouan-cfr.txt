@@ -1,0 +1,27 @@
+$= Proto-Siouan-Iroquoian
+$ idx-37.2-Proto-Siouan-cfr.txt
+$ DiaSim minicascade: Proto-Siouan-Iroquoian to Proto-Siouan
+$ Extracted from: Index Diachronica, section 37.2 "Proto-Siouan-Iroquoian to Proto-Siouan" - https://chridd.nfshost.com/diachronica/all#Proto-Siouan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Chafe, Wallace L. (1964), “Another Look at Siouan and Iroquoian”. American Anthropologist New Series, 66:852 – 862; and from cedh aumdmanh’s Iroquoian changes
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 6 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.2-1 UNCONVERTED (unknown character 'ı'): ẽ õ → ı̃ ũ
+$ IDX37.2-2: {t,h} → ∅ / s_
+{t;h} > {∅;∅} / s __
+$ IDX37.2-3: h → ∅ / V_C
+h > ∅ / [+syl] __ [-syl]
+$ IDX37.2-4: s → ∅ / h_
+s > ∅ / h __
+$ IDX37.2-5: θ → r
+θ > r
+$ IDX37.2-6: ʔ → ∅ / V_
+ʔ > ∅ / [+syl] __
+$ IDX37.2-7: x → ç / _{i,u}
+x > ç / __ {i;u}
+$ NOTE (Index): Also, apparently /tʲ/ got picked up and added to the phonology somewhere along the line, but the circumstances are unclear
+
+~Proto-Siouan

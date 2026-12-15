@@ -1,0 +1,75 @@
+$= Proto-North Sarawak
+$ idx-10.2.6.1-Kiput-cfr.txt
+$ DiaSim minicascade: Proto-North Sarawak to Kiput
+$ Extracted from: Index Diachronica, section 10.2.6.1 "Proto-North Sarawak to Kiput" - https://chridd.nfshost.com/diachronica/all#Kiput
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Blust, Robert (2002), “Kiput Historical Phonology”. Oceanic Linguistics 41(2):384 – 438
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 39 in the Index; 21 converted to DiaSim rules; 18 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Stress reassignment to the final syllable
+$ IDX10.2.6.1-1: ʔ → ∅ / V_V
+ʔ > ∅ / [+syl] __ [+syl]
+$ IDX10.2.6.1-2 UNCONVERTED (contains '”'): k → ∅ / V_V “(in some forms)”
+$ IDX10.2.6.1-3: ai au → ai̯ au̯ / _#
+{a i;a u} > {a i̯;a u̯} / __ #
+$ IDX10.2.6.1-4: ə → a / _ʔ#
+ə > a / __ ʔ #
+$ IDX10.2.6.1-5 UNCONVERTED (contains '…'): ai au → ɛː ɔː / _…#
+$ IDX10.2.6.1-6: i u → əi̯ əu̯ / _#
+{i;u} > {ə i̯;ə u̯} / __ #
+$ IDX10.2.6.1-7: ∅ → h / a_#
+∅ > h / a __ #
+$ IDX10.2.6.1-8: s → ∅ / V_V (sporadic)
+s > ∅ / [+syl] __ [+syl] ( s p o r a d i c )
+$ IDX10.2.6.1-9 UNCONVERTED (index digit): V0V0 → V0
+$ IDX10.2.6.1-10 UNCONVERTED (environment without exactly one _): ə → ∅ / adjacent to a vowel
+$ IDX10.2.6.1-11 UNCONVERTED (contains '”'): V[+stress] → Vː / _C# ! V = ə and/or C = h “(applies to diphthongal nuclei as well a[s] monophthongs)”
+$ IDX10.2.6.1-12 UNCONVERTED (contains '!'): ʀ → {l,ɾ} / ! _# (the latter is more common)
+$ IDX10.2.6.1-13 UNCONVERTED (contains '!'): l → ∅ / ! _# (irregular)
+$ IDX10.2.6.1-14 UNCONVERTED (contains '”'): u → əw / _V “(also cases of (C)u → w /__V)”
+$ IDX10.2.6.1-15 UNCONVERTED (contains '”'): i → əj / _V “(also cases of (C)i → j /__V)”
+$ IDX10.2.6.1-16: w j → v ɟ
+{w;j} > {v;ɟ}
+$ IDX10.2.6.1-17: iu̯ → ui̯
+i u̯ > u i̯
+$ IDX10.2.6.1-18: s → ∅ / _#
+s > ∅ / __ #
+$ IDX10.2.6.1-19 UNCONVERTED (contains '!'): i u → ɛ ɔ / _C# ! _P (sporadic)
+$ IDX10.2.6.1-20 UNCONVERTED (contains '”'): ʀ → ʔ / _# “(in a handful of forms)”
+$ IDX10.2.6.1-21: ʀ → ɾ
+ʀ > ɾ
+$ IDX10.2.6.1-22 UNCONVERTED (contains '”'): a → i / O[+voiced]…_(C)# “(blocked if there was an intervening nasal, and sometimes if there was an intervening voiceless stop or liquid)”
+$ IDX10.2.6.1-23: i u → əi̯ əu̯ / _(ʔ)#
+{i;u} > {ə i̯;ə u̯} / __ ( ʔ ) #
+$ IDX10.2.6.1-24 UNCONVERTED (contains '!'): əi̯ əu̯ → ai̯ au̯ / ! O[+voiced] earlier in the word
+$ IDX10.2.6.1-25: bʱ {dʱ,dzʱ} ɡʱ → f s k
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;d͡zʱ;ɡʱ} > {f;s;s;k}
+$ IDX10.2.6.1-26: f → s
+f > s
+$ IDX10.2.6.1-27: v ɡ ɟ → f k c / V_V
+{v;ɡ;ɟ} > {f;k;c} / [+syl] __ [+syl]
+$ IDX10.2.6.1-28: v ɟ → f c / #_
+{v;ɟ} > {f;c} / # __
+$ IDX10.2.6.1-29 UNCONVERTED (contains '“'): {i,ɛ} {u,ɔ} → iə̯ uə̯ / _{k,ŋ}# “(and also sporadically before final *t and *n and some other consonants)
+$ IDX10.2.6.1-30: k ŋ → ʔ ∅ / Və̯_#
+{k;ŋ} > {ʔ;∅} / [+syl] ə̯ __ #
+$ IDX10.2.6.1-31 UNCONVERTED (contains '”'): ə → {ə,a} / _C# “(free variants)”
+$ IDX10.2.6.1-32 UNCONVERTED (class letter in output): NS[-voice] → Sː
+$ NOTE (Index): “Numerous different possible reflexes of NS[+voice] clusters”
+$ IDX10.2.6.1-33 UNCONVERTED (contains '”'): (C)V → ∅ / #_C… “(irregular)”
+$ IDX10.2.6.1-34: n → l / #_
+n > l / # __
+$ IDX10.2.6.1-35: ə → ∅ / #_
+ə > ∅ / # __
+$ IDX10.2.6.1-36: {l,ɾ} → n / _#
+{l;ɾ} > {n;n} / __ #
+$ IDX10.2.6.1-37 UNCONVERTED (not exactly one arrow (chain or prose)): dz → d / #_ (though sometimes → {s,ɟ})
+$ IDX10.2.6.1-38: {s,c} → t / _V{s,c}V
+{s;c} > {t;t} / __ [+syl] {s;c} [+syl]
+$ IDX10.2.6.1-39: b d → p t / _#
+{b;d} > {p;t} / __ #
+
+~Kiput

@@ -1,0 +1,37 @@
+$= Proto-rGyalrongic
+$ idx-36.3.2.2.2-lCog-Rtse-cfr.txt
+$ DiaSim minicascade: Proto-rGyalrongic to lCog Rtse
+$ Extracted from: Index Diachronica, section 36.3.2.2.2 "Proto-rGyalrongic to lCog Rtse" - https://chridd.nfshost.com/diachronica/all#lCog-Rtse
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 15 in the Index; 7 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Initials:
+$ IDX36.3.2.2.2-1 UNCONVERTED (optional element in output): (N)p Nb sP çp çb pr br {p,b}j → (m)pʰ (m)p sp ʝb çp br pʰj pʰj
+$ IDX36.3.2.2.2-2 UNCONVERTED (optional element in output): (N)t (N)d st sd KT çT tr dr çtr → (N)tʰ mt zd st kt çt(j) trh tr çtr
+$ IDX36.3.2.2.2-3 UNCONVERTED (optional element in output): (P)ɡ sɡ çK Nɡ k sk rk (s)ɡj (ʔ)kj → (p)k sk çk mk kʰ zɡ Nɡ (s)kj (ʔ)kʰj
+$ IDX36.3.2.2.2-4 UNCONVERTED (optional element in output): Nkj (s)ɡr Kç kr skr ɡr → mɡj (s)kr ɡçkr kʰr zɡr Nɡr
+$ IDX36.3.2.2.2-5: K → ʔ / _s
+[+cons,+hi,+back,-syl] > ʔ / __ s
+$ IDX36.3.2.2.2-6 UNCONVERTED (feature not mapped: []): C[+ sibilant] → s / _w
+$ IDX36.3.2.2.2-7: N P K → m p k / _ç
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl];[+lab,-syl];[+cons,+hi,+back,-syl]} > {m;p;k} / __ ç
+$ IDX36.3.2.2.2-8: l → ∅ / #ç_
+l > ∅ / # ç __
+$ IDX36.3.2.2.2-9 UNCONVERTED (optional element in output): ts (r)dz dzl dʒ NTS PTS Kts KTS sTS çTS → tsʰ (r)ts Ndz tsl ts ptç ktç kts sts {s,ç}ts
+$ IDX36.3.2.2.2-10: LTS → ldʒ
+[+son,+cons,-nas,-syl] [-son,-cont,-delrel,-voi] [-son,-cont,-delrel] > l d͡ʒ
+$ IDX36.3.2.2.2-11: N → m / _{ŋ,ɲ}
+[+nas,-syl] > m / __ {ŋ;ɲ}
+$ IDX36.3.2.2.2-12 UNCONVERTED (environment without exactly one _): *w → ʔ / something to do either with back vowels or prefixes
+$ NOTE (Index): Rhymes:
+$ IDX36.3.2.2.2-13: uŋ → ak
+u ŋ > a k
+$ IDX36.3.2.2.2-14 UNCONVERTED (variable outcome {..} in output): om → {o,a}m
+$ IDX36.3.2.2.2-15: ew iw → i jo
+{e w;i w} > {i;j o}
+
+~lCog-Rtse

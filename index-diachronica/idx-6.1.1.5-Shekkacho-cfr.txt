@@ -1,0 +1,48 @@
+$= North Omotic
+$ idx-6.1.1.5-Shekkacho-cfr.txt
+$ DiaSim minicascade: North Omotic to Shekkacho
+$ Extracted from: Index Diachronica, section 6.1.1.5 "North Omotic to Shekkacho" - https://chridd.nfshost.com/diachronica/all#Shekkacho
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 22 in the Index; 13 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.1.1.5-1: b → w / V_V
+b > w / [+syl] __ [+syl]
+$ IDX6.1.1.5-2: pʼ → p / V_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): pʼ > p / [+syl] __
+$ IDX6.1.1.5-3: pʼ → b
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): pʼ > b
+$ IDX6.1.1.5-4: z → j / {#,V}_
+z > j / {#;[+syl]} __
+$ IDX6.1.1.5-5: z → dʒː / Vj_
+z > d͡ʒː / [+syl] j __
+$ IDX6.1.1.5-6: zː → dʒː
+zː > d͡ʒː
+$ IDX6.1.1.5-7 UNCONVERTED (contains '!'): s → ʃ / ! V_
+$ IDX6.1.1.5-8: tsʼ → tʃʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > t͡ʃʼ
+$ IDX6.1.1.5-9 UNCONVERTED (index digit): x1 → k
+$ IDX6.1.1.5-10 UNCONVERTED (index digit): x2 → ∅ / V_V
+$ IDX6.1.1.5-11: ʒ → ʃ / #_
+ʒ > ʃ / # __
+$ IDX6.1.1.5-12 UNCONVERTED (contains '$'): {s3,ts,ʒ} → s / _$#
+$ IDX6.1.1.5-13: ts → ʃ / V_
+t͡s > ʃ / [+syl] __
+$ IDX6.1.1.5-14 UNCONVERTED (index digit): s3 → ʃ / #_
+$ IDX6.1.1.5-15 UNCONVERTED (contains '$'): s3 → s / V_$#
+$ IDX6.1.1.5-16 UNCONVERTED (index digit): s2 → ʃ
+$ IDX6.1.1.5-17 UNCONVERTED (index digit): s2 → {s,tʃː} / V_
+$ IDX6.1.1.5-18 UNCONVERTED (variable outcome {..} in output): h1 → {h,∅} / #_
+$ IDX6.1.1.5-19: h2 → w / #_
+χ > w / # __
+$ IDX6.1.1.5-20: l → d / #_VC
+l > d / # __ [+syl] [-syl]
+$ IDX6.1.1.5-21: l → n / #_Vb
+l > n / # __ [+syl] b
+$ IDX6.1.1.5-22: dʼ → tʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʼ > tʼ
+
+~Shekkacho

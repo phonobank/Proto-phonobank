@@ -1,0 +1,27 @@
+$= Proto-Tacanan
+$ idx-25.1.3-Reyesano-cfr.txt
+$ DiaSim minicascade: Proto-Tacanan to Reyesano
+$ Extracted from: Index Diachronica, section 25.1.3 "Proto-Tacanan to Reyesano" - https://chridd.nfshost.com/diachronica/all#Reyesano
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Key, Mary Ritchie (1968), Comparative Tacanan Phonology with Cavineña Phonology and Notes on Pano-Tacanan Relationship
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 6 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX25.1.3-1: k → kʷ
+k > kʷ
+$ IDX25.1.3-2 UNCONVERTED (modifier without base: ᵐ): b d → ᵐb ⁿdz
+$ IDX25.1.3-3: ts → tʃ / #_
+t͡s > t͡ʃ / # __
+$ IDX25.1.3-4: tʃ ɕ → ts ʃ
+{t͡ʃ;ɕ} > {t͡s;ʃ}
+$ IDX25.1.3-5: ɕ x → ð h
+{ɕ;x} > {ð;h}
+$ IDX25.1.3-6 UNCONVERTED (contains '?'): w → β / _E ?
+$ IDX25.1.3-7: *ŕ → ∅
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): ŕ > ∅
+$ IDX25.1.3-8: j → tʃ / V_V
+j > t͡ʃ / [+syl] __ [+syl]
+
+~Reyesano

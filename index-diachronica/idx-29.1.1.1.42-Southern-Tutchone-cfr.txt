@@ -1,0 +1,23 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.42-Southern-Tutchone-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Southern Tutchone
+$ Extracted from: Index Diachronica, section 29.1.1.1.42 "Proto-Athabaskan to Southern Tutchone" - https://chridd.nfshost.com/diachronica/all#Southern-Tutchone
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 1 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.42-1 UNCONVERTED (class letter H has no fixed definition): TS {TŠ,TŠʷ} → TH TS
+$ IDX29.1.1.1.42-2 UNCONVERTED (more than one slash): K → TŠ (although /xʲ/ remained as such in a few dialects)
+$ IDX29.1.1.1.42-3 UNCONVERTED (class letter Q has no fixed definition): Q → K
+$ IDX29.1.1.1.42-4: e a → i e
+{e;a} > {i;e}
+$ IDX29.1.1.1.42-5 UNCONVERTED (variable outcome {..} in output): {ɑ,ə,ʊ} → {a,o}
+$ NOTE (Index): Most stem-final consonants lost, though some plain and labialized palatal reflexes have developed differently
+$ IDX29.1.1.1.42-6 UNCONVERTED (unequal numbers of inputs and outputs): Vˀ → V[+low tone]
+$ NOTE (Index): Acquisition of nasalized vowels and diphthongs /ɨ/ somehow develops
+$ IDX29.1.1.1.42-7 UNCONVERTED (contains ';'): A → F (some slight POA changes; alveolars become dentals, for instance)
+
+~Southern-Tutchone

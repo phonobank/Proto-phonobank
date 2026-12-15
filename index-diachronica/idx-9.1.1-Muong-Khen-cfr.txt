@@ -1,0 +1,38 @@
+$= Proto-Vietic
+$ idx-9.1.1-Muong-Khen-cfr.txt
+$ DiaSim minicascade: Proto-Vietic to Muong Khen
+$ Extracted from: Index Diachronica, section 9.1.1 "Proto-Vietic to Muong Khen" - https://chridd.nfshost.com/diachronica/all#Muong-Khen
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Thompson, Laurence C. (1976), “Proto-Viet-Muong Phonology”. Oceanic Linguistics Special Publications 13, Austroasiatic Studies II:1113 – 1203; Wikipedia contributors (2012). “Hanoi”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Hanoi&oldid=509052974>; Wikipedia contributors (2012), “Vietnamese Language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Special:Cite&page=Vietnamese_language&id=509331797>; Gage, William W. (1985), “Glottal Stops and Vietnamese Tonogenesis”. Oceanic Linguistics Special Publications 20:21 – 36; and Thompson, Laurence C. (1979?), “More on Viet-Muong Tonal Developments”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 7 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Tonogenesis Reg A B C d 1 mid level low rising1 high rising high rising 2 low falling high-mid2 high-mid2 high-mid2
+$ NOTE (Index): 1. “Constricted” (laryngealized?) 2. Terminates in a glottal stop if no final stop
+$ NOTE (Index): Presyllables don’t seem to have affected Muong much.
+$ NOTE (Index): Initials:
+$ IDX9.1.1-1: s → h
+s > h
+$ IDX9.1.1-2: cʰ → s
+cʰ > s
+$ IDX9.1.1-3 UNCONVERTED (contains '+'/'-' outside feature brackets): tʰ → h (Only seems to have occurred with first-register tones)
+$ IDX9.1.1-4 UNCONVERTED (contains '’'): {kʰ,ɡʱ} → x (Presyllables don’t seem to have affected this much)
+$ IDX9.1.1-5 UNCONVERTED (contains '+'/'-' outside feature brackets): m n → b d (Only seems to have occurred with first-register tones)
+$ IDX9.1.1-6: {pj,bj} {tj,dj} {cj,ɟj} → b d j
+{p j;b j;t j;d j;c j;ɟ j} > {b;b;d;d;j;j}
+$ IDX9.1.1-7 UNCONVERTED (contains '+'/'-' outside feature brackets): ɓ ɗ → b d (Only seems to have occurred with first-register tones)
+$ IDX9.1.1-8 UNCONVERTED (unequal numbers of inputs and outputs): {n̥j,nj,ɲ̊j,ɲj} → ɲ j
+$ IDX9.1.1-9: N[-voiced] W[-voiced] → N[+voiced] W[+voiced]
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl,-voi];[-syl,-cons,+son,-voi]} > {[+voi];[+voi]}
+$ IDX9.1.1-10 UNCONVERTED (optional element outside the environment): (h)ə{p,b} → t / _l
+$ IDX9.1.1-11: m → ∅ / _l
+m > ∅ / __ l
+$ IDX9.1.1-12: tɹ → tʰ
+t ɹ > tʰ
+$ NOTE (Index): Miscellanea:
+$ IDX9.1.1-13: w → ∅ / tʰV_k (conjectured)
+w > ∅ / tʰ [+syl] __ k ( c o n j e c t u r e d )
+
+~Muong-Khen

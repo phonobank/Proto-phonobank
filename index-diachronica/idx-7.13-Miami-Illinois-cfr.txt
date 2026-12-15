@@ -1,0 +1,41 @@
+$= Proto-Algonquian
+$ idx-7.13-Miami-Illinois-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Miami-Illinois
+$ Extracted from: Index Diachronica, section 7.13 "Proto-Algonquian to Miami-Illinois" - https://chridd.nfshost.com/diachronica/all#Miami-Illinois
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Costa, David J. (1991), “The Historical Phonology of Miami-Illinois Consonants”. International Journal of American Linguistics, 57:365 – 393
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 19 in the Index; 9 converted to DiaSim rules; 10 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.13-1 UNCONVERTED (environment without exactly one _): tʃ → t / in nominal suffixes
+$ IDX7.13-2 UNCONVERTED (environment without exactly one _): t → tʃ / in diminutives
+$ IDX7.13-3: s → ʃ / _i (not universal)
+s > ʃ / __ i ( n o t u n i v e r s a l )
+$ IDX7.13-4: s → ʃ / _iV
+s > ʃ / __ i [+syl]
+$ IDX7.13-5 UNCONVERTED (not exactly one arrow (chain or prose)): {θ,l} → r → l / V_V
+$ IDX7.13-6 UNCONVERTED (not exactly one arrow (chain or prose)): {θ,l} → r → n / #_ (and possibly in other places as well)
+$ IDX7.13-7 UNCONVERTED (not exactly one arrow (chain or prose)): {θ,l} → r → l
+$ IDX7.13-8 UNCONVERTED (contains '”'): mV[-long] → ∅ / #_{ʰC,s,ʃ} (allophonic, “optional”)
+$ IDX7.13-9: {ʔ,h}{ɬ,l} → hs
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : h}): {ʔ;h} {ɬ;l} > h s
+$ IDX7.13-10: {θ,l} → t / n_
+{θ;l} > {t;t} / n __
+$ IDX7.13-11: {θ,ʃ,tʃ,ç,x,ʔ} → h / _C
+{θ;ʃ;t͡ʃ;ç;x;ʔ} > {h;h;h;h;h;h} / __ [-syl]
+$ IDX7.13-12: C[-nas] → h / _k
+[-syl,-nas] > h / __ k
+$ IDX7.13-13: h → ʔ / _{s,ʃ}
+h > ʔ / __ {s;ʃ}
+$ IDX7.13-14 UNCONVERTED (environment without exactly one _): hs hʃ → sː ʃː / sporadic, usually {#,V[+front]}_
+$ IDX7.13-15: C[-voiced] → C[+voiced] / N_
+[-syl,-voi] > [+voi] / [+nas,-syl] __
+$ IDX7.13-16 UNCONVERTED (contains '?'): VNs VNʃ → V[+nas]z V[+nas]ʒ / not universal?
+$ IDX7.13-17 UNCONVERTED (modifier without base: ⁿ): S → ⁿS / #NV_ (sporadic)
+$ IDX7.13-18 UNCONVERTED (modifier without base: ⁿ): s ʃ → ⁿs ⁿʃ / U[-nas] (highly sporadic)
+$ IDX7.13-19: {h,ʔ} → ∅ / _m
+{h;ʔ} > {∅;∅} / __ m
+
+~Miami-Illinois

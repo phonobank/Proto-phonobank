@@ -1,0 +1,23 @@
+$= Proto-Gbe
+$ idx-30.3.1.1.7-Proto-Vhe-cfr.txt
+$ DiaSim minicascade: Proto-Gbe to Proto-Vhe
+$ Extracted from: Index Diachronica, section 30.3.1.1.7 "Proto-Gbe to Proto-Vhe" - https://chridd.nfshost.com/diachronica/all#Proto-Vhe
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Capo, Hounkpati B.C. (1991), A Comparative Phonology of Gbe
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 4 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX30.3.1.1.7-1: χʷ ʁʷ → ɸ β
+{χʷ;ʁʷ} > {ɸ;β}
+$ IDX30.3.1.1.7-2 UNCONVERTED (contains '~'): {ɛ,e} {~ɛ,ẽ} → ə ə̃
+$ IDX30.3.1.1.7-3: hʷ → w
+hʷ > w
+$ IDX30.3.1.1.7-4: w → ɣ / _{a,E}
+w > ɣ / __ {a;[+syl,+front]}
+$ IDX30.3.1.1.7-5 UNCONVERTED (variable outcome {..} in output): w → {w,ŋ}
+$ IDX30.3.1.1.7-6: j → ɲ / _V[+ nas]
+j > ɲ / __ [+syl,+nas]
+
+~Proto-Vhe

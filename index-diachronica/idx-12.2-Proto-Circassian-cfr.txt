@@ -1,0 +1,73 @@
+$= Proto-Northwest Caucasian
+$ idx-12.2-Proto-Circassian-cfr.txt
+$ DiaSim minicascade: Proto-Northwest Caucasian to Proto-Circassian
+$ Extracted from: Index Diachronica, section 12.2 "Proto-Northwest Caucasian to Proto-Circassian" - https://chridd.nfshost.com/diachronica/all#Proto-Circassian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2014), “Proto-Northwest Caucasian language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&oldid=596995618>, presumably citing Starostin, Sergei A. and Sergei L. Nikolayev (1994), A North Caucasian Etymological Dictionary
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 41 in the Index; 19 converted to DiaSim rules; 22 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX12.2-1: f → xʷ
+f > xʷ
+$ IDX12.2-2 UNCONVERTED (optional element in output): pʲ(ː) pʲʼ bʲ → t(ː) tʼ d
+$ IDX12.2-3: pʷ pʷʲ pʷʲʼ bʷ bʷʲ → p tʷ tʷʼ b d
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p???): {pʷ;pʷʲ;pʷʲʼ;bʷ;bʷʲ} > {p;tʷ;tʷʼ;b;d}
+$ IDX12.2-4 UNCONVERTED (optional element in output): pˤ(ː) pˤ bˤ → p(ː) pʼ b
+$ IDX12.2-5: mˤ → m
+mˤ > m
+$ IDX12.2-6: r l → tː tħ / #_
+{r;l} > {tː;t ħ} / # __
+$ IDX12.2-7: l → ɮ
+l > ɮ
+$ IDX12.2-8 UNCONVERTED (optional element in output): tʷ(ː) tʷʼ dʷ → t(ː) tʼ d
+$ IDX12.2-9: tʷʲ tʷʲʼ → ts tsʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): {tʷʲ;tʷʲʼ} > {t͡s;t͡sʼ}
+$ IDX12.2-10 UNCONVERTED (contains '~'): ts tsː dz → {s,c} tsː dz~z
+$ IDX12.2-11 UNCONVERTED (contains '~'): tsʲ tsʲː tsʲʼ dzʲ → (s) tsː tsʼ dz~z
+$ IDX12.2-12: sʲ zʲ → s z
+{sʲ;zʲ} > {s;z}
+$ IDX12.2-13 UNCONVERTED (contains '+'/'-' outside feature brackets): tsʷ lʲ {qʲʷ,qˤʷ} → sʷ d qʷ / #_ (data not given for non-initial forms)
+$ IDX12.2-14: tsʲʷ tsʲʷ dzʲʷ → tsʲ tsʲʼ dzʲ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s??): {t͡sʲʷ;t͡sʲʷ;d͡zʲʷ} > {t͡sʲ;t͡sʲʼ;d͡zʲ}
+$ IDX12.2-15: sʲʷ zʲʷ → sʲ zʲ
+{sʲʷ;zʲʷ} > {sʲ;zʲ}
+$ IDX12.2-16 UNCONVERTED (contains '?'): tʃ tʃʼ dʒ dʑ → s tsʲʼ(?) dz~z dʑ~ʑ
+$ IDX12.2-17 UNCONVERTED (contains '~'): ʃ(~ʃː) → s
+$ IDX12.2-18 UNCONVERTED (optional element in output): ɕ(ː) ʑ → ʃ(ː) ʒ
+$ IDX12.2-19 UNCONVERTED (contains '~'): tʃʷ(ː) tʃʷʼ dʒʷ → tɕ(ː) tɕʼ dʑ~ʑ
+$ IDX12.2-20 UNCONVERTED (optional element in output): ʃʷ(ː) ʒʷ → ʃ(ː) ʒ
+$ IDX12.2-21 UNCONVERTED (optional element in output): tcʷ(ː) tɕʷʼ → tʃ(ː) tʃʼ
+$ IDX12.2-22: ɕʷ ɕʷ ʑʷ → sʲ ʃː zʲ
+{ɕʷ;ɕʷ;ʑʷ} > {sʲ;ʃː;zʲ}
+$ IDX12.2-23 UNCONVERTED (optional element in output): ɬ(ː) tɬ(ː) tɬʼ dɮ → ɕ(ː) tɕ(ː) tɕʼ tħ
+$ IDX12.2-24: tɬʲ tɬʲʼ dɮʲ → tɕ tɬʼ ɣ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): {t ɬʲ;t ɬʲʼ;d ɮʲ} > {t ɕ;t ɬʼ;ɣ}
+$ IDX12.2-25 UNCONVERTED (optional element in output): tɬʷ(ː) tɬʷʼ dɮʷ → tʃ(ː) tʃʼ ħ
+$ IDX12.2-26 UNCONVERTED (optional element in output): ɬʷ ɬʷː → x(ʷ) ɕː
+$ IDX12.2-27: tɬʲʷ tɬʲʷ tɬʲʷ dɮʲʷ → x tɕː tɕʼ ɮ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): {t ɬʲʷ;t ɬʲʷ;t ɬʲʷ;d ɮʲʷ} > {x;t ɕː;t ɕʼ;ɮ}
+$ IDX12.2-28 UNCONVERTED (contains '~'): ɬʲʷ(~ɬʷː) ɮʲʷ → x(ʷ) ɣʲ
+$ IDX12.2-29: k kʼ ɡ → kʲ kʲʼ ɡʲ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {k;kʼ;ɡ} > {kʲ;kʲʼ;ɡʲ}
+$ IDX12.2-30: xʲ ɣʲ → ɕ ʑ
+{xʲ;ɣʲ} > {ɕ;ʑ}
+$ IDX12.2-31 UNCONVERTED (optional element in output): xʷ → x(ʷ)
+$ IDX12.2-32 UNCONVERTED (contains '?'): ɡʲʷ xʲʷ ɣʲʷ(?) → ɡʷ xʷ ʁʷ
+$ IDX12.2-33: ɢ → ʁ
+ɢ > ʁ
+$ IDX12.2-34: qʲʼ ʁʲ → ʔ ʁ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q??): {qʲʼ;ʁʲ} > {ʔ;ʁ}
+$ IDX12.2-35 UNCONVERTED (contains '!'): qʷ → qʷː / !_
+$ IDX12.2-36: qʷʼ ɢʷ → qʷː ʁʷ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q??): {qʷʼ;ɢʷ} > {qʷː;ʁʷ}
+$ IDX12.2-37 UNCONVERTED (unknown character ','): qʲʷː qʲʷ ɢʲʷ,ʁʲʷ} χʲʷ → qʷː ʔʷ ʁʷ χʷ
+$ IDX12.2-38: {qˤː,qˤʼ} χˤ ʁˤ → qː χ ʁ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q??): {qˤː;qˤʼ;χˤ;ʁˤ} > {qː;qː;χ;ʁ}
+$ IDX12.2-39 UNCONVERTED (unequal numbers of inputs and outputs): {qˤʲ,χˤʲ} qˤʲ ʁˤʲ {qˤʲː qˤʲʼ} → ħ ʔ j
+$ IDX12.2-40: {qˤʷː,qˤʷʼ} χˤʷ ʁˤʷ → qʷː χʷ ʁʷ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q???): {qˤʷː;qˤʷʼ;χˤʷ;ʁˤʷ} > {qʷː;qʷː;χʷ;ʁʷ}
+$ IDX12.2-41 UNCONVERTED (contains '~'): qˤʲʷ {qˤʲʷː,qˤʲʷ} ʁˤʲʷ → ħ ʔʷ w~ʁʷ
+
+~Proto-Circassian

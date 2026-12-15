@@ -1,0 +1,38 @@
+$= Proto-Tupí-Guaraní
+$ idx-18.4.2-Cocama-cfr.txt
+$ DiaSim minicascade: Proto-Tupí-Guaraní to Cocama
+$ Extracted from: Index Diachronica, section 18.4.2 "Proto-Tupí-Guaraní to Cocama" - https://chridd.nfshost.com/diachronica/all#Cocama
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In Tupi Studies I, from Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 8 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.4.2-1: p → k / _w
+p > k / __ w
+$ IDX18.4.2-2 UNCONVERTED (unknown character 'ı'): t → tʃ / _{i,ı̃}
+$ IDX18.4.2-3 UNCONVERTED (variable outcome {..} in output): ʔ ts ŋ → ∅ {ts,tʃ} n
+$ IDX18.4.2-4 UNCONVERTED (environment without exactly one _): ∅ → i / j_#, in monosyllables
+$ IDX18.4.2-5 UNCONVERTED (environment without exactly one _): j → i / _#, in polysyllables
+$ IDX18.4.2-6: b → ∅ / _#
+b > ∅ / __ #
+$ IDX18.4.2-7 UNCONVERTED (environment without exactly one _): b → w / else
+$ IDX18.4.2-8: w → ∅ / k_w
+w > ∅ / k __ w
+$ IDX18.4.2-9: w → u / k_
+w > u / k __
+$ IDX18.4.2-10: a → ∅ / _j#
+a > ∅ / __ j #
+$ IDX18.4.2-11: eN → y / _#
+e [+nas,-syl] > y / __ #
+$ IDX18.4.2-12: e → ɨ / {k,j}_
+e > ɨ / {k;j} __
+$ IDX18.4.2-13 UNCONVERTED (contains '!'): o → u(a) / ! o(C…)_(C…)#
+$ IDX18.4.2-14 UNCONVERTED (unknown character 'ı'): ã {ẽ,ı̃} ɨ̃ → a i ∅
+$ IDX18.4.2-15 UNCONVERTED (contains '?'): u → ũ (? possibly backwards?)
+$ IDX18.4.2-16: iʔ uʔ → j w / C_V
+{i ʔ;u ʔ} > {j;w} / [-syl] __ [+syl]
+$ IDX18.4.2-17 UNCONVERTED (index digit): V0ʔV0 → V0ː
+
+~Cocama

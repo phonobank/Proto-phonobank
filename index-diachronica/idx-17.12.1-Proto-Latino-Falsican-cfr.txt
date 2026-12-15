@@ -1,0 +1,33 @@
+$= Proto-Italic
+$ idx-17.12.1-Proto-Latino-Falsican-cfr.txt
+$ DiaSim minicascade: Proto-Italic to Proto-Latino-Falsican
+$ Extracted from: Index Diachronica, section 17.12.1 "Proto-Italic to Proto-Latino-Falsican" - https://chridd.nfshost.com/diachronica/all#Proto-Latino-Falsican
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://gillesquentel.org/docs/PIE_to_Italic_C.pdf and http://gillesquentel.org/docs/PIE_to_Italic_V.pdf
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 7 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: This is likely incomplete.
+$ IDX17.12.1-1: x → h
+x > h
+$ IDX17.12.1-2: ɡʷ → w
+ɡʷ > w
+$ IDX17.12.1-3: ɡʰ → f / #_
+ɡʰ > f / # __
+$ IDX17.12.1-4 UNCONVERTED (variable outcome {..} in output): ɡʰ → {d,h,ɡ}
+$ IDX17.12.1-5: {ɸ,θ} → f / #_
+{ɸ;θ} > {f;f} / # __
+$ IDX17.12.1-6 UNCONVERTED (variable outcome {..} in output): ɸ θ → b {d,b} / V_V
+$ IDX17.12.1-7: z → r
+z > r
+$ IDX17.12.1-8: xʷ → f
+xʷ > f
+$ IDX17.12.1-9 UNCONVERTED (variable outcome {..} in output): xʷ → {w,ɡʷ}
+$ IDX17.12.1-10 UNCONVERTED (variable outcome {..} in output): l̥ r̥ → ol {or,er} / _#
+$ IDX17.12.1-11: m̥ n̥ → em en
+{m̥;n̥} > {e m;e n}
+$ IDX17.12.1-12 UNCONVERTED (variable outcome {..} in output): e → {e,i}
+
+~Proto-Latino-Falsican

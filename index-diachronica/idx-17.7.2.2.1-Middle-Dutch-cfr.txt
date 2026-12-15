@@ -1,0 +1,30 @@
+$= Old Low Franconian
+$ idx-17.7.2.2.1-Middle-Dutch-cfr.txt
+$ DiaSim minicascade: Old Low Franconian to Middle Dutch
+$ Extracted from: Index Diachronica, section 17.7.2.2.1 "Old Low Franconian to Middle Dutch" - https://chridd.nfshost.com/diachronica/all#Middle-Dutch
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2014), “Middle Dutch”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Middle_Dutch&oldid=602536434>; and Wikipedia contributors (2014), “Hieronymous Bosch”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Hieronymus_Bosch&oldid=601403790>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 4 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.2.1-1: uː → yː
+uː > yː
+$ IDX17.7.2.2.1-2: iu → ju / #_ (in some northern dialects)
+i u > j u / # __ ( i n s o m e n o r t h e r n d i a l e c t͡s )
+$ IDX17.7.2.2.1-3 UNCONVERTED (contains ';'): iu → {yː,io} (outcome varies depending upon dialect; the former seems more typical)
+$ IDX17.7.2.2.1-4 UNCONVERTED (unequal numbers of inputs and outputs): iw → yw (dialectal)
+$ IDX17.7.2.2.1-5: {ie,ia,io} uo → iə uə
+{i e;i a;i o;u o} > {i ə;i ə;i ə;u ə}
+$ NOTE (Index): Umlaut phonemicizes, but only for umlauts of non-dipthongal short vowels (except in extreme eastern dialects); [ʏ] becomes a phoneme
+$ IDX17.7.2.2.1-6 UNCONVERTED (contains '?'): f θ s → v ð z / syllable-initially (h → ɦ?)
+$ IDX17.7.2.2.1-7 UNCONVERTED (environment without exactly one _): V → ə / if short and unstressed
+$ IDX17.7.2.2.1-8 UNCONVERTED (variable outcome {..} in output): f → {x,ç} / _t (the former seems to have occurred in northern dialects, the latter in southern ones)
+$ IDX17.7.2.2.1-9: θ ð → t d
+{θ;ð} > {t;d}
+$ IDX17.7.2.2.1-10 UNCONVERTED (unequal numbers of inputs and outputs): {uː,uw} u → ɔw o (except in the southeast)
+$ IDX17.7.2.2.1-11 UNCONVERTED (feature not mapped: [+dental]): {ol,al} {ar,er} or → ɔu aːr oːr / _C[+dental]
+$ IDX17.7.2.2.1-12 UNCONVERTED (contains ';'): V[-long +stress] → Vː / in open syllables (ʏ → {œː,øː} here but this is not phonemically important; there seem to have been qualitative differences between original long vowels and long vowels resulting from this change—lengthened iː seems to have become eː, but lengthened aː merged with original aː); does not affect original long vowels or vowels in diphthongs
+
+~Middle-Dutch

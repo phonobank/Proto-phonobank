@@ -1,0 +1,38 @@
+$= Proto-Kalamian
+$ idx-10.1.2.7.2-Karamiananen-cfr.txt
+$ DiaSim minicascade: Proto-Kalamian to Karamiananen
+$ Extracted from: Index Diachronica, section 10.1.2.7.2 "Proto-Kalamian to Karamiananen" - https://chridd.nfshost.com/diachronica/all#Karamiananen
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Himes, Ronald (2006), “The Kalamian Microgroup of Philippine Languages”. Paper presented at Tenth International Conference on Austronesian Linguistics. 17Â­ – 20 January 2006. Puerto Princesa City, Palawan, Philippines. <http://www.sil.org/asia/philippines/ical/papers.html>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 11 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.1.2.7.2-1: {t,k} q → ʔ k / _C
+{t;k;q} > {ʔ;ʔ;k} / __ [-syl]
+$ IDX10.1.2.7.2-2: s → ʔ / _C
+s > ʔ / __ [-syl]
+$ IDX10.1.2.7.2-3: k → ∅ / _{V,#}
+k > ∅ / __ {[+syl];#}
+$ IDX10.1.2.7.2-4: q → k
+q > k
+$ IDX10.1.2.7.2-5 UNCONVERTED (contains '’'): aɪ ai → ɪɪ ii (not sure if there’s a long vowel or hiatus here)
+$ IDX10.1.2.7.2-6: t → s / _i
+t > s / __ i
+$ IDX10.1.2.7.2-7 UNCONVERTED (contains '!'): s → t / _V ! _E
+$ IDX10.1.2.7.2-8: s → t / _#
+s > t / __ #
+$ IDX10.1.2.7.2-9 UNCONVERTED (contains '’'): s → c& _ (the paper doesn’t explain what this represents)
+$ IDX10.1.2.7.2-10: b → β / V_V
+b > β / [+syl] __ [+syl]
+$ IDX10.1.2.7.2-11: β → w / V[+ high]_a
+β > w / [+syl,+hi] __ a
+$ IDX10.1.2.7.2-12: ɡ → h / V_V
+ɡ > h / [+syl] __ [+syl]
+$ IDX10.1.2.7.2-13: ∅ → ʔ / #_
+∅ > ʔ / # __
+$ IDX10.1.2.7.2-14: ∅ → ʔ / V_#
+∅ > ʔ / [+syl] __ #
+
+~Karamiananen

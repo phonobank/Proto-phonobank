@@ -1,0 +1,56 @@
+$= Proto-Algonquian
+$ idx-7.1-Kennebec-River-Abenaki-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Kennebec River Abenaki
+$ Extracted from: Index Diachronica, section 7.1 "Proto-Algonquian to Kennebec River Abenaki" - https://chridd.nfshost.com/diachronica/all#Kennebec-River-Abenaki
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man with acknowledgment to dhok, from Warne, Janet Leila (1973), “A Historical Phonology of Abenaki”. <http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=46078&local_base=GEN01-MCG02>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 24 in the Index; 19 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.1-1: hl → sː
+h l > sː
+$ IDX7.1-2: ʔ → h / _l
+ʔ > h / __ l
+$ IDX7.1-3: l → n / #_
+l > n / # __
+$ IDX7.1-4: l → r
+l > r
+$ IDX7.1-5: nr → rː
+n r > rː
+$ IDX7.1-6: N → ∅ / _O
+[+nas,-syl] > ∅ / __ [-son]
+$ IDX7.1-7: aː → a / _OO
+aː > a / __ [-son] [-son]
+$ IDX7.1-8: a → e / #C_OO
+a > e / # [-syl] __ [-son] [-son]
+$ IDX7.1-9: a → ∅ / #_OO
+a > ∅ / # __ [-son] [-son]
+$ IDX7.1-10: V → ∅ / _#
+[+syl] > ∅ / __ #
+$ IDX7.1-11: iw → o / _#
+i w > o / __ #
+$ IDX7.1-12 UNCONVERTED (contains '!'): w → ∅ / _# ! k(ː)_
+$ IDX7.1-13 UNCONVERTED (contains '!'): j → ∅ / _# ! P_
+$ IDX7.1-14 UNCONVERTED (contains '!'): w → ∅ / C_ ! C = K
+$ IDX7.1-15: j → ∅ / _C
+j > ∅ / __ [-syl]
+$ IDX7.1-16: i → ∅ / #w_
+i > ∅ / # w __
+$ IDX7.1-17: θ → n / #_
+θ > n / # __
+$ IDX7.1-18: θ → s / _k
+θ > s / __ k
+$ IDX7.1-19: θ → r
+θ > r
+$ IDX7.1-20: ʃ tʃ → s ts
+{ʃ;t͡ʃ} > {s;t͡s}
+$ IDX7.1-21 UNCONVERTED (class letter in output): {x,h}S → Sː
+$ IDX7.1-22 UNCONVERTED (contains '!'): sk → kː / ! _a
+$ IDX7.1-23: ʔs ʔts → sː tsː
+{ʔ s;ʔ t͡s} > {sː;t͡sː}
+$ IDX7.1-24: oː aː eː iː → o ɔ̃ a i
+{oː;aː;eː;iː} > {o;ɔ̃;a;i}
+
+~Kennebec-River-Abenaki

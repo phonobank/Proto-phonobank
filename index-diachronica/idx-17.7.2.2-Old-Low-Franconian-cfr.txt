@@ -1,0 +1,36 @@
+$= West Germanic
+$ idx-17.7.2.2-Old-Low-Franconian-cfr.txt
+$ DiaSim minicascade: West Germanic to Old Low Franconian
+$ Extracted from: Index Diachronica, section 17.7.2.2 "West Germanic to Old Low Franconian" - https://chridd.nfshost.com/diachronica/all#Old-Low-Franconian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2014), “Old Dutch”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Old_Dutch&oldid=588537679>; and Wikipedia contributors (2014), “Germanic umlaut”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Germanic_umlaut&oldid=602634218>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 7 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.2-1: eː oː → ie uo
+{eː;oː} > {i e;u o}
+$ IDX17.7.2.2-2: ai au → eː oː
+{a i;a u} > {eː;oː}
+$ IDX17.7.2.2-3: h → ∅ / #_C
+h > ∅ / # __ [-syl]
+$ IDX17.7.2.2-4: jan → en / CC_#
+j a n > e n / [-syl] [-syl] __ #
+$ IDX17.7.2.2-5: j → ∅ / CC_
+j > ∅ / [-syl] [-syl] __
+$ IDX17.7.2.2-6: h → ∅ / V_V
+h > ∅ / [+syl] __ [+syl]
+$ IDX17.7.2.2-7: xs → sː
+x s > sː
+$ NOTE (Index): Final obstruents devoice
+$ IDX17.7.2.2-8 UNCONVERTED (contains '?'): a → ɒ? (→ o) / _ɫ
+$ NOTE (Index): Some vowel reduction seems to have occurred in unstressed syllables
+$ IDX17.7.2.2-9 UNCONVERTED (contains '…'): ai u → ei ʏ / _(C…){i(ː),j} (short only; in the case of [ʏ] at least this was not yet phonemic)
+$ IDX17.7.2.2-10 UNCONVERTED (contains '”'): a → ɛ / _(C…){i(ː),j} (conjectured based on date from the “Germanic umlaut” article)
+$ IDX17.7.2.2-11 UNCONVERTED (unknown character ','): uː → ʉw / _V (probably, in most areas)
+$ IDX17.7.2.2-12 UNCONVERTED (unknown character ','): uː → ʊw / _V (probably, in areas that did not undergo the above change, such as Limburg)
+$ IDX17.7.2.2-13 UNCONVERTED (not exactly one arrow (chain or prose)): uː → ʉː (probably, in areas with uː → ʉw / _V)
+$ IDX17.7.2.2-14 UNCONVERTED (contains ';'): ei ou → eː oː (except in southeastern dialects; *ei as a result of the umlaut of *ai was not affected)
+
+~Old-Low-Franconian

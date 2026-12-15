@@ -1,0 +1,20 @@
+$= Common Romanian
+$ idx-47.1-4-Common-Romanian-to-Moldavian-cfr.txt
+$ DiaSim minicascade: Common Romanian to Moldavian (one change)
+$ Extracted from: Index Diachronica, section 47.1 "List 1: Simple Consonant Changes" (in section 47
+$   "Most-Wanted Sound Changes") - https://chridd.nfshost.com/diachronica/all#List-1:-Simple-Consonant-Changes
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution: none for this list. The Index says section 47 reproduces the "Most wanted sound
+$   changes" article from Knee Quickie (not consulted).
+$ The Index says only "some Romanian dialects". Identification of these as Moldavian and, separately,
+$   Aromanian, and the decision to treat both as descendants of Common Romanian: Clayton Marr (Dec 2026).
+$ Sister file: idx-47.1-4-Common-Romanian-to-Aromanian-cfr.txt (same change, separate cascade).
+$ Conversion conventions: README-index-diachronica.md in this folder.
+$
+$ NOTE: List 1 gives "simple" changes, so the rule is unconditioned, as in the Index. The input pʲ must
+$   already exist at the Common Romanian stage; no cascade in this folder creates it.
+$ NOTE: the Index line also names Tsakonian; that is not part of this file.
+$ IDX47.1-4: pʲ → kʲ (some Romanian dialects, Tsakonian)
+pʲ > kʲ
+
+~Moldavian

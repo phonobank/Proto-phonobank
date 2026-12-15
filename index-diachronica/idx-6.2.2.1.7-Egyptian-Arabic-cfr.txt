@@ -1,0 +1,41 @@
+$= Classical Arabic
+$ idx-6.2.2.1.7-Egyptian-Arabic-cfr.txt
+$ DiaSim minicascade: Classical Arabic to Egyptian Arabic
+$ Extracted from: Index Diachronica, section 6.2.2.1.7 "Classical Arabic to Egyptian Arabic" - https://chridd.nfshost.com/diachronica/all#Egyptian-Arabic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Brustad, Kristen, Mahmoud Al-Batal, and Abbas Al-Tonsi (2010), Alif Baa: Introduction to Letters and Sounds, 3rd. Ed.; http://en.wikipedia.org/wiki/Egyptian_Arabic; At-Tonsi, Abbas, Heba Salem, and Nevenka Korica Sullivan (2013), Umm al-Dunya: Advanced Egyptian Colloquial Arabic; and from correspondence with my own Arabic professor, who is a native speaker of this dialect
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 20 in the Index; 4 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.2.1.7-1 UNCONVERTED (contains '”'): θ ð → t d / “usually in numbers or cases where a short vowel has been deleted and it’s in contact with another stop, e.g. CA/MSA kaˈθiːr → EA ktiːr”
+$ IDX6.2.2.1.7-2: θ ð → s z
+{θ;ð} > {s;z}
+$ IDX6.2.2.1.7-3 UNCONVERTED (unequal numbers of inputs and outputs): ðˤ → zˤ, occasionally tˤ
+$ IDX6.2.2.1.7-4 UNCONVERTED (contains '.'): dˤ → zˤ (seems to be a sporadic change only affecting a few words, e.g. CA/MSA ˈdˤaːbitˤ → EA ˈzˤaːbitˤ)
+$ IDX6.2.2.1.7-5: dʒ → ɡ
+d͡ʒ > ɡ
+$ IDX6.2.2.1.7-6 UNCONVERTED (contains '!'): i u → e o / only when short, ! _#
+$ IDX6.2.2.1.7-7 UNCONVERTED (variable outcome {..} in output): u → {o,u} / short only, _#
+$ IDX6.2.2.1.7-8 UNCONVERTED (environment without exactly one _): aj aw → eː oː / in U[+closed]
+$ IDX6.2.2.1.7-9 UNCONVERTED (class letter in output (feature removal not expressible)): Vː → V / C_C{ː,C}V
+$ IDX6.2.2.1.7-10 UNCONVERTED (class letter U has no fixed definition): V → Vː / C_CV in U[-stress]
+$ IDX6.2.2.1.7-11 UNCONVERTED (contains '+'/'-' outside feature brackets): V → Vː / _# + suffix
+$ IDX6.2.2.1.7-12: {i,u} → ∅ / VC_CV when unstressed (short only)
+{i;u} > {∅;∅} / [+syl] [-syl] __ [-syl] [+syl] w h e n u n s t r e s s e d ( s h o r t o n l y )
+$ NOTE (Index): Some other short-vowel deletions
+$ IDX6.2.2.1.7-13: ∅ → e / CVCC_CVCV (applies across word boundaries)
+∅ > e / [-syl] [+syl] [-syl] [-syl] __ [-syl] [+syl] [-syl] [+syl] ( a p p l i e s a c r o s s w o r d b o u n d a r i e s )
+$ NOTE (Index): Resyllabification across word boundaries to prevent vowel-initial syllables r gains emphatic status except when next to i, and even then it’s becoming more common in that environment
+$ IDX6.2.2.1.7-14 UNCONVERTED (optional element in output): a(ː) → ɑ(ː) / near emphatics
+$ IDX6.2.2.1.7-15 UNCONVERTED (optional element in output): a(ː) → ɑ(ː) / if ɑ(ː) is elsewhere in the word
+$ IDX6.2.2.1.7-16 UNCONVERTED (optional element in output): a(ː) → æ(ː) / else (sometimes it seems more like ɛ(ː) to me)
+$ IDX6.2.2.1.7-17 UNCONVERTED (contains '+'/'-' outside feature brackets): q → ʔ / except in several words, two of which are al-Qâhira and musîqâ
+$ NOTE (Index): Two consecutive consonants assimilate to the voicing of the second (obstruents only?)
+$ IDX6.2.2.1.7-18 UNCONVERTED (nested or unclosed braces): {{s,z}(ˤ),ʒ}ʃ → ʃː
+$ IDX6.2.2.1.7-19 UNCONVERTED (variable outcome {..} in output): ʕ → {ʕ̞,ħ} / _h
+$ NOTE (Index): Final short vowel loss
+$ IDX6.2.2.1.7-20 UNCONVERTED (environment without exactly one _): h → ∅ / in coda
+
+~Egyptian-Arabic

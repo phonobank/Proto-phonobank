@@ -1,0 +1,181 @@
+$= Latin
+$ idx-17.12.1.1.5-Portuguese-cfr.txt
+$ DiaSim minicascade: Latin to Portuguese
+$ Extracted from: Index Diachronica, section 17.12.1.1.5 "Latin to Portuguese" - https://chridd.nfshost.com/diachronica/all#Portuguese
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 111 in the Index; 55 converted to DiaSim rules; 56 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Due to problems when the board migrated to a different system, a lot of the special characters were replaced with 〈?〉. In many cases these have been replaced with 〈∅〉 because it was likely that this was what was meant, but conditional 〈?〉 has either been left alone or attempted to have been filled in from context. In some cases, conditional 〈?〉 may have been used to mark stress or syllable boundaries. Take such changes with a grain of salt and use at your own risk. Further, Mecislau gives some dual-output changes, which distinguish between vulgar and “semi-learned” outcomes.
+$ IDX17.12.1.1.5-1: h → ∅
+h > ∅
+$ IDX17.12.1.1.5-2: rs → sː
+r s > sː
+$ IDX17.12.1.1.5-3: n → ∅ / _s
+n > ∅ / __ s
+$ IDX17.12.1.1.5-4 UNCONVERTED (index digit): V0V0 → V0ː
+$ IDX17.12.1.1.5-5 UNCONVERTED (contains '”'): V → ∅ / ”V%L(C)(C)V(C)# (irregular)
+$ IDX17.12.1.1.5-6 UNCONVERTED (# inside the environment): V → ∅ / _L(C)(C)V(C)# (irregular)
+$ IDX17.12.1.1.5-7 UNCONVERTED (contains '”'): V → ∅ ”V%s_t(C)V(C)# (irregular)
+$ IDX17.12.1.1.5-8: u → w / _V (between first and stressed syllables)
+u > w / __ [+syl] ( b e t w e e n f i r s t a n d s t r e s s e d s y l l a b l e s )
+$ IDX17.12.1.1.5-9 UNCONVERTED (contains '”'): w → u / _”V
+$ IDX17.12.1.1.5-10: w → ∅ / _V
+w > ∅ / __ [+syl]
+$ IDX17.12.1.1.5-11 UNCONVERTED (contains '”'): au → a / _%”u
+$ IDX17.12.1.1.5-12: au → o
+a u > o
+$ IDX17.12.1.1.5-13 UNCONVERTED (contains '”'): e → iː / ”_%ɪː#
+$ IDX17.12.1.1.5-14 UNCONVERTED (environment without exactly one _): iː {i,eː} e → i e ɛ / stressed
+$ IDX17.12.1.1.5-15 UNCONVERTED (contains '”'): iː {i,e(ː)} → i e / _%”V
+$ IDX17.12.1.1.5-16: iː → ∅ / {k,s}_#
+iː > ∅ / {k;s} __ #
+$ IDX17.12.1.1.5-17 UNCONVERTED (optional element outside the environment): {i(ː),e(ː),ae} → e / _#
+$ IDX17.12.1.1.5-18: uː → u
+uː > u
+$ IDX17.12.1.1.5-19: uiː → ui / _#
+u iː > u i / __ #
+$ IDX17.12.1.1.5-20 UNCONVERTED (environment without exactly one _): {u,oː} o → o ɔ / stressed
+$ IDX17.12.1.1.5-21 UNCONVERTED (contains '”'): {u,o(ː)} → o / _%”V
+$ IDX17.12.1.1.5-22 UNCONVERTED (not exactly one arrow (chain or prose)): {u(ː),o(ː)} → o → u / _#
+$ IDX17.12.1.1.5-23: aː oe → a e
+{aː;o e} > {a;e}
+$ IDX17.12.1.1.5-24 UNCONVERTED (environment without exactly one _): ae → ɛ / stressed
+$ IDX17.12.1.1.5-25 UNCONVERTED (contains '”'): ɛ ɔ → e o / _(”u)#
+$ IDX17.12.1.1.5-26 UNCONVERTED (not exactly one arrow (chain or prose)): {olt,okt} → ujt → ut
+$ IDX17.12.1.1.5-27: aɫ → o
+a ɫ > o
+$ IDX17.12.1.1.5-28: ɫ → w / V_Ca
+ɫ > w / [+syl] __ [-syl] a
+$ IDX17.12.1.1.5-29 UNCONVERTED (contains '”'): o → u / _(”V)
+$ IDX17.12.1.1.5-30: e → ∅ / el_#
+e > ∅ / e l __ #
+$ IDX17.12.1.1.5-31 UNCONVERTED (# inside the environment): V → a / _{n,r}(C)V(C)# (irregular)
+$ IDX17.12.1.1.5-32 UNCONVERTED (contains '$'): V → V[+nas] / _N$C when stressed
+$ IDX17.12.1.1.5-33: ɔ̃ → õ
+ɔ̃ > õ
+$ IDX17.12.1.1.5-34 UNCONVERTED (contains '!'): N → ∅ / V[+nas]_$C ! C = S
+$ IDX17.12.1.1.5-35 UNCONVERTED (contains '$'): V → V[+nas] / _N$V
+$ IDX17.12.1.1.5-36: V → V[+nas] / #N_ (rare)
+[+syl] > [+nas] / # [+nas,-syl] __ ( r a r e )
+$ IDX17.12.1.1.5-37 UNCONVERTED (contains '$'): N → ∅ / V[+nas]_$V
+$ IDX17.12.1.1.5-38: {ã,ãe,õe} → ão / _#
+{ã;ã e;õ e} > {ã o;ã o;ã o} / __ #
+$ IDX17.12.1.1.5-39 UNCONVERTED (environment without exactly one _): V[+nas] → V[-nas] / unstressed
+$ IDX17.12.1.1.5-40 UNCONVERTED (environment without exactly one _): V[+nas] → V[-nas] / in U#
+$ IDX17.12.1.1.5-41 UNCONVERTED (index digit): V0[+nas]V0[-nas] → V0[+nas]
+$ IDX17.12.1.1.5-42 UNCONVERTED (unknown character 'ı'): ı̃ → iɲ
+$ IDX17.12.1.1.5-43 UNCONVERTED (contains '?'): e V → o ∅ / _? (irregular)
+$ IDX17.12.1.1.5-44 UNCONVERTED (contains '”'): e → o / _m”V (irregular)
+$ IDX17.12.1.1.5-45 UNCONVERTED (contains '”'): V → ∅ / _”V (irregular)
+$ IDX17.12.1.1.5-46: e → ∅ / {l,n,r,s,k}_#
+e > ∅ / {l;n;r;s;k} __ #
+$ IDX17.12.1.1.5-47 UNCONVERTED (contains '”'): e → ∅ / ”{i,e}_#
+$ IDX17.12.1.1.5-48: e → i / _(C)(C)V(C)#
+e > i / __ ( [-syl] ) ( [-syl] ) [+syl] ( [-syl] ) #
+$ IDX17.12.1.1.5-49 UNCONVERTED (class letter U has no fixed definition): {e,i} → ∅ / {l,m,r}_ when between #U and U[+stress]
+$ IDX17.12.1.1.5-50 UNCONVERTED (class letter U has no fixed definition): {e,i} → ∅ / k_t when between #U and U[+stress]
+$ IDX17.12.1.1.5-51 UNCONVERTED (class letter U has no fixed definition): o → ∅ / _{r,l} when between #U and U[+tonic]
+$ NOTE (Index): “[I]f there are multiple vowels between the initial and tonic syllables, the vowel directly before the tonic is dropped”
+$ IDX17.12.1.1.5-52 UNCONVERTED (not exactly one arrow (chain or prose)): k → ts → s / #_{i,e}
+$ IDX17.12.1.1.5-53: k → ɡ / #_{a,r} (rare)
+k > ɡ / # __ {a;r} ( r a r e )
+$ IDX17.12.1.1.5-54 UNCONVERTED (not exactly one arrow (chain or prose)): ɡ → ɡʲ → dʲ → dʒ → ʒ / #_{i,e}
+$ IDX17.12.1.1.5-55 UNCONVERTED (not exactly one arrow (chain or prose)): j → dʒ → ʒ / #_
+$ IDX17.12.1.1.5-56 UNCONVERTED (variable outcome {..} in output): pl → {ʃ,pr} / #_
+$ IDX17.12.1.1.5-57: l → r / b_
+l > r / b __
+$ IDX17.12.1.1.5-58 UNCONVERTED (variable outcome {..} in output): fl → {ʃ,fr} / #_
+$ IDX17.12.1.1.5-59: {fl,skl} → ʃ
+{f l;s k l} > {ʃ;ʃ}
+$ IDX17.12.1.1.5-60: nɡi → ɲ
+n ɡ i > ɲ
+$ IDX17.12.1.1.5-61: s → ʃ / V_C[-voiced]V
+s > ʃ / [+syl] __ [-syl,-voi] [+syl]
+$ IDX17.12.1.1.5-62: s → ʒ / V_C[+voiced]V
+s > ʒ / [+syl] __ [-syl,+voi] [+syl]
+$ IDX17.12.1.1.5-63 UNCONVERTED (not exactly one arrow (chain or prose)): kl → kʎ → tʃ → ʃ / #_
+$ IDX17.12.1.1.5-64: {kl,ɡl} → ʎ
+{k l;ɡ l} > {ʎ;ʎ}
+$ IDX17.12.1.1.5-65: ɡ → ∅ / #_l
+ɡ > ∅ / # __ l
+$ IDX17.12.1.1.5-66 UNCONVERTED (contains '”'): kʷ → kw / #_”a
+$ IDX17.12.1.1.5-67: kʷ ɡʷ → k ɡ / #_{i,e,o}
+{kʷ;ɡʷ} > {k;ɡ} / # __ {i;e;o}
+$ IDX17.12.1.1.5-68: kʷ → ɡ / V_{i,e}
+kʷ > ɡ / [+syl] __ {i;e}
+$ IDX17.12.1.1.5-69: kʷ → k / VC_{a,i,e}
+kʷ > k / [+syl] [-syl] __ {a;i;e}
+$ IDX17.12.1.1.5-70: kʷ → ɡw / V_a
+kʷ > ɡ w / [+syl] __ a
+$ IDX17.12.1.1.5-71: ɡʷ → ɡw / #_
+ɡʷ > ɡ w / # __
+$ IDX17.12.1.1.5-72: ɡʷ → ɡw / C_a
+ɡʷ > ɡ w / [-syl] __ a
+$ IDX17.12.1.1.5-73: b → v / V_{V,r}
+b > v / [+syl] __ {[+syl];r}
+$ IDX17.12.1.1.5-74: d → ∅ / V_V
+d > ∅ / [+syl] __ [+syl]
+$ IDX17.12.1.1.5-75 UNCONVERTED (not exactly one arrow (chain or prose)): ɡ → {∅,ʒ} / V_{i,e} (ɡ → ʒ is learned)
+$ IDX17.12.1.1.5-76: ɡ → j / V_r
+ɡ > j / [+syl] __ r
+$ IDX17.12.1.1.5-77 UNCONVERTED (not exactly one arrow (chain or prose)): pl bl p t → br {br,l} b d / V_V (bl → l is learned)
+$ IDX17.12.1.1.5-78: p t k → b d ɡ / V_r
+{p;t;k} > {b;d;ɡ} / [+syl] __ r
+$ IDX17.12.1.1.5-79: p → ∅ / V_{t,s}V
+p > ∅ / [+syl] __ {t;s} [+syl]
+$ IDX17.12.1.1.5-80: k → j / V_tV
+k > j / [+syl] __ t [+syl]
+$ IDX17.12.1.1.5-81: k → ∅ / Vn_tV
+k > ∅ / [+syl] n __ t [+syl]
+$ IDX17.12.1.1.5-82 UNCONVERTED (not exactly one arrow (chain or prose)): ks ɡn tj → ʃ ɲ {z,s} / V_V (tj → s is learned)
+$ IDX17.12.1.1.5-83: tj → s / C_V
+t j > s / [-syl] __ [+syl]
+$ IDX17.12.1.1.5-84 UNCONVERTED (not exactly one arrow (chain or prose)): dj → dʒ → ʒ / V_V
+$ IDX17.12.1.1.5-85 UNCONVERTED (not exactly one arrow (chain or prose)): dj → dz → ts → s / r_V
+$ IDX17.12.1.1.5-86 UNCONVERTED (not exactly one arrow (chain or prose)): ndj → nts → ns → ɲ / V_V
+$ IDX17.12.1.1.5-87: sj → jʒ / V_V
+s j > j ʒ / [+syl] __ [+syl]
+$ IDX17.12.1.1.5-88: j → ∅ / i_ʒV
+j > ∅ / i __ ʒ [+syl]
+$ IDX17.12.1.1.5-89 UNCONVERTED (unequal numbers of inputs and outputs): sːj (m)nj lj rj → jʃ ɲʎ jr / V_V
+$ IDX17.12.1.1.5-90 UNCONVERTED (not exactly one arrow (chain or prose)): kj → ts → s / V_V
+$ IDX17.12.1.1.5-91 UNCONVERTED (not exactly one arrow (chain or prose)): ɡj → {ʒ,j} / V_V (ɡj → j is learned)
+$ IDX17.12.1.1.5-92: pj {bj,vj} → jb jv / V_V
+{p j;b j;v j} > {j b;j v;j v} / [+syl] __ [+syl]
+$ IDX17.12.1.1.5-93 UNCONVERTED (unequal numbers of inputs and outputs): mj → jm (irregular)
+$ IDX17.12.1.1.5-94 UNCONVERTED (contains '!'): C0C0 → C0 / ! C = r
+$ IDX17.12.1.1.5-95 UNCONVERTED (contains '!'): C → ∅ / C1_C2 ! C2 = L
+$ IDX17.12.1.1.5-96: k → j / _s#
+k > j / __ s #
+$ IDX17.12.1.1.5-97: f → v / V_V (irregular)
+f > v / [+syl] __ [+syl] ( i r r e g u l a r )
+$ IDX17.12.1.1.5-98: s l → z ∅ / V_V
+{s;l} > {z;∅} / [+syl] __ [+syl]
+$ IDX17.12.1.1.5-99 UNCONVERTED (contains '”'): a → ∅ / ”ɔ_#
+$ IDX17.12.1.1.5-100: sk k → jʃ z / V_{i,e}
+{s k;k} > {j ʃ;z} / [+syl] __ {i;e}
+$ IDX17.12.1.1.5-101 UNCONVERTED (contains '!'): k → ɡ / V1_V2 ! V2 = ɔ
+$ IDX17.12.1.1.5-102 UNCONVERTED (not exactly one arrow (chain or prose)): j → {∅,ʒ} / V_V (j → ʒ is learned)
+$ IDX17.12.1.1.5-103: b → v / VL_V
+b > v / [+syl] [+son,+cons,-nas,-syl] __ [+syl]
+$ IDX17.12.1.1.5-104: m → ∅ / _n
+m > ∅ / __ n
+$ IDX17.12.1.1.5-105: {e,i} → ∅ / {L,N}_(C)(C)V(C)#
+{e;i} > {∅;∅} / {[+son,+cons,-nas,-syl];[+nas,-syl]} __ ( [-syl] ) ( [-syl] ) [+syl] ( [-syl] ) #
+$ IDX17.12.1.1.5-106: o → ∅ / _(C)(C)V(C)#
+o > ∅ / __ ( [-syl] ) ( [-syl] ) [+syl] ( [-syl] ) #
+$ IDX17.12.1.1.5-107: e → j / {a,o,u}_
+e > j / {a;o;u} __
+$ IDX17.12.1.1.5-108: a → e / _j when stressed
+a > e / __ j w h e n s t r e s s e d
+$ IDX17.12.1.1.5-109: o → u / _ɲ when stressed
+o > u / __ ɲ w h e n s t r e s s e d
+$ IDX17.12.1.1.5-110 UNCONVERTED (unequal numbers of inputs and outputs): V0V0 → V0 (irregular)
+$ IDX17.12.1.1.5-111: d → ∅ / V_V (in Portugal)
+d > ∅ / [+syl] __ [+syl] ( i n [+lab,-syl] o r t u g a l )
+
+~Portuguese

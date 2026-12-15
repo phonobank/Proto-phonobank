@@ -1,0 +1,66 @@
+$= Common Germanic
+$ idx-17.7.1-Gothic-cfr.txt
+$ DiaSim minicascade: Common Germanic to Gothic
+$ Extracted from: Index Diachronica, section 17.7.1 "Common Germanic to Gothic" - https://chridd.nfshost.com/diachronica/all#Gothic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wright, Joseph (1910). Grammar of the Gothic Language, 2nd Ed.; and Wikipedia contributors (2014). “Gothic language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Gothic_language&oldid=635946920>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 31 in the Index; 14 converted to DiaSim rules; 17 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Wright seems to regard Germanic labiovelars as sequences of velar + w if I’m reading this right; additionally, it looks like some of what Wright considers diphthongs may have been long monophthongs.
+$ NOTE (Index): Stressed vowels:
+$ IDX17.7.1-1: — o e → u i  [— in the Index: belongs with the preceding note]
+{o;e} > {u;i}
+$ IDX17.7.1-2 UNCONVERTED (contains '”'): — u → ɔ / _{r,h} (unless this r “arose from older s by assimilation”)
+$ IDX17.7.1-3: — i → ɛ / _{r,h,ʍ}  [— in the Index: belongs with the preceding note]
+i > ɛ / __ {r;h;ʍ}
+$ IDX17.7.1-4: — æː → eː  [— in the Index: belongs with the preceding note]
+æː > eː
+$ IDX17.7.1-5: — ew → iw  [— in the Index: belongs with the preceding note]
+e w > i w
+$ NOTE (Index): Unstressed vowels:
+$ IDX17.7.1-6 UNCONVERTED (contains '!'): — V[- long] → ∅ / _# ! V = u
+$ IDX17.7.1-7 UNCONVERTED (contains '!'): — V[- long] → ∅ / U_C# ! V = u
+$ NOTE (Index): — Inherited “long final vowels…became shortened in polysyllabic words, when the vowels in question originally had the ‘broken’ accent, but remained unshortened when they originally had the ‘slurred’ accent”
+$ IDX17.7.1-8 UNCONVERTED (class letter U has no fixed definition): — aj → a / U_#
+$ NOTE (Index): — “Originally long diphthongs became shortened in final syllables”
+$ IDX17.7.1-9 UNCONVERTED (environment without exactly one _): iw → ju / [- stress]
+$ IDX17.7.1-10: w → u̯ / V[- long]_{#,C}
+w > u̯ / [+syl,-long] __ {#;[-syl]}
+$ IDX17.7.1-11: w → ∅ / oː_j
+w > ∅ / oː __ j
+$ IDX17.7.1-12: oːw æːj → ɔː ɛː / _V
+{oː w;æː j} > {ɔː;ɛː} / __ [+syl]
+$ IDX17.7.1-13 UNCONVERTED (contains '”'): j → i / C_# “after the loss of a final vowel or syllable”
+$ IDX17.7.1-14 UNCONVERTED (contains '”'): ij → iː / _s “after the loss of a vowel in final syllables”
+$ IDX17.7.1-15 UNCONVERTED (contains '”'): ij → i / _# “after the loss of a final vowel or syllable”
+$ IDX17.7.1-16 UNCONVERTED (unknown character ','): Vw → u / _s (to wit, the vowel is deleted and the *w syllabifies)
+$ NOTE (Index): “In a few instances medial -w- (or -ww- the origin of which is uncertain) after short vowels became -ggw- in Gothic…”; similarly, medial *-j(j)- became -ddj- in uncertain conditions
+$ IDX17.7.1-17 UNCONVERTED (contains '…'): iji → iː / U[- stress](C…)_
+$ IDX17.7.1-18 UNCONVERTED (class letter U has no fixed definition): iji → iː / U[+ long + closed]_ in the stem
+$ IDX17.7.1-19: i → ∅ / _ji
+i > ∅ / __ j i
+$ IDX17.7.1-20 UNCONVERTED (environment without exactly one _): m → β / C[- voiced]_n, when medial
+$ IDX17.7.1-21 UNCONVERTED (environment without exactly one _): m → ɸ / C[+ voiced]_n, when medial
+$ IDX17.7.1-22 UNCONVERTED (contains '!'): nː → n / _C ! _j
+$ IDX17.7.1-23: β → b / {r,l}_
+β > b / {r;l} __
+$ IDX17.7.1-24: ð → d / C[+ voiced]_
+ð > d / [-syl,+voi] __
+$ IDX17.7.1-25: β ð ɣ → ɸ θ x / V_(s)#
+{β;ð;ɣ} > {ɸ;θ;x} / [+syl] __ ( s ) #
+$ NOTE (Index): “The final -h [= /h/?] in unaccented particles was often assimilated to the initial consonant of the following word”
+$ IDX17.7.1-26: ɣ → ɡ / #_
+ɣ > ɡ / # __
+$ IDX17.7.1-27: ɣ → ɡ / C_V
+ɣ > ɡ / [-syl] __ [+syl]
+$ NOTE (Index): “In the forms of the strong verbs, medial z was supplanted by s through the levelling out of the s-forms…z was also supplanted by s in several weak verbs, which in some cases was due to the influence of the corresponding strong verbs”
+$ IDX17.7.1-28 UNCONVERTED (contains '”'): z → s / _#, though “[t]his s was dropped when it came to stand after an original s through the loss of a vowel”, though it “remained when protected by a particle”
+$ IDX17.7.1-29: s → ∅ / V[- long]r_#
+s > ∅ / [+syl,-long] r __ #
+$ IDX17.7.1-30 UNCONVERTED (contains '”'): s → r / in “[t]he prep[osition]. us…before r in compounds”
+$ IDX17.7.1-31 UNCONVERTED (contains '”'): s → ∅ / in “[t]he prep[osition]. us…in compounds before st”, though this seems to have been less common
+
+~Gothic

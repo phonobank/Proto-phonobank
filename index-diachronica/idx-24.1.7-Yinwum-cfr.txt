@@ -1,0 +1,24 @@
+$= Proto-Paman
+$ idx-24.1.7-Yinwum-cfr.txt
+$ DiaSim minicascade: Proto-Paman to Yinwum
+$ Extracted from: Index Diachronica, section 24.1.7 "Proto-Paman to Yinwum" - https://chridd.nfshost.com/diachronica/all#Yinwum
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hale, Kenneth (1964), “Classification of Northern Paman Languages, Cape York Peninsula, Australia: A Research Report”. Oceanic Linguistics Vol. 3, No. 2, 248 – 265
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 3 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX24.1.7-1 UNCONVERTED (feature not mapped: [+palatal]): a → i / #C[+palatal]V[-long]C_
+$ IDX24.1.7-2 UNCONVERTED (feature not mapped: [-palatal]): i → e / #(C)aC[-palatal]_
+$ IDX24.1.7-3 UNCONVERTED (contains '”'): #”UU → #U”U
+$ IDX24.1.7-4 UNCONVERTED (modifier without base: ⁿ): NVS → VⁿS / #_
+$ IDX24.1.7-5: C → ∅ / #_
+[-syl] > ∅ / # __
+$ IDX24.1.7-6: ∅ → j / #iː(C)_a
+∅ > j / # iː ( [-syl] ) __ a
+$ IDX24.1.7-7: ∅ → w / #uː(C)_a
+∅ > w / # uː ( [-syl] ) __ a
+$ IDX24.1.7-8 UNCONVERTED (environment without exactly one _): Vː → V[-long] / in #U
+
+~Yinwum

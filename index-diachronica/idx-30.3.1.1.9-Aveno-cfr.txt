@@ -1,0 +1,21 @@
+$= Proto-Vhe
+$ idx-30.3.1.1.9-Aveno-cfr.txt
+$ DiaSim minicascade: Proto-Vhe to Avéno
+$ Extracted from: Index Diachronica, section 30.3.1.1.9 "Proto-Vhe to Avéno" - https://chridd.nfshost.com/diachronica/all#Avéno
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Capo, Hounkpati B.C. (1991), A Comparative Phonology of Gbe
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 4 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX30.3.1.1.9-1: ə → e / _{i,j}
+ə > e / __ {i;j}
+$ IDX30.3.1.1.9-2: t d → tʃ dʒ / _{u,i}
+{t;d} > {t͡ʃ;d͡ʒ} / __ {u;i}
+$ IDX30.3.1.1.9-3: k ɡ s → ts dz ʃ / _i
+{k;ɡ;s} > {t͡s;d͡z;ʃ} / __ i
+$ IDX30.3.1.1.9-4: t d → ts dz / _j
+{t;d} > {t͡s;d͡z} / __ j
+
+~Aveno

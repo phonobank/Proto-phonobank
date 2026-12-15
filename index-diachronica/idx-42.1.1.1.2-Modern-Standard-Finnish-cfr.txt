@@ -1,0 +1,19 @@
+$= Standard Finnish
+$ idx-42.1.1.1.2-Modern-Standard-Finnish-cfr.txt
+$ DiaSim minicascade: Standard Finnish to Modern Standard Finnish
+$ Extracted from: Index Diachronica, section 42.1.1.1.2 "Standard Finnish to Modern Standard Finnish" - https://chridd.nfshost.com/diachronica/all#Modern-Standard-Finnish
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Tropylium, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http://www.sgr.fi/sust/sust253/sust253_kallio.pdf>; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. Mémoires de la Société Finno-Ougrienne 253. <http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 2 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX42.1.1.1.2-1: n → ∅ / _#
+n > ∅ / __ #
+$ IDX42.1.1.1.2-2 UNCONVERTED (contains '”'): d → ∅ / _r “in inherited vocabulary”
+$ IDX42.1.1.1.2-3 UNCONVERTED (class letter in output): Va → Vː / unstressed
+$ IDX42.1.1.1.2-4: ie yɤ uo → iː yː uː / _A
+{i e;y ɤ;u o} > {iː;yː;uː} / __ [-son,-cont,+delrel]
+
+~Modern-Standard-Finnish

@@ -1,0 +1,33 @@
+$= Proto-Elamo-Dravidian
+$ idx-14.2-Achaemanid-Elamite-cfr.txt
+$ DiaSim minicascade: Proto-Elamo-Dravidian to Achaemanid Elamite
+$ Extracted from: Index Diachronica, section 14.2 "Proto-Elamo-Dravidian to Achaemanid Elamite" - https://chridd.nfshost.com/diachronica/all#Achaemanid-Elamite
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from McAlpin, David W. (1974), “Toward Proto-Elamo-Dravidian”. Language 50(1):89 – 101
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 8 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX14.2-1: {i,e,u} → ∅ / #_{t,n}a
+{i;e;u} > {∅;∅;∅} / # __ {t;n} a
+$ IDX14.2-2 UNCONVERTED (variable outcome {..} in output): e → {e,i} / #C_C
+$ IDX14.2-3 UNCONVERTED (contains '+'/'-' outside feature brackets): w → ú / V_ (McAlpin uses the accented-vowel notation due to some apparent height-contrast neutralizations before /a/)
+$ IDX14.2-4: k ŋk ŋkː → ∅ k kː / V_V
+{k;ŋ k;ŋ kː} > {∅;k;kː} / [+syl] __ [+syl]
+$ IDX14.2-5 UNCONVERTED (optional element in output): mp → p(ː) / V_V
+$ IDX14.2-6: c → s / #_{a,u}
+c > s / # __ {a;u}
+$ IDX14.2-7: ɲc → ns / V_V
+ɲ c > n s / [+syl] __ [+syl]
+$ IDX14.2-8: r̀ → r / V_{V,C}
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): r̀ > r / [+syl] __ {[+syl];[-syl]}
+$ IDX14.2-9: ŕ → rː / V_V
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): ŕ > rː / [+syl] __ [+syl]
+$ IDX14.2-10: nr̀ → nr
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): n r̀ > n r
+$ IDX14.2-11: l → n / V_#
+l > n / [+syl] __ #
+$ IDX14.2-12 UNCONVERTED (contains '?'): v → m / #_V (?)
+
+~Achaemanid-Elamite

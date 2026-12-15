@@ -1,0 +1,24 @@
+$= South Omotic
+$ idx-6.1.2.2-Dime-cfr.txt
+$ DiaSim minicascade: South Omotic to Dime
+$ Extracted from: Index Diachronica, section 6.1.2.2 "South Omotic to Dime" - https://chridd.nfshost.com/diachronica/all#Dime
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 4 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.1.2.2-1: p → f
+p > f
+$ IDX6.1.2.2-2 UNCONVERTED (variable outcome {..} in output): z → {d,z} / V_
+$ IDX6.1.2.2-3: kʼ → ɡʼ / #_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): kʼ > ɡʼ / # __
+$ IDX6.1.2.2-4: tʃ → ts
+t͡ʃ > t͡s
+$ IDX6.1.2.2-5: ts → ʃ / _i
+t͡s > ʃ / __ i
+$ IDX6.1.2.2-6 UNCONVERTED (index digit): s1 → ʃ
+$ IDX6.1.2.2-7 UNCONVERTED (index digit): s2 s3 → tʃː tʃ / V_
+
+~Dime

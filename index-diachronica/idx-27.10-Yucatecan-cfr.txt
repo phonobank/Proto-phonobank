@@ -1,0 +1,22 @@
+$= Proto-Mayan
+$ idx-27.10-Yucatecan-cfr.txt
+$ DiaSim minicascade: Proto-Mayan to Yucatecan
+$ Extracted from: Index Diachronica, section 27.10 "Proto-Mayan to Yucatecan" - https://chridd.nfshost.com/diachronica/all#Yucatecan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Proto-Mayan language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&oldid=571518268>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 3 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX27.10-1 UNCONVERTED (optional element in output): q(ʼ) → k(ʼ)
+$ IDX27.10-2: ŋ → n
+ŋ > n
+$ IDX27.10-3: aː → ɨ
+aː > ɨ
+$ IDX27.10-4: t → tʃ / _#
+t > t͡ʃ / __ #
+$ IDX27.10-5 UNCONVERTED (optional element in output): tʲ(ʼ) → tʃ(ʼ)
+$ NOTE (Index): “[V]owel length and [h] and [ʔ]” have converted into a tone distinction
+
+~Yucatecan

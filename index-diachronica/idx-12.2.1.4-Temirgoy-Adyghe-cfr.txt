@@ -1,0 +1,28 @@
+$= Adyghe
+$ idx-12.2.1.4-Temirgoy-Adyghe-cfr.txt
+$ DiaSim minicascade: Adyghe to Temirgoy Adyghe
+$ Extracted from: Index Diachronica, section 12.2.1.4 "Adyghe to Temirgoy Adyghe" - https://chridd.nfshost.com/diachronica/all#Temirgoy-Adyghe
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2014), “Proto-Circassian language”. Wikipedia, the Free Encyclopedia, <http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&oldid=591849172>; and Wikipedia contributors (2014), “Adyghe language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Adyghe_language&oldid=593857358>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 5 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX12.2.1.4-1: tsʲ(ː) tsʷ → tɕ tsʲʷ
+{t͡sʲː;t͡sʲ;t͡sʷ} > {t ɕ;t ɕ;t͡sʲʷ}
+$ IDX12.2.1.4-2: kʲ(ː) kʲʼ kʷː ɡʲ → tʃ tʃʼ kʷ dʑ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k??): {kʲː;kʲ;kʲʼ;kʷː;ɡʲ} > {t͡ʃ;t͡ʃ;t͡ʃʼ;kʷ;d ʑ}
+$ IDX12.2.1.4-3 UNCONVERTED (contains '!'): q qʷ → qː qʷː / ! #_
+$ IDX12.2.1.4-4: pː tː tsː tsʷː ʃː tʃː tɕː → p t ts tsʷʲ ʃ tʃ tɕ
+{pː;tː;t͡sː;t͡sʷː;ʃː;t͡ʃː;t ɕː} > {p;t;t͡s;t͡sʷʲ;ʃ;t͡ʃ;t ɕ}
+$ IDX12.2.1.4-5 UNCONVERTED (contains '~'): qː~qχ qʷː~qχʷ → qː qʷː
+$ IDX12.2.1.4-6 UNCONVERTED (contains '~'): tsʲʼ tsʷʼ~ʃʷʼ → ɕʼ~ʃʼ ɕʷʼ~ʃʷʼ
+$ IDX12.2.1.4-7: tɬʼ → ɬʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): t ɬʼ > ɬʼ
+$ IDX12.2.1.4-8: ʂː ʃː → ʂ ʃ
+{ʂː;ʃː} > {ʂ;ʃ}
+$ IDX12.2.1.4-9 UNCONVERTED (contains '~'): ɣ → ɣ~ɡ
+$ IDX12.2.1.4-10 UNCONVERTED (contains '~'): sʼ ʃʼ~ɕʼ → tsʼ ʃʼ
+
+~Temirgoy-Adyghe

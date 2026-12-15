@@ -1,0 +1,46 @@
+$= Proto-Tai
+$ idx-38.1.1.3-Central-Tai-cfr.txt
+$ DiaSim minicascade: Proto-Tai to Central Tai
+$ Extracted from: Index Diachronica, section 38.1.1.3 "Proto-Tai to Central Tai" - https://chridd.nfshost.com/diachronica/all#Central-Tai
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. Oceanic Linguistics Special Publications (15), i – 389
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 21 in the Index; 12 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX38.1.1.3-1 UNCONVERTED (contains '!'): ɓ ɗ → b d / ! _{l,r}
+$ IDX38.1.1.3-2 UNCONVERTED (environment without exactly one _): {l,r} → ∅ / n,ɗ_
+$ IDX38.1.1.3-3: f → pʰ
+f > pʰ
+$ IDX38.1.1.3-4: {m,w} → v
+{m;w} > {v;v}
+$ IDX38.1.1.3-5: l → ∅ / p_{ɯ,e,i}
+l > ∅ / p __ {ɯ;e;i}
+$ IDX38.1.1.3-6: l → j / p_
+l > j / p __
+$ IDX38.1.1.3-7: b{l,r} → pj
+$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): b {l;r} > p j
+$ IDX38.1.1.3-8: v → b / _r
+v > b / __ r
+$ IDX38.1.1.3-9: l → ∅ / t_
+l > ∅ / t __
+$ IDX38.1.1.3-10 UNCONVERTED (optional element in output): tr → tʰ(r)_
+$ IDX38.1.1.3-11: d → ∅ / _{l,r}
+d > ∅ / __ {l;r}
+$ IDX38.1.1.3-12 UNCONVERTED (feature not mapped: []): N[- voice] → N[+ voice]
+$ IDX38.1.1.3-13: ɡ x → k kʰ
+{ɡ;x} > {k;kʰ}
+$ IDX38.1.1.3-14 UNCONVERTED (variable outcome {..} in output): kl kr → {kj,tʃ} kʰj
+$ IDX38.1.1.3-15: {l,r} → ∅ / ŋ_
+{l;r} > {∅;∅} / ŋ __
+$ IDX38.1.1.3-16 UNCONVERTED (variable outcome {..} in output): xr → kʰ{l,r}
+$ IDX38.1.1.3-17 UNCONVERTED (variable outcome {..} in output): xʷ ɣʷ → kʷʰ {v,w}
+$ IDX38.1.1.3-18 UNCONVERTED (contains '%'): V → Vː / _%
+$ IDX38.1.1.3-19 UNCONVERTED (contains '%'): iə → ı̆ / _C%
+$ IDX38.1.1.3-20: ɨ̯a → aː
+ɨ̯ a > aː
+$ IDX38.1.1.3-21: ɛi ei → ai iː
+{ɛ i;e i} > {a i;iː}
+
+~Central-Tai

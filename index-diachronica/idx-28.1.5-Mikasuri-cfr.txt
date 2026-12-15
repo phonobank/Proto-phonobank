@@ -1,0 +1,19 @@
+$= Proto-Eastern Muskogean
+$ idx-28.1.5-Mikasuri-cfr.txt
+$ DiaSim minicascade: Proto-Eastern Muskogean to Mikasuri
+$ Extracted from: Index Diachronica, section 28.1.5 "Proto-Eastern Muskogean to Mikasuri" - https://chridd.nfshost.com/diachronica/all#Mikasuri
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., Native Languages of the Southeastern United States 246 – 298
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 2 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX28.1.5-1: V → ∅ / Vk_#
+[+syl] > ∅ / [+syl] k __ #
+$ IDX28.1.5-2 UNCONVERTED (index digit): x → j / V0_V0
+$ IDX28.1.5-3 UNCONVERTED (contains '!'): tʃ → s / _C ! _k
+$ IDX28.1.5-4: ʃ x → ts h
+{ʃ;x} > {t͡s;h}
+
+~Mikasuri

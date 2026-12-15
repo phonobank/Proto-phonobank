@@ -1,0 +1,42 @@
+$= Proto-Indo-European
+$ idx-17.8.3-Boeotian-Greek-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Boeotian Greek
+$ Extracted from: Index Diachronica, section 17.8.3 "Proto-Indo-European to Boeotian Greek" - https://chridd.nfshost.com/diachronica/all#Boeotian-Greek
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. The American Journal of Philology 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&oldid=575325271>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 13 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.8.3-1 UNCONVERTED (class letter H has no fixed definition): {Hx,m̩,n̩} → a
+$ IDX17.8.3-2: bʱ dʱ ɡʱ → pʰ tʰ kʰ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡʱ} > {pʰ;tʰ;kʰ}
+$ IDX17.8.3-3: s → h / #_
+s > h / # __
+$ IDX17.8.3-4: s → h / V_V
+s > h / [+syl] __ [+syl]
+$ IDX17.8.3-5: t → ts / _i
+t > t͡s / __ i
+$ IDX17.8.3-6: j → h
+j > h
+$ IDX17.8.3-7: kʷ kʰʷ ɡʷ → t tʰ d / _E
+{kʷ;kʰʷ;ɡʷ} > {t;tʰ;d} / __ [+syl,+front]
+$ IDX17.8.3-8: kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+{kʷ;kʰʷ;ɡʷ} > {p;pʰ;b} / __ {a;o;[-syl]}
+$ IDX17.8.3-9: kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+{kʷ;kʰʷ;ɡʷ} > {k;kʰ;ɡ} / __ u
+$ IDX17.8.3-10: kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+{kʷ;kʰʷ;ɡʷ} > {k;kʰ;ɡ} / u __
+$ IDX17.8.3-11: ts → s
+t͡s > s
+$ IDX17.8.3-12: h → ∅
+h > ∅
+$ IDX17.8.3-13 UNCONVERTED (class letter in output): Vns → Vːs
+$ IDX17.8.3-14: n → ∅ / _s
+n > ∅ / __ s
+$ IDX17.8.3-15 UNCONVERTED (variable outcome {..} in output): {eː,ej} ɛː ɑ(ː)j {oj,ɔːj} → iː eː ɛː {y,ø}
+$ IDX17.8.3-16: oː → uː
+oː > uː
+
+~Boeotian-Greek

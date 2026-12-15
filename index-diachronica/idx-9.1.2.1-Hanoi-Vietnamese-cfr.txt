@@ -1,0 +1,33 @@
+$= Middle Vietnamese
+$ idx-9.1.2.1-Hanoi-Vietnamese-cfr.txt
+$ DiaSim minicascade: Middle Vietnamese to Hanoi Vietnamese
+$ Extracted from: Index Diachronica, section 9.1.2.1 "Middle Vietnamese to Hanoi Vietnamese" - https://chridd.nfshost.com/diachronica/all#Hanoi-Vietnamese
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Thompson, Laurence C. (1976), “Proto-Viet-Muong Phonology”. Oceanic Linguistics Special Publications 13, Austroasiatic Studies II:1113 – 1203; Wikipedia contributors (2012). “Hanoi”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Hanoi&oldid=509052974>; Wikipedia contributors (2012), “Vietnamese Language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Special:Cite&page=Vietnamese_language&id=509331797>; Gage, William W. (1985), “Glottal Stops and Vietnamese Tonogenesis”. Oceanic Linguistics Special Publications 20:21 – 36; and Thompson, Laurence C. (1979?), “More on Viet-Muong Tonal Developments”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 5 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Tonogenesis Reg A B/D C 1 mid trailing high rising dipping 2 low trailing low dropping1 high rising2
+$ NOTE (Index): 1. Tense when _S#; laryngealized elsewhere 2. Laryngealized
+$ NOTE (Index): Initials:
+$ IDX9.1.2.1-1: pʰ → f
+pʰ > f
+$ IDX9.1.2.1-2 UNCONVERTED (contains '+'/'-' outside feature brackets): kʰ → x (only seems to have occurred with first-register tones)
+$ IDX9.1.2.1-3: {β,w} {dʲ,ɟ} → v z
+{β;w;dʲ;ɟ} > {v;v;z;z}
+$ IDX9.1.2.1-4 UNCONVERTED (contains '+'/'-' outside feature brackets): ɹ → z (only seems to have occurred with first-register tones)
+$ IDX9.1.2.1-5: bl → z
+b l > z
+$ IDX9.1.2.1-6 UNCONVERTED (contains ';'): ml → mɲ → ɲ (Thompson seems to indicate that this may have become [l] as well; only seems to have occurred with second-register tones)
+$ IDX9.1.2.1-7 UNCONVERTED (unknown character 'Ω'): Ω cʰ → s tɕ
+$ NOTE (Index): Vowels:
+$ IDX9.1.2.1-8: ɨ → i / _(ə)w
+ɨ > i / __ ( ə ) w
+$ IDX9.1.2.1-9 UNCONVERTED (feature not mapped: [+palatal]): ɛ → a / _C[+palatal]
+$ NOTE (Index): Miscellanea:
+$ IDX9.1.2.1-10: w → ∅ / tV_wk (conjectured)
+w > ∅ / t [+syl] __ w k ( c o n j e c t u r e d )
+
+~Hanoi-Vietnamese

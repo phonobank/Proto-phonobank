@@ -1,0 +1,19 @@
+$= Proto-Phla-Pherá
+$ idx-30.3.1.1.6-Alada-cfr.txt
+$ DiaSim minicascade: Proto-Phla-Pherá to Alada
+$ Extracted from: Index Diachronica, section 30.3.1.1.6 "Proto-Phla-Pherá to Alada" - https://chridd.nfshost.com/diachronica/all#Alada
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Capo, Hounkpati B.C. (1991), A Comparative Phonology of Gbe
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 3 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX30.3.1.1.6-1: t d → ʃ ʒ / _j
+{t;d} > {ʃ;ʒ} / __ j
+$ IDX30.3.1.1.6-2: j → ∅ / {ʃ,ʒ}_
+j > ∅ / {ʃ;ʒ} __
+$ IDX30.3.1.1.6-3: k ɡ → ʃ ʒ / _i
+{k;ɡ} > {ʃ;ʒ} / __ i
+
+~Alada

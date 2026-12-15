@@ -1,0 +1,31 @@
+$= Proto-Oto-Manguean
+$ idx-32.2-Tlapanec-cfr.txt
+$ DiaSim minicascade: Proto-Oto-Manguean to Tlapanec
+$ Extracted from: Index Diachronica, section 32.2 "Proto-Oto-Manguean to Tlapanec" - https://chridd.nfshost.com/diachronica/all#Tlapanec
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Rensch, Calvin R. (1977), “Classification of the Otomanguean Languages and the Position of Tlapanec”. Summer Institute of Linguistics Publications in Linguistics 55:53 – 108
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 4 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Y here refers to some sort of palatalizing element; H, to some laryngeal.
+$ IDX32.2-1: kʷ → p
+kʷ > p
+$ IDX32.2-2 UNCONVERTED (contains '”'): n → {n,ɲ} (the latter “under obscure conditions”)
+$ IDX32.2-3 UNCONVERTED (optional element in output): j → l(V)
+$ IDX32.2-4 UNCONVERTED (class letter Y has no fixed definition): Yt Ynt Ys → tʃ dʒ ʃ
+$ IDX32.2-5 UNCONVERTED (optional element in output): {ns,nt} nkʷ nj nw → (n)d (m)b r m
+$ IDX32.2-6 UNCONVERTED (contains '”'): nk → {ɡ,ŋ} (the latter “under obscure conditions”)
+$ IDX32.2-7: {in,en} an → a u
+{i n;e n;a n} > {a;a;u}
+$ IDX32.2-8 UNCONVERTED (class letter H has no fixed definition): {iHn,eHn,aHn} uHn → ã ũ
+$ NOTE (Index): “No clearly distinct reflex of **un has been identified”; the author speculates that this most likely turned into /u/, but does not rule out /o/ as a reflex
+$ IDX32.2-9: e → i
+e > i
+$ IDX32.2-10: ʔ → ∅ / #_
+ʔ > ∅ / # __
+$ IDX32.2-11 UNCONVERTED (contains '”'): h → ʃ / _C[-voice] (? “both h and š occur before nasals, so it is possible that š has a separate source in Proto Otomanguean”)
+$ IDX32.2-12 UNCONVERTED (contains '?'): h → CVʔV / _# (or possibly in just any final syllable?)
+
+~Tlapanec

@@ -1,0 +1,19 @@
+$= Classical Arabic
+$ idx-6.2.2.1.11-Iraqi-Arabic-cfr.txt
+$ DiaSim minicascade: Classical Arabic to Iraqi Arabic
+$ Extracted from: Index Diachronica, section 6.2.2.1.11 "Classical Arabic to Iraqi Arabic" - https://chridd.nfshost.com/diachronica/all#Iraqi-Arabic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://en.wikipedia.org/wiki/Varieties_of_Arabic
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 2 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.2.1.11-1 UNCONVERTED (unequal numbers of inputs and outputs): k q → tʃ {ɡ,q} (ɡ is more common)
+$ IDX6.2.2.1.11-2 UNCONVERTED (environment without exactly one _): ɡʲ → j / in southern regions
+$ IDX6.2.2.1.11-3: ʕ → ʔˤ
+ʕ > ʔˤ
+$ IDX6.2.2.1.11-4: aj aw → eː oː
+{a j;a w} > {eː;oː}
+
+~Iraqi-Arabic

@@ -1,0 +1,27 @@
+$= Proto-Gbe
+$ idx-30.3.1.1.4-Proto-Gen-cfr.txt
+$ DiaSim minicascade: Proto-Gbe to Proto-Gen
+$ Extracted from: Index Diachronica, section 30.3.1.1.4 "Proto-Gbe to Proto-Gen" - https://chridd.nfshost.com/diachronica/all#Proto-Gen
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Capo, Hounkpati B.C. (1991), A Comparative Phonology of Gbe
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 6 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX30.3.1.1.4-1: χʷ → p
+χʷ > p
+$ IDX30.3.1.1.4-2: ts dz → s z
+{t͡s;d͡z} > {s;z}
+$ IDX30.3.1.1.4-3 UNCONVERTED (braces inside a list item): {t,k}j {d,ɡ}j → tʃ dʒ
+$ IDX30.3.1.1.4-4: tʰ dʱ → t d
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): {tʰ;dʱ} > {t;d}
+$ IDX30.3.1.1.4-5 UNCONVERTED (variable outcome {..} in output): hʷ → {w,ʁʷ}
+$ IDX30.3.1.1.4-6: w → ŋ
+w > ŋ
+$ IDX30.3.1.1.4-7: ɛ ɛ̃ → e ẽ
+{ɛ;ɛ̃} > {e;ẽ}
+$ IDX30.3.1.1.4-8: j → ɲ / _V[+ nas]
+j > ɲ / __ [+syl,+nas]
+
+~Proto-Gen

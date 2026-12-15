@@ -1,0 +1,25 @@
+$= Proto-East Tariku
+$ idx-21.2.2.7-Waritai-cfr.txt
+$ DiaSim minicascade: Proto-East Tariku to Waritai
+$ Extracted from: Index Diachronica, section 21.2.2.7 "Proto-East Tariku to Waritai" - https://chridd.nfshost.com/diachronica/all#Waritai
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. IRIAN: Bulletin of Irian Jaya XXI:1 – 17
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 4 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX21.2.2.7-1 UNCONVERTED (contains '~'): p d → p~ɸs d~t
+$ IDX21.2.2.7-2: V → ∅ / di_
+[+syl] > ∅ / d i __
+$ IDX21.2.2.7-3: C → ∅ / _#
+[-syl] > ∅ / __ #
+$ IDX21.2.2.7-4: iC uC → î û / _{C,#}
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {i [-syl];u [-syl]} > {î;û} / __ {[-syl];#}
+$ IDX21.2.2.7-5 UNCONVERTED (contains '!'): ɾ → ∅ / ! C_
+$ IDX21.2.2.7-6 UNCONVERTED (modifier without base: ̂): k → ∅ / _V̂
+$ IDX21.2.2.7-7: ∅ → dz / î_V
+$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): ∅ > d͡z / î __ [+syl]
+$ IDX21.2.2.7-8 UNCONVERTED (contains '?'): ik → ɡ / {s,p}_ ?
+
+~Waritai

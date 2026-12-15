@@ -1,0 +1,24 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.15-Upper-Koyukon-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Upper Koyukon
+$ Extracted from: Index Diachronica, section 29.1.1.1.15 "Proto-Athabaskan to Upper Koyukon" - https://chridd.nfshost.com/diachronica/all#Upper-Koyukon
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 3 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.15-1: e a ɑ ʊ → a o ŏ ŭ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : o?): {e;a;ɑ;ʊ} > {a;o;ŏ;ŭ}
+$ IDX29.1.1.1.15-2 UNCONVERTED (unknown character 'Ł'): TS {TŠ,TŠʷ} → TŁ TS
+$ NOTE (Index): Stem-final/suffixal consonant clusters lost in Minchumina-Bearpaw Upper Koyukon
+$ IDX29.1.1.1.15-3 UNCONVERTED (unknown character 'Š'): K → TŠ
+$ IDX29.1.1.1.15-4 UNCONVERTED (contains '’'): C’ → C / _$
+$ IDX29.1.1.1.15-5 UNCONVERTED (not exactly one arrow (chain or prose)): Vˀ → V[+low tone] → V[-tone]
+$ IDX29.1.1.1.15-6: w → m / _Vn (sporadic)
+w > m / __ [+syl] n ( s p o r a d i c )
+$ IDX29.1.1.1.15-7: w → b
+w > b
+
+~Upper-Koyukon

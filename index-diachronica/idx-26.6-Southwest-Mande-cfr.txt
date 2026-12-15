@@ -1,0 +1,25 @@
+$= Proto-Mande
+$ idx-26.6-Southwest-Mande-cfr.txt
+$ DiaSim minicascade: Proto-Mande to Southwest Mande
+$ Extracted from: Index Diachronica, section 26.6 "Proto-Mande to Southwest Mande" - https://chridd.nfshost.com/diachronica/all#Southwest-Mande
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. Mandekan: Bulletin semestriel d’études linguistiques 14/15:139 – 152
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 5 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: These changes only deal with consonants.
+$ IDX26.6-1: f → p
+f > p
+$ IDX26.6-2: {tʼ,d} {kʼ,ɡ} → l k
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): {tʼ;d;kʼ;ɡ} > {l;l;k;k}
+$ IDX26.6-3: z → s
+z > s
+$ IDX26.6-4: w → ɡ
+w > ɡ
+$ IDX26.6-5: ŋ → ɲ
+ŋ > ɲ
+$ IDX26.6-6 UNCONVERTED (contains '’'): kp kpʼ ɡb → {k,B} kp B (it’s unclear what this 〈B〉 is)
+
+~Southwest-Mande

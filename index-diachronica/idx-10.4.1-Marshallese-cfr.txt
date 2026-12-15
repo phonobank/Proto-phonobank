@@ -1,0 +1,44 @@
+$= Proto-Micronesian
+$ idx-10.4.1-Marshallese-cfr.txt
+$ DiaSim minicascade: Proto-Micronesian to Marshallese
+$ Extracted from: Index Diachronica, section 10.4.1 "Proto-Micronesian to Marshallese" - https://chridd.nfshost.com/diachronica/all#Marshallese
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Ketsuban, from Hale, Mark, Historical Linguistics: Theory and Method
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 12 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: “. . .the precise contrast between *s and *S, and *t and *T is unknown, as is the precise phonetic nature of *c and *Z.” Blust (v.s.) rejected *T and *D; according to his reconstruction. . .*s and *S were /ç s/, respectively. The substitution of /ts/ for *T is inferred from the Wikipedia article but may be incorrect.
+$ IDX10.4.1-1 UNCONVERTED (modifier without base: ʷ): K → Kʷ / _{C[+round],V[+round]}
+$ IDX10.4.1-2: V[+high] → ɘ / _C[-high]
+[+syl,+hi] > ɘ / __ [-syl,-hi]
+$ IDX10.4.1-3: V → ∅ / _#
+[+syl] > ∅ / __ #
+$ IDX10.4.1-4 UNCONVERTED (feature not mapped: [+mid]): V[+mid] → ɘ / _C[+high] when stressed
+$ IDX10.4.1-5 UNCONVERTED (contains '”'): V → ∅ / ”VC_
+$ IDX10.4.1-6 UNCONVERTED (contains '”'): V → ∅ / “in CV reduplications”
+$ IDX10.4.1-7: a → ɜ / _wo
+a > ɜ / __ w o
+$ IDX10.4.1-8: f → ∅ / #_{C[-low],V[-low]}
+f > ∅ / # __ {[-syl,-lo];[+syl,-lo]}
+$ IDX10.4.1-9: f → ɰ / #_aCo
+f > ɰ / # __ a [-syl] o
+$ IDX10.4.1-10 UNCONVERTED (environment without exactly one _): f → j / else
+$ IDX10.4.1-11: ∅ → ɰ / #_aC[-low]
+∅ > ɰ / # __ a [-syl,-lo]
+$ IDX10.4.1-12: ∅ → j / #_{aC[+low],V[-back],C[-back]}
+∅ > j / # __ {a [-syl,+lo];[+syl,-back];[-syl,-back]}
+$ IDX10.4.1-13: ∅ → w / #_{C[+round],V[+round]}
+∅ > w / # __ {[-syl,+round];[+syl,+round]}
+$ IDX10.4.1-14: {i,u} {e,o} → ɨ ɜ
+{i;u;e;o} > {ɨ;ɨ;ɜ;ɜ}
+$ IDX10.4.1-15: p {t,ts} c → pʲ tʲ rʲ
+{p;t;t͡s;c} > {pʲ;tʲ;tʲ;rʲ}
+$ IDX10.4.1-16: {ç,s} x → tᵚ ∅
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): {ç;s;x} > {tᵚ;tᵚ;∅}
+$ IDX10.4.1-17: m ɲ → mʲ nʲ
+{m;ɲ} > {mʲ;nʲ}
+$ NOTE (Index): “The author does not elaborate on the complex development of vowels without an onset consonant, other than to say that a glide is inserted (*Saa > tᵚaɰ), nor does he go into more detail than to say that l and n generally develop into lʲ and nʲ before Proto-Micronesian front vowels, and l, r, and n turn into lᶬ, rᶬ, and nᶬ before a and lʷ, rʷ, and nʷ before Proto-Micronesian round vowels, but the author does not elaborate.”
+
+~Marshallese

@@ -1,0 +1,36 @@
+$= Proto-Kx’a
+$ idx-20.2.3-Southeastern-_Xun-cfr.txt
+$ DiaSim minicascade: Proto-Kx’a to Southeastern !Xun
+$ Extracted from: Index Diachronica, section 20.2.3 "Proto-Kx’a to Southeastern !Xun" - https://chridd.nfshost.com/diachronica/all#Southeastern-!Xun
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Heine, Bernd and Henry Honken (2010), “The Kx’a family: A New Khoisan Genealogy”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 8 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX20.2.3-1: a → ∅ / #_m
+a > ∅ / # __ m
+$ IDX20.2.3-2 UNCONVERTED (contains '?'): ui → o (?)
+$ IDX20.2.3-3: i → ∅ / V_
+i > ∅ / [+syl] __
+$ IDX20.2.3-4: ɛ ɔ → i u
+{ɛ;ɔ} > {i;u}
+$ IDX20.2.3-5: u → ∅ / _o
+u > ∅ / __ o
+$ IDX20.2.3-6: o → ∅ / _u
+o > ∅ / __ u
+$ IDX20.2.3-7: o → a / _Ca
+o > a / __ [-syl] a
+$ IDX20.2.3-8: a → ∅ / _(C)o
+a > ∅ / __ ( [-syl] ) o
+$ NOTE (Index): “Some weird stuff with vowel pharyngealization/glottalization; some of the pharyngealized proto-vowels stayed that way, others glottalized”
+$ IDX20.2.3-9 UNCONVERTED (variable outcome {..} in output): ʕm → {b,ɓ}
+$ IDX20.2.3-10: n → ∅ / _#
+n > ∅ / __ #
+$ IDX20.2.3-11 UNCONVERTED (optional element in output): ts(ʼ) s → tʃ(ʼ) ʃ
+$ IDX20.2.3-12 UNCONVERTED (contains '!'): !! ʘ → ǁ ǀ
+$ IDX20.2.3-13 UNCONVERTED (class letter Q has no fixed definition): ʔ → ∅ / _nQ
+$ IDX20.2.3-14 UNCONVERTED (modifier without base: ⁿ): ⁿQʰ {ǀʰ͜q,ǀʰ͜ɢ} Q͡q → ⁿQ(ʰ) ⁿǀʰ Q[+voiced]
+
+~Southeastern-Xun

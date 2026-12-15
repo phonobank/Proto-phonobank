@@ -1,0 +1,101 @@
+$= Old Norse
+$ idx-17.7.3.1.3-Shetland-Norn-cfr.txt
+$ DiaSim minicascade: Old Norse to Shetland Norn
+$ Extracted from: Index Diachronica, section 17.7.3.1.3 "Old Norse to Shetland Norn" - https://chridd.nfshost.com/diachronica/all#Shetland-Norn
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man and Marcas Brian MacStiofáin Ó Mhaitiú Ó Domhnaill, from http://nornlanguage.x10.mx/index.php?shet_phon, citing Jakobsen, Jakob, An Etymological Dictionary of the Norn Language
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 57 in the Index; 28 converted to DiaSim rules; 29 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: For the most part, these changes are not in chronological order and are often tendencies more than strict sound-change laws. Further, I’m assuming that 〈ä〉 is /æ/ and that 〈o̧〉 and 〈ȯ〉 are /ɒ/, and since I’m not sure what the conditions are for (apparent) reflexes with long vowels, I’m ignoring the vowel length in the Shetland Norn reflexes.
+$ IDX17.7.3.1.3-1: p t k → b d ɡ / V_V (the second V at least can be a syllabic consonant)
+{p;t;k} > {b;d;ɡ} / [+syl] __ [+syl] ( t h e s e c o n d [+syl] a t l e a s t c a n b e a s y l l a b i c c o n s o n a n t )
+$ IDX17.7.3.1.3-2: b d → p t / N_
+{b;d} > {p;t} / [+nas,-syl] __
+$ IDX17.7.3.1.3-3 UNCONVERTED (contains '?'): b → v / #_ (sporadic?)
+$ IDX17.7.3.1.3-4: lm → ml
+l m > m l
+$ IDX17.7.3.1.3-5: ∅ → b / m_l
+∅ > b / m __ l
+$ IDX17.7.3.1.3-6 UNCONVERTED (contains '?'): nd ld (→ nː lː ?) → ɲ ʎ
+$ IDX17.7.3.1.3-7: dj → dʒ
+d j > d͡ʒ
+$ IDX17.7.3.1.3-8: ɡ(ː) → dʒ / _iV
+{ɡː;ɡ} > {d͡ʒ;d͡ʒ} / __ i [+syl]
+$ IDX17.7.3.1.3-9: k ɡ → c ɟ / _E
+{k;ɡ} > {c;ɟ} / __ [+syl,+front]
+$ IDX17.7.3.1.3-10: tr → rd
+t r > r d
+$ IDX17.7.3.1.3-11 UNCONVERTED (variable outcome {..} in output): pː tː kː → b d {ɡ,ɣ} / V_V
+$ IDX17.7.3.1.3-12 UNCONVERTED (variable outcome {..} in output): tː → {tʲ,dʲ}
+$ IDX17.7.3.1.3-13: tj → tʃ / _#
+t j > t͡ʃ / __ #
+$ IDX17.7.3.1.3-14: tj → ʃ
+t j > ʃ
+$ IDX17.7.3.1.3-15: ɡl → lɡ
+ɡ l > l ɡ
+$ IDX17.7.3.1.3-16 UNCONVERTED (contains '?'): f → v / #_ (sporadic?)
+$ IDX17.7.3.1.3-17: f → m / _n
+f > m / __ n
+$ IDX17.7.3.1.3-18: f → p / _t
+f > p / __ t
+$ IDX17.7.3.1.3-19: v → w / #_
+v > w / # __
+$ IDX17.7.3.1.3-20: n → ∅ / _m#
+n > ∅ / __ m #
+$ IDX17.7.3.1.3-21: vl → lv
+v l > l v
+$ IDX17.7.3.1.3-22 UNCONVERTED (variable outcome {..} in output): θ → {t,d}
+$ IDX17.7.3.1.3-23: ð → ∅ / _#
+ð > ∅ / __ #
+$ IDX17.7.3.1.3-24: ð → d
+ð > d
+$ IDX17.7.3.1.3-25: s → ∅ / k_l
+s > ∅ / k __ l
+$ IDX17.7.3.1.3-26: ∅ → h / #_V
+∅ > h / # __ [+syl]
+$ IDX17.7.3.1.3-27: h → ∅ / _{V,w,j} (sporadic)
+h > ∅ / __ {[+syl];w;j} ( s p o r a d i c )
+$ IDX17.7.3.1.3-28: h → ∅ / _l
+h > ∅ / __ l
+$ IDX17.7.3.1.3-29 UNCONVERTED (variable outcome {..} in output): h → {∅,h,k} / _r
+$ IDX17.7.3.1.3-30 UNCONVERTED (variable outcome {..} in output): h → {∅,h,k,s} / _n
+$ IDX17.7.3.1.3-31 UNCONVERTED (variable outcome {..} in output): hv → {h,k,s}w
+$ IDX17.7.3.1.3-32: hj → ʃ
+h j > ʃ
+$ IDX17.7.3.1.3-33: n l → ɲ ʎ / _C
+{n;l} > {ɲ;ʎ} / __ [-syl]
+$ IDX17.7.3.1.3-34 UNCONVERTED (optional element in output): nː → ɲ(d)
+$ IDX17.7.3.1.3-35: rn {lː,rl} → ɲ ʎ
+{r n;lː;r l} > {ɲ;ʎ;ʎ}
+$ IDX17.7.3.1.3-36 UNCONVERTED (optional element in output): ms → ŋ(k)s
+$ NOTE (Index): r alternates with l
+$ IDX17.7.3.1.3-37 UNCONVERTED (unequal numbers of inputs and outputs): {u,o}(ː) a aː {ɒ,œ,y} e i(ː) → {o,ɔ}(i) æ(i) {ɔ,ɒ}(i) {o,ɔ}(i) {æ,e} / _{Ḱ,Cʲ}
+$ IDX17.7.3.1.3-38 UNCONVERTED (variable outcome {..} in output): u → {o,ɒ} / _CC
+$ IDX17.7.3.1.3-39 UNCONVERTED (contains ';'): uː → {u,o,ɒ,ø} (conditioning unclear; it seems the presence of a velar consonant may have helped to retain the quality of /u/)
+$ IDX17.7.3.1.3-40: oː → u
+oː > u
+$ IDX17.7.3.1.3-41: ɒ → ɛ / _Cː
+ɒ > ɛ / __ [-syl,+long]
+$ IDX17.7.3.1.3-42 UNCONVERTED (more than one slash): ɒ → ø / _O[+ dental/alveolar]
+$ IDX17.7.3.1.3-43 UNCONVERTED (modifier without base: ː): {ɒ,ey} j{u,o,a}ː yː → o ø u / Ḱ_
+$ IDX17.7.3.1.3-44 UNCONVERTED (modifier without base: ː): j{u,o,a}ː → ø
+$ IDX17.7.3.1.3-45 UNCONVERTED (more than one slash): a → ∅ / C[+ dental/alveolar]_u
+$ IDX17.7.3.1.3-46 UNCONVERTED (contains '!'): a → {o,ɔ} / _{K,r} (! K = w ?)
+$ IDX17.7.3.1.3-47 UNCONVERTED (unequal numbers of inputs and outputs): aː → wo (dialectal)
+$ IDX17.7.3.1.3-48 UNCONVERTED (optional element in output): aː → ɔ(u) / _{l,r}
+$ IDX17.7.3.1.3-49 UNCONVERTED (variable outcome {..} in output): au → {o,ɔ,ɒ} / j_
+$ IDX17.7.3.1.3-50 UNCONVERTED (variable outcome {..} in output): au → j{o,ɔ}
+$ IDX17.7.3.1.3-51 UNCONVERTED (modifier without base: ː): y → ə / _r(ː)
+$ IDX17.7.3.1.3-52 UNCONVERTED (more than one slash): yː → ø / _O[+ dental/alveolar]
+$ IDX17.7.3.1.3-53 UNCONVERTED (contains '!'): æ → e / ! _{Ḱ,Cʲ}
+$ IDX17.7.3.1.3-54 UNCONVERTED (variable outcome {..} in output): e → {o,ɒ} / _w
+$ IDX17.7.3.1.3-55 UNCONVERTED (variable outcome {..} in output): eː → {ɒ,ə} / w_
+$ IDX17.7.3.1.3-56 UNCONVERTED (variable outcome {..} in output): e eː → {æ,ɛ,e} {(j)ɛ,je}
+$ IDX17.7.3.1.3-57: ey → ø
+e y > ø
+$ NOTE (Index): Final short vowels drop
+
+~Shetland-Norn

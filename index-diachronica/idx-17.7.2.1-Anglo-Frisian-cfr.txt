@@ -1,0 +1,30 @@
+$= West Germanic
+$ idx-17.7.2.1-Anglo-Frisian-cfr.txt
+$ DiaSim minicascade: West Germanic to Anglo-Frisian
+$ Extracted from: Index Diachronica, section 17.7.2.1 "West Germanic to Anglo-Frisian" - https://chridd.nfshost.com/diachronica/all#Anglo-Frisian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Siride? & Pogostick Man, the latter citing Wikipedia contributors (2014), “Anglo-Frisian languages”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Anglo-Frisian_languages&oldid=602286013>; Wikipedia contributors (2014), “Old Frisian”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Old_Frisian&oldid=559739599>; and Wikipedia contributors (2014), “Old English phonology”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Old_English_phonology&oldid=602537992>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 2 converted to DiaSim rules; 12 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.1-1 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): a → ɑ̃ / _N (short only)
+$ IDX17.7.2.1-2 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): VN → Ṽː / _F
+$ IDX17.7.2.1-3 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): a → æː / short only, includes diphthongs ! B or *ã in next syllable
+$ IDX17.7.2.1-4 UNCONVERTED (contains '?'): k ɡ → tʃ j(?)
+$ IDX17.7.2.1-5 UNCONVERTED (contains '”'): æː → aː “under to [sic] the influence of neighboring consonants”, but the article doesn’t elaborate
+$ IDX17.7.2.1-6: æː → eː
+æː > eː
+$ IDX17.7.2.1-7 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): æu → au (æ → a / _B in general?)
+$ IDX17.7.2.1-8 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): aː → æː / ! _N or if nasalized
+$ IDX17.7.2.1-9 UNCONVERTED (environment without exactly one _): i o → e a / unstressed
+$ IDX17.7.2.1-10 UNCONVERTED (variable outcome {..} in output): ai au eu → {eː,aː} aː ia
+$ IDX17.7.2.1-11: ia iu → jaː juː
+{i a;i u} > {j aː;j uː}
+$ IDX17.7.2.1-12 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): a → æ / ! _N or if nasalized, or if *B or *ã in next syllable
+$ IDX17.7.2.1-13 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): h → ∅ / V_V
+$ IDX17.7.2.1-14 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): {i,u} → ∅ / -# ! VC_
+$ NOTE (Index): θ resists change to d until the 14th Century
+
+~Anglo-Frisian

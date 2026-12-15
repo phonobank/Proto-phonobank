@@ -1,0 +1,25 @@
+$= Old Norse
+$ idx-46.13-Faroese-Vowel-Shift-cfr.txt
+$ DiaSim minicascade: Old Norse to Faroese Vowel Shift
+$ Extracted from: Index Diachronica, section 46.13 "Old Norse to Faroese Vowel Shift" - https://chridd.nfshost.com/diachronica/all#Faroese-Vowel-Shift
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   johanpeturdam
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 0 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: “The reflexes of the vowels are given in the order of their reflex when stressed/long, and unstressed/short”
+$ IDX46.13-1 UNCONVERTED (environment without exactly one _): {a,æː} → ɛa / a
+$ IDX46.13-2 UNCONVERTED (contains '”'): aː → ɔa “(except NE of the Faroes → aː)” / ɔ
+$ IDX46.13-3 UNCONVERTED (environment without exactly one _): e → eː / ɛ
+$ IDX46.13-4 UNCONVERTED (contains '”'): eː → ɛa “(except Suðuroy → eː)” / a “(except Suðuroy → ɛ)”
+$ IDX46.13-5 UNCONVERTED (environment without exactly one _): {i,y} → iː / ɪ
+$ IDX46.13-6 UNCONVERTED (environment without exactly one _): {iː,yː} → ʊi / ʊ(i)
+$ IDX46.13-7 UNCONVERTED (environment without exactly one _): o → oː / ɔ
+$ IDX46.13-8 UNCONVERTED (contains '”'): oː → {ɔu,ɛu,œu} / œ “(except Suðuroy → ɔ)”
+$ IDX46.13-9 UNCONVERTED (more than one slash): u → uː / short: ʊ / unstressed: {o,ɔ}
+$ IDX46.13-10 UNCONVERTED (environment without exactly one _): uː → ʉu / ʏ
+$ IDX46.13-11 UNCONVERTED (contains '”'): {œ,ɔ} → øː/œ “(except Suðuroy → ʏ)”
+
+~Faroese-Vowel-Shift

@@ -1,0 +1,122 @@
+$= Sin Sukchu
+$ idx-36.2-Guanhua-cfr.txt
+$ DiaSim minicascade: Sin Sukchu to Guānhuà
+$ Extracted from: Index Diachronica, section 36.2 "Sin Sukchu to Guānhuà" - https://chridd.nfshost.com/diachronica/all#Guānhuà
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Coblin, W. South (2000), “A Diachronic Study of Míng Guānhuà Phonology”. Monumenta Serica 48:267 – 335
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 76 in the Index; 25 converted to DiaSim rules; 51 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Initials:
+$ IDX36.2-1 UNCONVERTED (variable outcome {..} in output): b d dz ɡ → {p,pʼ} {t,tʼ} {ts,tsʼ} {k,kʼ}
+$ IDX36.2-2: ŋ → ∅ / _{i,j,w,y}
+ŋ > ∅ / __ {i;j;w;y}
+$ IDX36.2-3 UNCONVERTED (more than one slash): ŋ → ∅ / _u / _V
+$ IDX36.2-4: w → u / _V
+w > u / __ [+syl]
+$ IDX36.2-5: v ʋ → f v
+{v;ʋ} > {f;v}
+$ IDX36.2-6 UNCONVERTED (contains '”'): z → {s,tsʼ} (the former “without exception” “in oblique tone words”)
+$ IDX36.2-7 UNCONVERTED (contains '”'): ɖʐ →ʈʂ / “[i]n oblique tone syllables”
+$ IDX36.2-8 UNCONVERTED (contains '”'): ɖʐ → ʈʂʼ / “in píng-tone syllables”
+$ IDX36.2-9: ʐ → ʂ
+ʐ > ʂ
+$ IDX36.2-10 UNCONVERTED (unequal numbers of inputs and outputs): r → ʐ (Apparently there was some situation where this went to ∅, and then something happened with the output syllable being [ɚ])
+$ IDX36.2-11: ʔ → ŋ / _V[-high]
+ʔ > ŋ / __ [+syl,-hi]
+$ IDX36.2-12: ʔ → ∅ / _{j,i,y}
+ʔ > ∅ / __ {j;i;y}
+$ IDX36.2-13 UNCONVERTED (contains '?'): ʔ → ∅ / _u (not always? Perhaps some variation with [ɣ] here?)
+$ IDX36.2-14: ɣ → x
+ɣ > x
+$ IDX36.2-15: j → i
+j > i
+$ IDX36.2-16 UNCONVERTED (contains '’'): There seems to ahve been some stuff going on with palatalized [ŋ] → {ɲ,n} but it seems highly dialectal and I’m not entirely sure just what exactly was going on here
+$ IDX36.2-17 UNCONVERTED (variable outcome {..} in output): w → {v,u}
+$ IDX36.2-18 UNCONVERTED (optional element in output): uj → (ɣ)u
+$ NOTE (Index): Finals:
+$ IDX36.2-19: m → n
+m > n
+$ IDX36.2-20 UNCONVERTED (contains '”'): long-tail vowel thing → i (or [truncated vowel-thing] “where GH sibilant initial variants occur”)
+$ IDX36.2-21 UNCONVERTED (contains '+'/'-' outside feature brackets): {long-tail vowel thingʔ,əʔ} → ɛʔ
+$ IDX36.2-22 UNCONVERTED (contains '”'): i → [long-tail vowel thing] / C̣_ (“sometimes”, in “variant readings”); when following /ʂ ʐ/, sometimes yields [ʂi], other times [s truncated vowel-thing]
+$ IDX36.2-23 UNCONVERTED (contains '?'): iʔ iw → eʔ ew / C̣_ (the latter with variant iɛu?)
+$ IDX36.2-24 UNCONVERTED (contains '?'): iʔ → ieʔ (→ i[truncated vowel-thing]ʔ?)
+$ IDX36.2-25 UNCONVERTED (contains '?'): uʔ → oʔ (occasionally → uɛʔ?)
+$ IDX36.2-26 UNCONVERTED (optional element in output): uj → u(ɛ)i / m_
+$ IDX36.2-27 UNCONVERTED (feature not mapped: [+guttural]): uj → uɛi / {P,C[+guttural],∅}_
+$ IDX36.2-28 UNCONVERTED (feature not mapped: [+dental]): uj → ui / {C[+dental],C[+sibilant]}_
+$ IDX36.2-29 UNCONVERTED (contains '?'): ujʔ → uɛʔ (dialectally → uɔʔ?)
+$ IDX36.2-30 UNCONVERTED (contains '!'): un → uɛn / ! {C[+dental],C[+sibilant]}_
+$ IDX36.2-31: uɛn → ɛn / ʋ_
+u ɛ n > ɛ n / ʋ __
+$ IDX36.2-32 UNCONVERTED (contains '?'): uŋ → oŋ (in one source?)
+$ IDX36.2-33: juŋ → iuŋ / _{∅,x,ʋ,ʔ}
+$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): j u ŋ > i u ŋ / __ {∅;x;ʋ;ʔ}
+$ IDX36.2-34 UNCONVERTED (feature bracket on a specific phone): juŋ → iuŋ / _ɡ[+píng tone]
+$ IDX36.2-35 UNCONVERTED (contains '?'): juŋ → uŋ (→ oŋ dialectally?)
+$ IDX36.2-36: jujŋ ujŋ → iuŋ uŋ
+{j u j ŋ;u j ŋ} > {i u ŋ;u ŋ}
+$ IDX36.2-37 UNCONVERTED (contains '?'): y → ɥ (→ y~u dialectally?) / C̣_
+$ IDX36.2-38 UNCONVERTED (contains '”'): yʔ → yɛʔ / {l,C[+dental +sibilant]}_ in “QYS -juət-type” finals, dialectally?
+$ IDX36.2-39 UNCONVERTED (contains '”'): yʔ → oʔ (eventually → {ʊʔ,(i)uʔ?) / {l,C[+dental +sibilant]}_, in “QYS -k-types”
+$ IDX36.2-40 UNCONVERTED (contains '?'): yʔ → yʔ(~yɛʔ?) / {∅,C[+guttural]}, in -juət-types
+$ IDX36.2-41 UNCONVERTED (contains '?'): yʔ → ioʔ (→ iʊʔ dialectally?) / {∅,C[+guttural]}_, in -k-types
+$ IDX36.2-42 UNCONVERTED (contains '+'/'-' outside feature brackets): yʔ → {ɥʔ,yʔ,uʔ} / C̣, in -juət-types
+$ IDX36.2-43 UNCONVERTED (contains '?'): yʔ → oʔ (→ ʊʔ?) / C̣_, in -k-types
+$ IDX36.2-44: yjʔ → yʔ
+y j ʔ > y ʔ
+$ IDX36.2-45 UNCONVERTED (contains '?'): yn → un / C̣_ (may have stayed yn or → ɥn in at least one area?)
+$ IDX36.2-46 UNCONVERTED (modifier without base: ̣): je jeʔ yeʔ → ɛ ɛʔ uɛʔ / C̣_
+$ IDX36.2-47: je jeʔ → iɛ iɛʔ
+{j e;j e ʔ} > {i ɛ;i ɛ ʔ}
+$ IDX36.2-48 UNCONVERTED (contains '?'): yeʔ → yɛʔ (→ {uɔʔ,yɔʔ} in southern speech?)
+$ IDX36.2-49: ye jej → yɛ i
+{y e;j e j} > {y ɛ;i}
+$ IDX36.2-50 UNCONVERTED (contains '?'): jew → au / C̣(C?)_
+$ IDX36.2-51 UNCONVERTED (environment without exactly one _): jew → iau / else
+$ IDX36.2-52 UNCONVERTED (contains '!'): {jem,jen} → iɛn / sometimes after C̣_ (but ! ʐ_) (only in one variety?)
+$ IDX36.2-53 UNCONVERTED (modifier without base: ̣): yen → uɛn / C̣_
+$ IDX36.2-54: yen → yɛn
+y e n > y ɛ n
+$ IDX36.2-55 UNCONVERTED (contains ';'): ɔ → a / in two cases cited; extremely rare change
+$ IDX36.2-56 UNCONVERTED (contains '?'): wɔ → ɔ (occasionally → uɔ after a guttural?)
+$ IDX36.2-57 UNCONVERTED (feature not mapped: [+guttural]): wɔʔ → uɔʔ / C[+guttural]_
+$ IDX36.2-58 UNCONVERTED (environment without exactly one _): wɔʔ → ɔʔ / else
+$ IDX36.2-59 UNCONVERTED (contains '”'): ɔn → an; “[t]his final occurs exclusively after SR gutturals”
+$ IDX36.2-60: wɔn ja wa → uɔn ia ua
+{w ɔ n;j a;w a} > {u ɔ n;i a;u a}
+$ IDX36.2-61 UNCONVERTED (feature not mapped: [+guttural]): aʔ → ɔʔ / C[+guttural]_
+$ IDX36.2-62: jaʔ → iaʔ
+j a ʔ > i a ʔ
+$ IDX36.2-63 UNCONVERTED (feature not mapped: [+labiodental]): waʔ → aʔ / C[+labiodental]_
+$ IDX36.2-64: waʔ → uaʔ
+w a ʔ > u a ʔ
+$ IDX36.2-65: aj jaj waj aw jaw → ai iai uai au iau
+{a j;j a j;w a j;a w;j a w} > {a i;i a i;u a i;a u;i a u}
+$ IDX36.2-66 UNCONVERTED (contains '”'): awʔ → ɔʔ (“Trigault gives a variant in -ɛʔ, which becomes general in the later GH varieties”)
+$ IDX36.2-67 UNCONVERTED (modifier without base: ̣): {jawʔ,wawʔ} → ɔʔ / C̣_
+$ IDX36.2-68: jawʔ wawʔ → iɔʔ uɔʔ
+{j a w ʔ;w a w ʔ} > {i ɔ ʔ;u ɔ ʔ}
+$ IDX36.2-69: am → an
+a m > a n
+$ IDX36.2-70: {jam,jan} → iɛn
+{j a m;j a n} > {i ɛ n;i ɛ n}
+$ IDX36.2-71 UNCONVERTED (feature not mapped: [+labiodental]): wan → an / C[+labiodental]_
+$ IDX36.2-72 UNCONVERTED (environment without exactly one _): wan → uan / else
+$ IDX36.2-73 UNCONVERTED (modifier without base: ̣): aŋ jaŋ → uaŋ aŋ / C̣_
+$ IDX36.2-74: waŋ → uaŋ
+w a ŋ > u a ŋ
+$ IDX36.2-75: əjʔ əw {əm,ən} → eʔ ɛu ɛn
+{ə j ʔ;ə w;ə m;ə n} > {e ʔ;ɛ u;ɛ n;ɛ n}
+$ IDX36.2-76 UNCONVERTED (contains '?'): əjŋ → ɛn (varies with ɛn?)
+$ NOTE (Index): Tones:
+$ NOTE (Index): qı̄ng píng → yı̄n píng
+$ NOTE (Index): zhuó píng → yáng píng
+$ NOTE (Index): qı̄ng shăng → shăng
+$ NOTE (Index): zhuó shăng → qù
+$ NOTE (Index): (There seems to be some conflict between shăng tones and qù tones, the latter noted as being the spoken forms)
+
+~Guanhua

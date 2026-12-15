@@ -1,0 +1,25 @@
+$= Proto-Kartvelian
+$ idx-19.1-Georgian-cfr.txt
+$ DiaSim minicascade: Proto-Kartvelian to Georgian
+$ Extracted from: Index Diachronica, section 19.1 "Proto-Kartvelian to Georgian" - https://chridd.nfshost.com/diachronica/all#Georgian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Kartvelian languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Kartvelian_languages&oldid=580201868>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 6 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX19.1-1: q → x
+q > x
+$ IDX19.1-2: {ɬ,ʂ} → s
+{ɬ;ʂ} > {s;s}
+$ IDX19.1-3: ʈʂ {ʈʂʼ,tɬʼ} → ts tsʼ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): {ʈ͡ʂ;ʈ͡ʂʼ;t ɬʼ} > {t͡s;t͡sʼ;t͡sʼ}
+$ IDX19.1-4: ɖʐ → dz
+ɖ͡ʐ > d͡z
+$ IDX19.1-5: ʐ → z
+ʐ > z
+$ IDX19.1-6: w → v
+w > v
+
+~Georgian

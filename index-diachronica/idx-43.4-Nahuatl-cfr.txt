@@ -1,0 +1,31 @@
+$= Proto-Uto-Aztecan
+$ idx-43.4-Nahuatl-cfr.txt
+$ DiaSim minicascade: Proto-Uto-Aztecan to Nahuatl
+$ Extracted from: Index Diachronica, section 43.4 "Proto-Uto-Aztecan to Nahuatl" - https://chridd.nfshost.com/diachronica/all#Nahuatl
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Radius Solis, from from Voegelin, Charles F., Florence M. Voegelin, & Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. International Journal of American Linguistics 28: Memoir 17
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 8 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX43.4-1: t → tɬ / _{a,u}
+t > t ɬ / __ {a;u}
+$ IDX43.4-2: p → ∅ / {#,Vs}_
+p > ∅ / {#;[+syl] s} __
+$ IDX43.4-3: s ts → ʃ tʃ / _i
+{s;t͡s} > {ʃ;t͡ʃ} / __ i
+$ IDX43.4-4: {ʔ,h} → ∅
+{ʔ;h} > {∅;∅}
+$ IDX43.4-5: ŋ → n
+ŋ > n
+$ IDX43.4-6: m → n / _#
+m > n / __ #
+$ IDX43.4-7: l → n / #_
+l > n / # __
+$ IDX43.4-8: w → ∅ / _o
+w > ∅ / __ o
+$ IDX43.4-9 UNCONVERTED (contains '”'): ɨ u → e {i,e} “(all */u/ affected, but conditions for when it became /i/ or /e/ are not known)”
+$ NOTE (Index): “(What happened to PUA */r/ is not known. Nahuatl has no cognates that would have a reflex.)”
+
+~Nahuatl

@@ -1,0 +1,156 @@
+$= Vulgar Latin
+$ idx-17.12.1.1.10-Spanish-cfr.txt
+$ DiaSim minicascade: Vulgar Latin to Spanish
+$ Extracted from: Index Diachronica, section 17.12.1.1.10 "Vulgar Latin to Spanish" - https://chridd.nfshost.com/diachronica/all#Spanish
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   ? and Serafı́n, the former citing Penny, Ralph (2002), A History of the Spanish Language, 2nd Ed. Cambridge University Press; and Lipski, John (1994), Latin American Spanish. Longman Pub Group.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 87 in the Index; 50 converted to DiaSim rules; 37 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.12.1.1.10-1: b → β / V_V
+b > β / [+syl] __ [+syl]
+$ IDX17.12.1.1.10-2: {tj,kj} {tːj,kːj,ptj,ktj,skj} → ts tːs
+{t j;k j;tː j;kː j;p t j;k t j;s k j} > {t͡s;t͡s;tː s;tː s;tː s;tː s;tː s}
+$ IDX17.12.1.1.10-3 UNCONVERTED (not exactly one arrow (chain or prose)): k ɡ → tʃ dʒ → ts dz / _{j,i,e,ɛ}
+$ IDX17.12.1.1.10-4: {t,k} → ∅ / _#
+{t;k} > {∅;∅} / __ #
+$ IDX17.12.1.1.10-5: V → ∅ / C_{r,l} when unstressed and not at a word boundary
+[+syl] > ∅ / [-syl] __ {r;l} w h e n u n s t r e s s e d a n d n o t a t a w o r d b o u n d a r y
+$ IDX17.12.1.1.10-6: V → ∅ / {r,l}_C when unstressed and not at a word boundary
+[+syl] > ∅ / {r;l} __ [-syl] w h e n u n s t r e s s e d a n d n o t a t a w o r d b o u n d a r y
+$ IDX17.12.1.1.10-7: V → ∅ / C_s when unstressed and not at a word boundary (sporadic)
+[+syl] > ∅ / [-syl] __ s w h e n u n s t r e s s e d a n d n o t a t a w o r d b o u n d a r y ( s p o r a d i c )
+$ IDX17.12.1.1.10-8: V → ∅ / s_C when unstressed and not at a word boundary (sporadic)
+[+syl] > ∅ / s __ [-syl] w h e n u n s t r e s s e d a n d n o t a t a w o r d b o u n d a r y ( s p o r a d i c )
+$ IDX17.12.1.1.10-9 UNCONVERTED (not exactly one arrow (chain or prose)): {k,ɡ} → x → j / _{t,s,n,l}
+$ IDX17.12.1.1.10-10: pt {ɾs,ps} → tː sː
+{p t;ɾ s;p s} > {tː;sː;sː}
+$ IDX17.12.1.1.10-11 UNCONVERTED (unequal numbers of inputs and outputs): ns → s (with a few exceptions)
+$ IDX17.12.1.1.10-12: mb mn → mː nː
+{m b;m n} > {mː;nː}
+$ IDX17.12.1.1.10-13: {jl,lj} {jn,nj} {jɡ,ɡj} → ʎ ɲ ʝː
+{j l;l j;j n;n j;j ɡ;ɡ j} > {ʎ;ʎ;ɲ;ɲ;ʝː;ʝː}
+$ IDX17.12.1.1.10-14 UNCONVERTED (unequal numbers of inputs and outputs): bj → ʝː (sporadic)
+$ IDX17.12.1.1.10-15 UNCONVERTED (contains ';'): Raising of e {ɛ,a} ɔ o → i e o u; near j, in particular environments:
+$ IDX17.12.1.1.10-16 UNCONVERTED (contains '!'): — e → i / _Cj ! C = p
+$ IDX17.12.1.1.10-17: — ɛ ɔ u → e o u / _(C)j  [— in the Index: belongs with the preceding note]
+{ɛ;ɔ;u} > {e;o;u} / __ ( [-syl] ) j
+$ IDX17.12.1.1.10-18: — a → e / _j  [— in the Index: belongs with the preceding note]
+a > e / __ j
+$ IDX17.12.1.1.10-19 UNCONVERTED (unequal numbers of inputs and outputs): oj → we (sporadic)
+$ IDX17.12.1.1.10-20: ɛ ɔ → je we
+{ɛ;ɔ} > {j e;w e}
+$ IDX17.12.1.1.10-21 UNCONVERTED (contains '”'): ”je.o ”je.a → {”i.o,”jo} ”i.a
+$ IDX17.12.1.1.10-22: jt js → tʃ ʃ
+{j t;j s} > {t͡ʃ;ʃ}
+$ IDX17.12.1.1.10-23 UNCONVERTED (contains '!'): f → h / ! _{ue,L}
+$ IDX17.12.1.1.10-24: ɾj pj → jɾ jp / V_
+{ɾ j;p j} > {j ɾ;j p} / [+syl] __
+$ IDX17.12.1.1.10-25: ʎ → ʒ
+ʎ > ʒ
+$ IDX17.12.1.1.10-26 UNCONVERTED (unequal numbers of inputs and outputs): ʝ → {∅,ʒ} (the latter is rare)
+$ IDX17.12.1.1.10-27: ʝː → ∅ / E_
+ʝː > ∅ / [+syl,+front] __
+$ IDX17.12.1.1.10-28 UNCONVERTED (variable outcome {..} in output): d → {∅,ð} / V_V
+$ IDX17.12.1.1.10-29 UNCONVERTED (variable outcome {..} in output): ɡ → {∅,ɣ} / V_V
+$ IDX17.12.1.1.10-30: p t k s ts → b d ɡ z dz / V_V
+{p;t;k;s;t͡s} > {b;d;ɡ;z;d͡z} / [+syl] __ [+syl]
+$ IDX17.12.1.1.10-31: pː tː kː sː tːs ʝː → p t k s ts ʝ
+{pː;tː;kː;sː;tː s;ʝː} > {p;t;k;s;t͡s;ʝ}
+$ IDX17.12.1.1.10-32: nː lː ɾɾ → ɲ ʎ r
+{nː;lː;ɾ ɾ} > {ɲ;ʎ;r}
+$ IDX17.12.1.1.10-33 UNCONVERTED (variable outcome {..} in output): kl pl → ʎ {ʎ,tʃ}
+$ IDX17.12.1.1.10-34 UNCONVERTED (unequal numbers of inputs and outputs): fl → ʎ (sporadic)
+$ IDX17.12.1.1.10-35 UNCONVERTED (contains '!'): V → ∅ / unstressed ! V = a
+$ IDX17.12.1.1.10-36: sj → js / V_
+s j > j s / [+syl] __
+$ IDX17.12.1.1.10-37: i u → e o / _(C)#
+{i;u} > {e;o} / __ ( [-syl] ) #
+$ IDX17.12.1.1.10-38 UNCONVERTED (class letter in output): Vɾ → ɾV / C_#
+$ IDX17.12.1.1.10-39: e → ∅ / V{d,s,n,l,ɾ}_#
+e > ∅ / [+syl] {d;s;n;l;ɾ} __ #
+$ IDX17.12.1.1.10-40: d ɡ → ð ɣ / V_V
+{d;ɡ} > {ð;ɣ} / [+syl] __ [+syl]
+$ NOTE (Index): /ʝ/ “gains a fortified [dʒ] allophone” by analogy with the voiced-stop/voiced-fricative allophony in Spanish “Complex resolution of many consonant clusters created with the previous loss of unstressed vowels”:
+$ NOTE (Index): “With deletion or assimilation or both”:
+$ IDX17.12.1.1.10-41: — t → ∅ / _m  [— in the Index: belongs with the preceding note]
+t > ∅ / __ m
+$ IDX17.12.1.1.10-42: — d → ∅ / _n (sometimes)  [— in the Index: belongs with the preceding note]
+d > ∅ / __ n ( s o m e t i m e s )
+$ IDX17.12.1.1.10-43 UNCONVERTED (unequal numbers of inputs and outputs): — mn → ɲ (sometimes)
+$ IDX17.12.1.1.10-44: — tst dzd → ts dz  [— in the Index: belongs with the preceding note]
+{t͡s t;d͡z d} > {t͡s;d͡z}
+$ IDX17.12.1.1.10-45 UNCONVERTED (nested or unclosed braces): — Vdz → ∅ / {nts,ndz,rdz_
+$ IDX17.12.1.1.10-46: — ndzVɡ → nɡ  [— in the Index: belongs with the preceding note]
+n d͡z [+syl] ɡ > n ɡ
+$ IDX17.12.1.1.10-47: — mpVt skVp spVt stVk → nt sp st sk  [— in the Index: belongs with the preceding note]
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {m p [+syl] t;s k [+syl] p;s p [+syl] t;s t [+syl] k} > {n t;s p;s t;s k}
+$ NOTE (Index): “With dissimilation”:
+$ IDX17.12.1.1.10-48 UNCONVERTED (variable outcome {..} in output): — n → {l,ɾ} / _m
+$ IDX17.12.1.1.10-49 UNCONVERTED (variable outcome {..} in output): — n → {ɾ,l} / nɡ_
+$ IDX17.12.1.1.10-50: — n → ɾ / nd_  [— in the Index: belongs with the preceding note]
+n > ɾ / n d __
+$ NOTE (Index): “With metathesis”:
+$ IDX17.12.1.1.10-51: — dn dl → nd ld  [— in the Index: belongs with the preceding note]
+{d n;d l} > {n d;l d}
+$ IDX17.12.1.1.10-52 UNCONVERTED (unequal numbers of inputs and outputs): — ml nɾ → lm ɾn (sometimes)
+$ IDX17.12.1.1.10-53 UNCONVERTED (not exactly one arrow (chain or prose)): — βɣ → wɣ → ɣw
+$ NOTE (Index): “With epenthesis”:
+$ IDX17.12.1.1.10-54: — ∅ → b / m_ɾ  [— in the Index: belongs with the preceding note]
+∅ > b / m __ ɾ
+$ IDX17.12.1.1.10-55: — mn ml → mbɾ mbl  [— in the Index: belongs with the preceding note]
+{m n;m l} > {m b ɾ;m b l}
+$ IDX17.12.1.1.10-56: — ∅ → d / n_ɾ  [— in the Index: belongs with the preceding note]
+∅ > d / n __ ɾ
+$ IDX17.12.1.1.10-57: t → ∅ / _#
+t > ∅ / __ #
+$ IDX17.12.1.1.10-58 UNCONVERTED (contains '~'): /b/ [b], /β/ [b~β] → /b/ [b~β]
+$ IDX17.12.1.1.10-59: b → u / _C
+b > u / __ [-syl]
+$ IDX17.12.1.1.10-60: l → u / _C (sometimes)
+l > u / __ [-syl] ( s o m e t i m e s )
+$ IDX17.12.1.1.10-61: ts dz → s̪ z̪
+{t͡s;d͡z} > {s̪;z̪}
+$ IDX17.12.1.1.10-62: z̪ z ʒ → s̪ s ʃ
+{z̪;z;ʒ} > {s̪;s;ʃ}
+$ IDX17.12.1.1.10-63 UNCONVERTED (variable outcome {..} in output): ʃ → {x,χ}
+$ NOTE (Index): “None of the following sound changes is universal to all dialects. If the same sound appears twice or more with an apparent contradiction, this accounts for different dialects. In all cases there are dialects that conserve the original sound at the beginning of the 21st century, with the exception of the old phonemic [s̪ - s] distinction (though kept in another way today, as [θ - s] in many parts of Spain).”
+$ IDX17.12.1.1.10-64 UNCONVERTED (contains '”'): h → ∅ “(just a reminder: from the f → h change above)”
+$ IDX17.12.1.1.10-65: x → h
+x > h
+$ IDX17.12.1.1.10-66 UNCONVERTED (more than one slash): /dɾ/ [ðɾ] → ɾ / V_V
+$ IDX17.12.1.1.10-67 UNCONVERTED (contains '”'): ʎ → /ʝ/ (“merged with”)
+$ IDX17.12.1.1.10-68: ʎ → j
+ʎ > j
+$ IDX17.12.1.1.10-69 UNCONVERTED (contains '~'): /ʝ/ [ʝ~dʒ] → [ʒ~dʒ]
+$ IDX17.12.1.1.10-70: ʒ → ʃ
+ʒ > ʃ
+$ IDX17.12.1.1.10-71 UNCONVERTED (contains '”'): {s̪,s} → /s/ [s̪] “(merged as)”
+$ IDX17.12.1.1.10-72 UNCONVERTED (contains '$'): {s̪,s} → h / _$
+$ IDX17.12.1.1.10-73 UNCONVERTED (contains '”'): {s̪,s} → h “(in all environments)”
+$ IDX17.12.1.1.10-74: s̪ → θ
+s̪ > θ
+$ IDX17.12.1.1.10-75 UNCONVERTED (contains '”'): {s̪,s} → θ [θ] “(merged as)”
+$ IDX17.12.1.1.10-76: h → ∅ / _d
+h > ∅ / __ d
+$ IDX17.12.1.1.10-77: h → ∅ / _tʰ
+h > ∅ / __ tʰ
+$ IDX17.12.1.1.10-78 UNCONVERTED (contains '$'): h → ∅ / _$
+$ IDX17.12.1.1.10-79: n → ŋ / _#
+n > ŋ / __ #
+$ IDX17.12.1.1.10-80: b ɡ → β ɣ / {l,ɾ}_
+{b;ɡ} > {β;ɣ} / {l;ɾ} __
+$ IDX17.12.1.1.10-81: d → ð / ɾ_
+d > ð / ɾ __
+$ IDX17.12.1.1.10-82 UNCONVERTED (variable outcome {..} in output): tɾ → {tɾ̥,tʃ,tʂ}
+$ IDX17.12.1.1.10-83 UNCONVERTED (variable outcome {..} in output): r → {ʐ,χ}
+$ IDX17.12.1.1.10-84 UNCONVERTED (contains '$'): l → ɾ / _$
+$ IDX17.12.1.1.10-85 UNCONVERTED (contains '$'): ɾ → l / _$
+$ IDX17.12.1.1.10-86: s → ɾ / _θ
+s > ɾ / __ θ
+$ IDX17.12.1.1.10-87: kθ → θː
+k θ > θː
+
+~Spanish

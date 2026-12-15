@@ -1,0 +1,22 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.30-Hare-Slavey-Hare-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Hare Slavey-Hare
+$ Extracted from: Index Diachronica, section 29.1.1.1.30 "Proto-Athabaskan to Hare Slavey-Hare" - https://chridd.nfshost.com/diachronica/all#Hare-Slavey-Hare
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 3 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.30-1: tɬʰ tʃ(ʷ)ʰ kʰ → ɬ s ʃ
+{t ɬʰ;t͡ʃʷʰ;t͡ʃʰ;kʰ} > {ɬ;s;s;ʃ}
+$ IDX29.1.1.1.30-2 UNCONVERTED (unequal numbers of inputs and outputs): {TŠ,TŠʷ} K → TS TŠ (with exceptions)
+$ IDX29.1.1.1.30-3 UNCONVERTED (class letter Q has no fixed definition): Q → K
+$ IDX29.1.1.1.30-4: ∅ → j / _e
+∅ > j / __ e
+$ IDX29.1.1.1.30-5: ɬ → l
+ɬ > l
+$ IDX29.1.1.1.30-6 UNCONVERTED (variable outcome {..} in output): ts tsʰ tsʼ {s,z} → {kʷ,p} f wˀ w
+
+~Hare-Slavey-Hare

@@ -1,0 +1,19 @@
+$= Classical Arabic
+$ idx-6.2.2.1.13-Western-Libyan-Arabic-cfr.txt
+$ DiaSim minicascade: Classical Arabic to Western Libyan Arabic
+$ Extracted from: Index Diachronica, section 6.2.2.1.13 "Classical Arabic to Western Libyan Arabic" - https://chridd.nfshost.com/diachronica/all#Western-Libyan-Arabic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://en.wikipedia.org/wiki/Libyan_Arabic
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 2 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.2.1.13-1: q dʒ → ɡ ʒ
+{q;d͡ʒ} > {ɡ;ʒ}
+$ IDX6.2.2.1.13-2 UNCONVERTED (optional element in output): θ ð(ˤ) → t d(ˤ)
+$ IDX6.2.2.1.13-3: aj aw → eː oː
+{a j;a w} > {eː;oː}
+$ IDX6.2.2.1.13-4 UNCONVERTED (modifier without base: ː): ∅ → ə / CCV(ː,V)C_C
+
+~Western-Libyan-Arabic

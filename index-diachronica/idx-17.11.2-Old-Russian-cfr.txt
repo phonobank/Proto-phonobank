@@ -1,0 +1,34 @@
+$= Proto-Slavic
+$ idx-17.11.2-Old-Russian-cfr.txt
+$ DiaSim minicascade: Proto-Slavic to Old Russian
+$ Extracted from: Index Diachronica, section 17.11.2 "Proto-Slavic to Old Russian" - https://chridd.nfshost.com/diachronica/all#Old-Russian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Hwhatting
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 8 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: “Not in chronological order”
+$ IDX17.11.2-1: {t,d} → ∅ / V_lV
+{t;d} > {∅;∅} / [+syl] __ l [+syl]
+$ IDX17.11.2-2 UNCONVERTED (contains '$'): or ol er el → oro olo ere ele / _$
+$ IDX17.11.2-3: mj pj bj → mlʲ plʲ blʲ
+{m j;p j;b j} > {m lʲ;p lʲ;b lʲ}
+$ IDX17.11.2-4 UNCONVERTED (unknown character ','): tj dj → tʃ, ʒ
+$ IDX17.11.2-5 UNCONVERTED (unknown character '_'): kt ɡd → _E
+$ IDX17.11.2-6: ẽ õ → ja u
+{ẽ;õ} > {j a;u}
+$ IDX17.11.2-7: je → o / #_
+j e > o / # __
+$ IDX17.11.2-8: je → o / V_ (sporadic)
+j e > o / [+syl] __ ( s p o r a d i c )
+$ IDX17.11.2-9: j → ∅ / #_u
+j > ∅ / # __ u
+$ IDX17.11.2-10: j → ∅ / V_u (sporadic)
+j > ∅ / [+syl] __ u ( s p o r a d i c )
+$ IDX17.11.2-11 UNCONVERTED (unknown character 'ь'): jь → i
+$ IDX17.11.2-12: ∅ → j / #_a
+∅ > j / # __ a
+
+~Old-Russian

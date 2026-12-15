@@ -1,0 +1,47 @@
+$= Proto-Elamo-Dravidian
+$ idx-14.1-Proto-Dravidian-cfr.txt
+$ DiaSim minicascade: Proto-Elamo-Dravidian to Proto-Dravidian
+$ Extracted from: Index Diachronica, section 14.1 "Proto-Elamo-Dravidian to Proto-Dravidian" - https://chridd.nfshost.com/diachronica/all#Proto-Dravidian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from McAlpin, David W. (1974), “Toward Proto-Elamo-Dravidian”. Language 50(1):89 – 101
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 19 in the Index; 14 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX14.1-1: w → v / #_{i,e}lV
+w > v / # __ {i;e} l [+syl]
+$ IDX14.1-2: w → v / V_
+w > v / [+syl] __
+$ IDX14.1-3 UNCONVERTED (contains '”'): k ʃk → k* kː / V_V (the asterisk-marked k is what McAlpin terms “weak k”, which tends to drop out in morphology)
+$ IDX14.1-4: t → ∅ / #_VrC
+t > ∅ / # __ [+syl] r [-syl]
+$ IDX14.1-5 UNCONVERTED (variable outcome {..} in output): t → {t,ʈ} / V_V
+$ IDX14.1-6: rt → ʈ / V_V
+r t > ʈ / [+syl] __ [+syl]
+$ IDX14.1-7: p → v / V_V
+p > v / [+syl] __ [+syl]
+$ IDX14.1-8: s → t / #_VLV
+s > t / # __ [+syl] [+son,+cons,-nas,-syl] [+syl]
+$ IDX14.1-9: s → j / V_{V,#}
+s > j / [+syl] __ {[+syl];#}
+$ IDX14.1-10: s → ∅ / #V_{r̀,l}
+$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): s > ∅ / # [+syl] __ {r̀;l}
+$ IDX14.1-11: s → ∅ / C_V
+s > ∅ / [-syl] __ [+syl]
+$ IDX14.1-12: s → ∅ / V_C
+s > ∅ / [+syl] __ [-syl]
+$ IDX14.1-13: r̀ → r̲
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): r̀ > r̲
+$ IDX14.1-14: ŕ → r / V_V
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): ŕ > r / [+syl] __ [+syl]
+$ IDX14.1-15 UNCONVERTED (variable outcome {..} in output): n nː rn → {n̲,r} n̲(ː) ɳ / V_V
+$ IDX14.1-16 UNCONVERTED (optional element in output): nː → n̲(ː)
+$ IDX14.1-17: nr̀ → n̲r̲
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): n r̀ > n̲ r̲
+$ IDX14.1-18 UNCONVERTED (variable outcome {..} in output): l lː → {l,ɭ} ɭ(ː) / V_V
+$ IDX14.1-19: l → ɭ / V_#
+l > ɭ / [+syl] __ #
+$ NOTE (Index): Proto-Dravidian retained long vowels, possibly from the simplification of consonant clusters and/or deletion of intervocalic consonants with compensatory lengthening and/or the resulting vowels in hiatus merging
+
+~Proto-Dravidian

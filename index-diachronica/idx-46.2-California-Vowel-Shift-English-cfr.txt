@@ -1,0 +1,25 @@
+$= English
+$ idx-46.2-California-Vowel-Shift-English-cfr.txt
+$ DiaSim minicascade: California Vowel Shift (English)
+$ Extracted from: Index Diachronica, section 46.2 "California Vowel Shift (English)" - https://chridd.nfshost.com/diachronica/all#California-Vowel-Shift-English
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “California English”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=California_English&oldid=584388388>; and Eckert, Penelope, “Vowel Shifts in Northern California and the Detroit Suburbs”. <http://www.stanford.edu/~eckert/vowels.html>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 3 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX46.2-1 UNCONVERTED (contains '”'): æ ɪ → e i / _ŋ; some speakers (esp. in southern regions) may also have pin-pen and “a single phoneme in contrast to the nasal diphthong [ãɪ̃] of the U.S. Northeast” (though the article doesn’t specify what this is; maybe it’s just plain ã)
+$ NOTE (Index): /ɪ/ otherwise has a highly variable pronunciation
+$ IDX46.2-2 UNCONVERTED (variable outcome {..} in output): æ → {eə̯,ɪə̯} / _N
+$ IDX46.2-3: {æ,e} → ɛ / _ɹ
+{æ;e} > {ɛ;ɛ} / __ ɹ
+$ IDX46.2-4: æ → a
+æ > a
+$ IDX46.2-5: ʊ ʌ ɛ → ʌ ɛ æ
+{ʊ;ʌ;ɛ} > {ʌ;ɛ;æ}
+$ IDX46.2-6 UNCONVERTED (unequal numbers of inputs and outputs): ɑ → ɔ (does not occur in Sacramento)
+$ IDX46.2-7 UNCONVERTED (variable outcome {..} in output): u → {iʊ̯,ʉ,ɯ}
+$ IDX46.2-8 UNCONVERTED (contains '”'): oʊ̯ → eʊ̯ (“common only within certain social groups”)
+
+~California-Vowel-Shift-English

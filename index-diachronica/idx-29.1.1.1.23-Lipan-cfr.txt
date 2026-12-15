@@ -1,0 +1,27 @@
+$= Proto-Eastern Southern Athabaskan
+$ idx-29.1.1.1.23-Lipan-cfr.txt
+$ DiaSim minicascade: Proto-Eastern Southern Athabaskan to Lipan
+$ Extracted from: Index Diachronica, section 29.1.1.1.23 "Proto-Eastern Southern Athabaskan to Lipan" - https://chridd.nfshost.com/diachronica/all#Lipan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. American Anthropologist 40:75 – 87
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 6 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.23-1: d → ∅ / _#
+d > ∅ / __ #
+$ IDX29.1.1.1.23-2: xʲ j → ʃ ∅ / _#
+{xʲ;j} > {ʃ;∅} / __ #
+$ IDX29.1.1.1.23-3: {xʲ,j}ʔ → ∅ / _#
+$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): {xʲ;j} ʔ > ∅ / __ #
+$ IDX29.1.1.1.23-4: {x,ɣ} → ∅ / _(ʔ)#
+{x;ɣ} > {∅;∅} / __ ( ʔ ) #
+$ IDX29.1.1.1.23-5 UNCONVERTED (unequal numbers of inputs and outputs): Vnʔ VnC → V[+ nas] V[+ nas] / _#
+$ IDX29.1.1.1.23-6 UNCONVERTED (modifier without base: ⁿ): n → ⁿd
+$ IDX29.1.1.1.23-7: xʲ → s
+xʲ > s
+$ IDX29.1.1.1.23-8: j → ɣ / _E
+j > ɣ / __ [+syl,+front]
+
+~Lipan

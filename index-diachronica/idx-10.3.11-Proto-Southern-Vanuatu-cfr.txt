@@ -1,0 +1,33 @@
+$= Proto-Oceanic
+$ idx-10.3.11-Proto-Southern-Vanuatu-cfr.txt
+$ DiaSim minicascade: Proto-Oceanic to Proto-Southern Vanuatu
+$ Extracted from: Index Diachronica, section 10.3.11 "Proto-Oceanic to Proto-Southern Vanuatu" - https://chridd.nfshost.com/diachronica/all#Proto-Southern-Vanuatu
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Lynch, John (2001), The Linguistic History of Southern Vanuatu
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 15 in the Index; 5 converted to DiaSim rules; 10 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.11-1: m b → mʷ bʷ / _u
+{m;b} > {mʷ;bʷ} / __ u
+$ IDX10.3.11-2 UNCONVERTED (unequal numbers of inputs and outputs): p → b(ʷ) (sporadic)
+$ IDX10.3.11-3: p → vʷ / _u (a change thetha reconstructs in order to account for phenomena in later posts about this group of languages)
+p > vʷ / __ u ( a c h a n g e t h e t h a r e c o n s t r u c t͡s i n o r d e r t o a c c o u n t f o r p h e n o m e n a i n l a t e r p o s t͡s a b o u t t h i s g r o u p o f l a n g u a g e s )
+$ IDX10.3.11-4: p → v
+p > v
+$ IDX10.3.11-5 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): k *R → ɣ r “(frequently)”
+$ IDX10.3.11-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *R → ∅
+$ IDX10.3.11-7 UNCONVERTED (variable outcome {..} in output): dr → {d,r}
+$ IDX10.3.11-8: ɲ → j
+ɲ > j
+$ IDX10.3.11-9 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): n → ŋ / qV[- stress]_
+$ IDX10.3.11-10 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): n → ŋ / _V[- stress]q
+$ IDX10.3.11-11: c → s
+c > s
+$ IDX10.3.11-12 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): t → c / _E
+$ IDX10.3.11-13 UNCONVERTED (contains '?'): q (→ kw ?) → v (rare)
+$ IDX10.3.11-14 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): a → e / _(C)i
+$ IDX10.3.11-15 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): a → ə / _Ca
+
+~Proto-Southern-Vanuatu

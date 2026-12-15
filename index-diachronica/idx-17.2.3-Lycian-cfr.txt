@@ -1,0 +1,50 @@
+$= Common Anatolian
+$ idx-17.2.3-Lycian-cfr.txt
+$ DiaSim minicascade: Common Anatolian to Lycian
+$ Extracted from: Index Diachronica, section 17.2.3 "Common Anatolian to Lycian" - https://chridd.nfshost.com/diachronica/all#Lycian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Alces, from http://www.unc.edu/~melchert/anathistphon.pdf (link is dead)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 24 in the Index; 12 converted to DiaSim rules; 12 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.2.3-1 UNCONVERTED (class letter in output): D → T / #_
+$ IDX17.2.3-2 UNCONVERTED (class letter in output): D → F[+voice]
+$ IDX17.2.3-3 UNCONVERTED (class letter in output): N{F[+voice],T} → nD
+$ IDX17.2.3-4: d → k / _w
+d > k / __ w
+$ IDX17.2.3-5: kʷ → t / _E
+kʷ > t / __ [+syl,+front]
+$ IDX17.2.3-6 UNCONVERTED (environment without exactly one _): kʷ → k / _E, in Milyan
+$ IDX17.2.3-7 UNCONVERTED (modifier without base: ː): {ɡ́,ɡ} → j / _e(ː)
+$ IDX17.2.3-8 UNCONVERTED (modifier without base: ː): {ɡ́,ɡ} → ∅ / _i(ː)
+$ IDX17.2.3-9: ɡ → ∅ / V_V
+ɡ > ∅ / [+syl] __ [+syl]
+$ IDX17.2.3-10: j → ∅ / ts_
+j > ∅ / t͡s __
+$ IDX17.2.3-11 UNCONVERTED (contains '”'): s → z / _{R,j,w} “(in Milyan, this happened after the change of ḱ to s)”
+$ IDX17.2.3-12: s → h
+s > h
+$ IDX17.2.3-13: ḱ → s
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): ḱ > s
+$ IDX17.2.3-14: h3 → ɡ / _B
+xʷ > ɡ / __ [+syl,+back]
+$ IDX17.2.3-15: h2 → k / E_E (probably a palatal stop)
+χ > k / [+syl,+front] __ [+syl,+front] ( p r o b a b l y a p a l a t a l s t o p )
+$ IDX17.2.3-16: h2 → q / _E (possibly plain velar stop)
+χ > q / __ [+syl,+front] ( p o s s i b l y p l a i n v e l a r s t o p )
+$ IDX17.2.3-17 UNCONVERTED (environment without exactly one _): h2 → x / else (possibly a uvular stop)
+$ IDX17.2.3-18: w → b / C_
+w > b / [-syl] __
+$ IDX17.2.3-19 UNCONVERTED (unequal numbers of inputs and outputs): ɡ → dʒ (sporadic)
+$ IDX17.2.3-20: e → i / j_
+e > i / j __
+$ IDX17.2.3-21 UNCONVERTED (modifier without base: ː): {ɛ,e}ː o æː → iː e aː
+$ IDX17.2.3-22: Vː → V[-long]
+[+syl,+long] > [-long]
+$ IDX17.2.3-23 UNCONVERTED (class letter U has no fixed definition): e → a / _U[+u,a]
+$ IDX17.2.3-24 UNCONVERTED (class letter U has no fixed definition): a → e / _U[+e,i]
+$ NOTE (Index): “[P]lus lots of syncope which he doesn’t elaborate on”
+
+~Lycian

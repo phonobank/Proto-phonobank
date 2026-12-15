@@ -1,0 +1,35 @@
+$= Proto-Tuparí
+$ idx-18.3.3-Tupari_2-cfr.txt
+$ DiaSim minicascade: Proto-Tuparí to Tuparí
+$ Extracted from: Index Diachronica, section 18.3.3 "Proto-Tuparí to Tuparí" - https://chridd.nfshost.com/diachronica/all#Tuparí_2
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Moore, Denny and Ana Vilacy Galucio (1994), “Reconstruction of Proto-Tupari Consonants and Vowels”. Report 8: Survey of California and Other Indian Languages: Proceeds of the Meeting of the Society for the Study of the Indigenous Languages of the Americas, July 2 – 4, 1993, and the Hokan-Penutian Workshop, July 3, 1993, 119 – 137.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 8 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.3.3-1: t → r / _V
+t > r / __ [+syl]
+$ IDX18.3.3-2: kʷ ɡ → ∅ k
+{kʷ;ɡ} > {∅;k}
+$ IDX18.3.3-3: ɡʷ → ∅ / _o
+ɡʷ > ∅ / __ o
+$ IDX18.3.3-4: ɡʷ ŋɡ → β k / _V[-nas]
+{ɡʷ;ŋ ɡ} > {β;k} / __ [+syl,-nas]
+$ IDX18.3.3-5 UNCONVERTED (optional element outside the environment): {(n)dz,ts} → s / _i
+$ IDX18.3.3-6 UNCONVERTED (optional element outside the environment): {(n)dz,ts} → t / else
+$ IDX18.3.3-7 UNCONVERTED (variable outcome {..} in output): β ð → ∅ {s,h} / _i
+$ IDX18.3.3-8: ð → h
+ð > h
+$ IDX18.3.3-9 UNCONVERTED (modifier without base: ᵐ): ᵐb ŋʷ → p β / #_V[-nas]
+$ IDX18.3.3-10 UNCONVERTED (contains '!'): n → ∅ / ! #_V[-nas]
+$ IDX18.3.3-11: ŋ → k / #_V[+nas]
+ŋ > k / # __ [+syl,+nas]
+$ IDX18.3.3-12: ŋʷ → m / V[+nas]_V[+nas]
+ŋʷ > m / [+syl,+nas] __ [+syl,+nas]
+$ IDX18.3.3-13: u → o / _{p,b}i
+u > o / __ {p;b} i
+$ IDX18.3.3-14 UNCONVERTED (slash before the arrow): {a/e} → e
+
+~Tupari

@@ -1,0 +1,27 @@
+$= Proto-Boreafrasian
+$ idx-6.2.2.1.4-Proto-Semitic-cfr.txt
+$ DiaSim minicascade: Proto-Boreafrasian to Proto-Semitic
+$ Extracted from: Index Diachronica, section 6.2.2.1.4 "Proto-Boreafrasian to Proto-Semitic" - https://chridd.nfshost.com/diachronica/all#Proto-Semitic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 6 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.2.1.4-1: q → ʕ
+q > ʕ
+$ IDX6.2.2.1.4-2: {i,u} → ə
+{i;u} > {ə;ə}
+$ IDX6.2.2.1.4-3 UNCONVERTED (feature not mapped: [+sibilant]): tlʼ → ɬ / _C[+sibilant]
+$ IDX6.2.2.1.4-4 UNCONVERTED (class letter H has no fixed definition): ɣ → ɡ / #_VCH
+$ IDX6.2.2.1.4-5: ɣ(w) → ɡ / #_Vx
+{ɣ w;ɣ} > {ɡ;ɡ} / # __ [+syl] x
+$ IDX6.2.2.1.4-6: kʼ(w) → k / #dlV_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {kʼ w;kʼ} > {k;k} / # d l [+syl] __
+$ IDX6.2.2.1.4-7: w → ∅ / _C
+w > ∅ / __ [-syl]
+$ IDX6.2.2.1.4-8: ʔ → ʕ / #K_r#
+ʔ > ʕ / # [+cons,+hi,+back,-syl] __ r #
+
+~Proto-Semitic

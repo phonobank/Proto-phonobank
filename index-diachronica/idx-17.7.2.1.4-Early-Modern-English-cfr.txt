@@ -1,0 +1,30 @@
+$= Midlands Middle English
+$ idx-17.7.2.1.4-Early-Modern-English-cfr.txt
+$ DiaSim minicascade: Midlands Middle English to Early Modern English
+$ Extracted from: Index Diachronica, section 17.7.2.1.4 "Midlands Middle English to Early Modern English" - https://chridd.nfshost.com/diachronica/all#Early-Modern-English
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from FireSpeakerWiki contributors (2013), “English sound changes”. FireSpeakerWiki. <http://wiki.firespeaker.org/English_sound_changes>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 4 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.1.4-1 UNCONVERTED (contains '!'): ʊ → ɤ ! P_ and _l
+$ IDX17.7.2.1.4-2: mb ŋɡ → m ŋ / _#
+{m b;ŋ ɡ} > {m;ŋ} / __ #
+$ IDX17.7.2.1.4-3 UNCONVERTED (contains '!'): tj sj dj zj → tʃ ʃ dʒ ʒ / ! _uː (perhaps only before stressed uː?)
+$ IDX17.7.2.1.4-4: a ɑ {ɛ,ɪ,ɤ} → ɑː ɔː ɜː / _ɹ{C,#}
+{a;ɑ;ɛ;ɪ;ɤ} > {ɑː;ɔː;ɜː;ɜː;ɜː} / __ ɹ {[-syl];#}
+$ IDX17.7.2.1.4-5: ɑʊ → ɑː / _P
+ɑ ʊ > ɑː / __ [+lab,-syl]
+$ IDX17.7.2.1.4-6: ɑʊ → ɑː / _N (sometimes)
+ɑ ʊ > ɑː / __ [+nas,-syl] ( s o m e t i m e s )
+$ IDX17.7.2.1.4-7 UNCONVERTED (environment without exactly one _): ɑʊ → ɔː / else
+$ NOTE (Index): “[A] large number of cases that were ɑː have become ɔː subsequently for non-phonetic reasons, like laundry”
+$ IDX17.7.2.1.4-8 UNCONVERTED (contains '”'): a → ɑː / “in a few words, like ‘father’”
+$ IDX17.7.2.1.4-9 UNCONVERTED (environment without exactly one _): a → æ / else
+$ IDX17.7.2.1.4-10 UNCONVERTED (contains '”'): əɪ əʊ → ɑi æʊ / “in some parts of South-Eastern England”
+$ IDX17.7.2.1.4-11 UNCONVERTED (contains '”'): əɪ əʊ → aɪ aʊ / “in most of Britain”
+$ IDX17.7.2.1.4-12 UNCONVERTED (contains '!'): eː oː → eɪ oʊ / ! _ɹ
+
+~Early-Modern-English

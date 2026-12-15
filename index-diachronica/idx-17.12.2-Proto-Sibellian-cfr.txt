@@ -1,0 +1,24 @@
+$= Proto-Italic
+$ idx-17.12.2-Proto-Sibellian-cfr.txt
+$ DiaSim minicascade: Proto-Italic to Proto-Sibellian
+$ Extracted from: Index Diachronica, section 17.12.2 "Proto-Italic to Proto-Sibellian" - https://chridd.nfshost.com/diachronica/all#Proto-Sibellian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://gillesquentel.org/docs/PIE_to_Italic_C.pdf and http://gillesquentel.org/docs/PIE_to_Italic_V.pdf
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 5 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: This is likely incomplete.
+$ IDX17.12.2-1: t → f
+t > f
+$ IDX17.12.2-2: ḱ ɡ́ kʷ ɡʷ → k ɡ p b
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {ḱ;ɡ́;kʷ;ɡʷ} > {k;ɡ;p;b}
+$ IDX17.12.2-3: {ɡ́ʰ,x} {ɸ,θ,ɡʷʰ} → h f
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): {ɡ́ʰ;x;ɸ;θ;ɡʷʰ} > {h;h;f;f;f}
+$ IDX17.12.2-4: r̥ → er / _#
+r̥ > e r / __ #
+$ IDX17.12.2-5: eu → ou
+e u > o u
+
+~Proto-Sibellian

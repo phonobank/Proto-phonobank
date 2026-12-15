@@ -1,0 +1,17 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.32-Slavey-Slavey-Hare-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Slavey Slavey-Hare
+$ Extracted from: Index Diachronica, section 29.1.1.1.32 "Proto-Athabaskan to Slavey Slavey-Hare" - https://chridd.nfshost.com/diachronica/all#Slavey-Slavey-Hare
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 1 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.32-1 UNCONVERTED (variable outcome {..} in output): C → {h,ʔ} / _#
+$ IDX29.1.1.1.32-2: ɑ ə ʊ → a e o
+{ɑ;ə;ʊ} > {a;e;o}
+$ IDX29.1.1.1.32-3 UNCONVERTED (unknown character 'Š'): {TŠ,TŠʷ} K Q → TS TŠ K
+
+~Slavey-Slavey-Hare

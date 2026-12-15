@@ -1,0 +1,28 @@
+$= Proto-Afro-Asiatic
+$ idx-6.1-Proto-Omotic-cfr.txt
+$ DiaSim minicascade: Proto-Afro-Asiatic to Proto-Omotic
+$ Extracted from: Index Diachronica, section 6.1 "Proto-Afro-Asiatic to Proto-Omotic" - https://chridd.nfshost.com/diachronica/all#Proto-Omotic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 4 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.1-1 UNCONVERTED (index digit): dz ʃ tʃ → ʒ s1 s2
+$ IDX6.1-2 UNCONVERTED (not exactly one arrow (chain or prose)): dʒ → tʃ → ʃ
+$ IDX6.1-3: t → ∅ / _s#
+t > ∅ / __ s #
+$ IDX6.1-4: ɬ → l
+ɬ > l
+$ IDX6.1-5: f → p
+f > p
+$ IDX6.1-6 UNCONVERTED (contains '$'): a(ː) → e(ː) / _{ʕ,q}$
+$ IDX6.1-7: q ʕ → ʔ h
+{q;ʕ} > {ʔ;h}
+$ IDX6.1-8 UNCONVERTED (index digit): a → o / #Cw_{(d)l,s3}
+$ IDX6.1-9 UNCONVERTED (modifier without base: ː): w → ∅ / #C_V, except _i(ː)
+$ IDX6.1-10 UNCONVERTED (index digit): ʃ → s2 / {i,j}_
+$ IDX6.1-11 UNCONVERTED (class letter in output): VNC → VːC[+voiced]
+
+~Proto-Omotic

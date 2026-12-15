@@ -1,0 +1,56 @@
+$= Proto-Indo-European
+$ idx-17.11-Proto-Slavic-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Proto-Slavic
+$ Extracted from: Index Diachronica, section 17.11 "Proto-Indo-European to Proto-Slavic" - https://chridd.nfshost.com/diachronica/all#Proto-Slavic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Hwhatting
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 28 in the Index; 14 converted to DiaSim rules; 14 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: “Not in chronological order”
+$ IDX17.11-1: bʱ dʱ {ɡʱ,ɡ́ʱ} ɡʷʱ → b d ɡ ɡʷ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡʱ;ɡ́ʱ;ɡʷʱ} > {b;d;ɡ;ɡ;ɡʷ}
+$ IDX17.11-2 UNCONVERTED (modifier without base: ʷ): Kʷ ḱ ɡ́ → K s z
+$ IDX17.11-3: s → x / {i,u,r,k}_
+s > x / {i;u;r;k} __
+$ IDX17.11-4 UNCONVERTED (modifier without base: ː): k ɡ x → tʃ ʒ ʃ / _{e(ː)(i),i(ː)}
+$ IDX17.11-5: {a,o,ə} → e / j_
+{a;o;ə} > {e;e;e} / j __
+$ IDX17.11-6: {a,o,ə} → o
+{a;o;ə} > {o;o;o}
+$ IDX17.11-7 UNCONVERTED (unknown character 'ь'): i u → ь ъj
+$ IDX17.11-8: iː uː → i ɨ
+{iː;uː} > {i;ɨ}
+$ IDX17.11-9 UNCONVERTED (unknown character 'ь'): u → ь / j_
+$ IDX17.11-10: e(ː)i → i
+{eː i;e i} > {i;i}
+$ IDX17.11-11: {ai,oi} → i / j_
+{a i;o i} > {i;i} / j __
+$ IDX17.11-12: {ai,oi} → æː
+{a i;o i} > {æː;æː}
+$ IDX17.11-13 UNCONVERTED (unequal numbers of inputs and outputs): {aːi,oːi} → {æː,a} (the former seems to be more common)
+$ IDX17.11-14: {a(ː)u,o(ː)u} e(ː)u → u ju
+{aː u;a u;oː u;o u;eː u;e u} > {u;u;u;u;j u;j u}
+$ IDX17.11-15 UNCONVERTED (unknown character 'ь'): e → ь / _jV
+$ IDX17.11-16: e → o / _wV
+e > o / __ w [+syl]
+$ IDX17.11-17: w → v
+w > v
+$ IDX17.11-18 UNCONVERTED (variable outcome {..} in output): l̩ r̩ → {ьl,ъl} {ьr,ъr}
+$ IDX17.11-19 UNCONVERTED (contains '$'): {m̩,n̩} → {ẽ,õ} / _C$
+$ IDX17.11-20 UNCONVERTED (variable outcome {..} in output): m̩ n̩ → {ьm,ъm} {ьn,ъn}
+$ IDX17.11-21 UNCONVERTED (contains '”'): æː → a / “After palatal fricatives and affricates”
+$ IDX17.11-22 UNCONVERTED (contains '$'): {e(ː),i(ː)} {a(ː),o(ː),u(ː)} → ẽ õ / _N$
+$ IDX17.11-23 UNCONVERTED (contains '”'): oi o → i ъ / “Sometimes in final syllables”
+$ IDX17.11-24 UNCONVERTED (contains '$'): {O,N} → ∅ / _$
+$ IDX17.11-25: k ɡ x → ts dz s / _{æː,i}
+{k;ɡ;x} > {t͡s;d͡z;s} / __ {æː;i}
+$ IDX17.11-26 UNCONVERTED (contains '”'): k ɡ x → ts dz s / “After some syllables with front vowels”
+$ IDX17.11-27: sj zj → ʃ ʒ
+{s j;z j} > {ʃ;ʒ}
+$ IDX17.11-28: kj ɡj xj → tʃ ʒ ʃ
+{k j;ɡ j;x j} > {t͡ʃ;ʒ;ʃ}
+
+~Proto-Slavic

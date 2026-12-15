@@ -1,0 +1,26 @@
+$= Proto-Eastern Southern Athabaskan
+$ idx-29.1.1.1.21-Kiowa-Apache-cfr.txt
+$ DiaSim minicascade: Proto-Eastern Southern Athabaskan to Kiowa Apache
+$ Extracted from: Index Diachronica, section 29.1.1.1.21 "Proto-Eastern Southern Athabaskan to Kiowa Apache" - https://chridd.nfshost.com/diachronica/all#Kiowa-Apache
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. American Anthropologist 40:75 – 87
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 5 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.21-1: n → d
+n > d
+$ IDX29.1.1.1.21-2: d → ∅ / _#
+d > ∅ / __ #
+$ IDX29.1.1.1.21-3: k → tʃ / _E
+k > t͡ʃ / __ [+syl,+front]
+$ IDX29.1.1.1.21-4 UNCONVERTED (braces inside a list item): {xʲ,j}ʔ {x,ɣ}ʔ → ∅ h(ʔ) / _#
+$ IDX29.1.1.1.21-5 UNCONVERTED (unequal numbers of inputs and outputs): Vnʔ VnC → V[+ nas] V[+ nas]C / _#
+$ IDX29.1.1.1.21-6: x ɣ → h ∅ / _#
+{x;ɣ} > {h;∅} / __ #
+$ IDX29.1.1.1.21-7 UNCONVERTED (more than one slash): {d,j} → j / ∅ / _#
+$ IDX29.1.1.1.21-8: xʲ j → ʃ ʒ
+{xʲ;j} > {ʃ;ʒ}
+
+~Kiowa-Apache

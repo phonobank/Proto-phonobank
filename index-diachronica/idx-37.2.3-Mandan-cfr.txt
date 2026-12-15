@@ -1,0 +1,39 @@
+$= Proto-Siouan
+$ idx-37.2.3-Mandan-cfr.txt
+$ DiaSim minicascade: Proto-Siouan to Mandan
+$ Extracted from: Index Diachronica, section 37.2.3 "Proto-Siouan to Mandan" - https://chridd.nfshost.com/diachronica/all#Mandan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wolff, Hans (1950), “Comparative Siouan I”. International Journal of American Linguistics 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” International Journal of American Linguistics 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. International Journal of American Linguistics 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 7 converted to DiaSim rules; 10 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/.
+$ IDX37.2.3-1: s → ʃ
+s > ʃ
+$ IDX37.2.3-2: t → ∅ / _s
+t > ∅ / __ s
+$ IDX37.2.3-3: ç → x
+ç > x
+$ IDX37.2.3-4: w → m
+w > m
+$ IDX37.2.3-5 UNCONVERTED (modifier without base: ʲ): Lʲ → n / _V[+nas]
+$ IDX37.2.3-6: L → r / _V[-nas]
+[+son,+cons,-nas,-syl] > r / __ [+syl,-nas]
+$ IDX37.2.3-7 UNCONVERTED (contains '”'): ã → a / in ”U (sporadic)
+$ NOTE (Index): “Phonemic vowel length was gained somehow.”
+$ IDX37.2.3-8: tʲ → s / _ʔV
+tʲ > s / __ ʔ [+syl]
+$ IDX37.2.3-9 UNCONVERTED (index digit): CʔV0 → CV0ʔV0
+$ IDX37.2.3-10 UNCONVERTED (index digit): tʲr → sV0rV0
+$ IDX37.2.3-11: r → ∅ / k_
+r > ∅ / k __
+$ IDX37.2.3-12 UNCONVERTED (index digit): mn → mV0nV0 / #_
+$ IDX37.2.3-13 UNCONVERTED (index digit): mn → mV0nV0 / {C,V}_{C,V}
+$ IDX37.2.3-14 UNCONVERTED (variable outcome {..} in output): sn → {ʃV0nV0,sV0rV0}
+$ IDX37.2.3-15 UNCONVERTED (index digit): km → kV0pV0
+$ IDX37.2.3-16 UNCONVERTED (environment without exactly one _): t → ∅ / _k, when medial
+$ IDX37.2.3-17 UNCONVERTED (contains '”'): sk → ʃ / _”V
+
+~Mandan

@@ -1,0 +1,39 @@
+$= Proto-Chatino
+$ idx-32.1.2-Tataltepec-Chatino-cfr.txt
+$ DiaSim minicascade: Proto-Chatino to Tataltepec Chatino
+$ Extracted from: Index Diachronica, section 32.1.2 "Proto-Chatino to Tataltepec Chatino" - https://chridd.nfshost.com/diachronica/all#Tataltepec-Chatino
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Upson, B.W., and Robert E. Longacre (1965), “Proto-Chatino Phonology”. International Journal of American Linguistics 31(4):312 – 322
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 9 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX32.1.2-1 UNCONVERTED (contains '…'): t → tʲ / _õ (…again…lolwut)
+$ IDX32.1.2-2: t → tʃ / #_iç
+t > t͡ʃ / # __ i ç
+$ IDX32.1.2-3 UNCONVERTED (feature bracket on a specific phone): tʲ → tʃ / _i[-long -stress]
+$ IDX32.1.2-4: tʲ → t / _a
+tʲ > t / __ a
+$ IDX32.1.2-5: kʲ → tʲ
+kʲ > tʲ
+$ IDX32.1.2-6: c → tʃ / i_
+c > t͡ʃ / i __
+$ IDX32.1.2-7: tʃ → c
+t͡ʃ > c
+$ IDX32.1.2-8 UNCONVERTED (contains '?'): s → ʃ / E_ (? Not a lot of data available on this one)
+$ IDX32.1.2-9: ʃ → s
+ʃ > s
+$ IDX32.1.2-10 UNCONVERTED (class letter U has no fixed definition): l n → lʲ nʲ / e_ in U[-long -stress]
+$ IDX32.1.2-11 UNCONVERTED (contains '’'): ç → ʔ (? Not sure if I’m reading the phone(me)s right on this one)
+$ IDX32.1.2-12 UNCONVERTED (class letter U has no fixed definition): e → a / _ʔ in U[-stress]
+$ IDX32.1.2-13: et el en → itʲ elʲ enʲ
+{e t;e l;e n} > {i tʲ;e lʲ;e nʲ}
+$ IDX32.1.2-14: e → i / _j
+e > i / __ j
+$ IDX32.1.2-15 UNCONVERTED (unknown character 'ı'): ɛ → ı̃ / S_#
+$ IDX32.1.2-16: ɛ → i / n_#
+ɛ > i / n __ #
+$ IDX32.1.2-17 UNCONVERTED (environment without exactly one _): ɛ → e / _ʔ#, in monosyllables
+
+~Tataltepec-Chatino

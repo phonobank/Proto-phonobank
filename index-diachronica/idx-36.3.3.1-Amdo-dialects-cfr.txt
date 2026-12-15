@@ -1,0 +1,26 @@
+$= Old Tibetan
+$ idx-36.3.3.1-Amdo-dialects-cfr.txt
+$ DiaSim minicascade: Old Tibetan to Amdo dialects
+$ Extracted from: Index Diachronica, section 36.3.3.1 "Old Tibetan to Amdo dialects" - https://chridd.nfshost.com/diachronica/all#Amdo-dialects
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Jacques, Guillaume (2004), “Phonologie et Morphologie du Japhug (rGyalrong)”. Université Paris-Diderot – Paris VII <tel-00138568>. <https://tel.archives-ouvertes.fr/file/index/docid/138568/filename/these-japhug.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 3 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: This source is in French and looks to at least sometimes use a transcription that isn’t IPA.
+$ IDX36.3.3.1-1 UNCONVERTED (variable outcome {..} in output): {d,ɡ,s,l,r} → {h,r} / #_
+$ IDX36.3.3.1-2 UNCONVERTED (unknown character ','): ʃ → x / #_ (some dialects, never when following preinitials)
+$ IDX36.3.3.1-3 UNCONVERTED (optional element outside the environment): k(ʰ){r,j} ɡ{r,j} → tɕ(ʰ) dʑ
+$ IDX36.3.3.1-4: pʰ b → h w
+{pʰ;b} > {h;w}
+$ IDX36.3.3.1-5: i → ə / _#
+i > ə / __ #
+$ IDX36.3.3.1-6: sr → ʂ / #_
+s r > ʂ / # __
+$ IDX36.3.3.1-7 UNCONVERTED (contains '?'): s → either i or a diphthong ending in i? / _#
+$ IDX36.3.3.1-8 UNCONVERTED (# inside the environment): d → l / _# (some dialects)
+$ IDX36.3.3.1-9 UNCONVERTED (contains '+'/'-' outside feature brackets): t → l / _# (further development in bLa-brang)
+
+~Amdo-dialects

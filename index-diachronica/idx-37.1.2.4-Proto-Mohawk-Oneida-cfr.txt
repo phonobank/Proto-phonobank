@@ -1,0 +1,29 @@
+$= Proto-Northern Iroquoian
+$ idx-37.1.2.4-Proto-Mohawk-Oneida-cfr.txt
+$ DiaSim minicascade: Proto-Northern Iroquoian to Proto-Mohawk-Oneida
+$ Extracted from: Index Diachronica, section 37.1.2.4 "Proto-Northern Iroquoian to Proto-Mohawk-Oneida" - https://chridd.nfshost.com/diachronica/all#Proto-Mohawk-Oneida
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 3 converted to DiaSim rules; 10 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2.4-1 UNCONVERTED (optional element in output): ẽ(ː) õ(ː) → ʌ̃(ː) ũ(ː)
+$ IDX37.1.2.4-2 UNCONVERTED (modifier without base: ʷ): ts → hs / V_{t,k(ʷ)}
+$ IDX37.1.2.4-3 UNCONVERTED (contains '!'): ts → s / ! _{h,i,j}
+$ IDX37.1.2.4-4 UNCONVERTED (modifier without base: ʷ): ns → ts / _{t,k(ʷ)}
+$ IDX37.1.2.4-5: n → ∅ / _s
+n > ∅ / __ s
+$ IDX37.1.2.4-6 UNCONVERTED (contains '”'): ”V → ”Vː[+falling tone] / _{ʔ,hR}
+$ IDX37.1.2.4-7 UNCONVERTED (contains '”'): ʔ → ∅ / ”Vː[+falling tone]_C
+$ IDX37.1.2.4-8 UNCONVERTED (contains '”'): h → ∅ / ”Vː[+falling tone]_R
+$ IDX37.1.2.4-9: h → ∅ / _#
+h > ∅ / __ #
+$ IDX37.1.2.4-10: h → ∅ / #_w
+h > ∅ / # __ w
+$ IDX37.1.2.4-11 UNCONVERTED (class letter in output (feature removal not expressible)): Vː → V / _(C)(C)(C)#
+$ IDX37.1.2.4-12 UNCONVERTED (index digit): CʔV0 → CV0ʔV0
+$ IDX37.1.2.4-13 UNCONVERTED (contains '”'): ∅ → e / w_r (and “probably. . .in other environments”)
+
+~Proto-Mohawk-Oneida

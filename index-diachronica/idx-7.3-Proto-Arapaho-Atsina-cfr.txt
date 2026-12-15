@@ -1,0 +1,46 @@
+$= Proto-Algonquian
+$ idx-7.3-Proto-Arapaho-Atsina-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Proto-Arapaho-Atsina
+$ Extracted from: Index Diachronica, section 7.3 "Proto-Algonquian to Proto-Arapaho-Atsina" - https://chridd.nfshost.com/diachronica/all#Proto-Arapaho-Atsina
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Goddard, Ives (1974), “An Outline of the Historical Phonology of Arapaho and Atsina”. International Journal of American Linguistics, 40:102 – 116
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 18 in the Index; 15 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.3-1: (W)V → ∅ / _#
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[-syl,-cons,+son] [+syl];[+syl]} > {∅;∅} / __ #
+$ IDX7.3-2: we → o
+w e > o
+$ IDX7.3-3 UNCONVERTED (optional element in output): o(ː) → i(ː)
+$ IDX7.3-4 UNCONVERTED (modifier without base: ː): W → ∅ / C_i(ː)
+$ IDX7.3-5: e → i / #_
+e > i / # __
+$ IDX7.3-6: θ → ʃ / C_
+θ > ʃ / [-syl] __
+$ IDX7.3-7: θ h {s,m,n,r} → ʃ ∅ ʔ / _C
+{θ;h;s;m;n;r} > {ʃ;∅;ʔ;ʔ;ʔ;ʔ} / __ [-syl]
+$ IDX7.3-8: tʃ → ʃ / _p
+t͡ʃ > ʃ / __ p
+$ IDX7.3-9: W → j / C_
+[-syl,-cons,+son] > j / [-syl] __
+$ IDX7.3-10: W → n / {#,V}_
+[-syl,-cons,+son] > n / {#;[+syl]} __
+$ IDX7.3-11: p k → k ∅
+{p;k} > {k;∅}
+$ IDX7.3-12: s → n / #_
+s > n / # __
+$ IDX7.3-13: s → h / {V,C}_
+s > h / {[+syl];[-syl]} __
+$ IDX7.3-14: r → n / {#,V}_
+r > n / {#;[+syl]} __
+$ IDX7.3-15: r → h / C_
+r > h / [-syl] __
+$ IDX7.3-16: tʃ → θ
+t͡ʃ > θ
+$ IDX7.3-17: Vː → V[-long] / _CC
+[+syl,+long] > [-long] / __ [-syl] [-syl]
+$ IDX7.3-18 UNCONVERTED (optional element in output): a(ː) → o(ː)
+
+~Proto-Arapaho-Atsina

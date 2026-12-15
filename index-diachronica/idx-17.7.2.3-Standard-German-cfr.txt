@@ -1,0 +1,51 @@
+$= Middle High German
+$ idx-17.7.2.3-Standard-German-cfr.txt
+$ DiaSim minicascade: Middle High German to Standard German
+$ Extracted from: Index Diachronica, section 17.7.2.3 "Middle High German to Standard German" - https://chridd.nfshost.com/diachronica/all#Standard-German
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Paweł Ciupak, from Behr, Hans-Joahim, Ingrid Bennewitz, et al. (2004). Die Bamberg (BA)-Braunschweiger (BS) Grammatik des Alt- und Mittelhochdeutschen im Internet. <https://www.tu-braunschweig.de/Medien-DB/germanistik/babs260304.pdf>; Kundert, Ursula (2009). Einführung in das Mittelhochdeutsche. <http://www.germsem.uni-kiel.de/mediaevistik/materialien/Kundert_Mhdreader_090330.pdf>; and Anonymous (2009). Mittelhochdeutsche Kurzgrammatik. <https://www.uni-frankfurt.de/47053276/Kurzgrammatik-HA_09_2009.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 27 in the Index; 11 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.3-1: s → ʃ / #_{l,m,n,w,p,t}
+s > ʃ / # __ {l;m;n;w;p;t}
+$ IDX17.7.2.3-2: s → ʃ / r_
+s > ʃ / r __
+$ IDX17.7.2.3-3 UNCONVERTED (variable outcome {..} in output): t → {ts,k} / _w
+$ IDX17.7.2.3-4: x → k / _s
+x > k / __ s
+$ IDX17.7.2.3-5: {h,j} → ∅ / V_V
+{h;j} > {∅;∅} / [+syl] __ [+syl]
+$ IDX17.7.2.3-6: w j → b ɡ / {l,r}_ (occasionally otherwise)
+{w;j} > {b;ɡ} / {l;r} __ ( o c c a s i o n a l l y o t h e r w i s e )
+$ IDX17.7.2.3-7: w → ∅ / {ou,øy,yː}_
+w > ∅ / {o u;ø y;yː} __
+$ IDX17.7.2.3-8: w → v
+w > v
+$ IDX17.7.2.3-9 UNCONVERTED (contains '?'): aː → oː / _{N,C[+ dental],P,h} (sporadic?)
+$ IDX17.7.2.3-10 UNCONVERTED (contains '?'): aː → oː / {N,C[+ dental],P,h}_ (sporadic?)
+$ IDX17.7.2.3-11 UNCONVERTED (optional element in output): e(ː) i → ø(ː) y / _C[+ affricate]
+$ IDX17.7.2.3-12 UNCONVERTED (contains '?'): e(ː) i → ø(ː) y / _{P,l,ʃ} (sporadic?)
+$ IDX17.7.2.3-13 UNCONVERTED (contains '?'): e(ː) i → ø(ː) y / {P,l,ʃ}_ (sporadic?)
+$ IDX17.7.2.3-14 UNCONVERTED (unequal numbers of inputs and outputs): y(ː) yə ø(ː) øy → i(ː) iə e(ː) ei (intermittent)
+$ IDX17.7.2.3-15 UNCONVERTED (contains '”'): uː yː iː → ou øy ei, except in certain unstressed endings and monosyllables, _C{C,V,#} (“especially before /xt/”), and Low German borrowings
+$ IDX17.7.2.3-16: uə yə iə → uː yː iː
+{u ə;y ə;i ə} > {uː;yː;iː}
+$ IDX17.7.2.3-17: ou øy ei → au oy ai
+{o u;ø y;e i} > {a u;o y;a i}
+$ IDX17.7.2.3-18: u y → o ø / _N (with some occasional exceptions)
+{u;y} > {o;ø} / __ [+nas,-syl] ( w i t h s o m e o c c a s i o n a l e x c e p t i o n s )
+$ IDX17.7.2.3-19: aːw → au
+aː w > a u
+$ IDX17.7.2.3-20 UNCONVERTED (contains ';'): Vː → V[- long] / _CC (some exceptions; the change was more common around _xt and _rC)
+$ IDX17.7.2.3-21 UNCONVERTED (contains '%'): Vː → V[- long] / _%Cə{r,l,n}# (some exceptions)
+$ IDX17.7.2.3-22 UNCONVERTED (contains '?'): V → Vː / _%, when stressed (except for /ə/?)
+$ IDX17.7.2.3-23 UNCONVERTED (more than one slash): V → Vː / _r{t,d,s,ts} (except /ə/)
+$ IDX17.7.2.3-24 UNCONVERTED (environment without exactly one _): V → Vː / in some monosyllables ending in alveolar resonants or vowels
+$ IDX17.7.2.3-25 UNCONVERTED (environment without exactly one _): V → Vː / by analogy in some cases
+$ IDX17.7.2.3-26 UNCONVERTED (environment without exactly one _): ə → ∅ / unstressed, but not in every case
+$ IDX17.7.2.3-27 UNCONVERTED (contains '’'): ∅ → ə / M_r% (I don’t know what Mr. Ciupak means by 〈M〉)
+
+~Standard-German

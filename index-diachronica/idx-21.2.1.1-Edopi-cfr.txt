@@ -1,0 +1,26 @@
+$= Proto-Central Tariku
+$ idx-21.2.1.1-Edopi-cfr.txt
+$ DiaSim minicascade: Proto-Central Tariku to Edopi
+$ Extracted from: Index Diachronica, section 21.2.1.1 "Proto-Central Tariku to Edopi" - https://chridd.nfshost.com/diachronica/all#Edopi
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. IRIAN: Bulletin of Irian Jaya XXI:1 – 17
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 5 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX21.2.1.1-1: C → ∅ / _#
+[-syl] > ∅ / __ #
+$ IDX21.2.1.1-2: ɸ → h
+ɸ > h
+$ IDX21.2.1.1-3 UNCONVERTED (contains '~'): b k → m~b ∅ / #_
+$ IDX21.2.1.1-4 UNCONVERTED (contains '~'): d → d~n~l / #_a
+$ IDX21.2.1.1-5: d → dz / _i
+d > d͡z / __ i
+$ IDX21.2.1.1-6 UNCONVERTED (contains '~'): s → s~t
+$ IDX21.2.1.1-7: ∅ → dz / _î
+$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): ∅ > d͡z / __ î
+$ IDX21.2.1.1-8: ɛ → e
+ɛ > e
+
+~Edopi

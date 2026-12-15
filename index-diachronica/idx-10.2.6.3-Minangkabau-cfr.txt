@@ -1,0 +1,30 @@
+$= Proto-Malayic
+$ idx-10.2.6.3-Minangkabau-cfr.txt
+$ DiaSim minicascade: Proto-Malayic to Minangkabau
+$ Extracted from: Index Diachronica, section 10.2.6.3 "Proto-Malayic to Minangkabau" - https://chridd.nfshost.com/diachronica/all#Minangkabau
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   TinyMusic, from Tryon, Darrell (1995), Comparative Austronesian Dictionary
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 5 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.2.6.3-1 UNCONVERTED (contains '”'): n → ɲ / “in the environment of i”
+$ IDX10.2.6.3-2 UNCONVERTED (contains '!'): h → ∅ / ! _# (some exceptions)
+$ IDX10.2.6.3-3 UNCONVERTED (contains '…'): a → o / _(C…)#
+$ IDX10.2.6.3-4 UNCONVERTED (unequal numbers of inputs and outputs): u i → o e (sporadic)
+$ NOTE (Index): Chronologically-ordered changes:
+$ IDX10.2.6.3-5 UNCONVERTED (contains '…'): — ə → a / _(C…)# (eventually spread to everywhere)
+$ IDX10.2.6.3-6: — m p → n t / {u,i}_  [— in the Index: belongs with the preceding note]
+{m;p} > {n;t} / {u;i} __
+$ IDX10.2.6.3-7: — a u → e uj / _{t,s}#  [— in the Index: belongs with the preceding note]
+{a;u} > {e;u j} / __ {t;s} #
+$ IDX10.2.6.3-8: — a → o / _p#  [— in the Index: belongs with the preceding note]
+a > o / __ p #
+$ IDX10.2.6.3-9: — u i → uə iə / _{k,ŋ,h,l,r}#  [— in the Index: belongs with the preceding note]
+{u;i} > {u ə;i ə} / __ {k;ŋ;h;l;r} #
+$ IDX10.2.6.3-10: — {p,t,k} s → ʔ h / _#  [— in the Index: belongs with the preceding note]
+{p;t;k;s} > {ʔ;ʔ;ʔ;h} / __ #
+$ IDX10.2.6.3-11 UNCONVERTED (# inside the environment): — {l,r} → ∅ / _# (retained across morpheme boundaries)
+
+~Minangkabau

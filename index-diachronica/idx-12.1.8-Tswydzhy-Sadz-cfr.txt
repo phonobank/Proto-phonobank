@@ -1,0 +1,21 @@
+$= Proto-Abazgi
+$ idx-12.1.8-Tswydzhy-Sadz-cfr.txt
+$ DiaSim minicascade: Proto-Abazgi to Tswydzhy Sadz
+$ Extracted from: Index Diachronica, section 12.1.8 "Proto-Abazgi to Tswydzhy Sadz" - https://chridd.nfshost.com/diachronica/all#Tswydzhy-Sadz
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Nortaneous, from Chirikba, Viacheslav A. (2003), “Abkhaz”. Languages of the World/Materials 119.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 3 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX12.1.8-1 UNCONVERTED (optional element in output): tʃʷ(ʼ) tɕ(ʼ) tɕʷ(ʼ) dʒʷ dʑ dʑʷ → f(ʼ) ts(ʼ) tɕʷ(ʼ) v dz dʑʷ
+$ IDX12.1.8-2: ɕ ʑ → s z
+{ɕ;ʑ} > {s;z}
+$ IDX12.1.8-3 UNCONVERTED (contains '”'): ”Vʕ ʕ”V → ”aa a”a
+$ IDX12.1.8-4: ʕʷ → ɥ
+ʕʷ > ɥ
+$ IDX12.1.8-5: q qʷ → χˤ χʷ
+{q;qʷ} > {χˤ;χʷ}
+
+~Tswydzhy-Sadz

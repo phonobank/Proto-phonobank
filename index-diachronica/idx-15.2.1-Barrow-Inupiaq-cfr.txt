@@ -1,0 +1,43 @@
+$= Proto-Eskimo
+$ idx-15.2.1-Barrow-Inupiaq-cfr.txt
+$ DiaSim minicascade: Proto-Eskimo to Barrow Iñupiaq
+$ Extracted from: Index Diachronica, section 15.2.1 "Proto-Eskimo to Barrow Iñupiaq" - https://chridd.nfshost.com/diachronica/all#Barrow-Iñupiaq
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, International Journal of American Linguistics, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 18 in the Index; 11 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX15.2.1-1 UNCONVERTED (environment without exactly one _): l̥ → l / medial
+$ IDX15.2.1-2: t → s / i_
+t > s / i __
+$ IDX15.2.1-3 UNCONVERTED (environment without exactly one _): ə → i / at word boundaries
+$ IDX15.2.1-4: ə → u / u_
+ə > u / u __
+$ IDX15.2.1-5: ə → a / a_
+ə > a / a __
+$ IDX15.2.1-6 UNCONVERTED (environment without exactly one _): ə → ∅ / else
+$ IDX15.2.1-7: ɣ ʁ → k q / _#
+{ɣ;ʁ} > {k;q} / __ #
+$ IDX15.2.1-8 UNCONVERTED (index digit): C0VC0 → C0ː
+$ NOTE (Index): Regressive MOA assimilation and progressive voicing assimilation in consonant clusters (at least, when C2 is either /l/ or /l̥/)
+$ IDX15.2.1-9: m n ŋ → v t ɣ / _C[-nasal]
+{m;n;ŋ} > {v;t;ɣ} / __ [-syl,-nas]
+$ IDX15.2.1-10: l̥ → t / _C
+l̥ > t / __ [-syl]
+$ IDX15.2.1-11: v → p / _s
+v > p / __ s
+$ IDX15.2.1-12: v ʁ → p q / S_
+{v;ʁ} > {p;q} / [-son,-cont,-delrel] __
+$ IDX15.2.1-13 UNCONVERTED (contains '='): v ɣ ʁ → p k q / _C (unless C = one of /l dʒ m n ŋ)
+$ IDX15.2.1-14: {p,v} t {k,ɣ} → m n ŋ / _N
+{p;v;t;k;ɣ} > {m;m;n;ŋ;ŋ} / __ [+nas,-syl]
+$ IDX15.2.1-15: v → ∅ / u_i
+v > ∅ / u __ i
+$ IDX15.2.1-16: dʒ → ʁ / i_u
+d͡ʒ > ʁ / i __ u
+$ IDX15.2.1-17 UNCONVERTED (class letter U has no fixed definition): ədʒ → i / _{a,u} (except in #U)
+$ IDX15.2.1-18 UNCONVERTED (contains '?'): adʒ → i / _a (except in #U?)
+
+~Barrow-Inupiaq

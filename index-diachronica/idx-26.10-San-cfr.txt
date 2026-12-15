@@ -1,0 +1,22 @@
+$= Proto-Mande
+$ idx-26.10-San-cfr.txt
+$ DiaSim minicascade: Proto-Mande to San
+$ Extracted from: Index Diachronica, section 26.10 "Proto-Mande to San" - https://chridd.nfshost.com/diachronica/all#San
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. Mandekan: Bulletin semestriel d’études linguistiques 14/15:139 – 152
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 4 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: These changes only deal with consonants.
+$ IDX26.10-1: tʼ kʼ → t k
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): {tʼ;kʼ} > {t;k}
+$ IDX26.10-2: d → l
+d > l
+$ IDX26.10-3: ŋ → ɲ
+ŋ > ɲ
+$ IDX26.10-4: kp kpʼ → k b
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {k p;k pʼ} > {k;b}
+
+~San

@@ -1,0 +1,143 @@
+$= Latin
+$ idx-17.12.1.1.8-Romanian-cfr.txt
+$ DiaSim minicascade: Latin to Romanian
+$ Extracted from: Index Diachronica, section 17.12.1.1.8 "Latin to Romanian" - https://chridd.nfshost.com/diachronica/all#Romanian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   pharazon, from Jensen, A Comparative Study of Romance, as well as other sources
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 78 in the Index; 49 converted to DiaSim rules; 29 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.12.1.1.8-1: h → ∅
+h > ∅
+$ IDX17.12.1.1.8-2 UNCONVERTED (index digit): V0V0 → V0ː
+$ IDX17.12.1.1.8-3: n → ∅ / _{f,v,s}
+n > ∅ / __ {f;v;s}
+$ IDX17.12.1.1.8-4: r → s / _s
+r > s / __ s
+$ IDX17.12.1.1.8-5 UNCONVERTED (# inside the environment): {m,n,s} → ∅ / _# in polysyllables
+$ IDX17.12.1.1.8-6: m s → n i / _#
+{m;s} > {n;i} / __ #
+$ IDX17.12.1.1.8-7: u → ∅ / CC_V
+u > ∅ / [-syl] [-syl] __ [+syl]
+$ IDX17.12.1.1.8-8 UNCONVERTED (contains '”'): V → ”V / ”VSr_
+$ IDX17.12.1.1.8-9 UNCONVERTED (contains '”'): V → ”V / _(C…)”{i,e}V
+$ NOTE (Index): “Stressed vowels (note the difference from the French development)”:
+$ IDX17.12.1.1.8-10: — aː → a  [— in the Index: belongs with the preceding note]
+aː > a
+$ IDX17.12.1.1.8-11: — (a)e → ɛ  [— in the Index: belongs with the preceding note]
+{a e;e} > {ɛ;ɛ}
+$ IDX17.12.1.1.8-12 UNCONVERTED (unknown character ','): — eː,i,oe → e
+$ IDX17.12.1.1.8-13: — iː o(ː) u(ː) → i o u  [— in the Index: belongs with the preceding note]
+{iː;oː;o;uː;u} > {i;o;o;u;u}
+$ NOTE (Index): Word-initial vowels:
+$ IDX17.12.1.1.8-14: — aː → a  [— in the Index: belongs with the preceding note]
+aː > a
+$ IDX17.12.1.1.8-15 UNCONVERTED (optional element outside the environment): — {e(ː),i,ae,oe} → e
+$ IDX17.12.1.1.8-16: — iː → i  [— in the Index: belongs with the preceding note]
+iː > i
+$ IDX17.12.1.1.8-17 UNCONVERTED (optional element outside the environment): — {o(ː),u} → o
+$ NOTE (Index): Word-final vowels:
+$ IDX17.12.1.1.8-18: — aː → a  [— in the Index: belongs with the preceding note]
+aː > a
+$ IDX17.12.1.1.8-19 UNCONVERTED (optional element outside the environment): — {e(ː),i,ae,oe} → e / _#
+$ IDX17.12.1.1.8-20: — iː → i  [— in the Index: belongs with the preceding note]
+iː > i
+$ IDX17.12.1.1.8-21 UNCONVERTED (optional element outside the environment): — {o(ː),uː} → o
+$ IDX17.12.1.1.8-22 UNCONVERTED (contains '!'): — u → o / ! V_
+$ IDX17.12.1.1.8-23 UNCONVERTED (contains '…'): s → i / #(C…)V_#
+$ IDX17.12.1.1.8-24: k → ∅ / _s#
+k > ∅ / __ s #
+$ IDX17.12.1.1.8-25: {s,t} → ∅ / _#
+{s;t} > {∅;∅} / __ #
+$ IDX17.12.1.1.8-26: kʷ ɡʷ → p b / V_a
+{kʷ;ɡʷ} > {p;b} / [+syl] __ a
+$ IDX17.12.1.1.8-27: ɡ → m / _n
+ɡ > m / __ n
+$ IDX17.12.1.1.8-28: w → ∅ / {k,ɡ}_
+w > ∅ / {k;ɡ} __
+$ IDX17.12.1.1.8-29: k ɡ → tʃ dʒ / _E
+{k;ɡ} > {t͡ʃ;d͡ʒ} / __ [+syl,+front]
+$ IDX17.12.1.1.8-30: ɛ → ie
+ɛ > i e
+$ IDX17.12.1.1.8-31: t d s → ts dz ʃ / _i
+{t;d;s} > {t͡s;d͡z;ʃ} / __ i
+$ IDX17.12.1.1.8-32: o e → u i / _N
+{o;e} > {u;i} / __ [+nas,-syl]
+$ IDX17.12.1.1.8-33 UNCONVERTED (contains '!'): a → ɨ _N ! _{nː,mn}
+$ IDX17.12.1.1.8-34: i → ∅ / OL_e
+i > ∅ / [-son] [+son,+cons,-nas,-syl] __ e
+$ IDX17.12.1.1.8-35 UNCONVERTED (contains '…'): e → a / i_(C…){a,e}#
+$ IDX17.12.1.1.8-36: i → ∅ / {ts,dz,S}_V
+i > ∅ / {t͡s;d͡z;[-son,-cont,-delrel]} __ [+syl]
+$ IDX17.12.1.1.8-37: li → lj / _V
+l i > l j / __ [+syl]
+$ IDX17.12.1.1.8-38: l → lj / _i
+l > l j / __ i
+$ IDX17.12.1.1.8-39: lː → ∅ / _i
+lː > ∅ / __ i
+$ IDX17.12.1.1.8-40 UNCONVERTED (contains '”'): ”elːa → e”a / _#
+$ IDX17.12.1.1.8-41: {b,v} → ∅ / V_{V,t}
+{b;v} > {∅;∅} / [+syl] __ {[+syl];t}
+$ IDX17.12.1.1.8-42: l → r / V_V
+l > r / [+syl] __ [+syl]
+$ IDX17.12.1.1.8-43: m → u / a_nV
+m > u / a __ n [+syl]
+$ IDX17.12.1.1.8-44: b → u / V_{l,r}
+b > u / [+syl] __ {l;r}
+$ IDX17.12.1.1.8-45: p → ∅ / _s
+p > ∅ / __ s
+$ IDX17.12.1.1.8-46: c → p / _{s,t}
+c > p / __ {s;t}
+$ IDX17.12.1.1.8-47: {sc,st} → ʃt / _F
+{s c;s t} > {ʃ t;ʃ t} / __ [-son,+cont]
+$ IDX17.12.1.1.8-48: s → ʃ / _kl
+s > ʃ / __ k l
+$ IDX17.12.1.1.8-49: c → ∅ / n_t
+c > ∅ / n __ t
+$ IDX17.12.1.1.8-50 UNCONVERTED (not exactly one arrow (chain or prose)): kj ɡj → tʃ {j,∅} (ɡj → ∅ is rare)
+$ IDX17.12.1.1.8-51: Pj → ɥ
+[+lab,-syl] j > ɥ
+$ IDX17.12.1.1.8-52: {sj,stj,sːj} → ʃ
+{s j;s t j;sː j} > {ʃ;ʃ;ʃ}
+$ IDX17.12.1.1.8-53: j → s / t_
+j > s / t __
+$ IDX17.12.1.1.8-54: j → z / rd_
+j > z / r d __
+$ IDX17.12.1.1.8-55 UNCONVERTED (contains '”'): dj → ʒ / _”B
+$ IDX17.12.1.1.8-56: dj → z / V_V
+d j > z / [+syl] __ [+syl]
+$ IDX17.12.1.1.8-57: {n,l} → ∅ / _j
+{n;l} > {∅;∅} / __ j
+$ IDX17.12.1.1.8-58: ja → e / r_#
+j a > e / r __ #
+$ IDX17.12.1.1.8-59: j → ∅ / r_
+j > ∅ / r __
+$ IDX17.12.1.1.8-60: d → ∅ / _z
+d > ∅ / __ z
+$ IDX17.12.1.1.8-61: l → j / {k,ɡ}_
+l > j / {k;ɡ} __
+$ IDX17.12.1.1.8-62 UNCONVERTED (feature not mapped: [+palatal]): a → e / C[+palatal]_#
+$ IDX17.12.1.1.8-63 UNCONVERTED (contains '”'): a o → ə u / ”U…_#
+$ IDX17.12.1.1.8-64 UNCONVERTED (contains '”'): e → ə / ”U…P_(C…)V# ! V = i
+$ IDX17.12.1.1.8-65: u → ∅ / o_e
+u > ∅ / o __ e
+$ IDX17.12.1.1.8-66: e → ə / ou_#
+e > ə / o u __ #
+$ IDX17.12.1.1.8-67 UNCONVERTED (contains '”'): u → ∅ / ! {OL,”V}_#
+$ IDX17.12.1.1.8-68 UNCONVERTED (contains '”'): a → a / #(C…)V…C[+palatal]_…”U
+$ IDX17.12.1.1.8-69 UNCONVERTED (contains '”'): a o → ə u / #(C…)V…_…”U
+$ IDX17.12.1.1.8-70 UNCONVERTED (contains '”'): e → i / #(C…)V…_n…”U
+$ IDX17.12.1.1.8-71 UNCONVERTED (contains '”'): e → ə / #(C…)V…{t,d,n}_…”U
+$ IDX17.12.1.1.8-72 UNCONVERTED (contains '”'): e → ə / P”_(C…)B
+$ IDX17.12.1.1.8-73: e → ∅ / P_a
+e > ∅ / [+lab,-syl] __ a
+$ IDX17.12.1.1.8-74 UNCONVERTED (contains '”'): e → ə / #{r,P}_…”U
+$ IDX17.12.1.1.8-75 UNCONVERTED (contains '”'): o → u / #C…_…”U
+$ IDX17.12.1.1.8-76 UNCONVERTED (contains '”'): a → ə #C(C…)_…”U
+$ IDX17.12.1.1.8-77: {t,d} → ∅ / n_#
+{t;d} > {∅;∅} / n __ #
+$ IDX17.12.1.1.8-78 UNCONVERTED (contains '!'): Ci → Cʲ / _# ! R…R_#
+
+~Romanian

@@ -1,0 +1,42 @@
+$= Common Germanic
+$ idx-17.7.3-Proto-Norse-cfr.txt
+$ DiaSim minicascade: Common Germanic to Proto-Norse
+$ Extracted from: Index Diachronica, section 17.7.3 "Common Germanic to Proto-Norse" - https://chridd.nfshost.com/diachronica/all#Proto-Norse
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Theiling, Henrik, http://www.kunstsprachen.de/s17/rules.sch
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 19 in the Index; 10 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.3-1: wi → u / Ci_C
+w i > u / [-syl] i __ [-syl]
+$ IDX17.7.3-2: Eβu Eβo → juː joː
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+syl,+front] β u;[+syl,+front] β o} > {j uː;j oː}
+$ IDX17.7.3-3: aβ{u,o} → au
+$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): a β {u;o} > a u
+$ IDX17.7.3-4: β → ∅ / V_B
+β > ∅ / [+syl] __ [+syl,+back]
+$ IDX17.7.3-5 UNCONVERTED (modifier without base: ː): {æ,e}ː(w(a)) → aː
+$ IDX17.7.3-6 UNCONVERTED (contains '%'): oː → a / _n%
+$ IDX17.7.3-7: z x → ʀ h
+{z;x} > {ʀ;h}
+$ IDX17.7.3-8 UNCONVERTED (contains '!'): i → j / _V ! in #U
+$ IDX17.7.3-9: j → i / C_
+j > i / [-syl] __
+$ IDX17.7.3-10 UNCONVERTED (modifier without base: ː): n → ∅ / V{ː,V}_hV
+$ IDX17.7.3-11 UNCONVERTED (class letter in output): Vn → Vː / _hV
+$ IDX17.7.3-12 UNCONVERTED (contains '!'): (w)u(ː) i(ː) → (w)o(ː) e(ː) / _(C)(C)a ! CC = NC or one C = {ʀ,j}
+$ IDX17.7.3-13: iu → yː
+i u > yː
+$ IDX17.7.3-14 UNCONVERTED (modifier without base: ː): {æ,e}ːuː {æ,e}ːiː → eu ai
+$ IDX17.7.3-15 UNCONVERTED (modifier without base: ː): w{o,u}ːwuː j{e,i}ːjiː → uː iː
+$ IDX17.7.3-16: w → ∅ / _w
+w > ∅ / __ w
+$ IDX17.7.3-17: j → ∅ / _i
+j > ∅ / __ i
+$ IDX17.7.3-18: o(u) {ɔ,ɑ,au,ai,æ} {ja,jE,æ(i),e(i),y} → u a i
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {o u;o;ɔ;ɑ;a u;a i;æ;j a;j [+syl,+front];æ i;æ;e i;e;y} > {u;u;a;a;a;a;a;i;i;i;i;i;i;i}
+$ IDX17.7.3-19 UNCONVERTED (contains '!'): Vː → V[- long] / ! #U, U#
+
+~Proto-Norse

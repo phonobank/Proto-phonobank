@@ -1,0 +1,29 @@
+$= Proto-Costanoan
+$ idx-33.1.1.4-Rumsen-cfr.txt
+$ DiaSim minicascade: Proto-Costanoan to Rumsen
+$ Extracted from: Index Diachronica, section 33.1.1.4 "Proto-Costanoan to Rumsen" - https://chridd.nfshost.com/diachronica/all#Rumsen
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   CatDoom, from Callaghan, Catherine A. (1983), “Proto-Utian Derivational Verb Morphology”. Proceedings of the 1982 Conference on Far Western American Indian Languages, Occasional Papers on Linguistics Number 11; and Callaghan, Catherine A. (1988), “Proto-Utian Stems” in In Honor of Mary Haas
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 5 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX33.1.1.4-1: tʲ → tʃ
+tʲ > t͡ʃ
+$ IDX33.1.1.4-2 UNCONVERTED (variable outcome {..} in output): h → {h,x,ʔ}
+$ IDX33.1.1.4-3 UNCONVERTED (variable outcome {..} in output): ʈ → {ʈ,tʃ} / {aː,oː}_
+$ IDX33.1.1.4-4 UNCONVERTED (contains '$'): ʈ → {ʈ,tʃ} / {i,e,o}$_
+$ IDX33.1.1.4-5 UNCONVERTED (variable outcome {..} in output): ʈ → {ʈ,tʃ} / _{j,ɾ}
+$ IDX33.1.1.4-6: kʷ → k / #_
+kʷ > k / # __
+$ IDX33.1.1.4-7 UNCONVERTED (variable outcome {..} in output): kʷ → {k,w} / else
+$ IDX33.1.1.4-8: l → ɾ / V_V
+l > ɾ / [+syl] __ [+syl]
+$ IDX33.1.1.4-9: a → e / il_
+a > e / i l __
+$ IDX33.1.1.4-10: i → e / _C(C)oC
+i > e / __ [-syl] ( [-syl] ) o [-syl]
+$ IDX33.1.1.4-11 UNCONVERTED (contains '…'): o → u / _(C…)i
+
+~Rumsen

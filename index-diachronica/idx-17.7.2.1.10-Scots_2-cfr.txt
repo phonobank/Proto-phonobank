@@ -1,0 +1,105 @@
+$= Old English
+$ idx-17.7.2.1.10-Scots_2-cfr.txt
+$ DiaSim minicascade: Old English to Scots
+$ Extracted from: Index Diachronica, section 17.7.2.1.10 "Old English to Scots" - https://chridd.nfshost.com/diachronica/all#Scots_2
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Marcas Brian MacStiofáin Ó Mhaitiú Ó Domhnaill, from personal research
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 52 in the Index; 39 converted to DiaSim rules; 13 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: This is an alternate listing of sound changes from Old English to Scots presented by a native speaker, which leads into a listing of sound changes to the Falkirk dialect.
+$ IDX17.7.2.1.10-1: æː → ɛː
+æː > ɛː
+$ IDX17.7.2.1.10-2 UNCONVERTED (contains '!'): ɑ → a / ! _{l,r} (sporadic)
+$ IDX17.7.2.1.10-3: oː → ju / {n,x}_
+oː > j u / {n;x} __
+$ IDX17.7.2.1.10-4: oː → iu / _K
+oː > i u / __ [+cons,+hi,+back,-syl]
+$ IDX17.7.2.1.10-5: oː → ø
+oː > ø
+$ IDX17.7.2.1.10-6 UNCONVERTED (contains '”'): øː → eː “(not a thorough change)”
+$ IDX17.7.2.1.10-7: ø → ɪ
+ø > ɪ
+$ IDX17.7.2.1.10-8: æː(ɑ) eː(o) → ɛ iː
+{æː ɑ;æː;eː o;eː} > {ɛ;ɛ;iː;iː}
+$ IDX17.7.2.1.10-9 UNCONVERTED (not exactly one arrow (chain or prose)): ɛ → ɜi → i / _{m,ɲ}
+$ IDX17.7.2.1.10-10: ai → aː
+a i > aː
+$ IDX17.7.2.1.10-11: e → ɛ / _nt
+e > ɛ / __ n t
+$ IDX17.7.2.1.10-12: {y,i} → ɪ
+{y;i} > {ɪ;ɪ}
+$ IDX17.7.2.1.10-13: ɪ → ɜ / _{K,r}
+ɪ > ɜ / __ {[+cons,+hi,+back,-syl];r}
+$ IDX17.7.2.1.10-14: e(o) → ɛ
+{e o;e} > {ɛ;ɛ}
+$ IDX17.7.2.1.10-15 UNCONVERTED (not exactly one arrow (chain or prose)): u → ʊ → ɵ → ʌ
+$ IDX17.7.2.1.10-16: uː → u
+uː > u
+$ IDX17.7.2.1.10-17: o → ʌ / P_r
+o > ʌ / [+lab,-syl] __ r
+$ IDX17.7.2.1.10-18: æ → ɑ / _{x,l}
+æ > ɑ / __ {x;l}
+$ IDX17.7.2.1.10-19: æ(ɑ) → e
+{æ ɑ;æ} > {e;e}
+$ IDX17.7.2.1.10-20: ɔ{ɡ,j} → ʌu
+$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): ɔ {ɡ;j} > ʌ u
+$ IDX17.7.2.1.10-21 UNCONVERTED (contains '!'): ɑː → e / ! _{ŋ,n}
+$ IDX17.7.2.1.10-22 UNCONVERTED (unequal numbers of inputs and outputs): ʌ → ɪi (sporadic)
+$ IDX17.7.2.1.10-23 UNCONVERTED (contains '”'): a → ɪ / “unstressed and/or final”
+$ IDX17.7.2.1.10-24 UNCONVERTED (contains '!'): N → ∅ / _C ! _%C
+$ IDX17.7.2.1.10-25: xw → ʍ
+x w > ʍ
+$ IDX17.7.2.1.10-26 UNCONVERTED (feature not mapped: []): S[+ voice] → S[- voice] / _#
+$ IDX17.7.2.1.10-27 UNCONVERTED (contains '~'): d~ð → d / V_u
+$ IDX17.7.2.1.10-28 UNCONVERTED (contains '~'): d~ð → ð / V_V
+$ IDX17.7.2.1.10-29: t → ∅ / p_
+t > ∅ / p __
+$ IDX17.7.2.1.10-30: dʒ → tʃ / _#
+d͡ʒ > t͡ʃ / __ #
+$ IDX17.7.2.1.10-31: {f,v} → ∅ / {l,r,V}_ (sometimes blocked)
+{f;v} > {∅;∅} / {l;r;[+syl]} __ ( s o m e t i m e s b l o c k e d )
+$ IDX17.7.2.1.10-32: ð → ∅ / {l,r,V}_C
+ð > ∅ / {l;r;[+syl]} __ [-syl]
+$ IDX17.7.2.1.10-33: θ → h / _ɪ
+θ > h / __ ɪ
+$ IDX17.7.2.1.10-34 UNCONVERTED (# inside the environment): θ → f / {V,r}_# (sometimes blocked)
+$ IDX17.7.2.1.10-35: θ → ∅
+θ > ∅
+$ IDX17.7.2.1.10-36: V → Vː / _{r,F[+ voice],V,#}
+[+syl] > [+long] / __ {r;[-son,+cont,+voi];[+syl];#}
+$ IDX17.7.2.1.10-37: m → n / _f
+m > n / __ f
+$ IDX17.7.2.1.10-38 UNCONVERTED (contains '”'): e → ɛ / “unstressed”
+$ IDX17.7.2.1.10-39: ∅ → ə̆ / _{n,r}
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): ∅ > ə̆ / __ {n;r}
+$ IDX17.7.2.1.10-40: k → ∅ / n_t (sporadic)
+k > ∅ / n __ t ( s p o r a d i c )
+$ IDX17.7.2.1.10-41: m → ∅ / _n
+m > ∅ / __ n
+$ IDX17.7.2.1.10-42: l → ∅ / u_
+l > ∅ / u __
+$ IDX17.7.2.1.10-43: l → u / {ɔ,ɑ}_
+l > u / {ɔ;ɑ} __
+$ IDX17.7.2.1.10-44: {ɔu,ɑu} → ɑ
+{ɔ u;ɑ u} > {ɑ;ɑ}
+$ IDX17.7.2.1.10-45: t → d / r_
+t > d / r __
+$ IDX17.7.2.1.10-46: {w,k} → ∅ / _{n,r}
+{w;k} > {∅;∅} / __ {n;r}
+$ IDX17.7.2.1.10-47: m → n / _f
+m > n / __ f
+$ IDX17.7.2.1.10-48: s → ʂ / _{t,r}
+s > ʂ / __ {t;r}
+$ IDX17.7.2.1.10-49: t → ʈ / _r
+t > ʈ / __ r
+$ IDX17.7.2.1.10-50: t → ʔ / V_V
+t > ʔ / [+syl] __ [+syl]
+$ IDX17.7.2.1.10-51: t → ʔ / _#
+t > ʔ / __ #
+$ IDX17.7.2.1.10-52: u → ʏ
+u > ʏ
+
+~Scots

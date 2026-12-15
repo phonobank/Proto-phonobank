@@ -1,0 +1,33 @@
+$= Proto-Tocharian
+$ idx-17.13.1-Tocharian-A-cfr.txt
+$ DiaSim minicascade: Proto-Tocharian to Tocharian A
+$ Extracted from: Index Diachronica, section 17.13.1 "Proto-Tocharian to Tocharian A" - https://chridd.nfshost.com/diachronica/all#Tocharian-A
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Nortaneous, from http://www.utexas.edu/cola/centers/lrc/eieol/tokol-TC-X.html and https://azargoshnasp.net/history/Tocharian/positionoftocharian.pdf
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 6 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.13.1-1: s → ʂ / _t
+s > ʂ / __ t
+$ IDX17.13.1-2: k → p / _{s,ʂ}
+k > p / __ {s;ʂ}
+$ IDX17.13.1-3 UNCONVERTED (modifier without base: ʲ): Cʲj → Cʲː
+$ IDX17.13.1-4 UNCONVERTED (contains '!'): n → j / V_sV ! E_
+$ IDX17.13.1-5 UNCONVERTED (contains '!'): V → j / V_nʲtʲ ! V = E
+$ IDX17.13.1-6: j → ∅ / w_
+j > ∅ / w __
+$ IDX17.13.1-7 UNCONVERTED (braces inside a list item): {a,ɛ}i əj → e i
+$ IDX17.13.1-8 UNCONVERTED (braces inside a list item): {a,ɛ}u əw → o u
+$ IDX17.13.1-9: {ɔ,ɛ} → a
+{ɔ;ɛ} > {a;a}
+$ IDX17.13.1-10 UNCONVERTED (unequal numbers of inputs and outputs): V → [+ round] / Kʷ_
+$ IDX17.13.1-11: {kʷ,kw} → k
+{kʷ;k w} > {k;k}
+$ IDX17.13.1-12 UNCONVERTED (contains '%'): ə → ∅ / _%
+$ IDX17.13.1-13: V → ∅ / _#
+[+syl] > ∅ / __ #
+$ NOTE (Index): “[E]penthesis [of /ə/] to break up ‘difficult’ consonant clusters (mostly in the coda?)”
+
+~Tocharian-A

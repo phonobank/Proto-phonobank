@@ -1,0 +1,33 @@
+$= Proto-Tupí-Guaraní
+$ idx-18.4.8-Siriono-cfr.txt
+$ DiaSim minicascade: Proto-Tupí-Guaraní to Sirionó
+$ Extracted from: Index Diachronica, section 18.4.8 "Proto-Tupí-Guaraní to Sirionó" - https://chridd.nfshost.com/diachronica/all#Sirionó
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In Tupi Studies I, from Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 3 converted to DiaSim rules; 14 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.4.8-1 UNCONVERTED (variable outcome {..} in output): p → {h,∅} / _{u,o}
+$ IDX18.4.8-2 UNCONVERTED (variable outcome {..} in output): p → {k,∅} / _w
+$ IDX18.4.8-3 UNCONVERTED (environment without exactly one _): p → h / else
+$ IDX18.4.8-4 UNCONVERTED (variable outcome {..} in output): t → {ts,tʃ} / _{i,ı̃}
+$ IDX18.4.8-5: k → ∅ / _#
+k > ∅ / __ #
+$ IDX18.4.8-6 UNCONVERTED (variable outcome {..} in output): ʔ ts → ∅ {s,ʃ}
+$ IDX18.4.8-7: u → ∅ / k_w
+u > ∅ / k __ w
+$ IDX18.4.8-8 UNCONVERTED (class letter in output): V{m,n} → V[+nas] / _#
+$ IDX18.4.8-9 UNCONVERTED (class letter in output): Vŋ → V[+nas]
+$ IDX18.4.8-10 UNCONVERTED (variable outcome {..} in output): j → {j,i} / _#
+$ IDX18.4.8-11 UNCONVERTED (variable outcome {..} in output): j → {ɲ,tʃ} / else
+$ IDX18.4.8-12 UNCONVERTED (variable outcome {..} in output): w → {ɡ,k} / {#,V}_
+$ IDX18.4.8-13: {b,r} → ∅ / _#
+{b;r} > {∅;∅} / __ #
+$ IDX18.4.8-14 UNCONVERTED (variable outcome {..} in output): a → {∅,o,e} / _j#
+$ IDX18.4.8-15 UNCONVERTED (variable outcome {..} in output): o u → {u,o} {u,o,i}
+$ IDX18.4.8-16 UNCONVERTED (unknown character 'ı'): aN eN iN ɨN uN → ã ẽ ı̃ {ɨ̃,ĩ} õ / _#
+$ IDX18.4.8-17 UNCONVERTED (variable outcome {..} in output): {ɨ̃,õ} ũ → {õ,ẽ} õ
+
+~Siriono

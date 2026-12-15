@@ -1,0 +1,34 @@
+$= Proto-Central Salish
+$ idx-35.1.6-Lushootseed-cfr.txt
+$ DiaSim minicascade: Proto-Central Salish to Lushootseed
+$ Extracted from: Index Diachronica, section 35.1.6 "Proto-Central Salish to Lushootseed" - https://chridd.nfshost.com/diachronica/all#Lushootseed
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 5 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX35.1.6-1: mʔn → d
+m ʔ n > d
+$ IDX35.1.6-2: m n → b d
+{m;n} > {b;d}
+$ IDX35.1.6-3: lʲ → l
+lʲ > l
+$ IDX35.1.6-4 UNCONVERTED (variable outcome {..} in output): s → {ʃ,s} / _xʷ
+$ IDX35.1.6-5: xʲ → ʃ
+xʲ > ʃ
+$ IDX35.1.6-6: w j → ɡʷ dz / _V
+{w;j} > {ɡʷ;d͡z} / __ [+syl]
+$ IDX35.1.6-7 UNCONVERTED (index digit): V3h → V3{ː,ʔ} / _C
+$ IDX35.1.6-8 UNCONVERTED (index digit): V3ʔ → V3(ʔ) / _O
+$ IDX35.1.6-9 UNCONVERTED (class letter in output): Rʔ → ʔR / V3C
+$ IDX35.1.6-10 UNCONVERTED (index digit): i1 → {i1,ə1}
+$ IDX35.1.6-11 UNCONVERTED (contains '~'): {u3~ə3} → a3
+$ IDX35.1.6-12 UNCONVERTED (contains '~'): {a3~ə3} → {ə3,a3}
+$ IDX35.1.6-13 UNCONVERTED (contains '~'): {a1~i1} → i1
+$ IDX35.1.6-14 UNCONVERTED (contains '~'): {i3~ə3} → {i1,ə1}
+$ IDX35.1.6-15 UNCONVERTED (contains '~'): {i3~ə1} → {i3,i1}
+$ IDX35.1.6-16 UNCONVERTED (contains '~'): {i1~ə1} → {ə1,i1}
+
+~Lushootseed

@@ -1,0 +1,30 @@
+$= Proto-rGyalrongic
+$ idx-36.3.2.1.2-Hanniu-cfr.txt
+$ DiaSim minicascade: Proto-rGyalrongic to Hanniu
+$ Extracted from: Index Diachronica, section 36.3.2.1.2 "Proto-rGyalrongic to Hanniu" - https://chridd.nfshost.com/diachronica/all#Hanniu
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 5 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: These changes are likely very incomplete. The source did not have much to say about this language.
+$ NOTE (Index): Initials:
+$ IDX36.3.2.1.2-1 UNCONVERTED (contains '.'): p k ts → p. k. tʃ.
+$ IDX36.3.2.1.2-2: NTS → mnj
+[+nas,-syl] [-son,-cont,-delrel,-voi] [-son,-cont,-delrel] > m n j
+$ IDX36.3.2.1.2-3 UNCONVERTED (contains '.'): m → mt.
+$ IDX36.3.2.1.2-4 UNCONVERTED (feature not mapped: []): C[+ sibilant]w → s
+$ IDX36.3.2.1.2-5: çl → rts
+ç l > r t͡s
+$ NOTE (Index): Finals:
+$ IDX36.3.2.1.2-6: k → ∅ / {u,a}_
+k > ∅ / {u;a} __
+$ IDX36.3.2.1.2-7: or → ro
+o r > r o
+$ IDX36.3.2.1.2-8 UNCONVERTED (contains '.'): an {at.is} → o ie
+$ IDX36.3.2.1.2-9: t → ∅ / i_
+t > ∅ / i __
+
+~Hanniu

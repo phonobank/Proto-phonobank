@@ -1,0 +1,32 @@
+$= Proto-New Caledonia
+$ idx-10.3.5.3-Nemi-Pije-Fwai-cfr.txt
+$ DiaSim minicascade: Proto-New Caledonia to Nemi-Pije-Fwai
+$ Extracted from: Index Diachronica, section 10.3.5.3 "Proto-New Caledonia to Nemi-Pije-Fwai" - https://chridd.nfshost.com/diachronica/all#Nemi-Pije-Fwai
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. Oceanic Linguistics 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. Oceanic Linguistics 34(1):44 – 72
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 8 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.5.3-1: q k {ʈ,s} → k c t̪
+{q;k;ʈ;s} > {k;c;t̪;t̪}
+$ IDX10.3.5.3-2: pː pwː tː t̪ː kː cː → f hʷ t̪ʰ tʰ h jʰ
+{pː;p wː;tː;t̪ː;kː;cː} > {f;hʷ;t̪ʰ;tʰ;h;jʰ}
+$ IDX10.3.5.3-3: t̪ → l / V_V
+t̪ > l / [+syl] __ [+syl]
+$ IDX10.3.5.3-4 UNCONVERTED (modifier without base: ʰ): Cː → Cʰ
+$ IDX10.3.5.3-5: t tʰ → c h / _E
+{t;tʰ} > {c;h} / __ [+syl,+front]
+$ IDX10.3.5.3-6: t̪ t̪ʰ → t tʰ
+{t̪;t̪ʰ} > {t;tʰ}
+$ IDX10.3.5.3-7: jʰ → h / _i
+jʰ > h / __ i
+$ IDX10.3.5.3-8: bw mw → ɡ ŋ
+{b w;m w} > {ɡ;ŋ}
+$ IDX10.3.5.3-9: n n̥ → ɲ ɲ̊ / _E
+{n;n̥} > {ɲ;ɲ̊} / __ [+syl,+front]
+$ IDX10.3.5.3-10 UNCONVERTED (modifier without base: ʰ): ONV → SʰṼ / Pije and Fwai
+$ IDX10.3.5.3-11 UNCONVERTED (environment without exactly one _): f → ɸ / Pije and Fwai
+
+~Nemi-Pije-Fwai

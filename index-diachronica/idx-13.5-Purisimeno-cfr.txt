@@ -1,0 +1,16 @@
+$= Proto-Chumash
+$ idx-13.5-Purisimeno-cfr.txt
+$ DiaSim minicascade: Proto-Chumash to Purisimeño
+$ Extracted from: Index Diachronica, section 13.5 "Proto-Chumash to Purisimeño" - https://chridd.nfshost.com/diachronica/all#Purisimeño
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   CatDoom, from Klar, Kathryn (1977), Topics in Historical Chumash Grammar. <http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 2 in the Index; 1 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX13.5-1 UNCONVERTED (modifier without base: ˀ): ˀj → ∅
+$ IDX13.5-2: qʼ → q
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q?): qʼ > q
+
+~Purisimeno

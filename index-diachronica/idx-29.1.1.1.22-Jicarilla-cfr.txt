@@ -1,0 +1,28 @@
+$= Proto-Eastern Southern Athabaskan
+$ idx-29.1.1.1.22-Jicarilla-cfr.txt
+$ DiaSim minicascade: Proto-Eastern Southern Athabaskan to Jicarilla
+$ Extracted from: Index Diachronica, section 29.1.1.1.22 "Proto-Eastern Southern Athabaskan to Jicarilla" - https://chridd.nfshost.com/diachronica/all#Jicarilla
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. American Anthropologist 40:75 – 87
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 6 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.22-1: d → ʔ / _#
+d > ʔ / __ #
+$ IDX29.1.1.1.22-2: xʲ xʔ j ɣʔ → h ʔ ∅ ʔ / E_#
+{xʲ;x ʔ;j;ɣ ʔ} > {h;ʔ;∅;ʔ} / [+syl,+front] __ #
+$ IDX29.1.1.1.22-3: xʲ xʔ j ɡʔ → ih iʔ i iʔ / _#
+{xʲ;x ʔ;j;ɡ ʔ} > {i h;i ʔ;i;i ʔ} / __ #
+$ IDX29.1.1.1.22-4: xʲʔ jʔ → h ʔ / _#
+{xʲ ʔ;j ʔ} > {h;ʔ} / __ #
+$ NOTE (Index): x ɣ / h ∅ / _#
+$ IDX29.1.1.1.22-5 UNCONVERTED (modifier without base: ⁿ): n → ⁿd
+$ IDX29.1.1.1.22-6: xʲ → s
+xʲ > s
+$ IDX29.1.1.1.22-7: j → ɣ / _E
+j > ɣ / __ [+syl,+front]
+$ IDX29.1.1.1.22-8 UNCONVERTED (unequal numbers of inputs and outputs): Vnʔ VnC → V[+ nas] V[+ nas]C / _#
+
+~Jicarilla

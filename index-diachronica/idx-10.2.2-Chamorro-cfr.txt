@@ -1,0 +1,57 @@
+$= Proto-Malayo-Polynesian
+$ idx-10.2.2-Chamorro-cfr.txt
+$ DiaSim minicascade: Proto-Malayo-Polynesian to Chamorro
+$ Extracted from: Index Diachronica, section 10.2.2 "Proto-Malayo-Polynesian to Chamorro" - https://chridd.nfshost.com/diachronica/all#Chamorro
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Blust, Robert (2000), “Chamorro Historical Phonology”. Oceanic Linguistics 39(1):83 – 122
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 25 in the Index; 19 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.2.2-1: ə → u
+ə > u
+$ IDX10.2.2-2: ə → ∅ / VC_CV
+ə > ∅ / [+syl] [-syl] __ [-syl] [+syl]
+$ IDX10.2.2-3: V → ∅ / VC_CV (sporadic)
+[+syl] > ∅ / [+syl] [-syl] __ [-syl] [+syl] ( s p o r a d i c )
+$ IDX10.2.2-4: i u → e o / _C{C,#}
+{i;u} > {e;o} / __ [-syl] {[-syl];#}
+$ IDX10.2.2-5 UNCONVERTED (environment without exactly one _): i u → e o / CC# (sporadic)
+$ IDX10.2.2-6 UNCONVERTED (contains '”'): a → æ “(in some forms; environment and conditioning unclear)”
+$ IDX10.2.2-7 UNCONVERTED (variable outcome {..} in output): uj → {i,u}
+$ IDX10.2.2-8: iw → u
+i w > u
+$ IDX10.2.2-9: p c q → f s ʔ
+{p;c;q} > {f;s;ʔ}
+$ IDX10.2.2-10 UNCONVERTED (# inside the environment): k → ∅ / _# (sporadic)
+$ IDX10.2.2-11 UNCONVERTED (contains '!'): k → h / ! _#
+$ IDX10.2.2-12: h → ∅
+h > ∅
+$ IDX10.2.2-13 UNCONVERTED (index digit): V0V0 → V0
+$ IDX10.2.2-14: b dz → p ts
+{b;d͡z} > {p;t͡s}
+$ IDX10.2.2-15: d → ∅ / _#
+d > ∅ / __ #
+$ IDX10.2.2-16: ɟ → ʔ
+ɟ > ʔ
+$ IDX10.2.2-17: l → d / _{C,#}
+l > d / __ {[-syl];#}
+$ IDX10.2.2-18: ɾ → ɡ
+ɾ > ɡ
+$ IDX10.2.2-19: O → O[-voiced] / _{C,#}
+[-son] > [-voi] / __ {[-syl];#}
+$ IDX10.2.2-20: ∅ → j / i_a
+∅ > j / i __ a
+$ IDX10.2.2-21: ∅ → w / u_a
+∅ > w / u __ a
+$ IDX10.2.2-22: ∅ → w / a_u
+∅ > w / a __ u
+$ IDX10.2.2-23: ∅ → w / #_V
+∅ > w / # __ [+syl]
+$ IDX10.2.2-24: j w → dz ɡʷ
+{j;w} > {d͡z;ɡʷ}
+$ IDX10.2.2-25: ɡʷ → ɡ / _V[+round]
+ɡʷ > ɡ / __ [+syl,+round]
+
+~Chamorro

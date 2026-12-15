@@ -1,0 +1,43 @@
+$= Proto-Čiwere-Winnebago
+$ idx-37.2.4.1-Ciwere-cfr.txt
+$ DiaSim minicascade: Proto-Čiwere-Winnebago to Čiwere
+$ Extracted from: Index Diachronica, section 37.2.4.1 "Proto-Čiwere-Winnebago to Čiwere" - https://chridd.nfshost.com/diachronica/all#Čiwere
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wolff, Hans (1950), “Comparative Siouan I”. International Journal of American Linguistics 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” International Journal of American Linguistics 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. International Journal of American Linguistics 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 19 in the Index; 10 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.
+$ IDX37.2.4.1-1 UNCONVERTED (variable outcome {..} in output): p → {p,b,m,w} / _C
+$ IDX37.2.4.1-2: p → w / V_V
+p > w / [+syl] __ [+syl]
+$ IDX37.2.4.1-3: ɡ → ŋ
+ɡ > ŋ
+$ IDX37.2.4.1-4 UNCONVERTED (contains '”'): k → ɡ / ”V_
+$ IDX37.2.4.1-5 UNCONVERTED (unequal numbers of inputs and outputs): s z → θ ð (sporadic)
+$ IDX37.2.4.1-6: L → l
+[+son,+cons,-nas,-syl] > l
+$ IDX37.2.4.1-7 UNCONVERTED (modifier without base: ʲ): Lʲ → n / _V[+nas]
+$ IDX37.2.4.1-8 UNCONVERTED (modifier without base: ʲ): Lʲ → r / _V[-nas]
+$ IDX37.2.4.1-9: t → tʃ / _ʔ
+t > t͡ʃ / __ ʔ
+$ IDX37.2.4.1-10: pr → bl
+p r > b l
+$ IDX37.2.4.1-11 UNCONVERTED (variable outcome {..} in output): sr → {θl,ʃl}
+$ IDX37.2.4.1-12 UNCONVERTED (index digit): tʲr → ʃV0rV0
+$ IDX37.2.4.1-13: kr → ɡl
+k r > ɡ l
+$ IDX37.2.4.1-14: r → l / x_
+r > l / x __
+$ IDX37.2.4.1-15: k → h / _m
+k > h / __ m
+$ IDX37.2.4.1-16: k → ∅ / #t_
+k > ∅ / # t __
+$ IDX37.2.4.1-17 UNCONVERTED (environment without exactly one _): tk → ɡ / when medial
+$ IDX37.2.4.1-18: x → ∅ / _k
+x > ∅ / __ k
+$ IDX37.2.4.1-19 UNCONVERTED (contains '”'): x → ∅ / k_”V
+
+~Ciwere

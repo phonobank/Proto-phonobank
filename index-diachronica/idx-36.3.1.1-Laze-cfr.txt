@@ -1,0 +1,35 @@
+$= Proto-Naish
+$ idx-36.3.1.1-Laze-cfr.txt
+$ DiaSim minicascade: Proto-Naish to Laze
+$ Extracted from: Index Diachronica, section 36.3.1.1 "Proto-Naish to Laze" - https://chridd.nfshost.com/diachronica/all#Laze
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Jacques, Guillaume, and Alexis Michaud (2011), “Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze”. Diachronica 28:4 (2011), 468 – 498
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 19 in the Index; 3 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX36.3.1.1-1 UNCONVERTED (contains '%'): a u i iN → e y ɯ i / T_%
+$ IDX36.3.1.1-2 UNCONVERTED (contains '%'): a → i / {ŋ,w}_%
+$ IDX36.3.1.1-3 UNCONVERTED (contains '%'): a → wɤ / {K,ŋ}w_%
+$ IDX36.3.1.1-4 UNCONVERTED (contains '%'): {a,i} → ɯ / R_%
+$ IDX36.3.1.1-5 UNCONVERTED (contains '!'): a → ie / ! K_%
+$ IDX36.3.1.1-6 UNCONVERTED (variable outcome {..} in output): a aS → ɑ {ɑ,u}
+$ IDX36.3.1.1-7 UNCONVERTED (contains '%'): iN → æ / {P,C}r_%
+$ IDX36.3.1.1-8 UNCONVERTED (contains '%'): i → v̩ / m_%
+$ IDX36.3.1.1-9: u o → v̩ u
+{u;o} > {v̩;u}
+$ IDX36.3.1.1-10: B → o / {qʰ,(N)q}_
+[+syl,+back] > o / {qʰ;( [+nas,-syl] ) q} __
+$ IDX36.3.1.1-11 UNCONVERTED (contains '%'): V% → low tone
+$ IDX36.3.1.1-12: {Np,mb} → b / _V (the paper implies similar developments occurred at other POAs)
+$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl] p;m b} > {b;b} / __ [+syl] ( t h e p a p e r i m p l i e s s i m i l a r d e v e l o p m e n t͡s o c c u r r e d a t o t h e r [+lab,-syl] [-son] [-son,-cont,+delrel] s )
+$ IDX36.3.1.1-13 UNCONVERTED (optional element outside the environment): {r,s}p(ʰ) {r,s}{Np,(m)b} → f v / _V (the paper implies similar developments occurred at other POAs)
+$ IDX36.3.1.1-14 UNCONVERTED (braces inside a list item): {r,s}k {r,s}Nk → f w / _V
+$ IDX36.3.1.1-15 UNCONVERTED (braces inside a list item): S{b,ɡ} Sk → v h / _V
+$ IDX36.3.1.1-16 UNCONVERTED (contains '%'): {r,s}l {r,s}n → l̥ N̥ / %_V
+$ IDX36.3.1.1-17 UNCONVERTED (contains '%'): n̥ → l̥ / %_V
+$ IDX36.3.1.1-18 UNCONVERTED (unknown character 'Ṽ'): N̥V → hṼ
+$ IDX36.3.1.1-19 UNCONVERTED (contains '%'): l̥ → ɬ / %_V
+
+~Laze
