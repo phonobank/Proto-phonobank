@@ -12,7 +12,8 @@ $
 $ IDX29.1.2-1 UNCONVERTED (variable outcome {..} in output): kʲ kʲʼ ɡʲ xʲ → ts tsʼ dz {s,ʃ}
 $ IDX29.1.2-2 UNCONVERTED (modifier without base: ʷ): Kʷ → K
 $ IDX29.1.2-3: qʷ qʷʼ ɢʷ → q qʼ ɢ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q??): {qʷ;qʷʼ;ɢʷ} > {q;qʼ;ɢ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{qʷ;qʷʼ;ɢʷ} > {q;qʼ;ɢ}
 $ IDX29.1.2-4: s → ∅ / _x
 s > ∅ / __ x
 $ IDX29.1.2-5: x → ∅ / ʃ_

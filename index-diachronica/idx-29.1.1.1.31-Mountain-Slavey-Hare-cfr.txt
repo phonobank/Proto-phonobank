@@ -14,6 +14,7 @@ $ IDX29.1.1.1.31-2: ɑ ə ʊ → a e o
 {ɑ;ə;ʊ} > {a;e;o}
 $ IDX29.1.1.1.31-3 UNCONVERTED (unknown character 'Š'): {TŠ,TŠʷ} K Q → TS TŠ K
 $ IDX29.1.1.1.31-4: ts tsʰ tsʼ s z → p pʰ pʼ f v
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): {t͡s;t͡sʰ;t͡sʼ;s;z} > {p;pʰ;pʼ;f;v}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡s;t͡sʰ;t͡sʼ;s;z} > {p;pʰ;pʼ;f;v}
 
 ~Mountain-Slavey-Hare

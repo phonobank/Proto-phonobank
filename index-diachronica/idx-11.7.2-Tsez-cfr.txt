@@ -14,7 +14,8 @@ $ IDX11.7.2-1: tsː tɬː → z l / V_V
 $ IDX11.7.2-2: tsː tɬː → s ɬ
 {t͡sː;t ɬː} > {s;ɬ}
 $ IDX11.7.2-3: kːʼ ɡ → k kʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k??): {kːʼ;ɡ} > {k;kʼ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{kːʼ;ɡ} > {k;kʼ}
 $ IDX11.7.2-4 UNCONVERTED (contains '?'): q qːʼ → x(?) q
 $ IDX11.7.2-5: sː ʃ ʃː ɬ ɬː x → s ʒ ʃ l ɬ ɣ
 {sː;ʃ;ʃː;ɬ;ɬː;x} > {s;ʒ;ʃ;l;ɬ;ɣ}

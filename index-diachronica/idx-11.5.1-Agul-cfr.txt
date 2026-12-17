@@ -12,10 +12,12 @@ $
 $ IDX11.5.1-1 UNCONVERTED (variable outcome {..} in output): b d → {b,w} {d,z}
 $ IDX11.5.1-2 UNCONVERTED (variable outcome {..} in output): {ts,st} tsː tsːʼ stː dz → {s,ts} {ts,tʃ} tː s z
 $ IDX11.5.1-3: tʃːʼ → tʃː
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t????): t͡ʃːʼ > t͡ʃː
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡ʃːʼ > t͡ʃː
 $ IDX11.5.1-4 UNCONVERTED (variable outcome {..} in output): tɬ tɬː tɬʼ tɬːʼ dɮ → xʲ x kʼ kː {,j,xʲ}
 $ IDX11.5.1-5: qːʼ → qː
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q??): qːʼ > qː
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+qːʼ > qː
 $ IDX11.5.1-6: ɬ(ː) xː → xʲ x
 {ɬː;ɬ;xː} > {xʲ;xʲ;x}
 $ IDX11.5.1-7 UNCONVERTED (variable outcome {..} in output): m → {m,b}

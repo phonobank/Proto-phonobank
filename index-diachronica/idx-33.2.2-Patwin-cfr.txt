@@ -10,7 +10,8 @@ $ Rules: 3 in the Index; 2 converted to DiaSim rules; 1 kept as UNCONVERTED comm
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX33.2.2-1: tʃ tʃʰ tʃʼ → t tʰ tʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): {t͡ʃ;t͡ʃʰ;t͡ʃʼ} > {t;tʰ;tʼ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡ʃ;t͡ʃʰ;t͡ʃʼ} > {t;tʰ;tʼ}
 $ IDX33.2.2-2 UNCONVERTED (optional element in output): k(ʰ) kʼ q(ʰ) qʼ → tʃ(h) tʃʼ kʰ kʼ
 $ IDX33.2.2-3: x χ → s h
 {x;χ} > {s;h}

@@ -17,7 +17,7 @@ $ IDX7.12-3: θ → s / _O
 θ > s / __ [-son]
 $ IDX7.12-4: θ → r
 θ > r
-$ IDX7.12-5 UNCONVERTED (contains '”'): V[-long] → ∅ / _# “[does not apply in disyllabic words containing two short vowels]”
+$ IDX7.12-5 UNCONVERTED (contains '“'): V[-long] → ∅ / _# “[does not apply in disyllabic words containing two short vowels]”
 $ IDX7.12-6: ∅ → h / V[-long]_#
 ∅ > h / [+syl,-long] __ #
 $ IDX7.12-7 UNCONVERTED (class letter H has no fixed definition): H → ∅ / _m
@@ -26,12 +26,12 @@ $ IDX7.12-8: {s,r} → h / _O
 $ IDX7.12-9: w → ∅ / h_V
 w > ∅ / h __ [+syl]
 $ IDX7.12-10 UNCONVERTED (contains '$'): a → o / $am_w
-$ IDX7.12-11 UNCONVERTED (contains '”'): V → Vː “when V is the second vowel of a word and follows a short-vowel syllable. Does not apply in glottal words”
+$ IDX7.12-11 UNCONVERTED (contains '“'): V → Vː “when V is the second vowel of a word and follows a short-vowel syllable. Does not apply in glottal words”
 $ IDX7.12-12 UNCONVERTED (contains '!'): e → i / Vː%_ ! _H
 $ IDX7.12-13: N → h / _{O,r}
 [+nas,-syl] > h / __ {[-son];r}
 $ IDX7.12-14 UNCONVERTED (contains '!'): e → i / #(C)_ ! _H
-$ IDX7.12-15 UNCONVERTED (contains '”'): e → i / _{k,m} “when in the second syllable of glottal words”
+$ IDX7.12-15 UNCONVERTED (contains '“'): e → i / _{k,m} “when in the second syllable of glottal words”
 $ IDX7.12-16: {w,j} → ∅ / C_#
 {w;j} > {∅;∅} / [-syl] __ #
 $ IDX7.12-17: C → ∅ / C_#
@@ -39,12 +39,12 @@ $ IDX7.12-17: C → ∅ / C_#
 $ IDX7.12-18 UNCONVERTED (optional element in output): wi(ː) → o(ː) / C_w
 $ IDX7.12-19: ʃ tʃ → s ts
 {ʃ;t͡ʃ} > {s;t͡s}
-$ IDX7.12-20 UNCONVERTED (contains '”'): Vː → V[-long] / CC(G)_C{V,#} “[i.e., when following a cluster but not followed by a cluster. Only applies ‘after the first long vowel of a nonglottal word, and everywhere in a glottal word’]”
+$ IDX7.12-20 UNCONVERTED (contains '“'): Vː → V[-long] / CC(G)_C{V,#} “[i.e., when following a cluster but not followed by a cluster. Only applies ‘after the first long vowel of a nonglottal word, and everywhere in a glottal word’]”
 $ IDX7.12-21: V → Vː / _CC in even syllables
-[+syl] > [+long] / __ [-syl] [-syl] i n e v e n s y l l a b l e s
-$ IDX7.12-22 UNCONVERTED (contains '”'): Vː → V[-long] / _C{V,#} in even syllables; “does not apply in the second syllable of a non-glottal word”
+$ IDX7.12-21 UNCONVERTED (condition "in even syllables" not expressible): V → Vː / _CC in even syllables
+$ IDX7.12-22 UNCONVERTED (contains '“'): Vː → V[-long] / _C{V,#} in even syllables; “does not apply in the second syllable of a non-glottal word”
 $ IDX7.12-23 UNCONVERTED (optional element in output): e(ː) i → æ(ː) e
-$ IDX7.12-24 UNCONVERTED (contains '”'): iː oː oʔ → eː uː uʔ “[blocked when iː or a C+G sequence follows anywhere in the word, but does apply if æ(ː) intervenes before any following iː or C+G]”
+$ IDX7.12-24 UNCONVERTED (contains '“'): iː oː oʔ → eː uː uʔ “[blocked when iː or a C+G sequence follows anywhere in the word, but does apply if æ(ː) intervenes before any following iː or C+G]”
 $ IDX7.12-25: {wiː,jiː,weː,jeː,wæː,jæː} {wi,ji,we,je,wæ,jæ} → iː i / C_
 {w iː;j iː;w eː;j eː;w æː;j æː;w i;j i;w e;j e;w æ;j æ} > {iː;iː;iː;iː;iː;iː;i;i;i;i;i;i} / [-syl] __
 $ IDX7.12-26 UNCONVERTED (contains '!'): æ → e / in odd syllables ! _{w,j,H}

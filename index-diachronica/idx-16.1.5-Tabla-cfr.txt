@@ -9,11 +9,14 @@ $ Conversion conventions and executive decisions: README-index-diachronica.md in
 $ Rules: 6 in the Index; 3 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
 $ Order = the Index order (the Index does not always claim chronological order).
 $
-$ IDX16.1.5-1 UNCONVERTED (environment without exactly one _): d → r / medially
+$ IDX16.1.5-1: d → r / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+d > r / @ __ @
 $ IDX16.1.5-2: N → ŋ / _#
 [+nas,-syl] > ŋ / __ #
 $ IDX16.1.5-3: i → ∅ / V_ (with a few exceptions)
-i > ∅ / [+syl] __ ( w i t h a f e w e x c e p t i o n s )
+$   NOTE in the Index line, removed from the rule: (with a few exceptions)
+i > ∅ / [+syl] __
 $ NOTE (Index): Some allophony triggered where p~ɸ, and probably some others
 $ IDX16.1.5-4 UNCONVERTED (contains '?'): e → ə / unstressed (possibly only in disyllables?)
 $ IDX16.1.5-5: oi → oe

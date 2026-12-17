@@ -12,10 +12,12 @@ $
 $ IDX39.2-1: ʔ → ∅
 ʔ > ∅
 $ IDX39.2-2: ts tsʰ tsʼ dz → t tʰ tʼ d
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): {t͡s;t͡sʰ;t͡sʼ;d͡z} > {t;tʰ;tʼ;d}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡s;t͡sʰ;t͡sʼ;d͡z} > {t;tʰ;tʼ;d}
 $ IDX39.2-3: w → j
 w > j
 $ IDX39.2-4: kʷ kʷʰ kʷʼ ɡʷ → k kʰ kʼ ɡ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k??): {kʷ;kʷʰ;kʷʼ;ɡʷ} > {k;kʰ;kʼ;ɡ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{kʷ;kʷʰ;kʷʼ;ɡʷ} > {k;kʰ;kʼ;ɡ}
 
 ~Kiowa

@@ -22,7 +22,8 @@ s n > n s
 $ IDX42.1.1.1.1-7: V → Vː / h_hC
 [+syl] > [+long] / h __ h [-syl]
 $ IDX42.1.1.1.1-8: V → Vː / _hC (sporadic)
-[+syl] > [+long] / __ h [-syl] ( s p o r a d i c )
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX42.1.1.1.1-8 UNCONVERTED (Index note limits where or how regularly the change applies): V → Vː / _hC
 $ IDX42.1.1.1.1-9 UNCONVERTED (modifier without base: ˟): {k,x} → ˟ / _#
 $ IDX42.1.1.1.1-10: t → ∅ / s_r
 t > ∅ / s __ r
@@ -35,10 +36,11 @@ $ IDX42.1.1.1.1-16 UNCONVERTED (contains '!'): k → ɣ → U / {A,O,U}_R ! R = 
 $ IDX42.1.1.1.1-17: β → ʋ
 β > ʋ
 $ IDX42.1.1.1.1-18 UNCONVERTED (class letter U has no fixed definition): ʋ → ∅ / _UC
-$ IDX42.1.1.1.1-19 UNCONVERTED (contains '”'): ið → j / ”V_V
+$ IDX42.1.1.1.1-19: ið → j / ”V_V
+i ð > j / [+syl,+prim] __ [+syl]
 $ IDX42.1.1.1.1-20: lð rð → lː rː
 {l ð;r ð} > {lː;rː}
-$ IDX42.1.1.1.1-21 UNCONVERTED (contains '”'): ð → ∅ / ! ”V(X)_
+$ IDX42.1.1.1.1-21 UNCONVERTED (contains '!'): ð → ∅ / ! ”V(X)_
 $ IDX42.1.1.1.1-22: ɣ → j / C_e
 ɣ > j / [-syl] __ e
 $ IDX42.1.1.1.1-23 UNCONVERTED (class letter U has no fixed definition): ɣ → ʋ / U_U

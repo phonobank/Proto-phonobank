@@ -19,8 +19,8 @@ w > u / __ [+syl]
 $ IDX36.2-5: v ʋ → f v
 {v;ʋ} > {f;v}
 $ IDX36.2-6 UNCONVERTED (contains '”'): z → {s,tsʼ} (the former “without exception” “in oblique tone words”)
-$ IDX36.2-7 UNCONVERTED (contains '”'): ɖʐ →ʈʂ / “[i]n oblique tone syllables”
-$ IDX36.2-8 UNCONVERTED (contains '”'): ɖʐ → ʈʂʼ / “in píng-tone syllables”
+$ IDX36.2-7 UNCONVERTED (contains '“'): ɖʐ →ʈʂ / “[i]n oblique tone syllables”
+$ IDX36.2-8 UNCONVERTED (contains '“'): ɖʐ → ʈʂʼ / “in píng-tone syllables”
 $ IDX36.2-9: ʐ → ʂ
 ʐ > ʂ
 $ IDX36.2-10 UNCONVERTED (unequal numbers of inputs and outputs): r → ʐ (Apparently there was some situation where this went to ∅, and then something happened with the output syllable being [ɚ])
@@ -54,13 +54,14 @@ $ IDX36.2-31: uɛn → ɛn / ʋ_
 u ɛ n > ɛ n / ʋ __
 $ IDX36.2-32 UNCONVERTED (contains '?'): uŋ → oŋ (in one source?)
 $ IDX36.2-33: juŋ → iuŋ / _{∅,x,ʋ,ʔ}
-$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): j u ŋ > i u ŋ / __ {∅;x;ʋ;ʔ}
+$   INFERENCE: the Index's ∅ in "_{∅,x,ʋ,ʔ}" is read as # (nothing follows); a literal "after nothing" would make the context vacuous
+j u ŋ > i u ŋ / __ {#;x;ʋ;ʔ}
 $ IDX36.2-34 UNCONVERTED (feature bracket on a specific phone): juŋ → iuŋ / _ɡ[+píng tone]
 $ IDX36.2-35 UNCONVERTED (contains '?'): juŋ → uŋ (→ oŋ dialectally?)
 $ IDX36.2-36: jujŋ ujŋ → iuŋ uŋ
 {j u j ŋ;u j ŋ} > {i u ŋ;u ŋ}
 $ IDX36.2-37 UNCONVERTED (contains '?'): y → ɥ (→ y~u dialectally?) / C̣_
-$ IDX36.2-38 UNCONVERTED (contains '”'): yʔ → yɛʔ / {l,C[+dental +sibilant]}_ in “QYS -juət-type” finals, dialectally?
+$ IDX36.2-38 UNCONVERTED (contains '“'): yʔ → yɛʔ / {l,C[+dental +sibilant]}_ in “QYS -juət-type” finals, dialectally?
 $ IDX36.2-39 UNCONVERTED (contains '”'): yʔ → oʔ (eventually → {ʊʔ,(i)uʔ?) / {l,C[+dental +sibilant]}_, in “QYS -k-types”
 $ IDX36.2-40 UNCONVERTED (contains '?'): yʔ → yʔ(~yɛʔ?) / {∅,C[+guttural]}, in -juət-types
 $ IDX36.2-41 UNCONVERTED (contains '?'): yʔ → ioʔ (→ iʊʔ dialectally?) / {∅,C[+guttural]}_, in -k-types
@@ -85,7 +86,7 @@ $ IDX36.2-55 UNCONVERTED (contains ';'): ɔ → a / in two cases cited; extremel
 $ IDX36.2-56 UNCONVERTED (contains '?'): wɔ → ɔ (occasionally → uɔ after a guttural?)
 $ IDX36.2-57 UNCONVERTED (feature not mapped: [+guttural]): wɔʔ → uɔʔ / C[+guttural]_
 $ IDX36.2-58 UNCONVERTED (environment without exactly one _): wɔʔ → ɔʔ / else
-$ IDX36.2-59 UNCONVERTED (contains '”'): ɔn → an; “[t]his final occurs exclusively after SR gutturals”
+$ IDX36.2-59 UNCONVERTED (contains '“'): ɔn → an; “[t]his final occurs exclusively after SR gutturals”
 $ IDX36.2-60: wɔn ja wa → uɔn ia ua
 {w ɔ n;j a;w a} > {u ɔ n;i a;u a}
 $ IDX36.2-61 UNCONVERTED (feature not mapped: [+guttural]): aʔ → ɔʔ / C[+guttural]_

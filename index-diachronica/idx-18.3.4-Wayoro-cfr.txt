@@ -11,7 +11,8 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX18.3.4-1: p → β / V_
 p > β / [+syl] __
-$ IDX18.3.4-2 UNCONVERTED (contains '”'): t → r / _”V
+$ IDX18.3.4-2: t → r / _”V
+t > r / __ [+syl,+prim]
 $ IDX18.3.4-3: p t → ∅ l / _V
 {p;t} > {∅;l} / __ [+syl]
 $ IDX18.3.4-4 UNCONVERTED (environment without exactly one _): k → ɡ / in U[+stress]

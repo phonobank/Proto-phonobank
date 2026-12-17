@@ -27,13 +27,16 @@ $ IDX17.2.3-11 UNCONVERTED (contains '”'): s → z / _{R,j,w} “(in Milyan, t
 $ IDX17.2.3-12: s → h
 s > h
 $ IDX17.2.3-13: ḱ → s
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): ḱ > s
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+c > s
 $ IDX17.2.3-14: h3 → ɡ / _B
 xʷ > ɡ / __ [+syl,+back]
 $ IDX17.2.3-15: h2 → k / E_E (probably a palatal stop)
-χ > k / [+syl,+front] __ [+syl,+front] ( p r o b a b l y a p a l a t a l s t o p )
+$   NOTE in the Index line, removed from the rule: (probably a palatal stop)
+χ > k / [+syl,+front] __ [+syl,+front]
 $ IDX17.2.3-16: h2 → q / _E (possibly plain velar stop)
-χ > q / __ [+syl,+front] ( p o s s i b l y p l a i n v e l a r s t o p )
+$   NOTE in the Index line, removed from the rule: (possibly plain velar stop)
+χ > q / __ [+syl,+front]
 $ IDX17.2.3-17 UNCONVERTED (environment without exactly one _): h2 → x / else (possibly a uvular stop)
 $ IDX17.2.3-18: w → b / C_
 w > b / [-syl] __

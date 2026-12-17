@@ -29,7 +29,9 @@ $ IDX8.5.1-12: ɣ → w / {a,u,i,o}_
 $ IDX8.5.1-13 UNCONVERTED (braces inside a list item): {e,æ}b ub → ew uw
 $ IDX8.5.1-14: {d,ɡ} → j / ø_
 {d;ɡ} > {j;j} / ø __
-$ IDX8.5.1-15 UNCONVERTED (not exactly one arrow (chain or prose)): d → ð → j / V_
+$ IDX8.5.1-15: d → ð → j / V_
+d > ð / [+syl] __
+ð > j / [+syl] __
 $ IDX8.5.1-16: ɡ → w / V_
 ɡ > w / [+syl] __
 $ IDX8.5.1-17 UNCONVERTED (not exactly one arrow (chain or prose)): ew (→ øj) → yj

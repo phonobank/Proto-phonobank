@@ -9,7 +9,9 @@ $ Conversion conventions and executive decisions: README-index-diachronica.md in
 $ Rules: 18 in the Index; 11 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
 $ Order = the Index order (the Index does not always claim chronological order).
 $
-$ IDX15.2.1-1 UNCONVERTED (environment without exactly one _): l̥ → l / medial
+$ IDX15.2.1-1: l̥ → l / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+l̥ > l / @ __ @
 $ IDX15.2.1-2: t → s / i_
 t > s / i __
 $ IDX15.2.1-3 UNCONVERTED (environment without exactly one _): ə → i / at word boundaries

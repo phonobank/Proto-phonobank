@@ -14,11 +14,14 @@ $ IDX37.2.4-1 UNCONVERTED (variable outcome {..} in output): ç x → x {ʃ,ʒ}
 $ IDX37.2.4-2 UNCONVERTED (variable outcome {..} in output): p → {p,b,m,w}
 $ IDX37.2.4-3: w → ∅ / _t
 w > ∅ / __ t
-$ IDX37.2.4-4 UNCONVERTED (contains '”'): t → tʃ / _”E
+$ IDX37.2.4-4: t → tʃ / _”E
+t > t͡ʃ / __ [+syl,+front,+prim]
 $ IDX37.2.4-5 UNCONVERTED (feature not mapped: [-stress]): t → dʒ / _E[-stress]
-$ IDX37.2.4-6 UNCONVERTED (contains '”'): tʲ → ʃ / in ”U
+$ IDX37.2.4-6 UNCONVERTED (environment without exactly one _): tʲ → ʃ / in ”U
 $ IDX37.2.4-7 UNCONVERTED (environment without exactly one _): tʲ s → ʒ z / in U[-stress]
-$ IDX37.2.4-8 UNCONVERTED (contains '!'): k → ɡ / V[+nas]_ ! _#
+$ IDX37.2.4-8: k → ɡ / V[+nas]_ ! _#
+$   "! _#" (not word-final) encoded as "__ @" (@ = not a word boundary in DiaSim), per Clayton Marr
+k > ɡ / [+syl,+nas] __ @
 $ IDX37.2.4-9: k → ɡ / _ʔ
 k > ɡ / __ ʔ
 $ IDX37.2.4-10 UNCONVERTED (index digit): kr → kV0rV0

@@ -15,13 +15,15 @@ $ IDX34.7-2 UNCONVERTED (contains '!'): qh → kʰ / _i ! _i{ʃ,tʃ}
 $ IDX34.7-3: qh → k
 q h > k
 $ IDX34.7-4: pʼ tʼ kʼ qʼ → p t k q
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;tʼ;kʼ;qʼ} > {p;t;k;q}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{pʼ;tʼ;kʼ;qʼ} > {p;t;k;q}
 $ IDX34.7-5: p → b / m_
 p > b / m __
 $ IDX34.7-6: t(ʰ) → d / n_
 {tʰ;t} > {d;d} / n __
 $ IDX34.7-7: tʼ → tʰ / #_i
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): tʼ > tʰ / # __ i
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+tʼ > tʰ / # __ i
 $ IDX34.7-8: k → h / _#
 k > h / __ #
 $ IDX34.7-9: k → ɡ / _{L,j}
@@ -37,13 +39,15 @@ h > ∅ / t͡s __
 $ IDX34.7-14: tʃh → ʃ
 t͡ʃ h > ʃ
 $ IDX34.7-15: tʃʼ → tʃ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): t͡ʃʼ > t͡ʃ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡ʃʼ > t͡ʃ
 $ IDX34.7-16: ʈʂ → s / _K
 ʈ͡ʂ > s / __ [+cons,+hi,+back,-syl]
 $ IDX34.7-17: ʈʂ → tʃ / _V
 ʈ͡ʂ > t͡ʃ / __ [+syl]
 $ IDX34.7-18: ʈʂʼ → ts
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): ʈ͡ʂʼ > t͡s
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+ʈ͡ʂʼ > t͡s
 $ IDX34.7-19: ɸ → pʰ / _V
 ɸ > pʰ / __ [+syl]
 $ IDX34.7-20: ɸ → b / _j

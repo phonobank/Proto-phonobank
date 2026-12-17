@@ -27,10 +27,12 @@ $ IDX23.1.1.1.6-10: a → ∅ / _u
 a > ∅ / __ u
 $ IDX23.1.1.1.6-11: i → a / _Ca
 i > a / __ [-syl] a
-$ IDX23.1.1.1.6-12 UNCONVERTED (contains '”'): {a,i} → ∅ / C”V(C)_
-$ IDX23.1.1.1.6-13 UNCONVERTED (contains '”'): i → ∅ / _(C)”V
+$ IDX23.1.1.1.6-12: {a,i} → ∅ / C”V(C)_
+{a;i} > {∅;∅} / [-syl] [+syl,+prim] ( [-syl] ) __
+$ IDX23.1.1.1.6-13: i → ∅ / _(C)”V
+i > ∅ / __ ( [-syl] ) [+syl,+prim]
 $ IDX23.1.1.1.6-14: e → ∅ / u_C
 e > ∅ / u __ [-syl]
-$ IDX23.1.1.1.6-15 UNCONVERTED (contains '”'): e → i / “conditioning undetermined”
+$ IDX23.1.1.1.6-15 UNCONVERTED (contains '“'): e → i / “conditioning undetermined”
 
 ~Tunebo

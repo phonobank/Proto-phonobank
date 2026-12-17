@@ -12,11 +12,13 @@ $
 $ IDX6.1.1.8-1: b → w / V_V
 b > w / [+syl] __ [+syl]
 $ IDX6.1.1.8-2: pʼ → ʔp
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): pʼ > ʔ p
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+pʼ > ʔ p
 $ IDX6.1.1.8-3: z → ts / Vj_
 z > t͡s / [+syl] j __
 $ IDX6.1.1.8-4: tsʼ → sʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > sʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡sʼ > sʼ
 $ IDX6.1.1.8-5 UNCONVERTED (index digit): x1 → k
 $ IDX6.1.1.8-6 UNCONVERTED (index digit): x2 → h / #_
 $ IDX6.1.1.8-7 UNCONVERTED (index digit): x2 → ∅ / V_V

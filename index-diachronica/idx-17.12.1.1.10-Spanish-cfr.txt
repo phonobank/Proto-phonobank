@@ -13,18 +13,30 @@ $ IDX17.12.1.1.10-1: b → β / V_V
 b > β / [+syl] __ [+syl]
 $ IDX17.12.1.1.10-2: {tj,kj} {tːj,kːj,ptj,ktj,skj} → ts tːs
 {t j;k j;tː j;kː j;p t j;k t j;s k j} > {t͡s;t͡s;tː s;tː s;tː s;tː s;tː s}
-$ IDX17.12.1.1.10-3 UNCONVERTED (not exactly one arrow (chain or prose)): k ɡ → tʃ dʒ → ts dz / _{j,i,e,ɛ}
+$ IDX17.12.1.1.10-3  k ɡ → tʃ dʒ → ts dz / _{j,i,e,ɛ}
+{k;ɡ} > {t͡ʃ;d͡ʒ} / __ {j;i;e;ɛ}
+{t͡ʃ;d͡ʒ} > {t͡s;d͡z} 
+
+
 $ IDX17.12.1.1.10-4: {t,k} → ∅ / _#
 {t;k} > {∅;∅} / __ #
+
 $ IDX17.12.1.1.10-5: V → ∅ / C_{r,l} when unstressed and not at a word boundary
-[+syl] > ∅ / [-syl] __ {r;l} w h e n u n s t r e s s e d a n d n o t a t a w o r d b o u n d a r y
+[+syl] > ∅ / @ [-syl] __ {r;l} @ 
+
 $ IDX17.12.1.1.10-6: V → ∅ / {r,l}_C when unstressed and not at a word boundary
-[+syl] > ∅ / {r;l} __ [-syl] w h e n u n s t r e s s e d a n d n o t a t a w o r d b o u n d a r y
+[+syl] > ∅ / @ [-syl] __ s @
+
 $ IDX17.12.1.1.10-7: V → ∅ / C_s when unstressed and not at a word boundary (sporadic)
-[+syl] > ∅ / [-syl] __ s w h e n u n s t r e s s e d a n d n o t a t a w o r d b o u n d a r y ( s p o r a d i c )
+$   NOTE in the Index line, removed from the rule: (sporadic)
+[+syl] > ∅ / @ [-syl] __ @ 
+
 $ IDX17.12.1.1.10-8: V → ∅ / s_C when unstressed and not at a word boundary (sporadic)
-[+syl] > ∅ / s __ [-syl] w h e n u n s t r e s s e d a n d n o t a t a w o r d b o u n d a r y ( s p o r a d i c )
-$ IDX17.12.1.1.10-9 UNCONVERTED (not exactly one arrow (chain or prose)): {k,ɡ} → x → j / _{t,s,n,l}
+[+syl] > ∅ / @ s __ [+cons] @ 
+
+$ IDX17.12.1.1.10-9: {k,ɡ} → x → j / _{t,s,n,l}
+{k;ɡ} > {x;x} / __ {t;s;n;l}
+x > j / __ {t;s;n;l}
 $ IDX17.12.1.1.10-10: pt {ɾs,ps} → tː sː
 {p t;ɾ s;p s} > {tː;sː;sː}
 $ IDX17.12.1.1.10-11 UNCONVERTED (unequal numbers of inputs and outputs): ns → s (with a few exceptions)
@@ -42,7 +54,7 @@ a > e / __ j
 $ IDX17.12.1.1.10-19 UNCONVERTED (unequal numbers of inputs and outputs): oj → we (sporadic)
 $ IDX17.12.1.1.10-20: ɛ ɔ → je we
 {ɛ;ɔ} > {j e;w e}
-$ IDX17.12.1.1.10-21 UNCONVERTED (contains '”'): ”je.o ”je.a → {”i.o,”jo} ”i.a
+$ IDX17.12.1.1.10-21 UNCONVERTED (contains '.'): ”je.o ”je.a → {”i.o,”jo} ”i.a
 $ IDX17.12.1.1.10-22: jt js → tʃ ʃ
 {j t;j s} > {t͡ʃ;ʃ}
 $ IDX17.12.1.1.10-23 UNCONVERTED (contains '!'): f → h / ! _{ue,L}
@@ -77,16 +89,25 @@ $ NOTE (Index): /ʝ/ “gains a fortified [dʒ] allophone” by analogy with the
 $ NOTE (Index): “With deletion or assimilation or both”:
 $ IDX17.12.1.1.10-41: — t → ∅ / _m  [— in the Index: belongs with the preceding note]
 t > ∅ / __ m
+
 $ IDX17.12.1.1.10-42: — d → ∅ / _n (sometimes)  [— in the Index: belongs with the preceding note]
-d > ∅ / __ n ( s o m e t i m e s )
-$ IDX17.12.1.1.10-43 UNCONVERTED (unequal numbers of inputs and outputs): — mn → ɲ (sometimes)
+$   NOTE in the Index line, removed from the rule: "sometimes" (treated as functionally provisionally)
+d > ∅ / __ n 
+
+$ IDX17.12.1.1.10-43: — mn → ɲ (sometimes)
+$   NOTE in the Index line, removed from the rule: "sometimes" (treated as functionally provisionally)
+m n > ɲ ∅ 
+
 $ IDX17.12.1.1.10-44: — tst dzd → ts dz  [— in the Index: belongs with the preceding note]
 {t͡s t;d͡z d} > {t͡s;d͡z}
 $ IDX17.12.1.1.10-45 UNCONVERTED (nested or unclosed braces): — Vdz → ∅ / {nts,ndz,rdz_
 $ IDX17.12.1.1.10-46: — ndzVɡ → nɡ  [— in the Index: belongs with the preceding note]
 n d͡z [+syl] ɡ > n ɡ
 $ IDX17.12.1.1.10-47: — mpVt skVp spVt stVk → nt sp st sk  [— in the Index: belongs with the preceding note]
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {m p [+syl] t;s k [+syl] p;s p [+syl] t;s t [+syl] k} > {n t;s p;s t;s k}
+m p [+syl] t > n t
+s k [+syl] p > s p
+s p [+syl] t > s t
+s t [+syl] k > s k
 $ NOTE (Index): “With dissimilation”:
 $ IDX17.12.1.1.10-48 UNCONVERTED (variable outcome {..} in output): — n → {l,ɾ} / _m
 $ IDX17.12.1.1.10-49 UNCONVERTED (variable outcome {..} in output): — n → {ɾ,l} / nɡ_
@@ -96,7 +117,9 @@ $ NOTE (Index): “With metathesis”:
 $ IDX17.12.1.1.10-51: — dn dl → nd ld  [— in the Index: belongs with the preceding note]
 {d n;d l} > {n d;l d}
 $ IDX17.12.1.1.10-52 UNCONVERTED (unequal numbers of inputs and outputs): — ml nɾ → lm ɾn (sometimes)
-$ IDX17.12.1.1.10-53 UNCONVERTED (not exactly one arrow (chain or prose)): — βɣ → wɣ → ɣw
+$ IDX17.12.1.1.10-53: — βɣ → wɣ → ɣw  [— in the Index: belongs with the preceding note]
+β ɣ > w ɣ
+w ɣ > ɣ w
 $ NOTE (Index): “With epenthesis”:
 $ IDX17.12.1.1.10-54: — ∅ → b / m_ɾ  [— in the Index: belongs with the preceding note]
 ∅ > b / m __ ɾ
@@ -110,7 +133,8 @@ $ IDX17.12.1.1.10-58 UNCONVERTED (contains '~'): /b/ [b], /β/ [b~β] → /b/ [b
 $ IDX17.12.1.1.10-59: b → u / _C
 b > u / __ [-syl]
 $ IDX17.12.1.1.10-60: l → u / _C (sometimes)
-l > u / __ [-syl] ( s o m e t i m e s )
+$   NOTE in the Index line, removed from the rule: "sometimes" (treated as functionally provisionally)
+l > u / __ [-syl]
 $ IDX17.12.1.1.10-61: ts dz → s̪ z̪
 {t͡s;d͡z} > {s̪;z̪}
 $ IDX17.12.1.1.10-62: z̪ z ʒ → s̪ s ʃ

@@ -17,7 +17,10 @@ $ IDX35.1.5-3: l(ʲ) → j
 $ IDX35.1.5-4 UNCONVERTED (contains '?'): xʲ → {s,ʃ} (the latter mainly from borrowings?)
 $ IDX35.1.5-5: tʃ → ts
 t͡ʃ > t͡s
-$ IDX35.1.5-6 UNCONVERTED (environment without exactly one _): tʃʼ → tsʼ / medially
+$ IDX35.1.5-6: tʃʼ → tsʼ / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡ʃʼ > t͡sʼ / @ __ @
 $ IDX35.1.5-7: w j → kʷ tʃ / _V
 {w;j} > {kʷ;t͡ʃ} / __ [+syl]
 $ IDX35.1.5-8 UNCONVERTED (index digit): V03ʔ(V0) → V03ʔV0

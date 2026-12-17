@@ -25,9 +25,11 @@ $ IDX6.1.1.4-8: ts tsː → s ts / V_
 $ IDX6.1.1.4-9: sx → ʃ
 s x > ʃ
 $ IDX6.1.1.4-10: tsʼ → tʃʼ / #_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > t͡ʃʼ / # __
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡sʼ > t͡ʃʼ / # __
 $ IDX6.1.1.4-11: tsʼ → s / V_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > s / [+syl] __
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡sʼ > s / [+syl] __
 $ IDX6.1.1.4-12: ɲ → n
 ɲ > n
 $ IDX6.1.1.4-13: h2 → w / #_

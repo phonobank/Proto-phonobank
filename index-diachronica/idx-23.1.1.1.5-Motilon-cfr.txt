@@ -20,7 +20,8 @@ h > ∅
 $ IDX23.1.1.1.5-6: {w,m} → b
 {w;m} > {b;b}
 $ IDX23.1.1.1.5-7: s(V)d → dʲ
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {s [+syl] d;s d} > {dʲ;dʲ}
+s [+syl] d > dʲ
+s d > dʲ
 $ IDX23.1.1.1.5-8: d → ∅ / V_s
 d > ∅ / [+syl] __ s
 $ IDX23.1.1.1.5-9: e → a
@@ -34,8 +35,10 @@ $ IDX23.1.1.1.5-13: u → ∅ / _a
 u > ∅ / __ a
 $ IDX23.1.1.1.5-14: {ue,aja} → ə
 {u e;a j a} > {ə;ə}
-$ IDX23.1.1.1.5-15 UNCONVERTED (contains '”'): {u,i} → ∅ / C”V(C)_
-$ IDX23.1.1.1.5-16 UNCONVERTED (contains '”'): i → ∅ / _(C)”V
+$ IDX23.1.1.1.5-15: {u,i} → ∅ / C”V(C)_
+{u;i} > {∅;∅} / [-syl] [+syl,+prim] ( [-syl] ) __
+$ IDX23.1.1.1.5-16: i → ∅ / _(C)”V
+i > ∅ / __ ( [-syl] ) [+syl,+prim]
 $ IDX23.1.1.1.5-17: e → u / uC_
 e > u / u [-syl] __
 $ IDX23.1.1.1.5-18: e → ∅ / u_C

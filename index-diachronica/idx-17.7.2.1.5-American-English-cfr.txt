@@ -10,22 +10,25 @@ $ Rules: 17 in the Index; 6 converted to DiaSim rules; 11 kept as UNCONVERTED co
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX17.7.2.1.5-1 UNCONVERTED (contains '”'): æ → æː (e.g., NYC) or ɑː (e.g., Boston) / _{F[-voiced],N[-voiced]} (“words which change vary between dialects”)
-$ IDX17.7.2.1.5-2 UNCONVERTED (not exactly one arrow (chain or prose)): ɒ → ɒː → ɔː / _F[-voiced]
+$ IDX17.7.2.1.5-2: ɒ → ɒː → ɔː / _F[-voiced]
+ɒ > ɒː / __ [-son,+cont,-voi]
+ɒː > ɔː / __ [-son,+cont,-voi]
 $ IDX17.7.2.1.5-3 UNCONVERTED (contains '~'): æː ɑː ɔː → æə~eə ɑ ɔ
 $ IDX17.7.2.1.5-4 UNCONVERTED (unequal numbers of inputs and outputs): ʍ → w (regional)
-$ IDX17.7.2.1.5-5 UNCONVERTED (contains '”'): l → ɫ / “in some conditions”
+$ IDX17.7.2.1.5-5 UNCONVERTED (contains '“'): l → ɫ / “in some conditions”
 $ IDX17.7.2.1.5-6 UNCONVERTED (# inside the environment): ɪ → i / _# when unstressed
 $ IDX17.7.2.1.5-7 UNCONVERTED (feature not mapped: [-stress]): {t,d} → ɾ / V_V[-stress]
 $ IDX17.7.2.1.5-8: i u e → ɪ ʊ ɛ / _ɹ
 {i;u;e} > {ɪ;ʊ;ɛ} / __ ɹ
 $ IDX17.7.2.1.5-9: o ɔ → ɔ ɒ / _ɹ (most dialects have at least one if not both)
-{o;ɔ} > {ɔ;ɒ} / __ ɹ ( m o s t d i a l e c t͡s h a v e a t l e a s t o n e i f n o t b o t h )
+$   NOTE in the Index line, removed from the rule: (most dialects have at least one if not both)
+$ IDX17.7.2.1.5-9 UNCONVERTED (Index note limits where or how regularly the change applies): o ɔ → ɔ ɒ / _ɹ
 $ IDX17.7.2.1.5-10: æ → ɛ / _ɹ
 æ > ɛ / __ ɹ
 $ IDX17.7.2.1.5-11: j → ∅ / {θ,s,z,l,n,t,d}_ when in onset position
-j > ∅ / {θ;s;z;l;n;t;d} __ w h e n i n o n s e t p o s i t i o n
+$ IDX17.7.2.1.5-11 UNCONVERTED (condition "when in onset position" (syllabification) not expressible): j → ∅ / {θ,s,z,l,n,t,d}_ when in onset position
 $ IDX17.7.2.1.5-12 UNCONVERTED (contains '”'): ɒ → ɔ / _K “(partial)”
-$ IDX17.7.2.1.5-13 UNCONVERTED (contains '”'): æ → ɛə / _{n,m} “and others depending on dialect”
+$ IDX17.7.2.1.5-13 UNCONVERTED (contains '“'): æ → ɛə / _{n,m} “and others depending on dialect”
 $ IDX17.7.2.1.5-14: eə → eː
 e ə > eː
 $ IDX17.7.2.1.5-15 UNCONVERTED (unequal numbers of inputs and outputs): iə → ɪ (ongoing)

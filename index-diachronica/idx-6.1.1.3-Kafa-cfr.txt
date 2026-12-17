@@ -16,7 +16,8 @@ $ IDX6.1.1.3-3: z zː → j dʒː
 {z;zː} > {j;d͡ʒː}
 $ IDX6.1.1.3-4 UNCONVERTED (contains '!'): s → ʃ / !V_
 $ IDX6.1.1.3-5: tsʼ → tʃʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > t͡ʃʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡sʼ > t͡ʃʼ
 $ IDX6.1.1.3-6 UNCONVERTED (index digit): x1 → k
 $ IDX6.1.1.3-7 UNCONVERTED (index digit): x2 → k / #_
 $ IDX6.1.1.3-8 UNCONVERTED (index digit): x2 → ∅ / V_V
@@ -26,7 +27,8 @@ $ IDX6.1.1.3-10: {ts,ʒ} → tʃ / V_
 $ IDX6.1.1.3-11 UNCONVERTED (index digit): s3 → ʃ / V_V
 $ IDX6.1.1.3-12 UNCONVERTED (contains '$'): s3 → s / V_$#
 $ IDX6.1.1.3-13: tsʼ → tʃʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > t͡ʃʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡sʼ > t͡ʃʼ
 $ IDX6.1.1.3-14: ɲ → n
 ɲ > n
 $ IDX6.1.1.3-15: h2 → w / #_
@@ -36,6 +38,7 @@ l > d / # __ [+syl] [-syl]
 $ IDX6.1.1.3-17: l → n / #_Vb
 l > n / # __ [+syl] b
 $ IDX6.1.1.3-18: dʼ → tʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʼ > tʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+dʼ > tʼ
 
 ~Kafa

@@ -24,7 +24,8 @@ $ IDX10.2.5-7 UNCONVERTED (contains '”'): ə → {e,o} / stressed; “(result 
 $ IDX10.2.5-8: p → w
 p > w
 $ IDX10.2.5-9: wa → o / #_ when unstressed
-w a > o / # __ w h e n u n s t r e s s e d
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+w a > o / # __
 $ IDX10.2.5-10 UNCONVERTED (environment without exactly one _): V → ə / unstressed
 $ IDX10.2.5-11: {aw,əw} → o / _#
 {a w;ə w} > {o;o} / __ #
@@ -59,7 +60,7 @@ $ IDX10.2.5-28: ɟ → s
 ɟ > s
 $ IDX10.2.5-29: ŋ → ∅ / C_#
 ŋ > ∅ / [-syl] __ #
-$ IDX10.2.5-30 UNCONVERTED (contains '”'): t → {s,ð} / “unpredictably, to eliminate sV(C)t and tV(C)s sequences”
+$ IDX10.2.5-30 UNCONVERTED (contains '“'): t → {s,ð} / “unpredictably, to eliminate sV(C)t and tV(C)s sequences”
 $ IDX10.2.5-31: ∅ → ŋ / #_V
 ∅ > ŋ / # __ [+syl]
 $ IDX10.2.5-32 UNCONVERTED (not exactly one arrow (chain or prose)): q → χ (→ ʕ)

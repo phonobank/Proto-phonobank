@@ -20,5 +20,19 @@ $ IDX10.2.4.3-5: — əw əj → o e / _#  [— in the Index: belongs with the p
 $ NOTE (Index): B:
 $ IDX10.2.4.3-6: — aw aj → o aj / _#  [— in the Index: belongs with the preceding note]
 {a w;a j} > {o;a j} / __ #
+$ Added from Index section 47.1 "List 1: Simple Consonant Changes" (in 47 "Most-Wanted Sound Changes";
+$   no attribution for this list; the Index says section 47 reproduces the "Most wanted sound changes"
+$   article from Knee Quickie, not consulted) - https://chridd.nfshost.com/diachronica/all#List-1:-Simple-Consonant-Changes
+$   Integrated here at Clayton Marr's request (Dec 2026). The Index gives no date or ordering, so the
+$   rule is placed LAST, after all rules of this section; its true position is unknown.
+$ NOTE: "#c, -nc-" read as: c word-initially, n c word-medially (any segment on both sides); word-final b
+$   is left unchanged, as the Index gives no outcome for it.
+$ NOTE: compare IDX10.2.4.3-2 above (w → {∅,c} / #_), also giving initial c; the Index does not relate the two.
+$ NOTE: POSSIBLE ANNOTATION ERROR in the Index line. Taken literally it turns every non-final b into
+$   c or n c, yet Sundanese keeps b; a condition may be missing, or the input may not really be b
+$   (cf. the initial w → c above). Encoded as the Index states it, unrestricted, per Clayton Marr (Dec 2026).
+$ IDX47.1-9: b → #c, -nc- (Sundanese)
+b > c / # __
+b > n c / {[+syl];[-syl]} __ {[+syl];[-syl]}
 
 ~Sundanese

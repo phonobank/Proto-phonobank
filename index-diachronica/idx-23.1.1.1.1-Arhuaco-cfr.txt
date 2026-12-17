@@ -25,7 +25,9 @@ e > a
 $ IDX23.1.1.1.1-8: i → ∅ / a_
 i > ∅ / a __
 $ IDX23.1.1.1.1-9 UNCONVERTED (contains '”'): ia → ə (“unspecified”)
-$ IDX23.1.1.1.1-10 UNCONVERTED (contains '”'): i → ∅ / C”V(C)_
-$ IDX23.1.1.1.1-11 UNCONVERTED (contains '”'): i → ∅ / _(C)”V
+$ IDX23.1.1.1.1-10: i → ∅ / C”V(C)_
+i > ∅ / [-syl] [+syl,+prim] ( [-syl] ) __
+$ IDX23.1.1.1.1-11: i → ∅ / _(C)”V
+i > ∅ / __ ( [-syl] ) [+syl,+prim]
 
 ~Arhuaco

@@ -13,7 +13,7 @@ $ IDX17.7.3.1.1-1: k → ç / _#
 k > ç / __ #
 $ IDX17.7.3.1.1-2: n → ŋ / _{k,ɡ}
 n > ŋ / __ {k;ɡ}
-$ IDX17.7.3.1.1-3 UNCONVERTED (contains '”'): t → ð / V_# “in some verbal endings”
+$ IDX17.7.3.1.1-3 UNCONVERTED (contains '“'): t → ð / V_# “in some verbal endings”
 $ IDX17.7.3.1.1-4: ∅ → u / C_r#
 ∅ > u / [-syl] __ r #
 $ IDX17.7.3.1.1-5: waː → wo
@@ -73,7 +73,7 @@ r n > t n̥ / __ #
 $ IDX17.7.3.1.1-41: r → t / _n
 r > t / __ n
 $ IDX17.7.3.1.1-42: {r,r̥,l}ɬ → tɬ
-$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): {r;r̥;l} ɬ > t ɬ
+{r ɬ;r̥ ɬ;l ɬ} > {t ɬ;t ɬ;t ɬ}
 $ IDX17.7.3.1.1-43 UNCONVERTED (nested or unclosed braces): {ɬl,ɬː → tɬ
 $ IDX17.7.3.1.1-44: r̥l → tɬ
 r̥ l > t ɬ

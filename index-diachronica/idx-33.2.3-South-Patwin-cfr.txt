@@ -11,7 +11,8 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX33.2.3-1 UNCONVERTED (variable outcome {..} in output): r → {r,j}
 $ IDX33.2.3-2: tʃ tʃʰ tʃʼ → t tʰ tʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): {t͡ʃ;t͡ʃʰ;t͡ʃʼ} > {t;tʰ;tʼ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡ʃ;t͡ʃʰ;t͡ʃʼ} > {t;tʰ;tʼ}
 $ IDX33.2.3-3 UNCONVERTED (optional element in output): k(ʰ) kʼ q(ʰ) qʼ → tʃ(ʰ) tʃʼ k(ʰ) kʼ
 $ IDX33.2.3-4: x → s
 x > s

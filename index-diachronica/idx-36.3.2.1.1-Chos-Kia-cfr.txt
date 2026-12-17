@@ -22,7 +22,8 @@ $ IDX36.3.2.1.1-6 UNCONVERTED (contains '.'): çK → ç.k
 $ IDX36.3.2.1.1-7: N → ∅ / _ɡ
 [+nas,-syl] > ∅ / __ ɡ
 $ IDX36.3.2.1.1-8: sk rK → j sɡ
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {s k;r [+cons,+hi,+back,-syl]} > {j;s ɡ}
+s k > j
+r [+cons,+hi,+back,-syl] > s ɡ
 $ IDX36.3.2.1.1-9 UNCONVERTED (contains '.'): kj Nkj ʔkj ɡj sɡj → kj. nj ɡ.tsʰ kj skj.
 $ IDX36.3.2.1.1-10 UNCONVERTED (contains '.'): kr (s)ɡr → n.br (s)kr
 $ IDX36.3.2.1.1-11 UNCONVERTED (feature not mapped: []): C[+ sibilant] → s / _w

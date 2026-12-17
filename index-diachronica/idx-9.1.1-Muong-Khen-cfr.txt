@@ -25,7 +25,8 @@ $ IDX9.1.1-6: {pj,bj} {tj,dj} {cj,ɟj} → b d j
 $ IDX9.1.1-7 UNCONVERTED (contains '+'/'-' outside feature brackets): ɓ ɗ → b d (Only seems to have occurred with first-register tones)
 $ IDX9.1.1-8 UNCONVERTED (unequal numbers of inputs and outputs): {n̥j,nj,ɲ̊j,ɲj} → ɲ j
 $ IDX9.1.1-9: N[-voiced] W[-voiced] → N[+voiced] W[+voiced]
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl,-voi];[-syl,-cons,+son,-voi]} > {[+voi];[+voi]}
+[+nas,-syl,-voi] > [+voi]
+[-syl,-cons,+son,-voi] > [+voi]
 $ IDX9.1.1-10 UNCONVERTED (optional element outside the environment): (h)ə{p,b} → t / _l
 $ IDX9.1.1-11: m → ∅ / _l
 m > ∅ / __ l
@@ -33,6 +34,7 @@ $ IDX9.1.1-12: tɹ → tʰ
 t ɹ > tʰ
 $ NOTE (Index): Miscellanea:
 $ IDX9.1.1-13: w → ∅ / tʰV_k (conjectured)
-w > ∅ / tʰ [+syl] __ k ( c o n j e c t u r e d )
+$   NOTE in the Index line, removed from the rule: (conjectured)
+w > ∅ / tʰ [+syl] __ k
 
 ~Muong-Khen

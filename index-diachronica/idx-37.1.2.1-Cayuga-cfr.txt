@@ -11,7 +11,7 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX37.1.2.1-1: ∅ → a / w_j
 ∅ > a / w __ j
-$ IDX37.1.2.1-2 UNCONVERTED (contains '”'): ”V(C)(C)CaCV → V(C)”(C)CaCV / _#
+$ IDX37.1.2.1-2 UNCONVERTED (optional element outside the environment): ”V(C)(C)CaCV → V(C)”(C)CaCV / _#
 $ IDX37.1.2.1-3: h → ∅ / _nh
 h > ∅ / __ n h
 $ IDX37.1.2.1-4 UNCONVERTED (modifier without base: ʷ): ʔ → ∅ / _nk(ʷ)
@@ -19,9 +19,9 @@ $ IDX37.1.2.1-5 UNCONVERTED (modifier without base: ʷ): n → t / _k(ʷ)
 $ IDX37.1.2.1-6 UNCONVERTED (contains '!'): ts → hs / V_ ! _{h,i,j,r}
 $ IDX37.1.2.1-7 UNCONVERTED (contains '!'): ts → s / ! _{h,i,j,r}
 $ IDX37.1.2.1-8 UNCONVERTED (modifier without base: ʷ): ns → ts / _k(ʷ)
-$ IDX37.1.2.1-9 UNCONVERTED (contains '”'): V → Vː / _C[-glottal] “in even-numbered syllables when accented or immediately before the accent”
+$ IDX37.1.2.1-9 UNCONVERTED (contains '“'): V → Vː / _C[-glottal] “in even-numbered syllables when accented or immediately before the accent”
 $ NOTE (Index): “[A]ccented short vowels in odd-numbered penults lose their accent” “[W]ords with no accent acquire a new accent on the vowel of the last non-final even syllable of the word”
-$ IDX37.1.2.1-10 UNCONVERTED (contains '”'): Vʔ → ʔV / “in odd-numbered unaccented non-final syllables;” ! {ʔ,h}_
+$ IDX37.1.2.1-10 UNCONVERTED (contains '“'): Vʔ → ʔV / “in odd-numbered unaccented non-final syllables;” ! {ʔ,h}_
 $ IDX37.1.2.1-11: j → ∅ / ts_
 j > ∅ / t͡s __
 $ IDX37.1.2.1-12: h → ∅ / s_w
@@ -36,10 +36,10 @@ $ IDX37.1.2.1-18: r → ∅ / w_
 r > ∅ / w __
 $ IDX37.1.2.1-19: r → ∅ / V_V
 r > ∅ / [+syl] __ [+syl]
-$ IDX37.1.2.1-20 UNCONVERTED (contains '”'): V1”V2 ”V1ːV2 → ”V1V2 ”V1[-long]V2
+$ IDX37.1.2.1-20 UNCONVERTED (index digit): V1”V2 ”V1ːV2 → ”V1V2 ”V1[-long]V2
 $ IDX37.1.2.1-21 UNCONVERTED (modifier without base: ː): e(ː) → ẽ / _ẽ(ː)
 $ IDX37.1.2.1-22 UNCONVERTED (modifier without base: ː): o(ː) → õ / _õ(ː)
-$ IDX37.1.2.1-23 UNCONVERTED (contains '”'): ”V0V0 → V0ː[-accent]
+$ IDX37.1.2.1-23 UNCONVERTED (index digit): ”V0V0 → V0ː[-accent]
 $ IDX37.1.2.1-24: R → ∅ / ʔ_#
 [+son,-syl] > ∅ / ʔ __ #
 $ IDX37.1.2.1-25: C → ∅ / {s,k}_#

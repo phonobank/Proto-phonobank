@@ -20,13 +20,15 @@ $ IDX34.2-4: ts {tsh,tʃh} → tʃ tʃʰ
 $ IDX34.2-5: tʃ → ʃ / _q
 t͡ʃ > ʃ / __ q
 $ IDX34.2-6: tʃʼ → tʃ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): t͡ʃʼ > t͡ʃ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡ʃʼ > t͡ʃ
 $ IDX34.2-7: ʈʂ → s / _K
 ʈ͡ʂ > s / __ [+cons,+hi,+back,-syl]
 $ IDX34.2-8: ʈʂ → tʃ / _V
 ʈ͡ʂ > t͡ʃ / __ [+syl]
 $ IDX34.2-9: ʈʂʼ → tʃʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): ʈ͡ʂʼ > t͡ʃʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+ʈ͡ʂʼ > t͡ʃʼ
 $ IDX34.2-10 UNCONVERTED (optional element in output): ɸ(ʼ) ɸh → p(ʼ) pʰ
 $ IDX34.2-11: ʃ → s
 ʃ > s

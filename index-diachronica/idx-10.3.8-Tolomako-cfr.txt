@@ -15,7 +15,9 @@ q > ∅
 $ IDX10.3.8-3 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *R → {∅,r} (the former seems more common)
 $ IDX10.3.8-4: ɲ c *j → n s z
 {ɲ;c;j} > {n;s;z}
-$ IDX10.3.8-5 UNCONVERTED (not exactly one arrow (chain or prose)): m b → n̼ t̼ → n t / _{a,e,i}
+$ IDX10.3.8-5: m b → n̼ t̼ → n t / _{a,e,i}
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : n?): {m;b} > {n̼;t̼} / __ {a;e;i}
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : n?): {n̼;t̼} > {n;t} / __ {a;e;i}
 $ IDX10.3.8-6 UNCONVERTED (optional element in output): p(ʷ) k → v(ʷ) ɣ
 $ IDX10.3.8-7: mʷ b(ʷ) vʷ → m p b
 {mʷ;bʷ;b;vʷ} > {m;p;p;b}

@@ -9,10 +9,12 @@ $ Conversion conventions and executive decisions: README-index-diachronica.md in
 $ Rules: 20 in the Index; 11 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
 $ Order = the Index order (the Index does not always claim chronological order).
 $
-$ IDX17.7.2.1.12-1 UNCONVERTED (contains '”'): Vː → V[-long] / _C{ː,C} ! _st{#,V} or when preceding a cluster which had triggered a vowel to become long in Old English; the book gives “Christ” vs. “Christmas” as an example
+$ IDX17.7.2.1.12-1 UNCONVERTED (contains '“'): Vː → V[-long] / _C{ː,C} ! _st{#,V} or when preceding a cluster which had triggered a vowel to become long in Old English; the book gives “Christ” vs. “Christmas” as an example
 $ IDX17.7.2.1.12-2: eɑ eːɑ eo eːo → ɑ ɛː e eː
 {e ɑ;eː ɑ;e o;eː o} > {ɑ;ɛː;e;eː}
-$ IDX17.7.2.1.12-3 UNCONVERTED (not exactly one arrow (chain or prose)): æj → aj → ej
+$ IDX17.7.2.1.12-3: æj → aj → ej
+æ j > a j
+a j > e j
 $ IDX17.7.2.1.12-4 UNCONVERTED (optional element outside the environment): {æːj,e(ː)j} → ej
 $ IDX17.7.2.1.12-5: ɑɣ → ɑw
 ɑ ɣ > ɑ w

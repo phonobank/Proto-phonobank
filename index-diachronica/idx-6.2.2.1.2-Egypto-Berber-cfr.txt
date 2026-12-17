@@ -14,18 +14,20 @@ $ IDX6.2.2.1.2-1: ə → i
 $ IDX6.2.2.1.2-2: h → ħ / _Vz
 h > ħ / __ [+syl] z
 $ IDX6.2.2.1.2-3: l → ∅ / #{d,tʼ}_VC
-$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): l > ∅ / # {d;tʼ} __ [+syl] [-syl]
+l > ∅ / # {d;tʼ} __ [+syl] [-syl]
 $ IDX6.2.2.1.2-4: ɬ → s / #_VC
 ɬ > s / # __ [+syl] [-syl]
 $ IDX6.2.2.1.2-5: {ʃ,ts,z} dz tʃ {tʼ,tʃʼ} dʒ → s z ts tsʼ dʒ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): {ʃ;t͡s;z;d͡z;t͡ʃ;tʼ;t͡ʃʼ;d͡ʒ} > {s;s;s;z;t͡s;t͡sʼ;t͡sʼ;d͡ʒ}
+{ʃ;t͡s;z;d͡z;t͡ʃ;tʼ;t͡ʃʼ;d͡ʒ} > {s;s;s;z;t͡s;t͡sʼ;t͡sʼ;d͡ʒ}
 $ IDX6.2.2.1.2-6: f → p / #_V{Z,C[-voice],r}
 f > p / # __ [+syl] {[+cont,-syl];[-syl,-voi];r}
 $ IDX6.2.2.1.2-7: pʼ → p
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): pʼ > p
+pʼ > p
 $ IDX6.2.2.1.2-8: p → b / #dlV_
 p > b / # d l [+syl] __
-$ IDX6.2.2.1.2-9 UNCONVERTED (not exactly one arrow (chain or prose)): xw → ɣw → ħ
+$ IDX6.2.2.1.2-9: xw → ɣw → ħ
+x w > ɣ w
+ɣ w > ħ
 $ IDX6.2.2.1.2-10: k → ɡ / _{w,j}
 k > ɡ / __ {w;j}
 $ IDX6.2.2.1.2-11 UNCONVERTED (contains '!'): CVʕ → ħʔ / ! C = ɡw
@@ -44,7 +46,8 @@ $ IDX6.2.2.1.2-18 UNCONVERTED (feature not mapped: [+dental]): q → i / #_V{Z,C
 $ IDX6.2.2.1.2-19: ʕ → i / #_VR
 ʕ > i / # __ [+syl] [+son,-syl]
 $ IDX6.2.2.1.2-20: qu → w / _{f,s} (sporadic)
-q u > w / __ {f;s} ( s p o r a d i c )
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX6.2.2.1.2-20 UNCONVERTED (Index note limits where or how regularly the change applies): qu → w / _{f,s}
 $ IDX6.2.2.1.2-21: ʔ → ʕ / _V{n,r,ɡ}
 ʔ > ʕ / __ [+syl] {n;r;ɡ}
 $ IDX6.2.2.1.2-22: {h,ħ,q} → ʕ / C[+voice]_V
@@ -59,7 +62,7 @@ q h > ʕ ħ
 $ IDX6.2.2.1.2-27: ɣ → ʕ / ħ_
 ɣ > ʕ / ħ __
 $ IDX6.2.2.1.2-28: tlʼ → dl / #_Vħr
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : l?): t lʼ > d l / # __ [+syl] ħ r
+t lʼ > d l / # __ [+syl] ħ r
 $ IDX6.2.2.1.2-29 UNCONVERTED (feature not mapped: [+palatal]): O[+lateral] → O[+palatal]
 $ IDX6.2.2.1.2-30: r → l / #_V(V)O[+labial]
 r > l / # __ [+syl] ( [+syl] ) [-son,+lab]

@@ -20,7 +20,7 @@ l > ∅ / p __ {ɯ;e;i}
 $ IDX38.1.1.3-6: l → j / p_
 l > j / p __
 $ IDX38.1.1.3-7: b{l,r} → pj
-$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): b {l;r} > p j
+{b l;b r} > {p j;p j}
 $ IDX38.1.1.3-8: v → b / _r
 v > b / __ r
 $ IDX38.1.1.3-9: l → ∅ / t_

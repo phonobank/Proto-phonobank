@@ -20,7 +20,10 @@ $ IDX35.1.8-5: s → ʃ / _xʷ
 s > ʃ / __ xʷ
 $ IDX35.1.8-6: tʃ → s
 t͡ʃ > s
-$ IDX35.1.8-7 UNCONVERTED (contains '’'): tʃ’ → ts’ / medially
+$ IDX35.1.8-7: tʃ’ → ts’ / medially
+$   ejective mark defined (+cg) via -diacrit modifier-marks-reference.txt (README E14)
+$   "medially" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t͡ʃ’ > t͡s’ / @ __ @
 $ IDX35.1.8-8: j → tʃ / _V
 j > t͡ʃ / __ [+syl]
 $ IDX35.1.8-9 UNCONVERTED (index digit): ʔ → ∅ / V3l_nV

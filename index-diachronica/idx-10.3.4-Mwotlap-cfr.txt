@@ -37,13 +37,15 @@ $ NOTE (Index): V[+ high] / {ʊ,ɛ}C_
 $ IDX10.3.4-15: o e → ʊ ɪ
 {o;e} > {ʊ;ɪ}
 $ IDX10.3.4-16 UNCONVERTED (feature not mapped: []): aCV[+ high] → ɪ / when stressed unless primarily stressed
-$ IDX10.3.4-17 UNCONVERTED (contains '”'): (C)V1C”V2 → (C)V2V2
-$ IDX10.3.4-18 UNCONVERTED (contains '”'): V1 → ∅ / _”V2
-$ IDX10.3.4-19 UNCONVERTED (contains '”'): V → ∅ / (C)V_VC”V
+$ IDX10.3.4-17 UNCONVERTED (index digit): (C)V1C”V2 → (C)V2V2
+$ IDX10.3.4-18 UNCONVERTED (index digit): V1 → ∅ / _”V2
+$ IDX10.3.4-19: V → ∅ / (C)V_VC”V
+[+syl] > ∅ / ( [-syl] ) [+syl] __ [+syl] [-syl] [+syl,+prim]
 $ IDX10.3.4-20: b β d → m p n / _{C,#}
 {b;β;d} > {m;p;n} / __ {[-syl];#}
 $ IDX10.3.4-21: kpʷ → k / _C (sporadic)
-k pʷ > k / __ [-syl] ( s p o r a d i c )
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX10.3.4-21 UNCONVERTED (Index note limits where or how regularly the change applies): kpʷ → k / _C
 $ NOTE (Index): *u *o “sometimes offload their labialization onto the previous labial consonant” when they change to something else
 
 ~Mwotlap

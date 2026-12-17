@@ -24,7 +24,7 @@ $ IDX34.3-8: kh → k / r_
 k h > k / r __
 $ IDX34.3-9: kh → k / #_a
 k h > k / # __ a
-$ IDX34.3-10 UNCONVERTED (contains '”'): kh → k / #_ “in a word with two back vowels”
+$ IDX34.3-10 UNCONVERTED (contains '“'): kh → k / #_ “in a word with two back vowels”
 $ IDX34.3-11: kh qh → kʰ qʰ
 {k h;q h} > {kʰ;qʰ}
 $ IDX34.3-12: ts tsh → tʃ tʃʰ
@@ -34,15 +34,18 @@ t͡ʃ > s / __ q
 $ IDX34.3-14: tʃh → s / _E
 t͡ʃ h > s / __ [+syl,+front]
 $ IDX34.3-15: {tʃh,tʃʼ} → tʃ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): {t͡ʃ h;t͡ʃʼ} > {t͡ʃ;t͡ʃ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡ʃ h;t͡ʃʼ} > {t͡ʃ;t͡ʃ}
 $ IDX34.3-16: ʈʂ → s / _K
 ʈ͡ʂ > s / __ [+cons,+hi,+back,-syl]
 $ IDX34.3-17: ʈʂ → tʃ / _V
 ʈ͡ʂ > t͡ʃ / __ [+syl]
 $ IDX34.3-18: ʈʂʼ → tʃ / n_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): ʈ͡ʂʼ > t͡ʃ / n __
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+ʈ͡ʂʼ > t͡ʃ / n __
 $ IDX34.3-19: ʈʂʼ → tʃʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): ʈ͡ʂʼ > t͡ʃʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+ʈ͡ʂʼ > t͡ʃʼ
 $ IDX34.3-20 UNCONVERTED (optional element in output): ɸ(ʼ) ɸh → p(ʼ) pʰ
 $ IDX34.3-21: ʃ ʂ → s h
 {ʃ;ʂ} > {s;h}

@@ -10,7 +10,8 @@ $ Rules: 10 in the Index; 9 converted to DiaSim rules; 1 kept as UNCONVERTED com
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX34.1-1: pʼ tʼ tʃʼ kʼ qʼ → p t tʃ k q
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;tʼ;t͡ʃʼ;kʼ;qʼ} > {p;t;t͡ʃ;k;q}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{pʼ;tʼ;t͡ʃʼ;kʼ;qʼ} > {p;t;t͡ʃ;k;q}
 $ IDX34.1-2: h → ∅ / {p,t,k,q}_
 h > ∅ / {p;t;k;q} __
 $ IDX34.1-3: q → χ
@@ -24,7 +25,8 @@ $ IDX34.1-6: ʈʂ → s / _K
 $ IDX34.1-7: ʈʂ → tʃ / _V
 ʈ͡ʂ > t͡ʃ / __ [+syl]
 $ IDX34.1-8: ʈʂʼ → tʃʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): ʈ͡ʂʼ > t͡ʃʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+ʈ͡ʂʼ > t͡ʃʼ
 $ IDX34.1-9 UNCONVERTED (unknown character ','): ɸ(ʼ,ʰ) → p
 $ IDX34.1-10: ʃ ʂ → s h
 {ʃ;ʂ} > {s;h}

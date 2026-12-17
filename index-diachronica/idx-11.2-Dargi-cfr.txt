@@ -11,11 +11,13 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ NOTE (Index): *b is “[p]rone to change to *m”
 $ IDX11.2-1: {tsː,st} tsːʼ dz stː → ts z tsː s
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s??): {t͡sː;s t;t͡sːʼ;d͡z;s tː} > {t͡s;t͡s;z;t͡sː;s}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡sː;s t;t͡sːʼ;d͡z;s tː} > {t͡s;t͡s;z;t͡sː;s}
 $ IDX11.2-2 UNCONVERTED (variable outcome {..} in output): tʃ tʃː dʒ → {tsʼ,tʃʼ} ʒ ts
 $ IDX11.2-3 UNCONVERTED (contains '?'): tɬ tɬː tɬʼ tɬːʼ → k {xʲː,kː} kʰ {ɡ,q}(?)
 $ IDX11.2-4: qːʼ → ʕ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q??): qːʼ > ʕ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+qːʼ > ʕ
 $ IDX11.2-5 UNCONVERTED (variable outcome {..} in output): ʃ ʃː ɬ ɬː → {s,ʃ} ʃ xʲ {xʲ,ʃ}
 
 ~Dargi

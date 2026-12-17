@@ -9,7 +9,8 @@ $ Conversion conventions and executive decisions: README-index-diachronica.md in
 $ Rules: 18 in the Index; 11 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
 $ Order = the Index order (the Index does not always claim chronological order).
 $
-$ IDX18.3.2-1 UNCONVERTED (contains '”'): t → r / _”V
+$ IDX18.3.2-1: t → r / _”V
+t > r / __ [+syl,+prim]
 $ IDX18.3.2-2: ɡ → k
 ɡ > k
 $ IDX18.3.2-3 UNCONVERTED (environment without exactly one _): k → ɡ / in U[+stress]

@@ -12,7 +12,8 @@ $
 $ IDX13.6-1: ʔ → ∅ / _#
 ʔ > ∅ / __ #
 $ IDX13.6-2: pʼ kʼ qʼ → p k q
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;kʼ;qʼ} > {p;k;q}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{pʼ;kʼ;qʼ} > {p;k;q}
 $ IDX13.6-3 UNCONVERTED (modifier without base: ˀ): ˀm ˀn ˀl ˀj → m n l j
 
 ~Ventureno

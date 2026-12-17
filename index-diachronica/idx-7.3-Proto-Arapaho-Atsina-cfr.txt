@@ -10,7 +10,8 @@ $ Rules: 18 in the Index; 15 converted to DiaSim rules; 3 kept as UNCONVERTED co
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX7.3-1: (W)V → ∅ / _#
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[-syl,-cons,+son] [+syl];[+syl]} > {∅;∅} / __ #
+[-syl,-cons,+son] [+syl] > ∅ / __ #
+[+syl] > ∅ / __ #
 $ IDX7.3-2: we → o
 w e > o
 $ IDX7.3-3 UNCONVERTED (optional element in output): o(ː) → i(ː)

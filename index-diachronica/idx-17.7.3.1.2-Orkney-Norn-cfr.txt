@@ -18,7 +18,7 @@ $ IDX17.7.3.1.2-3: n → ∅ / m_
 n > ∅ / m __
 $ IDX17.7.3.1.2-4 UNCONVERTED (optional element in output): p(ː) t(ː) k(ː) → b(ː) d(ː) ɡ(ː) / {V,R}_{V,R}
 $ IDX17.7.3.1.2-5: {t,d}j → tʃ
-$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): {t;d} j > t͡ʃ
+{t j;d j} > {t͡ʃ;t͡ʃ}
 $ IDX17.7.3.1.2-6 UNCONVERTED (# inside the environment): d → ∅ / n_# (sometimes)
 $ IDX17.7.3.1.2-7: b d ɡ → p t k / #_
 {b;d;ɡ} > {p;t;k} / # __

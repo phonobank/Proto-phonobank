@@ -19,7 +19,8 @@ $ IDX17.7.3.1-4: b {w,v} d ð ɡ → p f t θ k / _#
 $ IDX17.7.3.1-5: j → ∅ / #_
 j > ∅ / # __
 $ IDX17.7.3.1-6: EːBː Eːaː → joː jaː / {v,w}_
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+syl,+front,+long] [+syl,+back,+long];[+syl,+front,+long] aː} > {j oː;j aː} / {v;w} __
+[+syl,+front,+long] [+syl,+back,+long] > j oː / {v;w} __
+[+syl,+front,+long] aː > j aː / {v;w} __
 $ IDX17.7.3.1-7 UNCONVERTED (braces inside a list item): BːB aː{o,a,æ,e} {æ,e}ː{æ,e}ː {æ,e}ːi iːEː → oː aː eː eː iː
 $ IDX17.7.3.1-8: e → i / #(C)(C)(C)_(C)(C)(C){i,j}
 e > i / # ( [-syl] ) ( [-syl] ) ( [-syl] ) __ ( [-syl] ) ( [-syl] ) ( [-syl] ) {i;j}
@@ -199,7 +200,9 @@ $ IDX17.7.3.1-112: h → ∅ / C_t
 h > ∅ / [-syl] __ t
 $ IDX17.7.3.1-113: ht → tː
 h t > tː
-$ IDX17.7.3.1-114 UNCONVERTED (contains '!'): hw → ∅ / ! #_
+$ IDX17.7.3.1-114: hw → ∅ / ! #_
+$   "! #_" (not word-initial) encoded as "@ __" (@ = not a word boundary in DiaSim), per Clayton Marr
+h w > ∅ / @ __
 $ IDX17.7.3.1-115 UNCONVERTED (feature not mapped: []): F[- voice] → ∅ / {s,f,x,h,t}_{p,t,k}
 $ IDX17.7.3.1-116: nː → ð / _{r,ʀ}
 nː > ð / __ {r;ʀ}

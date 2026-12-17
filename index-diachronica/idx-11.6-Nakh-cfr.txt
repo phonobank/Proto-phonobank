@@ -13,11 +13,13 @@ $ IDX11.6-1 UNCONVERTED (optional element in output): st stː → st(ʼ) st
 $ IDX11.6-2: tsː tʃː → ts tʃ / #_
 {t͡sː;t͡ʃː} > {t͡s;t͡ʃ} / # __
 $ IDX11.6-3: tsːʼ → tsː
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s??): t͡sːʼ > t͡sː
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡sːʼ > t͡sː
 $ IDX11.6-4: {tsː,tʃː,dz,dʒ} → tː / _#
 {t͡sː;t͡ʃː;d͡z;d͡ʒ} > {tː;tː;tː;tː} / __ #
 $ IDX11.6-5: tɬ(ː) tɬʼ tɬːʼ → x qʼ ʕ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): {t ɬː;t ɬ;t ɬʼ;t ɬːʼ} > {x;x;qʼ;ʕ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t ɬː;t ɬ;t ɬʼ;t ɬːʼ} > {x;x;qʼ;ʕ}
 $ IDX11.6-6 UNCONVERTED (contains '?'): kː qːʼ → xk(?) qʼ
 $ IDX11.6-7: ʃː ɬː xː → ʃ ɬ x
 {ʃː;ɬː;xː} > {ʃ;ɬ;x}

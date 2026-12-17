@@ -14,11 +14,13 @@ $ IDX37.2.7.2-1 UNCONVERTED (variable outcome {..} in output): p → {p,b,m,w} /
 $ IDX37.2.7.2-2: s {ç,x} → f s
 {s;ç;x} > {f;s;s}
 $ IDX37.2.7.2-3: w → ∅ / #_ (sporadic)
-w > ∅ / # __ ( s p o r a d i c )
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX37.2.7.2-3 UNCONVERTED (Index note limits where or how regularly the change applies): w → ∅ / #_
 $ IDX37.2.7.2-4: m → w / #_
 m > w / # __
 $ IDX37.2.7.2-5: L j → t tʃ
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+son,+cons,-nas,-syl];j} > {t;t͡ʃ}
+[+son,+cons,-nas,-syl] > t
+j > t͡ʃ
 $ IDX37.2.7.2-6 UNCONVERTED (variable outcome {..} in output): ã → {an,õ}
 $ IDX37.2.7.2-7: ʔ → ∅ / C_
 ʔ > ∅ / [-syl] __
@@ -28,10 +30,12 @@ m > ∅ / # __ n
 $ IDX37.2.7.2-10 UNCONVERTED (class letter in output): ∅ → V / k_m
 $ IDX37.2.7.2-11: k → ∅ / #t_
 k > ∅ / # t __
-$ IDX37.2.7.2-12 UNCONVERTED (contains '”'): sk → f / ”V_
+$ IDX37.2.7.2-12: sk → f / ”V_
+s k > f / [+syl,+prim] __
 $ IDX37.2.7.2-13: x → s / _k
 x > s / __ k
-$ IDX37.2.7.2-14 UNCONVERTED (contains '”'): kx → sk / ”V_
+$ IDX37.2.7.2-14: kx → sk / ”V_
+k x > s k / [+syl,+prim] __
 $ IDX37.2.7.2-15: kx → s
 k͡x > s
 

@@ -15,7 +15,8 @@ $ IDX6.2.1.1.4-1: {x,ɢ} → ∅
 $ IDX6.2.1.1.4-2 UNCONVERTED (environment without exactly one _): {xʷ,ɢʷ} → ∅ / at word boundaries
 $ IDX6.2.1.1.4-3 UNCONVERTED (environment without exactly one _): {xʷ,ɢʷ} → w / else
 $ IDX6.2.1.1.4-4: ts tʃ dz → sʼ tʃʼ z
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : s?): {t͡s;t͡ʃ;d͡z} > {sʼ;t͡ʃʼ;z}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡s;t͡ʃ;d͡z} > {sʼ;t͡ʃʼ;z}
 $ IDX6.2.1.1.4-5 UNCONVERTED (variable outcome {..} in output): k → {k(ʼ),q}
 $ IDX6.2.1.1.4-6 UNCONVERTED (variable outcome {..} in output): kʼ → {χʷ,qʷ} / #_
 $ IDX6.2.1.1.4-7 UNCONVERTED (environment without exactly one _): kʼ → q / else

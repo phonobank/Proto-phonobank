@@ -11,9 +11,11 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ NOTE (Index): NB: Tropylium wishes to note that his sound changes are subject to change.
 $ IDX17.4.1-1: bʱ dʱ ɡ́ʱ → b d z
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡ́ʱ} > {b;d;z}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{bʱ;dʱ;ɟʰ} > {b;d;z}
 $ IDX17.4.1-2: ḱ ɡ́ → s z
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {ḱ;ɡ́} > {s;z}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{c;ɟ} > {s;z}
 $ IDX17.4.1-3 UNCONVERTED (optional element outside the environment): k(ʷ) ɡ(ʷ)(ʱ) → tʃ dʒ / _E
 $ IDX17.4.1-4 UNCONVERTED (optional element outside the environment): k kʷ ɡ(ʷ)(ʱ) → x k ɡ / else
 $ IDX17.4.1-5 UNCONVERTED (contains '”'): rt → š (Alex Fink says that the realization of /š/ “is unclear”)

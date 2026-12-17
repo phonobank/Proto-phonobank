@@ -17,11 +17,15 @@ $ IDX6.2.1.1.3-3: xʷ ɢʷ → w ɣʷ
 {xʷ;ɢʷ} > {w;ɣʷ}
 $ IDX6.2.1.1.3-4: {ts,tʃ} dz → ʃ dʒ
 {t͡s;t͡ʃ;d͡z} > {ʃ;ʃ;d͡ʒ}
-$ IDX6.2.1.1.3-5 UNCONVERTED (environment without exactly one _): t → j / medially
+$ IDX6.2.1.1.3-5: t → j / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t > j / @ __ @
 $ IDX6.2.1.1.3-6: kʼ → χʷ / #_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): kʼ > χʷ / # __
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+kʼ > χʷ / # __
 $ IDX6.2.1.1.3-7: kʷʼ → χʷ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k??): kʷʼ > χʷ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+kʷʼ > χʷ
 $ IDX6.2.1.1.3-8: ʔ → ∅
 ʔ > ∅
 

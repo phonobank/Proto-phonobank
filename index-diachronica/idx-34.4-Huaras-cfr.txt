@@ -10,7 +10,8 @@ $ Rules: 13 in the Index; 12 converted to DiaSim rules; 1 kept as UNCONVERTED co
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX34.4-1: pʼ tʼ tʃʼ kʼ qʼ → p t ts k q
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;tʼ;t͡ʃʼ;kʼ;qʼ} > {p;t;t͡s;k;q}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{pʼ;tʼ;t͡ʃʼ;kʼ;qʼ} > {p;t;t͡s;k;q}
 $ IDX34.4-2: h → ∅ / p_
 h > ∅ / p __
 $ IDX34.4-3: tʰ → t

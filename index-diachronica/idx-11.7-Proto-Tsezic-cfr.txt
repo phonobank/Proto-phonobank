@@ -11,10 +11,12 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ NOTE (Index): *b is “[p]rone to change to *m”
 $ IDX11.7-1: {ts,st} {tsːʼ,dz} → s ts
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s??): {t͡s;s t;t͡sːʼ;d͡z} > {s;s;t͡s;t͡s}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡s;s t;t͡sːʼ;d͡z} > {s;s;t͡s;t͡s}
 $ IDX11.7-2 UNCONVERTED (contains '’'): tʃ {tʃː,dʒ} → ʃ tʃ (the change of *tʃːʼ is conjectured for Bezhta, as the change is only listed in Tsez, but given the development of *tsːʼ I don’t find it unreasonable to put it here)
 $ IDX11.7-3: tɬ tɬːʼ → ɬ tɬ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): {t ɬ;t ɬːʼ} > {ɬ;t ɬ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t ɬ;t ɬːʼ} > {ɬ;t ɬ}
 $ IDX11.7-4: ɢ → q
 ɢ > q
 $ IDX11.7-5: s xː → z x

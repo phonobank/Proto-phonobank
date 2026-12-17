@@ -23,9 +23,11 @@ $ IDX17.13-8 UNCONVERTED (modifier without base: ʷ): Kʷy → ɕ
 $ IDX17.13-9 UNCONVERTED (unequal numbers of inputs and outputs): p {ts,k(ʷ)} m n l r y → pj sʲ ʂ mj ɲ lj rj wj / _{E(:),y}
 $ IDX17.13-10 UNCONVERTED (modifier without base: ː): {t,dʱ} → tʲ / _E(ː)
 $ IDX17.13-11: {t,dʱ} → ts / _y
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): {t;dʱ} > {t͡s;t͡s} / __ y
+{t;dʱ} > {t͡s;t͡s} / __ y
 $ IDX17.13-12 UNCONVERTED (modifier without base: ʱ): D(ʱ) → T
-$ IDX17.13-13 UNCONVERTED (not exactly one arrow (chain or prose)): n̩ → ə → ∅ / C_#
+$ IDX17.13-13: n̩ → ə → ∅ / C_#
+n̩ > ə / [-syl] __ #
+ə > ∅ / [-syl] __ #
 $ IDX17.13-14 UNCONVERTED (class letter in output): R H → uR ɨ / C_{C,#} when syllabic
 $ IDX17.13-15 UNCONVERTED (class letter in output): R Hn̩ → ɛR ɨn / #_C
 $ IDX17.13-16 UNCONVERTED (contains '='): H → ɛ / _R, when R = syllabic
@@ -61,6 +63,6 @@ $ IDX17.13-36: oy ay ey → ɛi ai əj
 {o y;a y;e y} > {ɛ i;a i;ə j}
 $ IDX17.13-37 UNCONVERTED (contains '$'): ɛ → o / _$B
 $ IDX17.13-38 UNCONVERTED (contains '$'): ɛ → ə / _$ɨ
-$ IDX17.13-39 UNCONVERTED (contains '”'): ”ɨ ”ə ɨ[- stress] ə[- stress] → ɨ a a ə
+$ IDX17.13-39 UNCONVERTED (unequal numbers of inputs and outputs): ”ɨ ”ə ɨ[- stress] ə[- stress] → ɨ a a ə
 
 ~Proto-Tocharian

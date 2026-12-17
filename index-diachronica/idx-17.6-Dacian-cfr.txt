@@ -19,9 +19,11 @@ $ IDX17.6-5: oi wo wj ow → ai wa vi aw
 {o i;w o;w j;o w} > {a i;w a;v i;a w}
 $ IDX17.6-6 UNCONVERTED (contains '”'): ei → {ei,i} (“PIE *ei evolution is not well reconstructed yet”)
 $ IDX17.6-7: bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → b d ɡ́ ɡ ɡʷ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡ́ʱ;ɡʱ;ɡʷʱ} > {b;d;ɡ́;ɡ;ɡʷ}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{bʱ;dʱ;ɟʰ;ɡʱ;ɡʷʱ} > {b;d;ɟ;ɡ;ɡʷ}
 $ IDX17.6-8: ḱ ɡ́ → ts dz
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {ḱ;ɡ́} > {t͡s;d͡z}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{c;ɟ} > {t͡s;d͡z}
 $ IDX17.6-9 UNCONVERTED (contains '?'): {kʷ,kw} {ɡʷ,ɡw} → tʃ dʒ (→ s~z z ?) / _E
 $ IDX17.6-10 UNCONVERTED (environment without exactly one _): {kʷ,kw} {ɡʷ,ɡw} → k ɡ / else
 

@@ -11,7 +11,8 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ NOTE (Index): NB: “Not in chronological order”
 $ IDX17.11-1: bʱ dʱ {ɡʱ,ɡ́ʱ} ɡʷʱ → b d ɡ ɡʷ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡʱ;ɡ́ʱ;ɡʷʱ} > {b;d;ɡ;ɡ;ɡʷ}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{bʱ;dʱ;ɡʱ;ɟʰ;ɡʷʱ} > {b;d;ɡ;ɡ;ɡʷ}
 $ IDX17.11-2 UNCONVERTED (modifier without base: ʷ): Kʷ ḱ ɡ́ → K s z
 $ IDX17.11-3: s → x / {i,u,r,k}_
 s > x / {i;u;r;k} __
@@ -41,13 +42,13 @@ w > v
 $ IDX17.11-18 UNCONVERTED (variable outcome {..} in output): l̩ r̩ → {ьl,ъl} {ьr,ъr}
 $ IDX17.11-19 UNCONVERTED (contains '$'): {m̩,n̩} → {ẽ,õ} / _C$
 $ IDX17.11-20 UNCONVERTED (variable outcome {..} in output): m̩ n̩ → {ьm,ъm} {ьn,ъn}
-$ IDX17.11-21 UNCONVERTED (contains '”'): æː → a / “After palatal fricatives and affricates”
+$ IDX17.11-21 UNCONVERTED (contains '“'): æː → a / “After palatal fricatives and affricates”
 $ IDX17.11-22 UNCONVERTED (contains '$'): {e(ː),i(ː)} {a(ː),o(ː),u(ː)} → ẽ õ / _N$
-$ IDX17.11-23 UNCONVERTED (contains '”'): oi o → i ъ / “Sometimes in final syllables”
+$ IDX17.11-23 UNCONVERTED (contains '“'): oi o → i ъ / “Sometimes in final syllables”
 $ IDX17.11-24 UNCONVERTED (contains '$'): {O,N} → ∅ / _$
 $ IDX17.11-25: k ɡ x → ts dz s / _{æː,i}
 {k;ɡ;x} > {t͡s;d͡z;s} / __ {æː;i}
-$ IDX17.11-26 UNCONVERTED (contains '”'): k ɡ x → ts dz s / “After some syllables with front vowels”
+$ IDX17.11-26 UNCONVERTED (contains '“'): k ɡ x → ts dz s / “After some syllables with front vowels”
 $ IDX17.11-27: sj zj → ʃ ʒ
 {s j;z j} > {ʃ;ʒ}
 $ IDX17.11-28: kj ɡj xj → tʃ ʒ ʃ

@@ -15,7 +15,8 @@ $ IDX23.1.2-2: b d → p l
 $ IDX23.1.2-3: {ʔ,h} → ∅
 {ʔ;h} > {∅;∅}
 $ IDX23.1.2-4: {s,ts} → tsʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): {s;t͡s} > {t͡sʼ;t͡sʼ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{s;t͡s} > {t͡sʼ;t͡sʼ}
 $ IDX23.1.2-5 UNCONVERTED (variable outcome {..} in output): o a → {u,o} {a,e}
 
 ~Proto-Lencan

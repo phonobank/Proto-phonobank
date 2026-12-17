@@ -13,8 +13,12 @@ $ IDX43.2-1: p → v / Vn_
 p > v / [+syl] n __
 $ IDX43.2-2: k → q / _V[+low]
 k > q / __ [+syl,+lo]
-$ IDX43.2-3 UNCONVERTED (contains '!'): i → j / h_ ! _#
-$ IDX43.2-4 UNCONVERTED (environment without exactly one _): l h → n ∅ / medially
+$ IDX43.2-3: i → j / h_ ! _#
+$   "! _#" (not word-final) encoded as "__ @" (@ = not a word boundary in DiaSim), per Clayton Marr
+i > j / h __ @
+$ IDX43.2-4: l h → n ∅ / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+{l;h} > {n;∅} / @ __ @
 $ IDX43.2-5: w → l / {#,V[+low]}_V[+low]
 w > l / {#;[+syl,+lo]} __ [+syl,+lo]
 $ IDX43.2-6: w → ŋʷ / ɨn_

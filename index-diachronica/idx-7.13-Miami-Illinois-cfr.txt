@@ -12,15 +12,23 @@ $
 $ IDX7.13-1 UNCONVERTED (environment without exactly one _): tʃ → t / in nominal suffixes
 $ IDX7.13-2 UNCONVERTED (environment without exactly one _): t → tʃ / in diminutives
 $ IDX7.13-3: s → ʃ / _i (not universal)
-s > ʃ / __ i ( n o t u n i v e r s a l )
+$   NOTE in the Index line, removed from the rule: "not universal" (treated as functionally provisionally)
+s > ʃ / __ i
 $ IDX7.13-4: s → ʃ / _iV
 s > ʃ / __ i [+syl]
-$ IDX7.13-5 UNCONVERTED (not exactly one arrow (chain or prose)): {θ,l} → r → l / V_V
-$ IDX7.13-6 UNCONVERTED (not exactly one arrow (chain or prose)): {θ,l} → r → n / #_ (and possibly in other places as well)
-$ IDX7.13-7 UNCONVERTED (not exactly one arrow (chain or prose)): {θ,l} → r → l
+$ IDX7.13-5: {θ,l} → r → l / V_V
+{θ;l} > {r;r} / [+syl] __ [+syl]
+r > l / [+syl] __ [+syl]
+$ IDX7.13-6: {θ,l} → r → n / #_ (and possibly in other places as well)
+$   NOTE in the Index line, removed from the rule: (and possibly in other places as well)
+{θ;l} > {r;r} / # __
+r > n / # __
+$ IDX7.13-7: {θ,l} → r → l
+{θ;l} > {r;r}
+r > l
 $ IDX7.13-8 UNCONVERTED (contains '”'): mV[-long] → ∅ / #_{ʰC,s,ʃ} (allophonic, “optional”)
 $ IDX7.13-9: {ʔ,h}{ɬ,l} → hs
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : h}): {ʔ;h} {ɬ;l} > h s
+{ʔ ɬ;ʔ l;h ɬ;h l} > {h s;h s;h s;h s}
 $ IDX7.13-10: {θ,l} → t / n_
 {θ;l} > {t;t} / n __
 $ IDX7.13-11: {θ,ʃ,tʃ,ç,x,ʔ} → h / _C

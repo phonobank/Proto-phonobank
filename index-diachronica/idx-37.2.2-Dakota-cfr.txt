@@ -12,7 +12,7 @@ $
 $ NOTE (Index): NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.
 $ IDX37.2.2-1 UNCONVERTED (variable outcome {..} in output): ç x → x {ʃ,ʒ}
 $ IDX37.2.2-2 UNCONVERTED (variable outcome {..} in output): p → {p,b,m,w}
-$ IDX37.2.2-3 UNCONVERTED (contains '”'): tʲ → ʃ / in ”U
+$ IDX37.2.2-3 UNCONVERTED (environment without exactly one _): tʲ → ʃ / in ”U
 $ IDX37.2.2-4 UNCONVERTED (environment without exactly one _): tʲ → ʒ / else
 $ IDX37.2.2-5 UNCONVERTED (environment without exactly one _): s → z / in U[-stress]
 $ IDX37.2.2-6: s → z / V_V
@@ -26,10 +26,14 @@ $ IDX37.2.2-10 UNCONVERTED (index digit): mn → mV0nV0 / #_
 $ IDX37.2.2-11 UNCONVERTED (index digit): km → kV0mV0
 $ IDX37.2.2-12: w → p / _t
 w > p / __ t
-$ IDX37.2.2-13 UNCONVERTED (environment without exactly one _): t → ∅ / _k, when medial
+$ IDX37.2.2-13: t → ∅ / _k, when medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t > ∅ / @ __ k @
 $ IDX37.2.2-14: hk →tʃ
 h k > t͡ʃ
-$ IDX37.2.2-15 UNCONVERTED (contains '”'): k → ∅ / _x”V
-$ IDX37.2.2-16 UNCONVERTED (contains '”'): x → ʔ / ”Vk_
+$ IDX37.2.2-15: k → ∅ / _x”V
+k > ∅ / __ x [+syl,+prim]
+$ IDX37.2.2-16: x → ʔ / ”Vk_
+x > ʔ / [+syl,+prim] k __
 
 ~Dakota

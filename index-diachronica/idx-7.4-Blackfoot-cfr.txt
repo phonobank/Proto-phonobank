@@ -67,7 +67,9 @@ $ IDX7.4-34: a → o / _w
 a > o / __ w
 $ IDX7.4-35: eLwi → iː
 e [+son,+cons,-nas,-syl] w i > iː
-$ IDX7.4-36 UNCONVERTED (environment without exactly one _): i(ː)wi → iː / medially
+$ IDX7.4-36: i(ː)wi → iː / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+{i w i;iː w i} > {iː;iː} / @ __ @
 $ IDX7.4-37: i(ː)wi → i / _#
 {iː w i;i w i} > {i;i} / __ #
 $ IDX7.4-38: j → s

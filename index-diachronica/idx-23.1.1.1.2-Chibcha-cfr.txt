@@ -14,7 +14,8 @@ b > p / __ [+syl] kʷ
 $ IDX23.1.1.1.2-2: Vs → h / n_
 [+syl] s > h / n __
 $ IDX23.1.1.1.2-3: V → ∅ / s_j (sometimes)
-[+syl] > ∅ / s __ j ( s o m e t i m e s )
+$   NOTE in the Index line, removed from the rule: "sometimes" (treated as functionally provisionally)
+[+syl] > ∅ / s __ j
 $ IDX23.1.1.1.2-4: s → h / V_V
 s > h / [+syl] __ [+syl]
 $ IDX23.1.1.1.2-5 UNCONVERTED (variable outcome {..} in output): ts → {s,z}
@@ -37,8 +38,11 @@ $ IDX23.1.1.1.2-15: i → a / _(C)a
 i > a / __ ( [-syl] ) a
 $ IDX23.1.1.1.2-16: i → e / _(C)e
 i > e / __ ( [-syl] ) e
-$ IDX23.1.1.1.2-17 UNCONVERTED (contains '”'): a {e,i} → i ∅ / C”V(C)_
-$ IDX23.1.1.1.2-18 UNCONVERTED (contains '”'): i → ∅ / _(C)”V
-$ IDX23.1.1.1.2-19 UNCONVERTED (contains '”'): a → ∅ / _”V
+$ IDX23.1.1.1.2-17: a {e,i} → i ∅ / C”V(C)_
+{a;e;i} > {i;∅;∅} / [-syl] [+syl,+prim] ( [-syl] ) __
+$ IDX23.1.1.1.2-18: i → ∅ / _(C)”V
+i > ∅ / __ ( [-syl] ) [+syl,+prim]
+$ IDX23.1.1.1.2-19: a → ∅ / _”V
+a > ∅ / __ [+syl,+prim]
 
 ~Chibcha

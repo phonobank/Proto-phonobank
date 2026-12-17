@@ -9,10 +9,14 @@ $ Conversion conventions and executive decisions: README-index-diachronica.md in
 $ Rules: 4 in the Index; 1 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
 $ Order = the Index order (the Index does not always claim chronological order).
 $
-$ IDX46.7-1 UNCONVERTED (not exactly one arrow (chain or prose)): iː uː → əj əw → ɑj ɑw
+$ IDX46.7-1: iː uː → əj əw → ɑj ɑw
+{iː;uː} > {ə j;ə w}
+{ə j;ə w} > {ɑ j;ɑ w}
 $ IDX46.7-2: eː oː → iː uː
 {eː;oː} > {iː;uː}
-$ IDX46.7-3 UNCONVERTED (not exactly one arrow (chain or prose)): ɛː → eː → iː
+$ IDX46.7-3: ɛː → eː → iː
+ɛː > eː
+eː > iː
 $ IDX46.7-4 UNCONVERTED (not exactly one arrow (chain or prose)): aː ɔː → ɛː oː → eː ow → ej (əw)
 
 ~Great-Vowel-Shift-English

@@ -29,13 +29,15 @@ $ IDX14.3.1-9: ∅ → ɨ / _N#
 $ IDX14.3.1-10 UNCONVERTED (unequal numbers of inputs and outputs): {ɭ,ɽ} → ∅ (sporadic, the latter very much so and contributing some compensatory lengthening)
 $ IDX14.3.1-11 UNCONVERTED (# inside the environment): l ɭ → lːʉ ɭːʉ / _#(C)V[-long]
 $ IDX14.3.1-12 UNCONVERTED (class letter M has no fixed definition): ∅ → ʉ / {l,ɭ}_# if {M,Vː} previously in the lexeme
-$ IDX14.3.1-13 UNCONVERTED (contains '”'): r → ɾ “in most dialects”
+$ IDX14.3.1-13 UNCONVERTED (contains '“'): r → ɾ “in most dialects”
 $ IDX14.3.1-14: ɽ → ɭ
 ɽ > ɭ
 $ IDX14.3.1-15: {ɾ,l,ɭ} → ∅ / V_S
 {ɾ;l;ɭ} > {∅;∅;∅} / [+syl] __ [-son,-cont,-delrel]
 $ IDX14.3.1-16 UNCONVERTED (contains '!'): i u → ɨ ʉ / short only when unstressed ! in #U
-$ IDX14.3.1-17 UNCONVERTED (contains '!'): ɨ ʉ → ∅ / ! _#
+$ IDX14.3.1-17: ɨ ʉ → ∅ / ! _#
+$   "! _#" (not word-final) encoded as "__ @" (@ = not a word boundary in DiaSim), per Clayton Marr
+{ɨ;ʉ} > {∅;∅} / __ @
 $ IDX14.3.1-18 UNCONVERTED (variable outcome {..} in output): ∅ → {ɨ,ʉ} / to break up clusters
 $ IDX14.3.1-19: n → ŋ / _{k,ɡ}
 n > ŋ / __ {k;ɡ}

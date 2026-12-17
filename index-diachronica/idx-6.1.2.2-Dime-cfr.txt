@@ -13,7 +13,8 @@ $ IDX6.1.2.2-1: p → f
 p > f
 $ IDX6.1.2.2-2 UNCONVERTED (variable outcome {..} in output): z → {d,z} / V_
 $ IDX6.1.2.2-3: kʼ → ɡʼ / #_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): kʼ > ɡʼ / # __
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+kʼ > ɡʼ / # __
 $ IDX6.1.2.2-4: tʃ → ts
 t͡ʃ > t͡s
 $ IDX6.1.2.2-5: ts → ʃ / _i

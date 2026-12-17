@@ -10,11 +10,13 @@ $ Rules: 13 in the Index; 8 converted to DiaSim rules; 5 kept as UNCONVERTED com
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX6.1.1.2-1: pʼ → b
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): pʼ > b
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+pʼ > b
 $ IDX6.1.1.2-2: z → d / Vj_
 z > d / [+syl] j __
 $ IDX6.1.1.2-3: tsʼ → ʒ / V_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > ʒ / [+syl] __
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡sʼ > ʒ / [+syl] __
 $ IDX6.1.1.2-4 UNCONVERTED (index digit): x1 → k
 $ IDX6.1.1.2-5 UNCONVERTED (index digit): x2 → k / _#
 $ IDX6.1.1.2-6 UNCONVERTED (index digit): x2 → ∅ / V_V
@@ -29,6 +31,7 @@ $ IDX6.1.1.2-11: ʔ → ∅
 $ IDX6.1.1.2-12: {h1,h2} → h
 {h;χ} > {h;h}
 $ IDX6.1.1.2-13: dʼ → tʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʼ > tʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+dʼ > tʼ
 
 ~Dizin

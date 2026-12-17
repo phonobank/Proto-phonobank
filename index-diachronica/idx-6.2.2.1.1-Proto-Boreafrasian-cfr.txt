@@ -10,13 +10,14 @@ $ Rules: 6 in the Index; 4 converted to DiaSim rules; 2 kept as UNCONVERTED comm
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX6.2.2.1.1-1: sʼ → s
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : s?): sʼ > s
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+sʼ > s
 $ IDX6.2.2.1.1-2: h → ħ / #_Vs
 h > ħ / # __ [+syl] s
 $ IDX6.2.2.1.1-3 UNCONVERTED (contains '”'): z → d / “when another sibilant is in the word nearby” and (word-finally?) when “noun-stem final”
 $ IDX6.2.2.1.1-4: {ɲ,ŋw} → n
 {ɲ;ŋ w} > {n;n}
-$ IDX6.2.2.1.1-5 UNCONVERTED (contains '”'): V → ∅ / _# “in nominals”
+$ IDX6.2.2.1.1-5 UNCONVERTED (contains '“'): V → ∅ / _# “in nominals”
 $ IDX6.2.2.1.1-6: ŋ → ∅ / #_CV
 ŋ > ∅ / # __ [-syl] [+syl]
 

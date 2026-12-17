@@ -11,7 +11,9 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX12.1.7-1 UNCONVERTED (optional element in output): tʃʷ(ʼ) tɕ(ʼ) tɕʷ(ʼ) dʒʷ dʑ dʑʷ → f(ʼ) ts(ʼ) tɕʷ(ʼ) v dz dʑʷ
 $ IDX12.1.7-2 UNCONVERTED (variable outcome {..} in output): ɕ ɕʷ ʑ ʑʷ → s {ʃʷ,ɕʷ} z {ʒʷ,ʑʷ}
-$ IDX12.1.7-3 UNCONVERTED (contains '”'): ”Vʕ ʕ”V → ”aa a”a
+$ IDX12.1.7-3: ”Vʕ ʕ”V → ”aa a”a
+[+syl,+prim] ʕ > ˈa a
+ʕ [+syl,+prim] > a ˈa
 $ IDX12.1.7-4: ʕʷ → ɥ
 ʕʷ > ɥ
 $ IDX12.1.7-5: q qʷ → χ χʷ

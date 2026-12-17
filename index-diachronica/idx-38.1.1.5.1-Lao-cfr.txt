@@ -17,7 +17,7 @@ r̥ > h
 $ IDX38.1.1.5.1-4: dʒ → s
 d͡ʒ > s
 $ IDX38.1.1.5.1-5: ɡ{l,r} → kʰ
-$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): ɡ {l;r} > kʰ
+{ɡ l;ɡ r} > {kʰ;kʰ}
 $ IDX38.1.1.5.1-6: ɡ ɣ → kʰ ɡ
 {ɡ;ɣ} > {kʰ;ɡ}
 $ IDX38.1.1.5.1-7: xʷ ɣʷ → kʷ ɡʷ

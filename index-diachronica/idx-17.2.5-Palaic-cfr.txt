@@ -14,18 +14,22 @@ $ IDX17.2.5-2 UNCONVERTED (feature not mapped: [+fortis]): T D → T[+fortis] T[
 $ IDX17.2.5-3: h2 h3 → hh h
 {χ;xʷ} > {h h;h}
 $ IDX17.2.5-4 UNCONVERTED (unknown character 'Ḱ'): Ḱ → K
-$ IDX17.2.5-5 UNCONVERTED (contains '”'): V → Vː / ”U[+open]
+$ IDX17.2.5-5 UNCONVERTED (environment without exactly one _): V → Vː / ”U[+open]
 $ IDX17.2.5-6 UNCONVERTED (environment without exactly one _): e → i / pretonic
 $ IDX17.2.5-7 UNCONVERTED (environment without exactly one _): e → a / posttonic in U[+open]
 $ IDX17.2.5-8 UNCONVERTED (optional element in output): o(ː) → a(ː)
-$ IDX17.2.5-9 UNCONVERTED (contains '”'): a e → aː eː / in ”U[+closed]
+$ IDX17.2.5-9 UNCONVERTED (environment without exactly one _): a e → aː eː / in ”U[+closed]
 $ IDX17.2.5-10: æː → eː
 æː > eː
-$ IDX17.2.5-11 UNCONVERTED (environment without exactly one _): ɡʷ → hʷ / medially
-$ IDX17.2.5-12 UNCONVERTED (contains '”'): hhy → “something like /ʒ/”
-$ IDX17.2.5-13 UNCONVERTED (contains '”'): h → ∅ / ”Vː_u
-$ IDX17.2.5-14 UNCONVERTED (contains '”'): h → ∅ / u_”Vː
-$ IDX17.2.5-15 UNCONVERTED (contains '”'): w → j / “in *díwots > Tiyaz ‘sun-god’; conditioning unknown”
+$ IDX17.2.5-11: ɡʷ → hʷ / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+ɡʷ > hʷ / @ __ @
+$ IDX17.2.5-12 UNCONVERTED (contains '“'): hhy → “something like /ʒ/”
+$ IDX17.2.5-13: h → ∅ / ”Vː_u
+h > ∅ / [+syl,+long,+prim] __ u
+$ IDX17.2.5-14: h → ∅ / u_”Vː
+h > ∅ / u __ [+syl,+long,+prim]
+$ IDX17.2.5-15 UNCONVERTED (contains '“'): w → j / “in *díwots > Tiyaz ‘sun-god’; conditioning unknown”
 $ IDX17.2.5-16: ɛː → iː
 ɛː > iː
 

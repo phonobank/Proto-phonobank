@@ -17,7 +17,8 @@ $ IDX12.2.1.1-3 UNCONVERTED (contains '~'): pː tː tsː tsʷ ʃː tʃː tɕː k
 $ IDX12.2.1.1-4 UNCONVERTED (contains '~'): tʃʼ tɬʼ → ʔaj~ʔ ɬʼ
 $ IDX12.2.1.1-5 UNCONVERTED (contains '~'): tʃʷʼ~ʃʷʼ → ɕʷʼ~ʃʷʼ
 $ IDX12.2.1.1-6: kʲʼ → tʃʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k??): kʲʼ > t͡ʃʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+kʲʼ > t͡ʃʼ
 $ IDX12.2.1.1-7: ʂː ʃː → ʂ ʃ
 {ʂː;ʃː} > {ʂ;ʃ}
 $ IDX12.2.1.1-8 UNCONVERTED (contains '~'): sʼ ʃʼ~ɕʼ → tsʼ ʃʼ

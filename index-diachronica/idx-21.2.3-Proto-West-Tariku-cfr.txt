@@ -14,6 +14,7 @@ p > ɸ
 $ IDX21.2.3-2 UNCONVERTED (contains '~'): ɾ → ɾ~∅ / V_V
 $ IDX21.2.3-3 UNCONVERTED (contains '~'): k → k~∅
 $ IDX21.2.3-4: iC uC → î û / _{C,#}
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {i [-syl];u [-syl]} > {î;û} / __ {[-syl];#}
+$ DIASIM-REJECTED (Tried to parse illegitimate phone symbol : i?): i [-syl] > î / __ {[-syl];#}
+$ DIASIM-REJECTED (Tried to parse illegitimate phone symbol : u?): u [-syl] > û / __ {[-syl];#}
 
 ~Proto-West-Tariku

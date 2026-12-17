@@ -16,8 +16,10 @@ $ IDX37.2.6.2-2: n → θ / _{ã,ẽ,õ}
 n > θ / __ {ã;ẽ;õ}
 $ IDX37.2.6.2-3: w → m / #_
 w > m / # __
-$ IDX37.2.6.2-4 UNCONVERTED (contains '”'): L → θ / _”V
-$ IDX37.2.6.2-5 UNCONVERTED (contains '”'): d → n / ”V_
+$ IDX37.2.6.2-4: L → θ / _”V
+[+son,+cons,-nas,-syl] > θ / __ [+syl,+prim]
+$ IDX37.2.6.2-5: d → n / ”V_
+d > n / [+syl,+prim] __
 $ IDX37.2.6.2-6 UNCONVERTED (modifier without base: ʲ): Lʲ → {θ,n} / _V[+nas -stress]
 $ IDX37.2.6.2-7 UNCONVERTED (environment without exactly one _): ũ → ã / stressed
 $ IDX37.2.6.2-8: k → ∅ / _ʔ

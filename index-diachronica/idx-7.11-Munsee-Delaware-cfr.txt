@@ -11,7 +11,9 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX7.11-1 UNCONVERTED (environment without exactly one _): tʃ → t / in nouns
 $ IDX7.11-2 UNCONVERTED (environment without exactly one _): t s → tʃ ʃ / in diminutives
-$ IDX7.11-3 UNCONVERTED (not exactly one arrow (chain or prose)): {θ,l} → r → l
+$ IDX7.11-3: {θ,l} → r → l
+{θ;l} > {r;r}
+r > l
 $ IDX7.11-4 UNCONVERTED (variable outcome {..} in output): {θ,ʃ} → {r,l}
 $ IDX7.11-5: w → ∅ / m_C
 w > ∅ / m __ [-syl]
@@ -39,7 +41,7 @@ $ IDX7.11-18: i o → iː oː
 $ IDX7.11-19: Vː → V[-long] / _hC
 [+syl,+long] > [-long] / __ h [-syl]
 $ IDX7.11-20 UNCONVERTED (contains '!'): V → ∅ / _# ! some monosyllables and analogical developments, in the latter of which long vowels were shortened
-$ IDX7.11-21 UNCONVERTED (contains '”'): {a,ə} → ∅ / _{x,h} “in the odd-numbered of any sequence of one or more short-vowel open syllables”; such vowels are considered “weak”
+$ IDX7.11-21 UNCONVERTED (contains '“'): {a,ə} → ∅ / _{x,h} “in the odd-numbered of any sequence of one or more short-vowel open syllables”; such vowels are considered “weak”
 $ IDX7.11-22 UNCONVERTED (feature bracket on a specific phone): ə[+weak] → ∅ / #_C
 $ IDX7.11-23 UNCONVERTED (feature bracket on a specific phone): ə[+weak] → ∅ / _C[+voiced] (sporadic)
 $ IDX7.11-24 UNCONVERTED (feature bracket on a specific phone): a[+weak] ə[+weak] → ə ∅ / a_Z[+voiced]
@@ -54,12 +56,13 @@ $ IDX7.11-27: ə → o / _x{p,kʷ,V[+round]}
 $ IDX7.11-28: ə → o / {p,m}_x
 ə > o / {p;m} __ x
 $ IDX7.11-29 UNCONVERTED (modifier without base: ː): x → χʷ / o(ː)_{V,#}
-$ IDX7.11-30 UNCONVERTED (contains '”'): ə → a / _x “[i]n a nonrounding environment”
+$ IDX7.11-30 UNCONVERTED (contains '“'): ə → a / _x “[i]n a nonrounding environment”
 $ IDX7.11-31: ə → o / _ŋkʷ
 ə > o / __ ŋ kʷ
 $ IDX7.11-32: V[+high] → ə / _j
 [+syl,+hi] > ə / __ j
 $ IDX7.11-33: V[+high] → ə / _w (sporadic)
-[+syl,+hi] > ə / __ w ( s p o r a d i c )
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX7.11-33 UNCONVERTED (Index note limits where or how regularly the change applies): V[+high] → ə / _w
 
 ~Munsee-Delaware

@@ -49,8 +49,14 @@ $ NOTE (Index): Pogostick Man, from Firespeaker.org wiki contributors (2014), �
 $ IDX8.5-22 UNCONVERTED (contains '+'/'-' outside feature brackets): {ʒ,dʒ} → j / #_ (marked as to Pre-Proto-Turkic)
 $ IDX8.5-23 UNCONVERTED (contains '?'): {d,n} → j / #_ (?) (marked as to Pre-Proto-Turkic)
 $ IDX8.5-24: {N,l,r,ʃ,z} → ∅ / #_
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl];l;r;ʃ;z} > {∅;∅;∅;∅;∅} / # __
-$ IDX8.5-25 UNCONVERTED (not exactly one arrow (chain or prose)): p → ɸ → h / #_
+[+nas,-syl] > ∅ / # __
+l > ∅ / # __
+r > ∅ / # __
+ʃ > ∅ / # __
+z > ∅ / # __
+$ IDX8.5-25: p → ɸ → h / #_
+p > ɸ / # __
+ɸ > h / # __
 $ IDX8.5-26 UNCONVERTED (contains '”'): d ɡ → t k (may have been part of a more sweeping merger; Firespeaker calls it “lenis-fortis”)
 $ IDX8.5-27 UNCONVERTED (modifier without base: ʲ): {d,n}ʲ sʲ → j ʃ / #_
 $ IDX8.5-28: rʲ → z

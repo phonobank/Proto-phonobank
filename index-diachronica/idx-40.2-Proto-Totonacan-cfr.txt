@@ -13,7 +13,9 @@ $ IDX40.2-1: ʔ → ∅
 ʔ > ∅
 $ IDX40.2-2: nʲ tʲ kʲ k → l tʃ k q
 {nʲ;tʲ;kʲ;k} > {l;t͡ʃ;k;q}
-$ IDX40.2-3 UNCONVERTED (contains '!'): h → ∅ / ! #_
+$ IDX40.2-3: h → ∅ / ! #_
+$   "! #_" (not word-initial) encoded as "@ __" (@ = not a word boundary in DiaSim), per Clayton Marr
+h > ∅ / @ __
 $ IDX40.2-4: j → t
 j > t
 $ IDX40.2-5: o o̰ → u ṵ

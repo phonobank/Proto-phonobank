@@ -18,11 +18,11 @@ SRC_OVR = {
 }
 
 # ---------- symbol inventory ----------
-SYMS = set()
+SYMS = set(); SYL = {}
 for i, line in enumerate(open(SYMDEFS, encoding='utf-8')):
     if i == 0: continue
     s = line.split(',')[0].strip()
-    if s and s[0] not in 'ˈˌ': SYMS.add(s)
+    if s and s[0] not in 'ˈˌ': SYMS.add(s); SYL[s] = line.split(',')[1].strip()
 MAXLEN = max(len(s) for s in SYMS)
 TIE = '͡'
 def is_mod(ch):
@@ -78,11 +78,24 @@ def seg_ipa(s):
         res.append(tok)
     return res
 
+def is_vowel_tok(t):
+    if t.startswith('['): return '+syl' in t[1:-1].split(',')
+    return SYL.get(t[0] if t[0] in SYL else t.split('\u0361')[0][:1], '') == '+' or SYL.get(t, '') == '+'
+def is_cons_tok(t):
+    if t.startswith('['): return '-syl' in t[1:-1].split(',')
+    return t[:1] in SYL and SYL[t[:1]] == '-'
+
 def seg_item(s, env=False):
-    """an item: sequence of IPA, class letters, {a,b} disjunctions, ( ) optional groups (env only), #"""
-    toks = []; i = 0
+    """an item: sequence of IPA, class letters, {a,b} disjunctions, ( ) optional groups (env only), #.
+    ” = primary stress (Clayton Marr, Dec 2026; README E19): +prim on the next vowel, skipping onset consonants;
+    class -> [..,+prim], specific vowel -> its ˈ form (ˈ = +stres,+prim in the marks file). The Index has no
+    secondary-stress mark (secondary would be +stres only)."""
+    toks = []; i = 0; stress_at = []
     while i < len(s):
         ch = s[i]
+        if ch == '”':
+            if i + 1 < len(s) and s[i+1] in '{(': raise Fail('stress mark before a disjunction or optional group')
+            stress_at.append(len(toks)); i += 1; continue
         if ch == '#': toks.append('#'); i += 1
         elif ch in CLASSES:
             m = CLASSES[ch][1:-1]; i += 1
@@ -115,12 +128,17 @@ def seg_item(s, env=False):
         elif ch == ']': raise Fail('feature bracket')
         else:
             j = i
-            while j < len(s) and s[j] not in '#{}()' and not (s[j].isascii() and (s[j].isupper() or s[j].isdigit())) and s[j] not in '[]':
+            while j < len(s) and s[j] not in '#{}()”' and not (s[j].isascii() and (s[j].isupper() or s[j].isdigit())) and s[j] not in '[]':
                 j += 1
             toks.extend(seg_ipa(s[i:j])); i = j
+    for k in stress_at:
+        while k < len(toks) and is_cons_tok(toks[k]): k += 1
+        if k >= len(toks) or not is_vowel_tok(toks[k]): raise Fail('stress mark not followed by a vowel')
+        t = toks[k]
+        toks[k] = t[:-1] + ',+prim]' if t.startswith('[') else 'ˈ' + t
     return toks
 
-BAD = ['"', '”', '“', '’', '‘', '!', '?', '~', '…', '%', '$', '=', '.', ';', '〈', '〉', '@', '&', '<', '>', '←']
+BAD = ['"', '“', '’', '‘', '!', '?', '~', '…', '%', '$', '=', '.', ';', '〈', '〉', '@', '&', '<', '>', '←']
 FEAT = {'voice':'voi','voiced':'voi','high':'hi','low':'lo','long':'long','round':'round','rounded':'round',
         'nasal':'nas','front':'front','back':'back','syllabic':'syl','sonorant':'son','continuant':'cont',
         'lateral':'lat','labial':'lab','coronal':'cor','consonantal':'cons','aspirated':'sg','spread glottis':'sg',
@@ -143,6 +161,12 @@ def convert(rule):
     dash = False
     if r.startswith('—'): dash = True; r = r[1:].strip()
     r = r.replace('*', '')
+    # IE palatovelars -> proper palatals (Clayton Marr, Dec 2026; README E13): ḱ k̂ -> c, ǵ ɡ́ ĝ -> ɟ, + ʰ/ʱ -> ɟʰ
+    r = unicodedata.normalize('NFD', r)
+    r = re.sub(r'[gɡ][́̂][ʰʱ]', 'ɟʰ', r)
+    r = re.sub(r'[gɡ][́̂]', 'ɟ', r)
+    r = re.sub(r'k[́̂]', 'c', r)
+    r = unicodedata.normalize('NFC', r)
     r = r.replace('h1', 'h').replace('h2', 'χ').replace('h3', 'xʷ')
     for b in BAD:
         if b in r: raise Fail('contains %r' % b)
@@ -186,9 +210,10 @@ def convert(rule):
             rt = seg_item(ri)
             if any(t.startswith('[') for t in rt):
                 # X[f] -> X[g] (same class letter, one segment each side): a feature change
-                if len(rt) == 1 and len(lt) == 1 and lt[0].startswith('[') and li[0] == ri[0] and li[0] in CLASSES:
+                l0, r0 = li.lstrip('”'), ri.lstrip('”')
+                if len(rt) == 1 and len(lt) == 1 and lt[0].startswith('[') and l0[:1] == r0[:1] and l0[:1] in CLASSES:
                     base = set(lt[0][1:-1].split(','))
-                    extra = [f for f in rt[0][1:-1].split(',') if f not in base and f not in CLASSES[li[0]][1:-1].split(',')]
+                    extra = [f for f in rt[0][1:-1].split(',') if f not in base and f not in CLASSES[l0[0]][1:-1].split(',')]
                     if not extra: raise Fail('class letter in output (feature removal not expressible)')
                     rt = ['[' + ','.join(extra) + ']']
                 else: raise Fail('class letter in output')

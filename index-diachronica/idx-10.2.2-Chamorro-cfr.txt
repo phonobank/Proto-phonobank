@@ -14,7 +14,8 @@ $ IDX10.2.2-1: ə → u
 $ IDX10.2.2-2: ə → ∅ / VC_CV
 ə > ∅ / [+syl] [-syl] __ [-syl] [+syl]
 $ IDX10.2.2-3: V → ∅ / VC_CV (sporadic)
-[+syl] > ∅ / [+syl] [-syl] __ [-syl] [+syl] ( s p o r a d i c )
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX10.2.2-3 UNCONVERTED (Index note limits where or how regularly the change applies): V → ∅ / VC_CV
 $ IDX10.2.2-4: i u → e o / _C{C,#}
 {i;u} > {e;o} / __ [-syl] {[-syl];#}
 $ IDX10.2.2-5 UNCONVERTED (environment without exactly one _): i u → e o / CC# (sporadic)
@@ -25,7 +26,9 @@ i w > u
 $ IDX10.2.2-9: p c q → f s ʔ
 {p;c;q} > {f;s;ʔ}
 $ IDX10.2.2-10 UNCONVERTED (# inside the environment): k → ∅ / _# (sporadic)
-$ IDX10.2.2-11 UNCONVERTED (contains '!'): k → h / ! _#
+$ IDX10.2.2-11: k → h / ! _#
+$   "! _#" (not word-final) encoded as "__ @" (@ = not a word boundary in DiaSim), per Clayton Marr
+k > h / __ @
 $ IDX10.2.2-12: h → ∅
 h > ∅
 $ IDX10.2.2-13 UNCONVERTED (index digit): V0V0 → V0

@@ -12,7 +12,8 @@ $
 $ IDX34.9-1: q(h) → k
 {q h;q} > {k;k}
 $ IDX34.9-2: pʼ tʼ kʼ qʼ → p t k q
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;tʼ;kʼ;qʼ} > {p;t;k;q}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{pʼ;tʼ;kʼ;qʼ} > {p;t;k;q}
 $ IDX34.9-3: p → b / m_
 p > b / m __
 $ IDX34.9-4: t(ʰ) → d / n_
@@ -30,13 +31,15 @@ t͡ʃ > ʃ / __ [-syl]
 $ IDX34.9-10: tʃh → ʃ
 t͡ʃ h > ʃ
 $ IDX34.9-11: tʃʼ → tʃ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): t͡ʃʼ > t͡ʃ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡ʃʼ > t͡ʃ
 $ IDX34.9-12: ʈʂ → ʃ / _K
 ʈ͡ʂ > ʃ / __ [+cons,+hi,+back,-syl]
 $ IDX34.9-13: ʈʂ → tʃ / _V
 ʈ͡ʂ > t͡ʃ / __ [+syl]
 $ IDX34.9-14: ʈʂʼ → tʃ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): ʈ͡ʂʼ > t͡ʃ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+ʈ͡ʂʼ > t͡ʃ
 $ IDX34.9-15 UNCONVERTED (unknown character ','): ɸ(ʼ,ʰ) → p
 $ IDX34.9-16: ʂ → ʃ
 ʂ > ʃ

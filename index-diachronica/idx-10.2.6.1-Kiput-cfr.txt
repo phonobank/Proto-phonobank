@@ -23,7 +23,8 @@ $ IDX10.2.6.1-6: i u → əi̯ əu̯ / _#
 $ IDX10.2.6.1-7: ∅ → h / a_#
 ∅ > h / a __ #
 $ IDX10.2.6.1-8: s → ∅ / V_V (sporadic)
-s > ∅ / [+syl] __ [+syl] ( s p o r a d i c )
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX10.2.6.1-8 UNCONVERTED (Index note limits where or how regularly the change applies): s → ∅ / V_V
 $ IDX10.2.6.1-9 UNCONVERTED (index digit): V0V0 → V0
 $ IDX10.2.6.1-10 UNCONVERTED (environment without exactly one _): ə → ∅ / adjacent to a vowel
 $ IDX10.2.6.1-11 UNCONVERTED (contains '”'): V[+stress] → Vː / _C# ! V = ə and/or C = h “(applies to diphthongal nuclei as well a[s] monophthongs)”
@@ -46,7 +47,7 @@ $ IDX10.2.6.1-23: i u → əi̯ əu̯ / _(ʔ)#
 {i;u} > {ə i̯;ə u̯} / __ ( ʔ ) #
 $ IDX10.2.6.1-24 UNCONVERTED (contains '!'): əi̯ əu̯ → ai̯ au̯ / ! O[+voiced] earlier in the word
 $ IDX10.2.6.1-25: bʱ {dʱ,dzʱ} ɡʱ → f s k
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;d͡zʱ;ɡʱ} > {f;s;s;k}
+{bʱ;dʱ;d͡zʱ;ɡʱ} > {f;s;s;k}
 $ IDX10.2.6.1-26: f → s
 f > s
 $ IDX10.2.6.1-27: v ɡ ɟ → f k c / V_V

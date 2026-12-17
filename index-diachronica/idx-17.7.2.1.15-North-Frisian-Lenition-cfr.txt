@@ -9,7 +9,9 @@ $ Conversion conventions and executive decisions: README-index-diachronica.md in
 $ Rules: 1 in the Index; 0 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
 $ Order = the Index order (the Index does not always claim chronological order).
 $
-$ IDX17.7.2.1.15-1 UNCONVERTED (not exactly one arrow (chain or prose)): p t k → b d ɡ → v r ɣ / Vː_{V,#}
+$ IDX17.7.2.1.15-1: p t k → b d ɡ → v r ɣ / Vː_{V,#}
+{p;t;k} > {b;d;ɡ} / [+syl,+long] __ {[+syl];#}
+{b;d;ɡ} > {v;r;ɣ} / [+syl,+long] __ {[+syl];#}
 $ NOTE (Index): Vowel length neutralized (to long vowels?)
 
 ~North-Frisian-Lenition

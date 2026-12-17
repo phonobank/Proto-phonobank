@@ -13,7 +13,8 @@ $ NOTE (Index): NB: These changes only deal with consonants.
 $ IDX26.6-1: f → p
 f > p
 $ IDX26.6-2: {tʼ,d} {kʼ,ɡ} → l k
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): {tʼ;d;kʼ;ɡ} > {l;l;k;k}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{tʼ;d;kʼ;ɡ} > {l;l;k;k}
 $ IDX26.6-3: z → s
 z > s
 $ IDX26.6-4: w → ɡ

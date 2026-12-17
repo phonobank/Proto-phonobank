@@ -15,7 +15,9 @@ $ IDX36.3.1.2-3 UNCONVERTED (contains '!'): a → i / ! K_%
 $ IDX36.3.1.2-4: iN → æ / {P,C}r_
 i [+nas,-syl] > æ / {[+lab,-syl];[-syl]} r __
 $ IDX36.3.1.2-5: {iN,u} i → i ɯ / T_
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {i [+nas,-syl];u;i} > {i;i;ɯ} / [-son,-cont,-delrel,-voi] __
+i [+nas,-syl] > i / [-son,-cont,-delrel,-voi] __
+u > i / [-son,-cont,-delrel,-voi] __
+i > ɯ / [-son,-cont,-delrel,-voi] __
 $ IDX36.3.1.2-6: i → ɯ / {R,Kr}_
 i > ɯ / {[+son,-syl];[+cons,+hi,+back,-syl] r} __
 $ IDX36.3.1.2-7: i → v̩ / m_
@@ -26,7 +28,8 @@ $ IDX36.3.1.2-9: B → ɔ / {qʰ,(N)q}_
 [+syl,+back] > ɔ / {qʰ;( [+nas,-syl] ) q} __
 $ IDX36.3.1.2-10 UNCONVERTED (contains '%'): V% → high rising
 $ IDX36.3.1.2-11: {Np,mb} → b / _V
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl] p;m b} > {b;b} / __ [+syl]
+[+nas,-syl] p > b / __ [+syl]
+m b > b / __ [+syl]
 $ IDX36.3.1.2-12 UNCONVERTED (unequal numbers of inputs and outputs): {r,s}pʰ {r,s}{(N)p,(m)b} → pʰ p b / _V (the paper implies similar developments occurred with stops at other POAs)
 $ IDX36.3.1.2-13 UNCONVERTED (braces inside a list item): {r,s}k {r,s}Nk → k ʁ / _V
 $ IDX36.3.1.2-14 UNCONVERTED (braces inside a list item): S{b,ɡ} Sk → ∅ h

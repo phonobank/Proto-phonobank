@@ -34,7 +34,8 @@ $ IDX12.1-17 UNCONVERTED (variable outcome {..} in output): tɬ tɬː tɬʼ dɮ 
 $ IDX12.1-18: ɬː → x
 ɬː > x
 $ IDX12.1-19: tɬʲ tɬʲʼ dɮʲ → xʲ ɕ ɣʲ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): {t ɬʲ;t ɬʲʼ;d ɮʲ} > {xʲ;ɕ;ɣʲ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t ɬʲ;t ɬʲʼ;d ɮʲ} > {xʲ;ɕ;ɣʲ}
 $ IDX12.1-20 UNCONVERTED (contains '~'): ɬʲ(~ɬʲʷː) ɮʲ → ɕ ʑ
 $ IDX12.1-21: lʲ → r / #_
 lʲ > r / # __
@@ -43,14 +44,16 @@ $ IDX12.1-23 UNCONVERTED (optional element in output): tɬʷ(ː) tɬʼ dɮʷ →
 $ IDX12.1-24: ɬʷ(ː) → ʃ
 {ɬʷː;ɬʷ} > {ʃ;ʃ}
 $ IDX12.1-25: tɬʷʲ tɬʷʲː tɬʷʲʼ dɮʷʲ → tʃʷ ʒʷ tʃʷʼ dʒʷ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ????): {t ɬʷʲ;t ɬʷʲː;t ɬʷʲʼ;d ɮʷʲ} > {t͡ʃʷ;ʒʷ;t͡ʃʷʼ;d͡ʒʷ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t ɬʷʲ;t ɬʷʲː;t ɬʷʲʼ;d ɮʷʲ} > {t͡ʃʷ;ʒʷ;t͡ʃʷʼ;d͡ʒʷ}
 $ IDX12.1-26 UNCONVERTED (contains '~'): ɬʷʲ(~ɬʷː) → ʃ
 $ IDX12.1-27: ɮʷʲ → ʒ
 ɮʷʲ > ʒ
 $ IDX12.1-28: kʷː → ɡʷ
 kʷː > ɡʷ
 $ IDX12.1-29: kʷʲʼ → kʷʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k???): kʷʲʼ > kʷʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+kʷʲʼ > kʷʼ
 $ IDX12.1-30 UNCONVERTED (unequal numbers of inputs and outputs): xʷʲ ɣʷʲ → sʷ zʷ (*ɣʷʲ is marked as dubious)
 $ IDX12.1-31 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): q qː ɢ → (ħ) q ɣ (*ɢ is marked as *G in the document)
 $ IDX12.1-32: χ(ʲ) ʁ(ʲ) → ħ ʕ
@@ -72,6 +75,7 @@ $ IDX12.1-42: χˤʲ ʁˤʲ → ħ ʕ
 {χˤʲ;ʁˤʲ} > {ħ;ʕ}
 $ IDX12.1-43 UNCONVERTED (contains '?'): qˤʷ qˤʷː qˤʷʼ χˤʷ ʁˤʷ → ħʷ ʕʷ qʷ(ʼ) ħʷ (ħʷ?)
 $ IDX12.1-44: qˤʷʲ qˤʷʲ qˤʷʲʼ ʁˤʷʲ → qʷ ʕʷ ħʷ ʕʷ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : q????): {qˤʷʲ;qˤʷʲ;qˤʷʲʼ;ʁˤʷʲ} > {qʷ;ʕʷ;ħʷ;ʕʷ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{qˤʷʲ;qˤʷʲ;qˤʷʲʼ;ʁˤʷʲ} > {qʷ;ʕʷ;ħʷ;ʕʷ}
 
 ~Proto-Abazgi

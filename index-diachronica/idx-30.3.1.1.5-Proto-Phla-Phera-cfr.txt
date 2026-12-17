@@ -10,7 +10,7 @@ $ Rules: 2 in the Index; 2 converted to DiaSim rules; 0 kept as UNCONVERTED comm
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX30.3.1.1.5-1: {ts,tʰ} {dz,dʱ} → s z
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): {t͡s;tʰ;d͡z;dʱ} > {s;s;z;z}
+{t͡s;tʰ;d͡z;dʱ} > {s;s;z;z}
 $ IDX30.3.1.1.5-2: hʷ → ʁʷ
 hʷ > ʁʷ
 

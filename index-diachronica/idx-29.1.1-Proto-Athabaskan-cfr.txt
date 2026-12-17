@@ -13,7 +13,8 @@ $ IDX29.1.1-1 UNCONVERTED (variable outcome {..} in output): ɬ → {ɬ,l}
 $ IDX29.1.1-2 UNCONVERTED (variable outcome {..} in output): ʃ → {ʂ,ʐ}
 $ IDX29.1.1-3 UNCONVERTED (variable outcome {..} in output): {s,dz} → {s,z}
 $ IDX29.1.1-4: k kʼ kʷ kʷʼ ɡ ɡʷ → kʲ kʲʼ tʂ tʂʼ ɡʲ ɖʐ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {k;kʼ;kʷ;kʷʼ;ɡ;ɡʷ} > {kʲ;kʲʼ;t͡ʂ;t͡ʂʼ;ɡʲ;ɖ͡ʐ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{k;kʼ;kʷ;kʷʼ;ɡ;ɡʷ} > {kʲ;kʲʼ;t͡ʂ;t͡ʂʼ;ɡʲ;ɖ͡ʐ}
 $ IDX29.1.1-5 UNCONVERTED (variable outcome {..} in output): x xʷ → {xʲ,j} {ʂ,ʐ}
 $ IDX29.1.1-6 UNCONVERTED (contains '?'): Qʷ → Qʷ → Q ?
 $ IDX29.1.1-7 UNCONVERTED (variable outcome {..} in output): χ(ʷ) → {χ,ʁ}

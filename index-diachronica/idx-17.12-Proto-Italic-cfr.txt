@@ -12,10 +12,14 @@ $
 $ NOTE (Index): NB: This is likely incomplete.
 $ IDX17.12-1 UNCONVERTED (variable outcome {..} in output): p → {p,kʷ}
 $ IDX17.12-2: ḱ ǵ → k ɡ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {ḱ;ǵ} > {k;ɡ}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{c;ɟ} > {k;ɡ}
 $ IDX17.12-3: ǵʰ gʷʰ → ɡʰ xʷ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : g??): {ǵʰ;gʷʰ} > {ɡʰ;xʷ}
-$ IDX17.12-4 UNCONVERTED (not exactly one arrow (chain or prose)): bʰ dʰ gʰ → pʰ tʰ dʰ → ɸ θ x
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{ɟʰ;gʷʰ} > {ɡʰ;xʷ}
+$ IDX17.12-4: bʰ dʰ gʰ → pʰ tʰ dʰ → ɸ θ x
+{bʰ;dʰ;gʰ} > {pʰ;tʰ;dʰ}
+{pʰ;tʰ;dʰ} > {ɸ;θ;x}
 $ IDX17.12-5 UNCONVERTED (contains '’'): s → z / medial (I’m assuming between vowels or when *s voiced in PIE)
 $ IDX17.12-6: eu → ou
 e u > o u

@@ -10,7 +10,8 @@ $ Rules: 2 in the Index; 1 converted to DiaSim rules; 1 kept as UNCONVERTED comm
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX13.3-1: tʼ qʼ → t q
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): {tʼ;qʼ} > {t;q}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{tʼ;qʼ} > {t;q}
 $ IDX13.3-2 UNCONVERTED (modifier without base: ˀ): ˀN ˀw → N w
 
 ~Inseno

@@ -27,12 +27,14 @@ l > j
 $ IDX10.3.2-9 UNCONVERTED (not exactly one arrow (chain or prose)): s → h → ∅ (sporadic)
 $ IDX10.3.2-10: r → ɡʟ
 r > ɡ ʟ
-$ IDX10.3.2-11 UNCONVERTED (contains '”'): ”V[+ high(er)] → ∅ / _CV
-$ IDX10.3.2-12 UNCONVERTED (contains '”'): ”V → ə / _CV
+$ IDX10.3.2-11 UNCONVERTED (feature not mapped: []): ”V[+ high(er)] → ∅ / _CV
+$ IDX10.3.2-12: ”V → ə / _CV
+[+syl,+prim] > ə / __ [-syl] [+syl]
 $ NOTE (Index): ”ə sometimes assimilates to a following vowel
 $ IDX10.3.2-13 UNCONVERTED (feature not mapped: [+mid]): a → e / _CV[+ mid] (sporadic)
 $ IDX10.3.2-14: a → e / _Ci (sporadic)
-a > e / __ [-syl] i ( s p o r a d i c )
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX10.3.2-14 UNCONVERTED (Index note limits where or how regularly the change applies): a → e / _Ci
 $ IDX10.3.2-15 UNCONVERTED (unequal numbers of inputs and outputs): a(C)V[+ high] a(C)V[+ mid] aCa → ɔ(C) a(C) {ɔ,a}(C)ə
 $ IDX10.3.2-16 UNCONVERTED (unequal numbers of inputs and outputs): e(C){V[- low]} e(C)a → e(C) e(C)ə
 $ IDX10.3.2-17 UNCONVERTED (unequal numbers of inputs and outputs): i(C)V[+ high] i(C)V[+ mid] i(C)a → i(C) i(C)ə {e,i}(C)ə
@@ -42,5 +44,16 @@ $ IDX10.3.2-20 UNCONVERTED (contains '!'): u → ʉ / ! Cw_
 $ IDX10.3.2-21 UNCONVERTED (unequal numbers of inputs and outputs): {e,i} → ɪ (sporadic)
 $ IDX10.3.2-22 UNCONVERTED (index digit): V0V0 → V0
 $ NOTE (Index): “[W]hen pretonic u was lost, its labialness was usually absorbed onto the previous consonant”
+$ Added from Index section 47.1 "List 1: Simple Consonant Changes" (in 47 "Most-Wanted Sound Changes";
+$   no attribution for this list; the Index says section 47 reproduces the "Most wanted sound changes"
+$   article from Knee Quickie, not consulted; the line cites http://is.gd/jCDLO1, not consulted)
+$   - https://chridd.nfshost.com/diachronica/all#List-1:-Simple-Consonant-Changes
+$   Integrated here at Clayton Marr's request (Dec 2026). The Index gives no date or ordering relative to
+$   this section's rules, so the new step is placed LAST; its true position is unknown.
+$ NOTE: the chain's first step, r → ɡʟ, is already IDX10.3.2-10 above, so only the second step is added.
+$ NOTE: section 10.3.2 itself (citing François 2010 on "the prestopped velar lateral of Hiw") stops at ɡʟ;
+$   only section 47.1 gives the further step to ɣ. Encoded as 47.1 states it, unconditioned.
+$ IDX47.1-15: r → ɡʟ → ɣ (Hiw) (http://is.gd/jCDLO1)
+ɡ ʟ > ɣ
 
 ~Hiw

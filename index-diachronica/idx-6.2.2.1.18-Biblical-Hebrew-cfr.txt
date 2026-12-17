@@ -16,7 +16,9 @@ $ IDX6.2.2.1.18-2: x ɣ kˤ → ħ ʕ q
 {x;ɣ;kˤ} > {ħ;ʕ;q}
 $ NOTE (Index): Some mergers involving j and w Frequent h-dropping
 $ NOTE (Index): Stressed-vowel correspondences:
-$ IDX6.2.2.1.18-3 UNCONVERTED (contains '!'): — aː → oː / ! _#
+$ IDX6.2.2.1.18-3: — aː → oː / ! _#  [— in the Index: belongs with the preceding note]
+$   "! _#" (not word-final) encoded as "__ @" (@ = not a word boundary in DiaSim), per Clayton Marr
+aː > oː / __ @
 $ IDX6.2.2.1.18-4: — i iː u uː → eə iːə oə uːə / _R  [— in the Index: belongs with the preceding note]
 {i;iː;u;uː} > {e ə;iː ə;o ə;uː ə} / __ [+son,-syl]
 $ IDX6.2.2.1.18-5: — iː → eː / _#  [— in the Index: belongs with the preceding note]
@@ -37,24 +39,24 @@ $ IDX6.2.2.1.18-15: — oː → uː  [— in the Index: belongs with the precedi
 oː > uː
 $ IDX6.2.2.1.18-16: — a → ∅ / _#  [— in the Index: belongs with the preceding note]
 a > ∅ / __ #
-$ IDX6.2.2.1.18-17 UNCONVERTED (contains '”'): — a → _$%%(…)”
+$ IDX6.2.2.1.18-17 UNCONVERTED (contains '…'): — a → _$%%(…)”
 $ IDX6.2.2.1.18-18: — a → ə / _R if ə in an adjacent syllable  [— in the Index: belongs with the preceding note]
-a > ə / __ [+son,-syl] i f ə i n a n a d j a c e n t͡s y l l a b l e
+$ IDX6.2.2.1.18-18 UNCONVERTED (condition "if ə in an adjacent syllable" not expressible as a fixed context): — a → ə / _R if ə in an adjacent syllable
 $ IDX6.2.2.1.18-19: — a → ə / R_ if ə in an adjacent syllable  [— in the Index: belongs with the preceding note]
-a > ə / [+son,-syl] __ i f ə i n a n a d j a c e n t͡s y l l a b l e
+$ IDX6.2.2.1.18-19 UNCONVERTED (condition "if ə in an adjacent syllable" not expressible as a fixed context): — a → ə / R_ if ə in an adjacent syllable
 $ IDX6.2.2.1.18-20: — i → ə / _R if a frontal allophone of ə in an adjacent syllable  [— in the Index: belongs with the preceding note]
-i > ə / __ [+son,-syl] i f a f r o n t a l a l l o p h o n e o f ə i n a n a d j a c e n t͡s y l l a b l e
+$ IDX6.2.2.1.18-20 UNCONVERTED (condition "if a frontal allophone of ə in an adjacent syllable" not expressible): — i → ə / _R if a frontal allophone of ə in an adjacent syllable
 $ IDX6.2.2.1.18-21: — i → ə / R_ if a frontal allophone of ə in an adjacent syllable  [— in the Index: belongs with the preceding note]
-i > ə / [+son,-syl] __ i f a f r o n t a l a l l o p h o n e o f ə i n a n a d j a c e n t͡s y l l a b l e
+$ IDX6.2.2.1.18-21 UNCONVERTED (condition "if a frontal allophone of ə in an adjacent syllable" not expressible): — i → ə / R_ if a frontal allophone of ə in an adjacent syllable
 $ IDX6.2.2.1.18-22: — u → ə / _R if a backed allophone of ə in an adjacent syllable  [— in the Index: belongs with the preceding note]
-u > ə / __ [+son,-syl] i f a b a c k e d a l l o p h o n e o f ə i n a n a d j a c e n t͡s y l l a b l e
+$ IDX6.2.2.1.18-22 UNCONVERTED (condition "if a backed allophone of ə in an adjacent syllable" not expressible): — u → ə / _R if a backed allophone of ə in an adjacent syllable
 $ IDX6.2.2.1.18-23: — u → ə / R_ if a backed allophone of ə in an adjacent syllable  [— in the Index: belongs with the preceding note]
-u > ə / [+son,-syl] __ i f a b a c k e d a l l o p h o n e o f ə i n a n a d j a c e n t͡s y l l a b l e
+$ IDX6.2.2.1.18-23 UNCONVERTED (condition "if a backed allophone of ə in an adjacent syllable" not expressible): — u → ə / R_ if a backed allophone of ə in an adjacent syllable
 $ IDX6.2.2.1.18-24: — i → a / _R  [— in the Index: belongs with the preceding note]
 i > a / __ [+son,-syl]
 $ IDX6.2.2.1.18-25: — i → a / R_  [— in the Index: belongs with the preceding note]
 i > a / [+son,-syl] __
-$ IDX6.2.2.1.18-26 UNCONVERTED (contains '”'): — a i → aː eː / _%”
+$ IDX6.2.2.1.18-26 UNCONVERTED (contains '%'): — a i → aː eː / _%”
 $ IDX6.2.2.1.18-27 UNCONVERTED (contains '$'): — u → ɔ / _C{$,#}
 $ IDX6.2.2.1.18-28 UNCONVERTED (contains '!'): — u → ∅ / ! _Cː
 $ IDX6.2.2.1.18-29: — aj aw → eː oː  [— in the Index: belongs with the preceding note]
@@ -62,7 +64,8 @@ $ IDX6.2.2.1.18-29: — aj aw → eː oː  [— in the Index: belongs with the p
 $ IDX6.2.2.1.18-30 UNCONVERTED (contains '+'/'-' outside feature brackets): p b t d k ɡ → b v θ ð x ɣ / non-intial singletons
 $ IDX6.2.2.1.18-31 UNCONVERTED (contains '$'): ʕ → ∅ / _{$,#}
 $ IDX6.2.2.1.18-32: j → ∅ / E_ (not clear whether only short E or long also)
-j > ∅ / [+syl,+front] __ ( n o t c l e a r w h e t h e r o n l y s h o r t [+syl,+front] o r l o n g a l s o )
+$   NOTE in the Index line, removed from the rule: (not clear whether only short E or long also)
+j > ∅ / [+syl,+front] __
 $ IDX6.2.2.1.18-33 UNCONVERTED (# inside the environment): at → aː / _# (in feminine noun endings)
 
 ~Biblical-Hebrew

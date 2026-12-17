@@ -17,6 +17,8 @@ $ IDX43.1-3: s → ∅ / Vn_
 s > ∅ / [+syl] n __
 $ IDX43.1-4: {ŋ,l} → n
 {ŋ;l} > {n;n}
-$ IDX43.1-5 UNCONVERTED (environment without exactly one _): {w,j} → ∅ / medial
+$ IDX43.1-5: {w,j} → ∅ / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+{w;j} > {∅;∅} / @ __ @
 
 ~Comanche

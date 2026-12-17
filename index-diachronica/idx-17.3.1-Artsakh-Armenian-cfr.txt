@@ -35,7 +35,8 @@ $ IDX17.3.1-15 UNCONVERTED (contains '?'): ɡ́ → ts (?)
 $ IDX17.3.1-16: b d ɡ(ʷ) → p t k
 {b;d;ɡʷ;ɡ} > {p;t;k;k}
 $ IDX17.3.1-17: bʱ dʱ ɡ́ʱ ɡʷʱ → p t j k / #_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡ́ʱ;ɡʷʱ} > {p;t;j;k} / # __
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{bʱ;dʱ;ɟʰ;ɡʷʱ} > {p;t;j;k} / # __
 $ IDX17.3.1-18 UNCONVERTED (variable outcome {..} in output): bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → {w,v} d z ɡ ʒ
 $ IDX17.3.1-19: j → w / _o
 j > w / __ o

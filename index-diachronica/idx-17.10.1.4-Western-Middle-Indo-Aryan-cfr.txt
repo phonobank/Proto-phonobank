@@ -10,7 +10,8 @@ $ Rules: 17 in the Index; 12 converted to DiaSim rules; 5 kept as UNCONVERTED co
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX17.10.1.4-1: C(C) → ∅ / C_#
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[-syl] [-syl];[-syl]} > {∅;∅} / [-syl] __ #
+[-syl] [-syl] > ∅ / [-syl] __ #
+[-syl] > ∅ / [-syl] __ #
 $ IDX17.10.1.4-2 UNCONVERTED (class letter in output): VN VC[-nas] → V[+nas] Vː / _#
 $ IDX17.10.1.4-3 UNCONVERTED (optional element outside the environment): a{i,j}(a) a{u,w}(a) → e o
 $ IDX17.10.1.4-4: j w → dʒ b / V_V
@@ -18,7 +19,7 @@ $ IDX17.10.1.4-4: j w → dʒ b / V_V
 $ IDX17.10.1.4-5: C → C[+voiced] / V_V
 [-syl] > [+voi] / [+syl] __ [+syl]
 $ IDX17.10.1.4-6: {bʱ,dʱ,ɡʱ} {j,v} → h ∅ / V_V
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡʱ;j;v} > {h;h;h;∅;∅} / [+syl] __ [+syl]
+{bʱ;dʱ;ɡʱ;j;v} > {h;h;h;∅;∅} / [+syl] __ [+syl]
 $ IDX17.10.1.4-7 UNCONVERTED (not exactly one arrow (chain or prose)): Vm → Vv → V[+nas]v / _V
 $ IDX17.10.1.4-8: e o → i u / _#
 {e;o} > {i;u} / __ #

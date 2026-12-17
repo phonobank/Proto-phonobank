@@ -14,7 +14,8 @@ $ IDX17.2.2-2 UNCONVERTED (feature not mapped: [+fortis]): T D → T[+fortis] T[
 $ IDX17.2.2-3: h2 h3 → hh h
 {χ;xʷ} > {h h;h}
 $ IDX17.2.2-4: ḱː → z
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k??): ḱː > z
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+cː > z
 $ IDX17.2.2-5: kʷ → w
 kʷ > w
 $ IDX17.2.2-6 UNCONVERTED (modifier without base: ː): {ḱ,k} → j / _e(ː)
@@ -28,17 +29,19 @@ $ IDX17.2.2-11: e → i / j_
 e > i / j __
 $ IDX17.2.2-12: e → a
 e > a
-$ IDX17.2.2-13 UNCONVERTED (contains '”'): V → Vː / in ”U[+open]
-$ IDX17.2.2-14 UNCONVERTED (contains '”'): V → Vː / in #”U
+$ IDX17.2.2-13 UNCONVERTED (environment without exactly one _): V → Vː / in ”U[+open]
+$ IDX17.2.2-14 UNCONVERTED (environment without exactly one _): V → Vː / in #”U
 $ IDX17.2.2-15 UNCONVERTED (optional element in output): o(ː) → a(ː)
-$ IDX17.2.2-16 UNCONVERTED (contains '”'): {d,l} → r “in Hieroglyphic Luwian, occasionally”
+$ IDX17.2.2-16 UNCONVERTED (contains '“'): {d,l} → r “in Hieroglyphic Luwian, occasionally”
 $ IDX17.2.2-17: j → ∅ / z_
 j > ∅ / z __
-$ IDX17.2.2-18 UNCONVERTED (contains '”'): hh h → h ∅ / ”Vː_u
-$ IDX17.2.2-19 UNCONVERTED (contains '”'): hh h → h ∅ / u_”Vː
+$ IDX17.2.2-18: hh h → h ∅ / ”Vː_u
+{h h;h} > {h;∅} / [+syl,+long,+prim] __ u
+$ IDX17.2.2-19: hh h → h ∅ / u_”Vː
+{h h;h} > {h;∅} / u __ [+syl,+long,+prim]
 $ IDX17.2.2-20 UNCONVERTED (contains '!'): h → ∅ / _w ! at word boundaries
-$ IDX17.2.2-21 UNCONVERTED (contains '”'): hh → ∅ / _{w,m,n,r,l} “medially, and sporadically”
-$ IDX17.2.2-22 UNCONVERTED (contains '”'): D R → Dː Rː / ”e_ in U[+open]
+$ IDX17.2.2-21 UNCONVERTED (contains '“'): hh → ∅ / _{w,m,n,r,l} “medially, and sporadically”
+$ IDX17.2.2-22 UNCONVERTED (class letter U has no fixed definition): D R → Dː Rː / ”e_ in U[+open]
 $ IDX17.2.2-23 UNCONVERTED (modifier without base: ː): {ɛ,e}ː æː → iː aː
 
 ~Luwian

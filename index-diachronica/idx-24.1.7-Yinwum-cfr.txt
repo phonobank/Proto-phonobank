@@ -11,7 +11,7 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX24.1.7-1 UNCONVERTED (feature not mapped: [+palatal]): a → i / #C[+palatal]V[-long]C_
 $ IDX24.1.7-2 UNCONVERTED (feature not mapped: [-palatal]): i → e / #(C)aC[-palatal]_
-$ IDX24.1.7-3 UNCONVERTED (contains '”'): #”UU → #U”U
+$ IDX24.1.7-3 UNCONVERTED (class letter U has no fixed definition): #”UU → #U”U
 $ IDX24.1.7-4 UNCONVERTED (modifier without base: ⁿ): NVS → VⁿS / #_
 $ IDX24.1.7-5: C → ∅ / #_
 [-syl] > ∅ / # __

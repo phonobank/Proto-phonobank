@@ -17,7 +17,8 @@ $ IDX9.1.2-4 UNCONVERTED (contains '+'/'-' outside feature brackets): ɓ ɗ → 
 $ IDX9.1.2-5 UNCONVERTED (contains '’'): {n̥j,nj,ɲ̊j,ɲj} → ɲ (Thompson appears to me to have hedged a bit on the last one; based on other evidence in the paper I’m sticking this one as a palatal nasal)
 $ IDX9.1.2-6 UNCONVERTED (contains '’'): tʃ → Ω (This is my own notation. I don’t have a clue what the intermediate form was; became something else in different dialects)
 $ IDX9.1.2-7: N[-voiced] W[-voiced] → N[+voiced] W[+voiced]
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl,-voi];[-syl,-cons,+son,-voi]} > {[+voi];[+voi]}
+[+nas,-syl,-voi] > [+voi]
+[-syl,-cons,+son,-voi] > [+voi]
 $ IDX9.1.2-8 UNCONVERTED (optional element outside the environment): ((h)ə)p d → b t / _l
 $ IDX9.1.2-9 UNCONVERTED (contains '+'/'-' outside feature brackets): t → ∅ / _ɹ (only first-register tones can occur in this environment)
 $ IDX9.1.2-10: t*ʰ d ɡ → tʰ t k / _w

@@ -10,11 +10,12 @@ $ Rules: 19 in the Index; 9 converted to DiaSim rules; 10 kept as UNCONVERTED co
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX17.9-1: ḱ ɡ́ ɡ́ʱ → k ɡ ɡʱ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {ḱ;ɡ́;ɡ́ʱ} > {k;ɡ;ɡʱ}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{c;ɟ;ɟʰ} > {k;ɡ;ɡʱ}
 $ IDX17.9-2: bʱ dʱ ɡʱ → p t k
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡʱ} > {p;t;k}
+{bʱ;dʱ;ɡʱ} > {p;t;k}
 $ IDX17.9-3: kʷ ɡʷ ɡʷʱ → ku ɡu ku
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): {kʷ;ɡʷ;ɡʷʱ} > {k u;ɡ u;k u}
+{kʷ;ɡʷ;ɡʷʱ} > {k u;ɡ u;k u}
 $ IDX17.9-4: t → ts / _{i,e}
 t > t͡s / __ {i;e}
 $ IDX17.9-5: m → ∅ / _#
@@ -35,8 +36,8 @@ w > m / u __
 $ NOTE (Index): “Changes I’m less sure of”
 $ IDX17.9-16: — r → ∅ / #_  [— in the Index: belongs with the preceding note]
 r > ∅ / # __
-$ IDX17.9-17 UNCONVERTED (contains '”'): — r → ∅ / _# “sometimes??”
-$ IDX17.9-18 UNCONVERTED (contains '”'): — e(ː) → a(ː) / _R “sometimes??”
-$ IDX17.9-19 UNCONVERTED (contains '”'): — e(ː) → a(ː) / “when unstressed?”
+$ IDX17.9-17 UNCONVERTED (contains '“'): — r → ∅ / _# “sometimes??”
+$ IDX17.9-18 UNCONVERTED (contains '“'): — e(ː) → a(ː) / _R “sometimes??”
+$ IDX17.9-19 UNCONVERTED (contains '“'): — e(ː) → a(ː) / “when unstressed?”
 
 ~Hittite

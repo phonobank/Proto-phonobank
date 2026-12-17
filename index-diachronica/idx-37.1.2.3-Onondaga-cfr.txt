@@ -9,18 +9,18 @@ $ Conversion conventions and executive decisions: README-index-diachronica.md in
 $ Rules: 33 in the Index; 13 converted to DiaSim rules; 20 kept as UNCONVERTED comments.
 $ Order = the Index order (the Index does not always claim chronological order).
 $
-$ IDX37.1.2.3-1 UNCONVERTED (contains '”'): s → ʃ / ! n_ “or when part of the unit affricate /ts/”
+$ IDX37.1.2.3-1 UNCONVERTED (contains '“'): s → ʃ / ! n_ “or when part of the unit affricate /ts/”
 $ IDX37.1.2.3-2 UNCONVERTED (contains '!'): ts → hs / V_V ! _i
 $ IDX37.1.2.3-3 UNCONVERTED (contains '!'): ts → s / ! _{h,i,j}
 $ IDX37.1.2.3-4 UNCONVERTED (modifier without base: ʷ): ns → ts / _k(ʷ)
 $ IDX37.1.2.3-5: n → ∅ / _s
 n > ∅ / __ s
-$ IDX37.1.2.3-6 UNCONVERTED (contains '”'): ”V(ː)(C)(C)Vː → V[-long](C)”(C)CV[-long] / _#
-$ IDX37.1.2.3-7 UNCONVERTED (contains '”'): ara → aː / “unaccented syllables only”
+$ IDX37.1.2.3-6 UNCONVERTED (optional element outside the environment): ”V(ː)(C)(C)Vː → V[-long](C)”(C)CV[-long] / _#
+$ IDX37.1.2.3-7 UNCONVERTED (contains '“'): ara → aː / “unaccented syllables only”
 $ IDX37.1.2.3-8: jh → hj
 j h > h j
 $ IDX37.1.2.3-9 UNCONVERTED (modifier without base: ʷ): n → t / _k(ʷ)
-$ IDX37.1.2.3-10 UNCONVERTED (contains '”'): ”V(C)(C)CaCV → V(C)”(C)CaCV / _#
+$ IDX37.1.2.3-10 UNCONVERTED (optional element outside the environment): ”V(C)(C)CaCV → V(C)”(C)CaCV / _#
 $ IDX37.1.2.3-11: ʃ → s
 ʃ > s
 $ IDX37.1.2.3-12: n → ∅ / h_r
@@ -28,14 +28,15 @@ n > ∅ / h __ r
 $ IDX37.1.2.3-13: h → ∅ / w_j
 h > ∅ / w __ j
 $ IDX37.1.2.3-14 UNCONVERTED (class letter in output): Vw → Vː / _{r,j}
-$ IDX37.1.2.3-15 UNCONVERTED (contains '”'): ”V → ”Vː / _C(R)V
+$ IDX37.1.2.3-15: ”V → ”Vː / _C(R)V
+[+syl,+prim] > [+long] / __ [-syl] ( [+son,-syl] ) [+syl]
 $ IDX37.1.2.3-16: hs → sh / C_
 h s > s h / [-syl] __
 $ IDX37.1.2.3-17: hts → tsh / C_V
 h t͡s > t͡s h / [-syl] __ [+syl]
-$ IDX37.1.2.3-18 UNCONVERTED (contains '”'): V → Vː / _”C[-glottal](R)V{ː,H} in “even numbered syllables only”
-$ IDX37.1.2.3-19 UNCONVERTED (contains '”'): V → Vː / _KRV “in the second syllable of a word”
-$ IDX37.1.2.3-20 UNCONVERTED (contains '”'): V → V[+high tone] / _$”V
+$ IDX37.1.2.3-18 UNCONVERTED (contains '“'): V → Vː / _”C[-glottal](R)V{ː,H} in “even numbered syllables only”
+$ IDX37.1.2.3-19 UNCONVERTED (contains '“'): V → Vː / _KRV “in the second syllable of a word”
+$ IDX37.1.2.3-20 UNCONVERTED (contains '$'): V → V[+high tone] / _$”V
 $ IDX37.1.2.3-21 UNCONVERTED (optional element in output): a(ː) o(ː) õ(ː) → æ(ː) e(ː) ẽ(ː) / r_
 $ IDX37.1.2.3-22 UNCONVERTED (class letter in output): Vr → Vː / _C
 $ IDX37.1.2.3-23 UNCONVERTED (class letter in output): rV → Vː / C_

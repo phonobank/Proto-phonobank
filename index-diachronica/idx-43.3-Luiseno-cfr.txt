@@ -10,8 +10,10 @@ $ Rules: 12 in the Index; 7 converted to DiaSim rules; 5 kept as UNCONVERTED com
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX43.3-1 UNCONVERTED (contains '”'): p → v / {Vn,ɨ}_ (the latter “sometimes”)
-$ IDX43.3-2 UNCONVERTED (contains '”'): p → v / “other conditions not known”
-$ IDX43.3-3 UNCONVERTED (environment without exactly one _): t → l / medially
+$ IDX43.3-2 UNCONVERTED (contains '“'): p → v / “other conditions not known”
+$ IDX43.3-3: t → l / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t > l / @ __ @
 $ IDX43.3-4: ts → tʃ
 t͡s > t͡ʃ
 $ IDX43.3-5: k → q / #_V[+low]
@@ -25,7 +27,9 @@ $ IDX43.3-8: ʔ → ∅ / #_
 ʔ > ∅ / # __
 $ IDX43.3-9: s → ʃ
 s > ʃ
-$ IDX43.3-10 UNCONVERTED (environment without exactly one _): l → n / medially
+$ IDX43.3-10: l → n / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+l > n / @ __ @
 $ IDX43.3-11: o ɨ → e o
 {o;ɨ} > {e;o}
 $ IDX43.3-12 UNCONVERTED (contains '”'): V → ∅ / “in some final syllables (conditions are unknown and it varies by dialect)”

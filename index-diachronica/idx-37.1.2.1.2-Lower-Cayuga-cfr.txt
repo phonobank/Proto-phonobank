@@ -15,7 +15,8 @@ $ IDX37.1.2.1.2-2: t → k / _j
 t > k / __ j
 $ IDX37.1.2.1.2-3 UNCONVERTED (contains '”'): V → V[-voiced] / _h “(odd syllables only)”
 $ IDX37.1.2.1.2-4: tʔ tsʔ kʔ kʷʔ → tʼ tsʼ kʼ kʷʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): {t ʔ;t͡s ʔ;k ʔ;kʷ ʔ} > {tʼ;t͡sʼ;kʼ;kʷʼ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t ʔ;t͡s ʔ;k ʔ;kʷ ʔ} > {tʼ;t͡sʼ;kʼ;kʷʼ}
 $ NOTE (Index): “Allophonic changes:”
 $ IDX37.1.2.1.2-5: s → ʃ / _{r,j}
 s > ʃ / __ {r;j}

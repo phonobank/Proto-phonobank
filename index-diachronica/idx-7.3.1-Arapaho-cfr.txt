@@ -25,7 +25,8 @@ $ IDX7.3.1-8: ʃ k m → s tʃ b / _{E,j}
 $ IDX7.3.1-9: ʃ k m → s tʃ b / E_#
 {ʃ;k;m} > {s;t͡ʃ;b} / [+syl,+front] __ #
 $ IDX7.3.1-10: (V[-long])N → ∅ / _#
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+syl,-long] [+nas,-syl];[+nas,-syl]} > {∅;∅} / __ #
+[+syl,-long] [+nas,-syl] > ∅ / __ #
+[+nas,-syl] > ∅ / __ #
 $ IDX7.3.1-11: ∅ → h / #_V
 ∅ > h / # __ [+syl]
 $ IDX7.3.1-12: eː → ei / j_

@@ -17,6 +17,8 @@ $ IDX37.2.5-3 UNCONVERTED (modifier without base: ʲ): L(ʲ) → r
 $ IDX37.2.5-4 UNCONVERTED (unknown character 'ı'): ã ı̃ ũ → a i u
 $ NOTE (Index): Phonemic vowel length was gained somehow.
 $ IDX37.2.5-5 UNCONVERTED (index digit): wt → wV0tV0
-$ IDX37.2.5-6 UNCONVERTED (environment without exactly one _): t → ∅ / _k, when medial
+$ IDX37.2.5-6: t → ∅ / _k, when medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t > ∅ / @ __ k @
 
 ~Proto-Crow-Hidatsa

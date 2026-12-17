@@ -15,7 +15,9 @@ $ IDX22.1-2: pʰ → p / #_
 pʰ > p / # __
 $ IDX22.1-3 UNCONVERTED (environment without exactly one _): pʰ → ɸ / else
 $ IDX22.1-4 UNCONVERTED (unknown character 'ɗ'): ɗ → t / #_
-$ IDX22.1-5 UNCONVERTED (environment without exactly one _): dz → s / medially
+$ IDX22.1-5: dz → s / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+d͡z > s / @ __ @
 $ IDX22.1-6: tsʰ → s
 t͡sʰ > s
 

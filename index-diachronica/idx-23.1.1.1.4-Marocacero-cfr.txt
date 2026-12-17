@@ -12,7 +12,10 @@ $
 $ IDX23.1.1.1.4-1 UNCONVERTED (variable outcome {..} in output): s → {ts,ʃ} / _i
 $ IDX23.1.1.1.4-2 UNCONVERTED (variable outcome {..} in output): s → {s,ts}
 $ IDX23.1.1.1.4-3: d(V)j s(V)j → lʲ dʒ
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {d [+syl] j;d j;s [+syl] j;s j} > {lʲ;lʲ;d͡ʒ;d͡ʒ}
+d [+syl] j > lʲ
+d j > lʲ
+s [+syl] j > d͡ʒ
+s j > d͡ʒ
 $ IDX23.1.1.1.4-4: d → l
 d > l
 $ IDX23.1.1.1.4-5: a → ∅ / _i
@@ -21,7 +24,9 @@ $ IDX23.1.1.1.4-6: e → a
 e > a
 $ IDX23.1.1.1.4-7: i → ə / oC_
 i > ə / o [-syl] __
-$ IDX23.1.1.1.4-8 UNCONVERTED (contains '”'): i → ∅ / C”V(C)_
-$ IDX23.1.1.1.4-9 UNCONVERTED (contains '”'): i → ∅ / _(C)”V
+$ IDX23.1.1.1.4-8: i → ∅ / C”V(C)_
+i > ∅ / [-syl] [+syl,+prim] ( [-syl] ) __
+$ IDX23.1.1.1.4-9: i → ∅ / _(C)”V
+i > ∅ / __ ( [-syl] ) [+syl,+prim]
 
 ~Marocacero

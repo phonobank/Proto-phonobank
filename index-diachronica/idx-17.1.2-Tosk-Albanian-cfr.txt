@@ -10,32 +10,45 @@ $ Rules: 33 in the Index; 15 converted to DiaSim rules; 18 kept as UNCONVERTED c
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX17.1.2-1: d dʱ → ð / V_V
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): {d;dʱ} > {ð;ð} / [+syl] __ [+syl]
+{d;dʱ} > {ð;ð} / [+syl] __ [+syl]
 $ IDX17.1.2-2: d dʱ → ð / r_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): {d;dʱ} > {ð;ð} / r __
+{d;dʱ} > {ð;ð} / r __
 $ IDX17.1.2-3: ḱ → s / _{u̯,u,i̯,i}
-$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): ḱ > s / __ {u̯;u;i̯;i}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+c > s / __ {u̯;u;i̯;i}
 $ IDX17.1.2-4: ḱ → k / _R
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): ḱ > k / __ [+son,-syl]
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+c > k / __ [+son,-syl]
 $ IDX17.1.2-5 UNCONVERTED (contains '”'): ḱ → {ts,tʃ} (“[a]rchaic relic”)
 $ IDX17.1.2-6: ḱ → θ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): ḱ > θ
-$ IDX17.1.2-7 UNCONVERTED (contains '”'): kʷ → s / _”E?
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+c > θ
+$ IDX17.1.2-7 UNCONVERTED (contains '?'): kʷ → s / _”E?
 $ IDX17.1.2-8 UNCONVERTED (contains '?'): kʷ → c / _B?
 $ IDX17.1.2-9 UNCONVERTED (contains '?'): kʷ → k / else?
 $ IDX17.1.2-10 UNCONVERTED (contains '%'): ɡ́(ʱ) → d / %_C[+sibilant]
 $ IDX17.1.2-11 UNCONVERTED (variable outcome {..} in output): ɡʷ(ʱ) → {ɡ,z}
 $ IDX17.1.2-12: bʱ dʱ ɡ́(ʱ) → b d dh
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;ɡ́ʱ;ɡ́} > {b;d;d h;d h}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{bʱ;dʱ;ɟʰ;ɟ} > {b;d;d h;d h}
 $ IDX17.1.2-13: s → ɟ / #_
 s > ɟ / # __
 $ IDX17.1.2-14: s → ʃ / V{i̯,u̯,r,k}_V
-$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): s > ʃ / [+syl] {i̯;u̯;r;k} __ [+syl]
-$ IDX17.1.2-15 UNCONVERTED (environment without exactly one _): sd → θ / medial
-$ IDX17.1.2-16 UNCONVERTED (environment without exactly one _): sḱ → h / medial
-$ IDX17.1.2-17 UNCONVERTED (environment without exactly one _): sp → f / medial
-$ IDX17.1.2-18 UNCONVERTED (environment without exactly one _): st → ʃt / medial
-$ IDX17.1.2-19 UNCONVERTED (contains '”'): s → θ / sometimes, involving “[d]issimilation with following vowel”
+s > ʃ / [+syl] {i̯;u̯;r;k} __ [+syl]
+$ IDX17.1.2-15: sd → θ / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+s d > θ / @ __ @
+$ IDX17.1.2-16: sḱ → h / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+s c > h / @ __ @
+$ IDX17.1.2-17: sp → f / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+s p > f / @ __ @
+$ IDX17.1.2-18: st → ʃt / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+s t > ʃ t / @ __ @
+$ IDX17.1.2-19 UNCONVERTED (contains '“'): s → θ / sometimes, involving “[d]issimilation with following vowel”
 $ IDX17.1.2-20: s → h / V_V
 s > h / [+syl] __ [+syl]
 $ IDX17.1.2-21: i̯ → ɟ / {a,e,i}_

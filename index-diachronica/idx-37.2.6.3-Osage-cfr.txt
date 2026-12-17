@@ -35,9 +35,12 @@ $ IDX37.2.6.3-13: mn → bð / {C,V}_{C,V}
 m n > b ð / {[-syl];[+syl]} __ {[-syl];[+syl]}
 $ IDX37.2.6.3-14: sn mt → hn d
 {s n;m t} > {h n;d}
-$ IDX37.2.6.3-15 UNCONVERTED (contains '”'): ʃ → s / ”V_k
-$ IDX37.2.6.3-16 UNCONVERTED (contains '”'): xk → (ʃ)k / _”V
-$ IDX37.2.6.3-17 UNCONVERTED (contains '”'): xk → ɡ / ”V_
-$ IDX37.2.6.3-18 UNCONVERTED (contains '”'): x → ʔ / k_”V
+$ IDX37.2.6.3-15: ʃ → s / ”V_k
+ʃ > s / [+syl,+prim] __ k
+$ IDX37.2.6.3-16 UNCONVERTED (optional element in output): xk → (ʃ)k / _”V
+$ IDX37.2.6.3-17: xk → ɡ / ”V_
+x k > ɡ / [+syl,+prim] __
+$ IDX37.2.6.3-18: x → ʔ / k_”V
+x > ʔ / k __ [+syl,+prim]
 
 ~Osage

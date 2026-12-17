@@ -18,7 +18,8 @@ $ IDX7.3.2-5 UNCONVERTED (modifier without base: ː): ʃ θ m → θ t w / _o(ː
 $ IDX7.3.2-6 UNCONVERTED (modifier without base: ː): ʃ θ m k → θ t b tʃ / _e(ː)
 $ IDX7.3.2-7 UNCONVERTED (modifier without base: ː): ʃ {θ,t} m k → s ts tʲ bʲ / _{i(ː),j,#}
 $ IDX7.3.2-8: (V[-long])N → ∅ / _#
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+syl,-long] [+nas,-syl];[+nas,-syl]} > {∅;∅} / __ #
+[+syl,-long] [+nas,-syl] > ∅ / __ #
+[+nas,-syl] > ∅ / __ #
 $ IDX7.3.2-9: ∅ → ʔ / #_V
 ∅ > ʔ / # __ [+syl]
 $ IDX7.3.2-10: n → ∅ / _j

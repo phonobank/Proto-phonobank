@@ -11,7 +11,8 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ NOTE (Index): NB: These changes only deal with consonants.
 $ IDX26.2-1: tʼ kʼ → t k
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): {tʼ;kʼ} > {t;k}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{tʼ;kʼ} > {t;k}
 $ IDX26.2-2: d → l
 d > l
 $ IDX26.2-3: ŋ → ɲ

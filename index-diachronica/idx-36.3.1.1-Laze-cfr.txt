@@ -23,7 +23,9 @@ $ IDX36.3.1.1-10: B → o / {qʰ,(N)q}_
 [+syl,+back] > o / {qʰ;( [+nas,-syl] ) q} __
 $ IDX36.3.1.1-11 UNCONVERTED (contains '%'): V% → low tone
 $ IDX36.3.1.1-12: {Np,mb} → b / _V (the paper implies similar developments occurred at other POAs)
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl] p;m b} > {b;b} / __ [+syl] ( t h e p a p e r i m p l i e s s i m i l a r d e v e l o p m e n t͡s o c c u r r e d a t o t h e r [+lab,-syl] [-son] [-son,-cont,+delrel] s )
+$   NOTE in the Index line, removed from the rule: (the paper implies similar developments occurred at other POAs)
+[+nas,-syl] p > b / __ [+syl]
+m b > b / __ [+syl]
 $ IDX36.3.1.1-13 UNCONVERTED (optional element outside the environment): {r,s}p(ʰ) {r,s}{Np,(m)b} → f v / _V (the paper implies similar developments occurred at other POAs)
 $ IDX36.3.1.1-14 UNCONVERTED (braces inside a list item): {r,s}k {r,s}Nk → f w / _V
 $ IDX36.3.1.1-15 UNCONVERTED (braces inside a list item): S{b,ɡ} Sk → v h / _V

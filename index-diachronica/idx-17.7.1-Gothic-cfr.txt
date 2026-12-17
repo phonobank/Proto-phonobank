@@ -33,17 +33,21 @@ $ IDX17.7.1-11: w → ∅ / oː_j
 w > ∅ / oː __ j
 $ IDX17.7.1-12: oːw æːj → ɔː ɛː / _V
 {oː w;æː j} > {ɔː;ɛː} / __ [+syl]
-$ IDX17.7.1-13 UNCONVERTED (contains '”'): j → i / C_# “after the loss of a final vowel or syllable”
-$ IDX17.7.1-14 UNCONVERTED (contains '”'): ij → iː / _s “after the loss of a vowel in final syllables”
-$ IDX17.7.1-15 UNCONVERTED (contains '”'): ij → i / _# “after the loss of a final vowel or syllable”
+$ IDX17.7.1-13 UNCONVERTED (contains '“'): j → i / C_# “after the loss of a final vowel or syllable”
+$ IDX17.7.1-14 UNCONVERTED (contains '“'): ij → iː / _s “after the loss of a vowel in final syllables”
+$ IDX17.7.1-15 UNCONVERTED (contains '“'): ij → i / _# “after the loss of a final vowel or syllable”
 $ IDX17.7.1-16 UNCONVERTED (unknown character ','): Vw → u / _s (to wit, the vowel is deleted and the *w syllabifies)
 $ NOTE (Index): “In a few instances medial -w- (or -ww- the origin of which is uncertain) after short vowels became -ggw- in Gothic…”; similarly, medial *-j(j)- became -ddj- in uncertain conditions
 $ IDX17.7.1-17 UNCONVERTED (contains '…'): iji → iː / U[- stress](C…)_
 $ IDX17.7.1-18 UNCONVERTED (class letter U has no fixed definition): iji → iː / U[+ long + closed]_ in the stem
 $ IDX17.7.1-19: i → ∅ / _ji
 i > ∅ / __ j i
-$ IDX17.7.1-20 UNCONVERTED (environment without exactly one _): m → β / C[- voiced]_n, when medial
-$ IDX17.7.1-21 UNCONVERTED (environment without exactly one _): m → ɸ / C[+ voiced]_n, when medial
+$ IDX17.7.1-20: m → β / C[- voiced]_n, when medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+m > β / @ [-syl,-voi] __ n @
+$ IDX17.7.1-21: m → ɸ / C[+ voiced]_n, when medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+m > ɸ / @ [-syl,+voi] __ n @
 $ IDX17.7.1-22 UNCONVERTED (contains '!'): nː → n / _C ! _j
 $ IDX17.7.1-23: β → b / {r,l}_
 β > b / {r;l} __
@@ -57,10 +61,10 @@ $ IDX17.7.1-26: ɣ → ɡ / #_
 $ IDX17.7.1-27: ɣ → ɡ / C_V
 ɣ > ɡ / [-syl] __ [+syl]
 $ NOTE (Index): “In the forms of the strong verbs, medial z was supplanted by s through the levelling out of the s-forms…z was also supplanted by s in several weak verbs, which in some cases was due to the influence of the corresponding strong verbs”
-$ IDX17.7.1-28 UNCONVERTED (contains '”'): z → s / _#, though “[t]his s was dropped when it came to stand after an original s through the loss of a vowel”, though it “remained when protected by a particle”
+$ IDX17.7.1-28 UNCONVERTED (contains '“'): z → s / _#, though “[t]his s was dropped when it came to stand after an original s through the loss of a vowel”, though it “remained when protected by a particle”
 $ IDX17.7.1-29: s → ∅ / V[- long]r_#
 s > ∅ / [+syl,-long] r __ #
-$ IDX17.7.1-30 UNCONVERTED (contains '”'): s → r / in “[t]he prep[osition]. us…before r in compounds”
-$ IDX17.7.1-31 UNCONVERTED (contains '”'): s → ∅ / in “[t]he prep[osition]. us…in compounds before st”, though this seems to have been less common
+$ IDX17.7.1-30 UNCONVERTED (contains '“'): s → r / in “[t]he prep[osition]. us…before r in compounds”
+$ IDX17.7.1-31 UNCONVERTED (contains '“'): s → ∅ / in “[t]he prep[osition]. us…in compounds before st”, though this seems to have been less common
 
 ~Gothic

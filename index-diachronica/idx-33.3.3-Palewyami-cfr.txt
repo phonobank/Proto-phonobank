@@ -13,13 +13,18 @@ $ IDX33.3.3-1: s → ʃ / _i
 s > ʃ / __ i
 $ IDX33.3.3-2 UNCONVERTED (contains '”'): t tʰ tʼ → ts tsʰ tsʼ / #_ “(in some words; conditioning factors unclear)”
 $ IDX33.3.3-3: ts tsʰ tsʼ → tʃ tʃʰ tʃʼ / _i
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): {t͡s;t͡sʰ;t͡sʼ} > {t͡ʃ;t͡ʃʰ;t͡ʃʼ} / __ i
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡s;t͡sʰ;t͡sʼ} > {t͡ʃ;t͡ʃʰ;t͡ʃʼ} / __ i
 $ IDX33.3.3-4 UNCONVERTED (optional element in output): ɨ(ː) → i(ː)
 $ IDX33.3.3-5 UNCONVERTED (environment without exactly one _): {u,a} → e / _CVC#, when stressed (short only)
 $ IDX33.3.3-6 UNCONVERTED (contains '!'): i → e / _CVC#, when stressed (! _H, short only)
-$ IDX33.3.3-7 UNCONVERTED (contains '”'): V → e / C”VC_
-$ IDX33.3.3-8 UNCONVERTED (contains '”'): V → i / C”iC_
-$ IDX33.3.3-9 UNCONVERTED (contains '”'): V → u / C”uC_
-$ IDX33.3.3-10 UNCONVERTED (contains '”'): V → o / C”oC_
+$ IDX33.3.3-7: V → e / C”VC_
+[+syl] > e / [-syl] [+syl,+prim] [-syl] __
+$ IDX33.3.3-8: V → i / C”iC_
+[+syl] > i / [-syl] ˈi [-syl] __
+$ IDX33.3.3-9: V → u / C”uC_
+[+syl] > u / [-syl] ˈu [-syl] __
+$ IDX33.3.3-10: V → o / C”oC_
+[+syl] > o / [-syl] ˈo [-syl] __
 
 ~Palewyami

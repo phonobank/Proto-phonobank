@@ -10,7 +10,7 @@ $ Rules: 30 in the Index; 21 converted to DiaSim rules; 9 kept as UNCONVERTED co
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX10.2.6.2.1-1: bʱ dʱ dzʱ ɡʱ → p t c k
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : b?): {bʱ;dʱ;d͡zʱ;ɡʱ} > {p;t;c;k}
+{bʱ;dʱ;d͡zʱ;ɡʱ} > {p;t;c;k}
 $ IDX10.2.6.2.1-2: i → e / _k#
 i > e / __ k #
 $ IDX10.2.6.2.1-3: i → iə / _ŋ#
@@ -51,7 +51,7 @@ $ IDX10.2.6.2.1-23: p → f / #_
 p > f / # __
 $ IDX10.2.6.2.1-24: ə → ∅ / #_
 ə > ∅ / # __
-$ IDX10.2.6.2.1-25 UNCONVERTED (contains '”'): p k → f ɣ / V_V ! ”ə_V
+$ IDX10.2.6.2.1-25 UNCONVERTED (contains '!'): p k → f ɣ / V_V ! ”ə_V
 $ IDX10.2.6.2.1-26 UNCONVERTED (contains '”'): d → r / V_V “(irregular)”
 $ IDX10.2.6.2.1-27: dz → ɟ / V_V
 d͡z > ɟ / [+syl] __ [+syl]

@@ -20,15 +20,19 @@ e > i / # b __
 $ IDX6.1.1-5: e → i / p_r
 e > i / p __ r
 $ IDX6.1.1-6: e → i / #{s,ʃ,tsʼ}_{k(w),ʔ}
-$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): e > i / # {s;ʃ;t͡sʼ} __ {k ( w );ʔ}
+$   k(w) written as [+back,-voi,-cont,-cg] (per Clayton Marr, Dec 2026)
+e > i / # {s;ʃ;t͡sʼ} __ {[+back,-voi,-cont,-cg];ʔ}
 $ IDX6.1.1-7: e o → i u / #C_P
 {e;o} > {i;u} / # [-syl] __ [+lab,-syl]
 $ IDX6.1.1-8: e o → i u / #(ʔ)_C
 {e;o} > {i;u} / # ( ʔ ) __ [-syl]
-$ IDX6.1.1-9 UNCONVERTED (modifier without base: ʼ): e o → i u / #{k(ʼ),x}_{t(ʼ),tsʼ}
+$ IDX6.1.1-9: e o → i u / #{k(ʼ),x}_{t(ʼ),tsʼ}
+$   ejective mark defined (+cg) via -diacrit modifier-marks-reference.txt (README E14)
+$   k(ʼ), t(ʼ) expanded to {k;kʼ}, {t;tʼ}
+{e;o} > {i;u} / # {k;kʼ;x} __ {t;tʼ;t͡sʼ}
 $ IDX6.1.1-10 UNCONVERTED (contains '$'): e o → i u / #(ʔ)_C$
 $ IDX6.1.1-11: e o → i u / #P_{tsʼ,tʃʼ}
-$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): {e;o} > {i;u} / # [+lab,-syl] __ {t͡sʼ;t͡ʃʼ}
+{e;o} > {i;u} / # [+lab,-syl] __ {t͡sʼ;t͡ʃʼ}
 $ IDX6.1.1-12: a → o / #{z,dʒ}_P
 a > o / # {z;d͡ʒ} __ [+lab,-syl]
 $ IDX6.1.1-13 UNCONVERTED (optional element in output): e(ː) → i(ː) / #C[+sibilant]_{d,n,r}

@@ -21,7 +21,7 @@ $ IDX17.10.1-7: ʃ ʒ → ʂ ʐ
 $ IDX17.10.1-8 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): n → ɳ / R(V)_
 $ IDX17.10.1-9 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): t d(ʱ) n → ʈ ɖ(ʱ) ɳ / C̣_ ! _r
 $ IDX17.10.1-10 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): s t d(ʱ) n → ʂ ʈ ɖ(ʱ) ɳ / _C̣
-$ IDX17.10.1-11 UNCONVERTED (contains '”'): ls lt ld(ʱ) ln → ʂ ʈ ɖ(ʱ) ɳ / “disputed”
+$ IDX17.10.1-11 UNCONVERTED (contains '“'): ls lt ld(ʱ) ln → ʂ ʈ ɖ(ʱ) ɳ / “disputed”
 $ IDX17.10.1-12 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): s → ʂ / _V{ʂ,ʈ,ɖ(ʱ)}
 $ IDX17.10.1-13: ∅ → a / #_z
 ∅ > a / # __ z
@@ -33,13 +33,13 @@ $ IDX17.10.1-16: əː → eː
 əː > eː
 $ IDX17.10.1-17 UNCONVERTED (not exactly one arrow (chain or prose)): tʃ dʒ(ʱ) → tɕ dʑ(ʱ) → ɕ ɟ(ʱ)
 $ IDX17.10.1-18: tst dzdʱ → tː dʱː
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): {t͡s t;d͡z dʱ} > {tː;dʱː}
+{t͡s t;d͡z dʱ} > {tː;dʱː}
 $ IDX17.10.1-19: k → ∅ / #_t
 k > ∅ / # __ t
 $ IDX17.10.1-20: p → ∅ / #_st
 p > ∅ / # __ s t
 $ IDX17.10.1-21: ɟʱ → ɦ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): ɟʱ > ɦ
+ɟʱ > ɦ
 $ IDX17.10.1-22 UNCONVERTED (environment without exactly one _): dʱ → ɦ / (unclear environment)
 $ IDX17.10.1-23 UNCONVERTED (unequal numbers of inputs and outputs): bʱ → ɦ (very rare)
 $ IDX17.10.1-24 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Vm → Ṽ / _(#){s,ɕ}

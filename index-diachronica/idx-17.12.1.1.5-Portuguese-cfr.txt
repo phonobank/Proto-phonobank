@@ -21,16 +21,18 @@ $ IDX17.12.1.1.5-5 UNCONVERTED (contains '”'): V → ∅ / ”V%L(C)(C)V(C)# (
 $ IDX17.12.1.1.5-6 UNCONVERTED (# inside the environment): V → ∅ / _L(C)(C)V(C)# (irregular)
 $ IDX17.12.1.1.5-7 UNCONVERTED (contains '”'): V → ∅ ”V%s_t(C)V(C)# (irregular)
 $ IDX17.12.1.1.5-8: u → w / _V (between first and stressed syllables)
-u > w / __ [+syl] ( b e t w e e n f i r s t a n d s t r e s s e d s y l l a b l e s )
-$ IDX17.12.1.1.5-9 UNCONVERTED (contains '”'): w → u / _”V
+$   NOTE in the Index line, removed from the rule: (between first and stressed syllables)
+$ IDX17.12.1.1.5-8 UNCONVERTED (Index note limits where or how regularly the change applies): u → w / _V
+$ IDX17.12.1.1.5-9: w → u / _”V
+w > u / __ [+syl,+prim]
 $ IDX17.12.1.1.5-10: w → ∅ / _V
 w > ∅ / __ [+syl]
-$ IDX17.12.1.1.5-11 UNCONVERTED (contains '”'): au → a / _%”u
+$ IDX17.12.1.1.5-11 UNCONVERTED (contains '%'): au → a / _%”u
 $ IDX17.12.1.1.5-12: au → o
 a u > o
-$ IDX17.12.1.1.5-13 UNCONVERTED (contains '”'): e → iː / ”_%ɪː#
+$ IDX17.12.1.1.5-13 UNCONVERTED (contains '%'): e → iː / ”_%ɪː#
 $ IDX17.12.1.1.5-14 UNCONVERTED (environment without exactly one _): iː {i,eː} e → i e ɛ / stressed
-$ IDX17.12.1.1.5-15 UNCONVERTED (contains '”'): iː {i,e(ː)} → i e / _%”V
+$ IDX17.12.1.1.5-15 UNCONVERTED (contains '%'): iː {i,e(ː)} → i e / _%”V
 $ IDX17.12.1.1.5-16: iː → ∅ / {k,s}_#
 iː > ∅ / {k;s} __ #
 $ IDX17.12.1.1.5-17 UNCONVERTED (optional element outside the environment): {i(ː),e(ː),ae} → e / _#
@@ -39,18 +41,22 @@ uː > u
 $ IDX17.12.1.1.5-19: uiː → ui / _#
 u iː > u i / __ #
 $ IDX17.12.1.1.5-20 UNCONVERTED (environment without exactly one _): {u,oː} o → o ɔ / stressed
-$ IDX17.12.1.1.5-21 UNCONVERTED (contains '”'): {u,o(ː)} → o / _%”V
+$ IDX17.12.1.1.5-21 UNCONVERTED (contains '%'): {u,o(ː)} → o / _%”V
 $ IDX17.12.1.1.5-22 UNCONVERTED (not exactly one arrow (chain or prose)): {u(ː),o(ː)} → o → u / _#
 $ IDX17.12.1.1.5-23: aː oe → a e
 {aː;o e} > {a;e}
 $ IDX17.12.1.1.5-24 UNCONVERTED (environment without exactly one _): ae → ɛ / stressed
-$ IDX17.12.1.1.5-25 UNCONVERTED (contains '”'): ɛ ɔ → e o / _(”u)#
-$ IDX17.12.1.1.5-26 UNCONVERTED (not exactly one arrow (chain or prose)): {olt,okt} → ujt → ut
+$ IDX17.12.1.1.5-25: ɛ ɔ → e o / _(”u)#
+{ɛ;ɔ} > {e;o} / __ ( ˈu ) #
+$ IDX17.12.1.1.5-26: {olt,okt} → ujt → ut
+{o l t;o k t} > {u j t;u j t}
+u j t > u t
 $ IDX17.12.1.1.5-27: aɫ → o
 a ɫ > o
 $ IDX17.12.1.1.5-28: ɫ → w / V_Ca
 ɫ > w / [+syl] __ [-syl] a
-$ IDX17.12.1.1.5-29 UNCONVERTED (contains '”'): o → u / _(”V)
+$ IDX17.12.1.1.5-29: o → u / _(”V)
+o > u / __ ( [+syl,+prim] )
 $ IDX17.12.1.1.5-30: e → ∅ / el_#
 e > ∅ / e l __ #
 $ IDX17.12.1.1.5-31 UNCONVERTED (# inside the environment): V → a / _{n,r}(C)V(C)# (irregular)
@@ -60,7 +66,8 @@ $ IDX17.12.1.1.5-33: ɔ̃ → õ
 $ IDX17.12.1.1.5-34 UNCONVERTED (contains '!'): N → ∅ / V[+nas]_$C ! C = S
 $ IDX17.12.1.1.5-35 UNCONVERTED (contains '$'): V → V[+nas] / _N$V
 $ IDX17.12.1.1.5-36: V → V[+nas] / #N_ (rare)
-[+syl] > [+nas] / # [+nas,-syl] __ ( r a r e )
+$   NOTE in the Index line, removed from the rule: (rare)
+$ IDX17.12.1.1.5-36 UNCONVERTED (Index note limits where or how regularly the change applies): V → V[+nas] / #N_
 $ IDX17.12.1.1.5-37 UNCONVERTED (contains '$'): N → ∅ / V[+nas]_$V
 $ IDX17.12.1.1.5-38: {ã,ãe,õe} → ão / _#
 {ã;ã e;õ e} > {ã o;ã o;ã o} / __ #
@@ -73,18 +80,27 @@ $ IDX17.12.1.1.5-44 UNCONVERTED (contains '”'): e → o / _m”V (irregular)
 $ IDX17.12.1.1.5-45 UNCONVERTED (contains '”'): V → ∅ / _”V (irregular)
 $ IDX17.12.1.1.5-46: e → ∅ / {l,n,r,s,k}_#
 e > ∅ / {l;n;r;s;k} __ #
-$ IDX17.12.1.1.5-47 UNCONVERTED (contains '”'): e → ∅ / ”{i,e}_#
+$ IDX17.12.1.1.5-47 UNCONVERTED (stress mark before a disjunction or optional group): e → ∅ / ”{i,e}_#
 $ IDX17.12.1.1.5-48: e → i / _(C)(C)V(C)#
 e > i / __ ( [-syl] ) ( [-syl] ) [+syl] ( [-syl] ) #
 $ IDX17.12.1.1.5-49 UNCONVERTED (class letter U has no fixed definition): {e,i} → ∅ / {l,m,r}_ when between #U and U[+stress]
 $ IDX17.12.1.1.5-50 UNCONVERTED (class letter U has no fixed definition): {e,i} → ∅ / k_t when between #U and U[+stress]
 $ IDX17.12.1.1.5-51 UNCONVERTED (class letter U has no fixed definition): o → ∅ / _{r,l} when between #U and U[+tonic]
 $ NOTE (Index): “[I]f there are multiple vowels between the initial and tonic syllables, the vowel directly before the tonic is dropped”
-$ IDX17.12.1.1.5-52 UNCONVERTED (not exactly one arrow (chain or prose)): k → ts → s / #_{i,e}
+$ IDX17.12.1.1.5-52: k → ts → s / #_{i,e}
+k > t͡s / # __ {i;e}
+t͡s > s / # __ {i;e}
 $ IDX17.12.1.1.5-53: k → ɡ / #_{a,r} (rare)
-k > ɡ / # __ {a;r} ( r a r e )
-$ IDX17.12.1.1.5-54 UNCONVERTED (not exactly one arrow (chain or prose)): ɡ → ɡʲ → dʲ → dʒ → ʒ / #_{i,e}
-$ IDX17.12.1.1.5-55 UNCONVERTED (not exactly one arrow (chain or prose)): j → dʒ → ʒ / #_
+$   NOTE in the Index line, removed from the rule: (rare)
+$ IDX17.12.1.1.5-53 UNCONVERTED (Index note limits where or how regularly the change applies): k → ɡ / #_{a,r}
+$ IDX17.12.1.1.5-54: ɡ → ɡʲ → dʲ → dʒ → ʒ / #_{i,e}
+ɡ > ɡʲ / # __ {i;e}
+ɡʲ > dʲ / # __ {i;e}
+dʲ > d͡ʒ / # __ {i;e}
+d͡ʒ > ʒ / # __ {i;e}
+$ IDX17.12.1.1.5-55: j → dʒ → ʒ / #_
+j > d͡ʒ / # __
+d͡ʒ > ʒ / # __
 $ IDX17.12.1.1.5-56 UNCONVERTED (variable outcome {..} in output): pl → {ʃ,pr} / #_
 $ IDX17.12.1.1.5-57: l → r / b_
 l > r / b __
@@ -97,12 +113,16 @@ $ IDX17.12.1.1.5-61: s → ʃ / V_C[-voiced]V
 s > ʃ / [+syl] __ [-syl,-voi] [+syl]
 $ IDX17.12.1.1.5-62: s → ʒ / V_C[+voiced]V
 s > ʒ / [+syl] __ [-syl,+voi] [+syl]
-$ IDX17.12.1.1.5-63 UNCONVERTED (not exactly one arrow (chain or prose)): kl → kʎ → tʃ → ʃ / #_
+$ IDX17.12.1.1.5-63: kl → kʎ → tʃ → ʃ / #_
+k l > k ʎ / # __
+k ʎ > t͡ʃ / # __
+t͡ʃ > ʃ / # __
 $ IDX17.12.1.1.5-64: {kl,ɡl} → ʎ
 {k l;ɡ l} > {ʎ;ʎ}
 $ IDX17.12.1.1.5-65: ɡ → ∅ / #_l
 ɡ > ∅ / # __ l
-$ IDX17.12.1.1.5-66 UNCONVERTED (contains '”'): kʷ → kw / #_”a
+$ IDX17.12.1.1.5-66: kʷ → kw / #_”a
+kʷ > k w / # __ ˈa
 $ IDX17.12.1.1.5-67: kʷ ɡʷ → k ɡ / #_{i,e,o}
 {kʷ;ɡʷ} > {k;ɡ} / # __ {i;e;o}
 $ IDX17.12.1.1.5-68: kʷ → ɡ / V_{i,e}
@@ -134,15 +154,25 @@ k > ∅ / [+syl] n __ t [+syl]
 $ IDX17.12.1.1.5-82 UNCONVERTED (not exactly one arrow (chain or prose)): ks ɡn tj → ʃ ɲ {z,s} / V_V (tj → s is learned)
 $ IDX17.12.1.1.5-83: tj → s / C_V
 t j > s / [-syl] __ [+syl]
-$ IDX17.12.1.1.5-84 UNCONVERTED (not exactly one arrow (chain or prose)): dj → dʒ → ʒ / V_V
-$ IDX17.12.1.1.5-85 UNCONVERTED (not exactly one arrow (chain or prose)): dj → dz → ts → s / r_V
-$ IDX17.12.1.1.5-86 UNCONVERTED (not exactly one arrow (chain or prose)): ndj → nts → ns → ɲ / V_V
+$ IDX17.12.1.1.5-84: dj → dʒ → ʒ / V_V
+d j > d͡ʒ / [+syl] __ [+syl]
+d͡ʒ > ʒ / [+syl] __ [+syl]
+$ IDX17.12.1.1.5-85: dj → dz → ts → s / r_V
+d j > d͡z / r __ [+syl]
+d͡z > t͡s / r __ [+syl]
+t͡s > s / r __ [+syl]
+$ IDX17.12.1.1.5-86: ndj → nts → ns → ɲ / V_V
+n d j > n t͡s / [+syl] __ [+syl]
+n t͡s > n s / [+syl] __ [+syl]
+n s > ɲ / [+syl] __ [+syl]
 $ IDX17.12.1.1.5-87: sj → jʒ / V_V
 s j > j ʒ / [+syl] __ [+syl]
 $ IDX17.12.1.1.5-88: j → ∅ / i_ʒV
 j > ∅ / i __ ʒ [+syl]
 $ IDX17.12.1.1.5-89 UNCONVERTED (unequal numbers of inputs and outputs): sːj (m)nj lj rj → jʃ ɲʎ jr / V_V
-$ IDX17.12.1.1.5-90 UNCONVERTED (not exactly one arrow (chain or prose)): kj → ts → s / V_V
+$ IDX17.12.1.1.5-90: kj → ts → s / V_V
+k j > t͡s / [+syl] __ [+syl]
+t͡s > s / [+syl] __ [+syl]
 $ IDX17.12.1.1.5-91 UNCONVERTED (not exactly one arrow (chain or prose)): ɡj → {ʒ,j} / V_V (ɡj → j is learned)
 $ IDX17.12.1.1.5-92: pj {bj,vj} → jb jv / V_V
 {p j;b j;v j} > {j b;j v;j v} / [+syl] __ [+syl]
@@ -152,10 +182,12 @@ $ IDX17.12.1.1.5-95 UNCONVERTED (contains '!'): C → ∅ / C1_C2 ! C2 = L
 $ IDX17.12.1.1.5-96: k → j / _s#
 k > j / __ s #
 $ IDX17.12.1.1.5-97: f → v / V_V (irregular)
-f > v / [+syl] __ [+syl] ( i r r e g u l a r )
+$   NOTE in the Index line, removed from the rule: (irregular)
+$ IDX17.12.1.1.5-97 UNCONVERTED (Index note limits where or how regularly the change applies): f → v / V_V
 $ IDX17.12.1.1.5-98: s l → z ∅ / V_V
 {s;l} > {z;∅} / [+syl] __ [+syl]
-$ IDX17.12.1.1.5-99 UNCONVERTED (contains '”'): a → ∅ / ”ɔ_#
+$ IDX17.12.1.1.5-99: a → ∅ / ”ɔ_#
+a > ∅ / ˈɔ __ #
 $ IDX17.12.1.1.5-100: sk k → jʃ z / V_{i,e}
 {s k;k} > {j ʃ;z} / [+syl] __ {i;e}
 $ IDX17.12.1.1.5-101 UNCONVERTED (contains '!'): k → ɡ / V1_V2 ! V2 = ɔ
@@ -171,11 +203,14 @@ o > ∅ / __ ( [-syl] ) ( [-syl] ) [+syl] ( [-syl] ) #
 $ IDX17.12.1.1.5-107: e → j / {a,o,u}_
 e > j / {a;o;u} __
 $ IDX17.12.1.1.5-108: a → e / _j when stressed
-a > e / __ j w h e n s t r e s s e d
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+ˈa > ˈe / __ j
 $ IDX17.12.1.1.5-109: o → u / _ɲ when stressed
-o > u / __ ɲ w h e n s t r e s s e d
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+ˈo > ˈu / __ ɲ
 $ IDX17.12.1.1.5-110 UNCONVERTED (unequal numbers of inputs and outputs): V0V0 → V0 (irregular)
 $ IDX17.12.1.1.5-111: d → ∅ / V_V (in Portugal)
-d > ∅ / [+syl] __ [+syl] ( i n [+lab,-syl] o r t u g a l )
+$   NOTE in the Index line, removed from the rule: (in Portugal)
+$ IDX17.12.1.1.5-111 UNCONVERTED (Index note limits where or how regularly the change applies): d → ∅ / V_V
 
 ~Portuguese

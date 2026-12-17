@@ -21,8 +21,8 @@ $ IDX17.10.1.5-7 UNCONVERTED (contains '.'): t.ʂ t.ɕ → kʂ cʰː
 $ IDX17.10.1.5-8: cʰː → cʰ / C_
 cʰː > cʰ / [-syl] __
 $ IDX17.10.1.5-9: bzʱ → ps
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : z?): b zʱ > p s
+b zʱ > p s
 $ IDX17.10.1.5-10: {pʂ,cʂ,ɟʐʱ,ɡʐʱ} → kʂ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): {p ʂ;c ʂ;ɟ ʐʱ;ɡ ʐʱ} > {k ʂ;k ʂ;k ʂ;k ʂ}
+{p ʂ;c ʂ;ɟ ʐʱ;ɡ ʐʱ} > {k ʂ;k ʂ;k ʂ;k ʂ}
 
 ~Vedic-Sanskrit

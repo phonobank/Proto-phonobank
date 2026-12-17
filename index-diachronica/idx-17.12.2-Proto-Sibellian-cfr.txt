@@ -13,9 +13,11 @@ $ NOTE (Index): NB: This is likely incomplete.
 $ IDX17.12.2-1: t → f
 t > f
 $ IDX17.12.2-2: ḱ ɡ́ kʷ ɡʷ → k ɡ p b
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {ḱ;ɡ́;kʷ;ɡʷ} > {k;ɡ;p;b}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{c;ɟ;kʷ;ɡʷ} > {k;ɡ;p;b}
 $ IDX17.12.2-3: {ɡ́ʰ,x} {ɸ,θ,ɡʷʰ} → h f
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): {ɡ́ʰ;x;ɸ;θ;ɡʷʰ} > {h;h;f;f;f}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{ɟʰ;x;ɸ;θ;ɡʷʰ} > {h;h;f;f;f}
 $ IDX17.12.2-4: r̥ → er / _#
 r̥ > e r / __ #
 $ IDX17.12.2-5: eu → ou

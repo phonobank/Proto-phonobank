@@ -14,7 +14,9 @@ $ IDX10.3.10.1-2: p → ∅ / _#
 p > ∅ / __ #
 $ IDX10.3.10.1-3: k → ∅ / #_
 k > ∅ / # __
-$ IDX10.3.10.1-4 UNCONVERTED (contains '!'): r → l / ! _#
+$ IDX10.3.10.1-4: r → l / ! _#
+$   "! _#" (not word-final) encoded as "__ @" (@ = not a word boundary in DiaSim), per Clayton Marr
+r > l / __ @
 $ IDX10.3.10.1-5: pʷ bw mʷ → p b m
 {pʷ;b w;mʷ} > {p;b;m}
 $ IDX10.3.10.1-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): c *R → ∅ {l,∅}

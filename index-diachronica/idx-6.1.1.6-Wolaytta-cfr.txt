@@ -24,6 +24,7 @@ $ IDX6.1.1.6-9: ɲ → n
 $ IDX6.1.1.6-10: l → n / #_VN
 l > n / # __ [+syl] [+nas,-syl]
 $ IDX6.1.1.6-11: dʼ → tʼ / #_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʼ > tʼ / # __
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+dʼ > tʼ / # __
 
 ~Wolaytta

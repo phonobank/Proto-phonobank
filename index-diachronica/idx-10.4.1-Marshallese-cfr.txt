@@ -16,8 +16,9 @@ $ IDX10.4.1-2: V[+high] → ɘ / _C[-high]
 $ IDX10.4.1-3: V → ∅ / _#
 [+syl] > ∅ / __ #
 $ IDX10.4.1-4 UNCONVERTED (feature not mapped: [+mid]): V[+mid] → ɘ / _C[+high] when stressed
-$ IDX10.4.1-5 UNCONVERTED (contains '”'): V → ∅ / ”VC_
-$ IDX10.4.1-6 UNCONVERTED (contains '”'): V → ∅ / “in CV reduplications”
+$ IDX10.4.1-5: V → ∅ / ”VC_
+[+syl] > ∅ / [+syl,+prim] [-syl] __
+$ IDX10.4.1-6 UNCONVERTED (contains '“'): V → ∅ / “in CV reduplications”
 $ IDX10.4.1-7: a → ɜ / _wo
 a > ɜ / __ w o
 $ IDX10.4.1-8: f → ∅ / #_{C[-low],V[-low]}

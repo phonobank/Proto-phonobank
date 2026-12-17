@@ -9,7 +9,7 @@ $ Conversion conventions and executive decisions: README-index-diachronica.md in
 $ Rules: 20 in the Index; 4 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
 $ Order = the Index order (the Index does not always claim chronological order).
 $
-$ IDX6.2.2.1.7-1 UNCONVERTED (contains '”'): θ ð → t d / “usually in numbers or cases where a short vowel has been deleted and it’s in contact with another stop, e.g. CA/MSA kaˈθiːr → EA ktiːr”
+$ IDX6.2.2.1.7-1 UNCONVERTED (contains '“'): θ ð → t d / “usually in numbers or cases where a short vowel has been deleted and it’s in contact with another stop, e.g. CA/MSA kaˈθiːr → EA ktiːr”
 $ IDX6.2.2.1.7-2: θ ð → s z
 {θ;ð} > {s;z}
 $ IDX6.2.2.1.7-3 UNCONVERTED (unequal numbers of inputs and outputs): ðˤ → zˤ, occasionally tˤ
@@ -23,10 +23,13 @@ $ IDX6.2.2.1.7-9 UNCONVERTED (class letter in output (feature removal not expres
 $ IDX6.2.2.1.7-10 UNCONVERTED (class letter U has no fixed definition): V → Vː / C_CV in U[-stress]
 $ IDX6.2.2.1.7-11 UNCONVERTED (contains '+'/'-' outside feature brackets): V → Vː / _# + suffix
 $ IDX6.2.2.1.7-12: {i,u} → ∅ / VC_CV when unstressed (short only)
-{i;u} > {∅;∅} / [+syl] [-syl] __ [-syl] [+syl] w h e n u n s t r e s s e d ( s h o r t o n l y )
+$   NOTE in the Index line, removed from the rule: (short only)
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+{i;u} > {∅;∅} / [+syl] [-syl] __ [-syl] [+syl]
 $ NOTE (Index): Some other short-vowel deletions
 $ IDX6.2.2.1.7-13: ∅ → e / CVCC_CVCV (applies across word boundaries)
-∅ > e / [-syl] [+syl] [-syl] [-syl] __ [-syl] [+syl] [-syl] [+syl] ( a p p l i e s a c r o s s w o r d b o u n d a r i e s )
+$   NOTE in the Index line, removed from the rule: (applies across word boundaries)
+∅ > e / [-syl] [+syl] [-syl] [-syl] __ [-syl] [+syl] [-syl] [+syl]
 $ NOTE (Index): Resyllabification across word boundaries to prevent vowel-initial syllables r gains emphatic status except when next to i, and even then it’s becoming more common in that environment
 $ IDX6.2.2.1.7-14 UNCONVERTED (optional element in output): a(ː) → ɑ(ː) / near emphatics
 $ IDX6.2.2.1.7-15 UNCONVERTED (optional element in output): a(ː) → ɑ(ː) / if ɑ(ː) is elsewhere in the word

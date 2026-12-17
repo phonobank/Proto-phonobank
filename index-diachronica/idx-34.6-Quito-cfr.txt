@@ -12,15 +12,18 @@ $
 $ IDX34.6-1: q → h / {r,s}_
 q > h / {r;s} __
 $ IDX34.6-2: pʼ kʼ qʼ → p k q
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pʼ;kʼ;qʼ} > {p;k;q}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{pʼ;kʼ;qʼ} > {p;k;q}
 $ IDX34.6-3: p → b / m_
 p > b / m __
 $ IDX34.6-4: t(ʰ) → d / n_
 {tʰ;t} > {d;d} / n __
 $ IDX34.6-5: tʼ → tʰ / #_i
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): tʼ > tʰ / # __ i
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+tʼ > tʰ / # __ i
 $ IDX34.6-6: tʼ → t
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): tʼ > t
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+tʼ > t
 $ IDX34.6-7: k → ɡ / _#
 k > ɡ / __ #
 $ IDX34.6-8: k → ɡ / n_
@@ -28,8 +31,11 @@ k > ɡ / n __
 $ IDX34.6-9: k → ɡ / _{L,j}
 k > ɡ / __ {[+son,+cons,-nas,-syl];j}
 $ IDX34.6-10: kʼ → h / j_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): kʼ > h / j __
-$ IDX34.6-11 UNCONVERTED (contains '!'): ts → dz / ! #_
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+kʼ > h / j __
+$ IDX34.6-11: ts → dz / ! #_
+$   "! #_" (not word-initial) encoded as "@ __" (@ = not a word boundary in DiaSim), per Clayton Marr
+t͡s > d͡z / @ __
 $ IDX34.6-12: h → ∅ / ts_
 h > ∅ / t͡s __
 $ IDX34.6-13: tʃ → ʃ / _q
@@ -37,7 +43,8 @@ t͡ʃ > ʃ / __ q
 $ IDX34.6-14: tʃh → ʃ
 t͡ʃ h > ʃ
 $ IDX34.6-15: tʃʼ → tʃ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): t͡ʃʼ > t͡ʃ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡ʃʼ > t͡ʃ
 $ IDX34.6-16: ʈʂ → ʃ / _K
 ʈ͡ʂ > ʃ / __ [+cons,+hi,+back,-syl]
 $ IDX34.6-17: ʈʂ → tʃ / _V
@@ -45,7 +52,8 @@ $ IDX34.6-17: ʈʂ → tʃ / _V
 $ IDX34.6-18: ɸ → p / r_
 ɸ > p / r __
 $ IDX34.6-19: {ɸʼ,ɸh} → ɸ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): {ɸʼ;ɸ h} > {ɸ;ɸ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{ɸʼ;ɸ h} > {ɸ;ɸ}
 $ IDX34.6-20: ʂ → ʃ
 ʂ > ʃ
 $ IDX34.6-21 UNCONVERTED (unequal numbers of inputs and outputs): χ → h #_

@@ -12,7 +12,8 @@ $
 $ IDX41.5.1.9-1: C → ∅ / _#
 [-syl] > ∅ / __ #
 $ IDX41.5.1.9-2: {N,r} → ʔ / _C
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+nas,-syl];r} > {ʔ;ʔ} / __ [-syl]
+[+nas,-syl] > ʔ / __ [-syl]
+r > ʔ / __ [-syl]
 $ IDX41.5.1.9-3: ʔŋɡ ʔd → ŋk t
 {ʔ ŋ ɡ;ʔ d} > {ŋ k;t}
 

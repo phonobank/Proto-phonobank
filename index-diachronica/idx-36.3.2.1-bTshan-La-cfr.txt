@@ -11,14 +11,26 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ NOTE (Index): Initials:
 $ IDX36.3.2.1-1: p b çp çb sP rP Np Nb pr {br,pj} bj → pʰ p ʝb çp sp rpʰ mpʰ mb br pʰj pj
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {p;b;ç p;ç b;s [+lab,-syl];r [+lab,-syl];[+nas,-syl] p;[+nas,-syl] b;p r;b r;p j;b j} > {pʰ;p;ʝ b;ç p;s p;r pʰ;m pʰ;m b;b r;pʰ j;pʰ j;p j}
+p > pʰ
+b > p
+ç p > ʝ b
+ç b > ç p
+s [+lab,-syl] > s p
+r [+lab,-syl] > r pʰ
+[+nas,-syl] p > m pʰ
+[+nas,-syl] b > m b
+p r > b r
+b r > pʰ j
+p j > pʰ j
+b j > p j
 $ IDX36.3.2.1-2: P → p / l_
 [+lab,-syl] > p / l __
 $ IDX36.3.2.1-3 UNCONVERTED (class letter in output): t d Nt Nd st sd çT tr (ç)dr KT → tʰ t Ntʰ md zd st çtj trh (ç)tr kt
 $ IDX36.3.2.1-4 UNCONVERTED (class letter in output): k sk kr ɡ Pɡ sɡ Nɡ (s)ɡr çK rK Kç → kʰ zɡw dr Nɡ pk sk mk (s)kr çk rɡj ɡçkr
 $ IDX36.3.2.1-5 UNCONVERTED (optional element in output): (ʔ)kj (s)ɡj Nkj → (k)tç (s)kj Ndʒ
 $ IDX36.3.2.1-6: çr Nç → dr mkʰj
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {ç r;[+nas,-syl] ç} > {d r;m kʰ j}
+ç r > d r
+[+nas,-syl] ç > m kʰ j
 $ IDX36.3.2.1-7: K → ʔ / _s
 [+cons,+hi,+back,-syl] > ʔ / __ s
 $ IDX36.3.2.1-8: K → k / _ç

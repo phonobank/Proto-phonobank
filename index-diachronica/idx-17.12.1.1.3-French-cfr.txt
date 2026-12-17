@@ -23,9 +23,10 @@ $ IDX17.12.1.1.3-6: — m → n / _#  [— in the Index: belongs with the preced
 m > n / __ #
 $ IDX17.12.1.1.3-7: — u → ∅ / CC_V  [— in the Index: belongs with the preceding note]
 u > ∅ / [-syl] [-syl] __ [+syl]
-$ IDX17.12.1.1.3-8 UNCONVERTED (contains '”'): — w → ɡu / “from Germanic loanwords”
-$ IDX17.12.1.1.3-9 UNCONVERTED (contains '”'): — V → ”V / ”VSr_
-$ IDX17.12.1.1.3-10 UNCONVERTED (contains '”'): — V → ”V / _C*”{i,e}V
+$ IDX17.12.1.1.3-8 UNCONVERTED (contains '“'): — w → ɡu / “from Germanic loanwords”
+$ IDX17.12.1.1.3-9: — V → ”V / ”VSr_  [— in the Index: belongs with the preceding note]
+[+syl] > [+prim] / [+syl,+prim] [-son,-cont,-delrel] r __
+$ IDX17.12.1.1.3-10 UNCONVERTED (stress mark before a disjunction or optional group): — V → ”V / _C*”{i,e}V
 $ IDX17.12.1.1.3-11: — {i,e} → j / _V  [— in the Index: belongs with the preceding note]
 {i;e} > {j;j} / __ [+syl]
 $ NOTE (Index): Stressed vowels:
@@ -68,11 +69,13 @@ $ IDX17.12.1.1.3-33: dj → dʒ / r_
 d j > d͡ʒ / r __
 $ IDX17.12.1.1.3-34: d → ∅ / _j
 d > ∅ / __ j
-$ IDX17.12.1.1.3-35 UNCONVERTED (contains '”'): j → ∅ / V_”E
+$ IDX17.12.1.1.3-35: j → ∅ / V_”E
+j > ∅ / [+syl] __ [+syl,+front,+prim]
 $ IDX17.12.1.1.3-36: j tj → dʒ ts / #_
 {j;t j} > {d͡ʒ;t͡s} / # __
 $ IDX17.12.1.1.3-37: j → dʒ / V_V (rare)
-j > d͡ʒ / [+syl] __ [+syl] ( r a r e )
+$   NOTE in the Index line, removed from the rule: (rare)
+$ IDX17.12.1.1.3-37 UNCONVERTED (Index note limits where or how regularly the change applies): j → dʒ / V_V
 $ IDX17.12.1.1.3-38: ∅ → s / t_j
 ∅ > s / t __ j
 $ IDX17.12.1.1.3-39: t → s / s_j
@@ -128,10 +131,10 @@ $ IDX17.12.1.1.3-66: — ɡ → ∅ / _j  [— in the Index: belongs with the pr
 $ IDX17.12.1.1.3-67: — pj → tʃ  [— in the Index: belongs with the preceding note]
 p j > t͡ʃ
 $ IDX17.12.1.1.3-68: — {b,v}j → dʒ  [— in the Index: belongs with the preceding note]
-$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): {b;v} j > d͡ʒ
+{b j;v j} > {d͡ʒ;d͡ʒ}
 $ IDX17.12.1.1.3-69: — m{ɲ,j} → ndʒ  [— in the Index: belongs with the preceding note]
-$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): m {ɲ;j} > n d͡ʒ
-$ IDX17.12.1.1.3-70 UNCONVERTED (contains '”'): V”e → ”Vi
+{m ɲ;m j} > {n d͡ʒ;n d͡ʒ}
+$ IDX17.12.1.1.3-70 UNCONVERTED (class letter in output): V”e → ”Vi
 $ IDX17.12.1.1.3-71 UNCONVERTED (index digit): V0V0 → V0
 $ IDX17.12.1.1.3-72: ∅ → e / #_sC
 ∅ > e / # __ s [-syl]
@@ -142,7 +145,7 @@ $ IDX17.12.1.1.3-75: d → ∅ / _{z,ʒ}
 d > ∅ / __ {z;ʒ}
 $ IDX17.12.1.1.3-76: ɛ ɔ → iɛ uɛ / _{Cj,jC}
 {ɛ;ɔ} > {i ɛ;u ɛ} / __ {[-syl] j;j [-syl]}
-$ IDX17.12.1.1.3-77 UNCONVERTED (contains '”'): ∅ → j / {ʃ,ʒ,sj,zj}”{a,é}_ in U[+open]
+$ IDX17.12.1.1.3-77 UNCONVERTED (stress mark before a disjunction or optional group): ∅ → j / {ʃ,ʒ,sj,zj}”{a,é}_ in U[+open]
 $ IDX17.12.1.1.3-78: sːj zj rj → jsː jz jr
 {sː j;z j;r j} > {j sː;j z;j r}
 $ IDX17.12.1.1.3-79 UNCONVERTED (contains '?'): j → ∅ / s_ (sː_?)
@@ -152,7 +155,7 @@ $ IDX17.12.1.1.3-81: l → u / _{C,#}
 l > u / __ {[-syl];#}
 $ IDX17.12.1.1.3-82: l → ∅ / {i,u}_
 l > ∅ / {i;u} __
-$ IDX17.12.1.1.3-83 UNCONVERTED (contains '”'): {lːe,lːo} → u / {e,o}_# “[this is actually an analogical development, but it applies as regularly as a sound law]”
+$ IDX17.12.1.1.3-83 UNCONVERTED (contains '“'): {lːe,lːo} → u / {e,o}_# “[this is actually an analogical development, but it applies as regularly as a sound law]”
 $ IDX17.12.1.1.3-84: (ɛ)au → ɔ
 {ɛ a u;a u} > {ɔ;ɔ}
 $ IDX17.12.1.1.3-85 UNCONVERTED (environment without exactly one _): é → ɛi / in U[+open]
@@ -161,10 +164,10 @@ $ IDX17.12.1.1.3-87 UNCONVERTED (not exactly one arrow (chain or prose)): ó →
 $ IDX17.12.1.1.3-88: ó → ɔ / _N
 $ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : o?): ó > ɔ / __ [+nas,-syl]
 $ IDX17.12.1.1.3-89 UNCONVERTED (environment without exactly one _): ó → ou / in U[+closed]
-$ IDX17.12.1.1.3-90 UNCONVERTED (contains '”'): e → ə / #(C…)_(%…)” in U[+open]
-$ IDX17.12.1.1.3-91 UNCONVERTED (contains '”'): e → ɛ / #(C…)_(%…)” in U[+closed] or _V (?)
+$ IDX17.12.1.1.3-90 UNCONVERTED (contains '…'): e → ə / #(C…)_(%…)” in U[+open]
+$ IDX17.12.1.1.3-91 UNCONVERTED (contains '?'): e → ɛ / #(C…)_(%…)” in U[+closed] or _V (?)
 $ IDX17.12.1.1.3-92 UNCONVERTED (contains '”'): o → {ou,ɔ} “(the outcome fluctuates, but ɔ is often the result of analogy rather than strict sound change; always ou before another vowel)”
-$ IDX17.12.1.1.3-93 UNCONVERTED (contains '”'): a → ə / #{tʃ,dʒ}_(%…)” in U[+open]
+$ IDX17.12.1.1.3-93 UNCONVERTED (contains '…'): a → ə / #{tʃ,dʒ}_(%…)” in U[+open]
 $ IDX17.12.1.1.3-94 UNCONVERTED (contains '”'): a → ɛ / in U[+open] “(but a following ʎ creates a [closed] syllable)”
 $ IDX17.12.1.1.3-95: kʷ ɡʷ → k ɡ
 {kʷ;ɡʷ} > {k;ɡ}
@@ -195,7 +198,8 @@ $ IDX17.12.1.1.3-109: ai iɛɪ → ɛ i
 $ IDX17.12.1.1.3-110: ou ɛu u uɛi → u œ y yi
 {o u;ɛ u;u;u ɛ i} > {u;œ;y;y i}
 $ IDX17.12.1.1.3-111 UNCONVERTED (environment without exactly one _): {ei,ɔi} → oi / C[-nas]
-$ IDX17.12.1.1.3-112 UNCONVERTED (contains '”'): ɔ → u / _”V
+$ IDX17.12.1.1.3-112: ɔ → u / _”V
+ɔ > u / __ [+syl,+prim]
 $ IDX17.12.1.1.3-113 UNCONVERTED (contains '”'): V[-high] → ə → ∅ / _V “(except that a is kept before o)”
 $ IDX17.12.1.1.3-114: ɲ → in / _{C,#}
 ɲ > i n / __ {[-syl];#}
@@ -217,7 +221,9 @@ $ IDX17.12.1.1.3-122: j → ∅ / {ʃ,ʒ}_V[-nas]
 j > ∅ / {ʃ;ʒ} __ [+syl,-nas]
 $ IDX17.12.1.1.3-123: ʎ r → j ʁ
 {ʎ;r} > {j;ʁ}
-$ IDX17.12.1.1.3-124 UNCONVERTED (not exactly one arrow (chain or prose)): oi → wɛ → wa
+$ IDX17.12.1.1.3-124: oi → wɛ → wa
+o i > w ɛ
+w ɛ > w a
 $ IDX17.12.1.1.3-125 UNCONVERTED (unknown character 'ı'): oı̃ → wɛ̃
 $ NOTE (Index): “([pharazon has] omitted the loss of ə in various contexts, since it often resurfaces)”
 

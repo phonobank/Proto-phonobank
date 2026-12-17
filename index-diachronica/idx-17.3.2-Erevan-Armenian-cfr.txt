@@ -35,7 +35,7 @@ $ IDX17.3.2-15 UNCONVERTED (contains '?'): ɡ́ → ts (?)
 $ IDX17.3.2-16: b d ɡ(ʷ) → p t k
 {b;d;ɡʷ;ɡ} > {p;t;k;k}
 $ IDX17.3.2-17: ɡʷʱ → ɡʱ / #_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ???): ɡʷʱ > ɡʱ / # __
+ɡʷʱ > ɡʱ / # __
 $ IDX17.3.2-18 UNCONVERTED (variable outcome {..} in output): bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → {w,v} d z ɡ ʒ
 $ IDX17.3.2-19: j → w / _o
 j > w / __ o

@@ -17,7 +17,8 @@ t͡sʷː > t͡sʲʷː
 $ IDX12.2.1.2-4 UNCONVERTED (contains '~'): qː~χ qʷː~qχʷ → qː qʷː
 $ IDX12.2.1.2-5 UNCONVERTED (contains '~'): tsʷʼ~ʃʷʼ → ɕʷʼ~ʃʷʼ
 $ IDX12.2.1.2-6: tɬʼ → ɬʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): t ɬʼ > ɬʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t ɬʼ > ɬʼ
 $ IDX12.2.1.2-7 UNCONVERTED (contains '~'): sʼ ʃʼ~ɕʼ → tsʼ ʃʼ
 
 ~Bzhedug-Adyghe

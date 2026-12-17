@@ -14,7 +14,8 @@ b > m
 $ IDX39.3-2: s → ɬ
 s > ɬ
 $ IDX39.3-3: ts tsʰ tsʼ dz → tʃ s tʃʼ j
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): {t͡s;t͡sʰ;t͡sʼ;d͡z} > {t͡ʃ;s;t͡ʃʼ;j}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡s;t͡sʰ;t͡sʼ;d͡z} > {t͡ʃ;s;t͡ʃʼ;j}
 $ IDX39.3-4: d → l / _V[-nas]
 d > l / __ [+syl,-nas]
 $ IDX39.3-5: d → n / _V[+nas]

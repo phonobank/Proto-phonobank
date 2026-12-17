@@ -18,7 +18,9 @@ $ IDX36.3.2.2.6-3: çb → ʂp
 ç b > ʂ p
 $ IDX36.3.2.2.6-4 UNCONVERTED (contains '.'): Nb → p.
 $ IDX36.3.2.2.6-5: d(r) çT → t ʃt
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {d r;d;ç [-son,-cont,-delrel,-voi]} > {t;t;ʃ t}
+d r > t
+d > t
+ç [-son,-cont,-delrel,-voi] > ʃ t
 $ IDX36.3.2.2.6-6 UNCONVERTED (contains '.'): k {sɡ,çK} Nɡ rK → k. sk mɡ nk
 $ IDX36.3.2.2.6-7 UNCONVERTED (contains '.'): kj → tʃ.
 $ IDX36.3.2.2.6-8: z → ts / r_

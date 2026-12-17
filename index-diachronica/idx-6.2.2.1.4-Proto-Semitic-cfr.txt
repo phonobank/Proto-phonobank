@@ -18,7 +18,8 @@ $ IDX6.2.2.1.4-4 UNCONVERTED (class letter H has no fixed definition): ɣ → ɡ
 $ IDX6.2.2.1.4-5: ɣ(w) → ɡ / #_Vx
 {ɣ w;ɣ} > {ɡ;ɡ} / # __ [+syl] x
 $ IDX6.2.2.1.4-6: kʼ(w) → k / #dlV_
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k?): {kʼ w;kʼ} > {k;k} / # d l [+syl] __
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{kʼ w;kʼ} > {k;k} / # d l [+syl] __
 $ IDX6.2.2.1.4-7: w → ∅ / _C
 w > ∅ / __ [-syl]
 $ IDX6.2.2.1.4-8: ʔ → ʕ / #K_r#

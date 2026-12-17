@@ -19,7 +19,7 @@ $ IDX7.15-3: {θ,s,h,ʔ} → ∅ / _{p,t,tʃ,k}
 $ IDX7.15-4: θ → r
 θ > r
 $ IDX7.15-5: {ʔ,h}{s,r} → s
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : h}): {ʔ;h} {s;r} > s
+{ʔ s;ʔ r;h s;h r} > {s;s;s;s}
 $ IDX7.15-6: {ʔ,h} → ∅ / _ʃ
 {ʔ;h} > {∅;∅} / __ ʃ
 $ IDX7.15-7: {n,r} → ∅ / _r

@@ -14,15 +14,19 @@ $ IDX37.2.6-1 UNCONVERTED (variable outcome {..} in output): p → {p,b,m,w} / _
 $ IDX37.2.6-2: w → ∅ / _t
 w > ∅ / __ t
 $ IDX37.2.6-3 UNCONVERTED (environment without exactly one _): t tʲ s → d ʒ z / in U[-stress]
-$ IDX37.2.6-4 UNCONVERTED (contains '”'): tʲ → ʃ / in ”U
-$ IDX37.2.6-5 UNCONVERTED (contains '”'): k → ɡ / ”V_
+$ IDX37.2.6-4 UNCONVERTED (environment without exactly one _): tʲ → ʃ / in ”U
+$ IDX37.2.6-5: k → ɡ / ”V_
+k > ɡ / [+syl,+prim] __
 $ IDX37.2.6-6: s → z / V_V
 s > z / [+syl] __ [+syl]
-$ IDX37.2.6-7 UNCONVERTED (contains '”'): L Lʲ → {ð,j} ʒ / _”V
-$ IDX37.2.6-8 UNCONVERTED (contains '”'): L → d / ”V_
+$ IDX37.2.6-7 UNCONVERTED (variable outcome {..} in output): L Lʲ → {ð,j} ʒ / _”V
+$ IDX37.2.6-8: L → d / ”V_
+[+son,+cons,-nas,-syl] > d / [+syl,+prim] __
 $ IDX37.2.6-9 UNCONVERTED (unequal numbers of inputs and outputs): w → β (sporadic, allophonic)
 $ IDX37.2.6-10 UNCONVERTED (contains '”'): u → i / in ”U (sporadic)
 $ IDX37.2.6-11 UNCONVERTED (unequal numbers of inputs and outputs): k → ∅ #t_ (in morphemes)
-$ IDX37.2.6-12 UNCONVERTED (environment without exactly one _): tk → ɡ / when medial
+$ IDX37.2.6-12: tk → ɡ / when medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t k > ɡ / @ __ @
 
 ~Proto-Dhegiha

@@ -10,8 +10,11 @@ $ Rules: 4 in the Index; 3 converted to DiaSim rules; 1 kept as UNCONVERTED comm
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX12.1.4-1: tʃʷ tʃʷʼ dʒʷ → pʼ f v
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t????): {t͡ʃʷ;t͡ʃʷʼ;d͡ʒʷ} > {pʼ;f;v}
-$ IDX12.1.4-2 UNCONVERTED (contains '”'): ”Vʕ ʕ”V → ”aa a”a
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡ʃʷ;t͡ʃʷʼ;d͡ʒʷ} > {pʼ;f;v}
+$ IDX12.1.4-2: ”Vʕ ʕ”V → ”aa a”a
+[+syl,+prim] ʕ > ˈa a
+ʕ [+syl,+prim] > a ˈa
 $ IDX12.1.4-3: ʕʷ → ɥ
 ʕʷ > ɥ
 $ IDX12.1.4-4: q qʷ → χˤ χˤʷ

@@ -9,10 +9,12 @@ $ Conversion conventions and executive decisions: README-index-diachronica.md in
 $ Rules: 18 in the Index; 9 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
 $ Order = the Index order (the Index does not always claim chronological order).
 $
-$ IDX17.7.2.1.3-1 UNCONVERTED (contains '”'): Vː → V[-long] / _C{ː,C} ! _st{#,V} or when preceding a cluster which had triggered a vowel to become long in Old English; the book gives “Christ” vs. “Christmas” as an example
+$ IDX17.7.2.1.3-1 UNCONVERTED (contains '“'): Vː → V[-long] / _C{ː,C} ! _st{#,V} or when preceding a cluster which had triggered a vowel to become long in Old English; the book gives “Christ” vs. “Christmas” as an example
 $ IDX17.7.2.1.3-2: eɑ eːɑ eo eːo → ɑ ɛː e eː
 {e ɑ;eː ɑ;e o;eː o} > {ɑ;ɛː;e;eː}
-$ IDX17.7.2.1.3-3 UNCONVERTED (not exactly one arrow (chain or prose)): æj → aj → ej
+$ IDX17.7.2.1.3-3: æj → aj → ej
+æ j > a j
+a j > e j
 $ IDX17.7.2.1.3-4 UNCONVERTED (optional element outside the environment): {æːj,e(ː)j} → ej
 $ IDX17.7.2.1.3-5: ɑɣ → ɑw
 ɑ ɣ > ɑ w
@@ -35,6 +37,8 @@ $ IDX17.7.2.1.3-16: ɣ → ɡ / #_
 ɣ > ɡ / # __
 $ IDX17.7.2.1.3-17: ɣ → w / C_V
 ɣ > w / [-syl] __ [+syl]
-$ IDX17.7.2.1.3-18 UNCONVERTED (not exactly one arrow (chain or prose)): {e,ɑ,o} → ə → ∅ / _#
+$ IDX17.7.2.1.3-18: {e,ɑ,o} → ə → ∅ / _#
+{e;ɑ;o} > {ə;ə;ə} / __ #
+ə > ∅ / __ #
 
 ~Midlands-Middle-English

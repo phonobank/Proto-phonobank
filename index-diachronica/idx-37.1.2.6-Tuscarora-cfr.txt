@@ -16,10 +16,11 @@ t h s > t͡ʃ
 $ IDX37.1.2.6-3: j → ∅ / tʃ_
 j > ∅ / t͡ʃ __
 $ IDX37.1.2.6-4 UNCONVERTED (modifier without base: ˀ): t → ˀt
-$ IDX37.1.2.6-5 UNCONVERTED (contains '”'): ”V → ”Vː / _n in “penultimate syllables only”
+$ IDX37.1.2.6-5 UNCONVERTED (contains '“'): ”V → ”Vː / _n in “penultimate syllables only”
 $ IDX37.1.2.6-6 UNCONVERTED (contains '!'): n → t / ! _{h,kʷ,V[+nas]}
 $ IDX37.1.2.6-7 UNCONVERTED (contains '”'): ”V → ”Vː / _{k(ʷ),(ˀ)t}{s,R,H} (“penultimate syllables only”)
-$ IDX37.1.2.6-8 UNCONVERTED (contains '”'): ”V → ”Vː / _RR
+$ IDX37.1.2.6-8: ”V → ”Vː / _RR
+[+syl,+prim] > [+long] / __ [+son,-syl] [+son,-syl]
 $ IDX37.1.2.6-9 UNCONVERTED (optional element outside the environment): {ẽ(ː),õ(ː)} → ə̃(ː)
 $ IDX37.1.2.6-10: ts → θ
 t͡s > θ
@@ -46,8 +47,8 @@ $ IDX37.1.2.6-23: ∅ → t / hs_r
 $ IDX37.1.2.6-24 UNCONVERTED (modifier without base: ː): ∅ → j / k_e(ː)
 $ NOTE (Index): r becomes a trill
 $ IDX37.1.2.6-25 UNCONVERTED (optional element in output): e(ː) → ɛ(ː)
-$ IDX37.1.2.6-26 UNCONVERTED (contains '”'): ə̃(ː) → ɨ̃(ː) / ! “when both short and stressed”
-$ IDX37.1.2.6-27 UNCONVERTED (contains '”'): a(ː) o(ː) → ɔ(ː) u(ː) / ! “when both short and unstressed”
+$ IDX37.1.2.6-26 UNCONVERTED (contains '“'): ə̃(ː) → ɨ̃(ː) / ! “when both short and stressed”
+$ IDX37.1.2.6-27 UNCONVERTED (contains '“'): a(ː) o(ː) → ɔ(ː) u(ː) / ! “when both short and unstressed”
 $ IDX37.1.2.6-28 UNCONVERTED (optional element in output): t k(ʷ) → d ɡ(ʷ) / _{V,R}
 $ IDX37.1.2.6-29: n r w j → n̥ r̥ w̥ j̊ / _{#,O}
 {n;r;w;j} > {n̥;r̥;w̥;j̊} / __ {#;[-son]}

@@ -10,15 +10,18 @@ $ Rules: 10 in the Index; 3 converted to DiaSim rules; 7 kept as UNCONVERTED com
 $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX17.7.2.1.11-1: pVn tVn kVn → ʔm̩ ʔn̩ ʔŋ̩ / _#
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {p [+syl] n;t [+syl] n;k [+syl] n} > {ʔ m̩;ʔ n̩;ʔ ŋ̩} / __ #
+p [+syl] n > ʔ m̩ / __ #
+t [+syl] n > ʔ n̩ / __ #
+$ DIASIM-REJECTED (Tried to parse illegitimate phone symbol : ??): k [+syl] n > ʔ ŋ̩ / __ #
 $ IDX17.7.2.1.11-2 UNCONVERTED (contains '”'): V → Ṽː / _nC “(works across word boundaries)”
 $ IDX17.7.2.1.11-3: n → ∅ / V_C (in words of more than one syllable)
-n > ∅ / [+syl] __ [-syl] ( i n w o r d s o f m o r e t h a n o n e s y l l a b l e )
+$   NOTE in the Index line, removed from the rule: (in words of more than one syllable)
+$ IDX17.7.2.1.11-3 UNCONVERTED (Index note limits where or how regularly the change applies): n → ∅ / V_C
 $ IDX17.7.2.1.11-4 UNCONVERTED (contains '”'): k → ç / V_# ! _C “(sometimes)”; “(except when phonemic)”
 $ IDX17.7.2.1.11-5 UNCONVERTED (contains '”'): ɡ → ʝ / V_# ! _C “(most times)”
 $ IDX17.7.2.1.11-6 UNCONVERTED (contains '!'): p b → ɸ β / {#,V}_ ! _C
 $ IDX17.7.2.1.11-7 UNCONVERTED (unknown character 'Ṽ'): V → Ṽ / N_
-$ IDX17.7.2.1.11-8 UNCONVERTED (contains '”'): n → ∅ / V_V# “in some disyllabic words”
+$ IDX17.7.2.1.11-8 UNCONVERTED (contains '“'): n → ∅ / V_V# “in some disyllabic words”
 $ IDX17.7.2.1.11-9: l → ʟ
 l > ʟ
 $ IDX17.7.2.1.11-10 UNCONVERTED (contains '!'): ʟ → ʊ / {a,ɛ}_, typically ! _V

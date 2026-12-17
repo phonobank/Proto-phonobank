@@ -12,9 +12,10 @@ $
 $ IDX17.7.3-1: wi → u / Ci_C
 w i > u / [-syl] i __ [-syl]
 $ IDX17.7.3-2: Eβu Eβo → juː joː
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {[+syl,+front] β u;[+syl,+front] β o} > {j uː;j oː}
+[+syl,+front] β u > j uː
+[+syl,+front] β o > j oː
 $ IDX17.7.3-3: aβ{u,o} → au
-$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): a β {u;o} > a u
+{a β u;a β o} > {a u;a u}
 $ IDX17.7.3-4: β → ∅ / V_B
 β > ∅ / [+syl] __ [+syl,+back]
 $ IDX17.7.3-5 UNCONVERTED (modifier without base: ː): {æ,e}ː(w(a)) → aː
@@ -36,7 +37,20 @@ w > ∅ / __ w
 $ IDX17.7.3-17: j → ∅ / _i
 j > ∅ / __ i
 $ IDX17.7.3-18: o(u) {ɔ,ɑ,au,ai,æ} {ja,jE,æ(i),e(i),y} → u a i
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {o u;o;ɔ;ɑ;a u;a i;æ;j a;j [+syl,+front];æ i;æ;e i;e;y} > {u;u;a;a;a;a;a;i;i;i;i;i;i;i}
+o u > u
+o > u
+ɔ > a
+ɑ > a
+a u > a
+a i > a
+æ > a
+j a > i
+j [+syl,+front] > i
+æ i > i
+æ > i
+e i > i
+e > i
+y > i
 $ IDX17.7.3-19 UNCONVERTED (contains '!'): Vː → V[- long] / ! #U, U#
 
 ~Proto-Norse

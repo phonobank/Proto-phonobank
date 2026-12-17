@@ -9,7 +9,10 @@ $ Conversion conventions and executive decisions: README-index-diachronica.md in
 $ Rules: 5 in the Index; 0 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
 $ Order = the Index order (the Index does not always claim chronological order).
 $
-$ IDX13.4-1 UNCONVERTED (modifier without base: ʼ): Sʼ → ʔ
+$ IDX13.4-1: Sʼ → ʔ
+$   ejective mark defined (+cg) via -diacrit modifier-marks-reference.txt (README E14)
+$   S (plosive, E2) + ʼ written as [-son,-cont,-delrel,+cg]
+[-son,-cont,-delrel,+cg] > ʔ
 $ IDX13.4-2 UNCONVERTED (unequal numbers of inputs and outputs): q k → {q,k} {k(ʃ),tʲ} (allophonic)
 $ IDX13.4-3 UNCONVERTED (unequal numbers of inputs and outputs): {ˀm,ˀn} → {∅,ʔ} (the former is more likely)
 $ IDX13.4-4 UNCONVERTED (unequal numbers of inputs and outputs): ˀw → w (may have remained glottalized)

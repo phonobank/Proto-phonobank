@@ -11,11 +11,13 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ IDX21.2.2.3-1 UNCONVERTED (contains '~'): p → p~h
 $ IDX21.2.2.3-2: b C → ∅ d / _#
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {b;[-syl]} > {∅;d} / __ #
+b > ∅ / __ #
+[-syl] > d / __ #
 $ IDX21.2.2.3-3: diV → dz
 d i [+syl] > d͡z
 $ IDX21.2.2.3-4: iC uC → î û / _{C,#}
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {i [-syl];u [-syl]} > {î;û} / __ {[-syl];#}
+$ DIASIM-REJECTED (Tried to parse illegitimate phone symbol : i?): i [-syl] > î / __ {[-syl];#}
+$ DIASIM-REJECTED (Tried to parse illegitimate phone symbol : u?): u [-syl] > û / __ {[-syl];#}
 $ IDX21.2.2.3-5 UNCONVERTED (not exactly one arrow (chain or prose)): ∅ → dz → î_V
 $ IDX21.2.2.3-6 UNCONVERTED (contains '~'): iC → iC~i / _{C,#} (not sure how this plays in with the change mentioned earlier about extra-high vowels; I must have misread something)
 

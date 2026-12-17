@@ -15,9 +15,12 @@ $ IDX15.1-2: u → a / a_
 u > a / a __
 $ IDX15.1-3: p → h / #_
 p > h / # __
-$ IDX15.1-4 UNCONVERTED (environment without exactly one _): v → m / medial
+$ IDX15.1-4: v → m / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+v > m / @ __ @
 $ IDX15.1-5: v → w / a_a (in eastern dialects)
-v > w / a __ a ( i n e a s t e r n d i a l e c t͡s )
+$   NOTE in the Index line, removed from the rule: (in eastern dialects)
+$ IDX15.1-5 UNCONVERTED (Index note limits where or how regularly the change applies): v → w / a_a
 $ IDX15.1-6: {t,ð} → n / _#
 {t;ð} > {n;n} / __ #
 $ IDX15.1-7 UNCONVERTED (environment without exactly one _): ð → t / else
@@ -25,20 +28,29 @@ $ IDX15.1-8: ∅ → t / #_s
 ∅ > t / # __ s
 $ IDX15.1-9: z → s / #_
 z > s / # __
-$ IDX15.1-10 UNCONVERTED (environment without exactly one _): z → ð / medial
+$ IDX15.1-10: z → ð / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+z > ð / @ __ @
 $ IDX15.1-11: l̥ → l
 l̥ > l
 $ IDX15.1-12: m → w / #_
 m > w / # __
 $ IDX15.1-13 UNCONVERTED (contains '”'): n → t / #_ (except, maybe, “in exclamations”)
-$ IDX15.1-14: dʒ → ð / i_ (in eastern and central dialects)
-d͡ʒ > ð / i __ ( i n e a s t e r n a n d c e n t r a l d i a l e c t͡s )
-$ IDX15.1-15: dʒ → ð / u_a (in eastern dialects)
-d͡ʒ > ð / u __ a ( i n e a s t e r n d i a l e c t͡s )
+
+
 $ IDX15.1-16: i →∅ / #_{z,dʒ}
 i > ∅ / # __ {z;d͡ʒ}
-$ IDX15.1-17 UNCONVERTED (contains '”'): ə → ∅ / #_, “under certain conditions not yet discovered”
+$ IDX15.1-17 UNCONVERTED (contains '“'): ə → ∅ / #_, “under certain conditions not yet discovered”
 $ NOTE (Index): Deletion of medial vowels as per stress rules, “mostly affecting vowels before the accented syllable”
 $ IDX15.1-18 UNCONVERTED (index digit): nV1nV2 → nV2nV2
 
 ~Proto-Aleut
+
+$ IDX15.1-14: dʒ → ð / i_ (in eastern and central dialects)
+$   NOTE in the Index line, removed from the rule: (in eastern and central dialects)
+$ d͡ʒ → ð / i __
+	$ suppressed -- limited to eastern and central dialects.
+
+$ IDX15.1-15: dʒ → ð / u_a (in eastern dialects)
+$ d͡ʒ > ð / u __ a
+	$ suppressed-- limited to eastern dialects 

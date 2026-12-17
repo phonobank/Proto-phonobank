@@ -11,7 +11,7 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ NOTE (Index): “Laryngeal rules (the ones common to all branches except Anatolian)”
 $ IDX17.5.1-1 UNCONVERTED (modifier without base: ʷ): Kʷ → K
-$ IDX17.5.1-2 UNCONVERTED (contains '”'): “The PIE rules for the voicing of s → z, as in [nizdos] for *nisdos, are assumed to apply”
+$ IDX17.5.1-2 UNCONVERTED (contains '“'): “The PIE rules for the voicing of s → z, as in [nizdos] for *nisdos, are assumed to apply”
 $ IDX17.5.1-3 UNCONVERTED (modifier without base: ʱ): Cʱ → C
 $ IDX17.5.1-4 UNCONVERTED (contains '!'): eː → iː / ! _{i,u}
 $ NOTE (Index): Obstruent clusters assimilate in voicing to that of the final obstruent
@@ -37,9 +37,9 @@ $ IDX17.5.1-16: ɡʷ → ɡ
 $ IDX17.5.1-17 UNCONVERTED (contains '”'): p t k kʷ b d ɡ m n l r s → f θ x xʷ v ð ɣ M N L R h / V(#)_{R,V} (“We don’t know the exact values of lenited /m n l r/. We can guess that lenited m became a nasalized labial continuant of some sort, but beyond that, we don’t know.”)
 $ IDX17.5.1-18: k → x / V_t
 k > x / [+syl] __ t
-$ IDX17.5.1-19 UNCONVERTED (contains '”'): m → n / V_#; “[i]t is thought that the vowel needs to be unstressed, but this is not certain”
-$ IDX17.5.1-20 UNCONVERTED (contains '”'): Vː → V / _N#; “[i]t is thought that the long vowel probably needed to be unstressed- again, this is uncertain”
-$ IDX17.5.1-21 UNCONVERTED (contains '”'): p t k kʷ b d ɡ ∅ → b d ɡ ɡʷ mb nd ŋɡ n / n#_”V
+$ IDX17.5.1-19 UNCONVERTED (contains '“'): m → n / V_#; “[i]t is thought that the vowel needs to be unstressed, but this is not certain”
+$ IDX17.5.1-20 UNCONVERTED (contains '“'): Vː → V / _N#; “[i]t is thought that the long vowel probably needed to be unstressed- again, this is uncertain”
+$ IDX17.5.1-21 UNCONVERTED (# inside the environment): p t k kʷ b d ɡ ∅ → b d ɡ ɡʷ mb nd ŋɡ n / n#_”V
 $ IDX17.5.1-22 UNCONVERTED (contains '…'): oː → uː / _(C…)#
 $ IDX17.5.1-23: oːi → uː / _#
 oː i > uː / __ #
@@ -60,7 +60,7 @@ $ NOTE (Index): For the following: “The book says nothing about length in the 
 $ IDX17.5.1-34: — n → ∅ / {i,o,u}_{p,t,k,s}  [— in the Index: belongs with the preceding note]
 n > ∅ / {i;o;u} __ {p;t;k;s}
 $ IDX17.5.1-35: — {a,e}n → eː / _{p t k s}  [— in the Index: belongs with the preceding note]
-$ DIASIM-REJECTED (Error: disjunction opener found but disjunction delimiter not found): {a;e} n > eː / __ {p t k s}
+{a n;e n} > {eː;eː} / __ {p;t;k;s}
 $ IDX17.5.1-36: w → f / #_
 w > f / # __
 $ IDX17.5.1-37: w → ∅ / {#,C}C_
@@ -82,13 +82,13 @@ $ IDX17.5.1-46 UNCONVERTED (contains '?'): — {l,h}l {l,h}r l{p,s,n} r{p,s} ln 
 $ IDX17.5.1-47: — Cː → C[-long]  [— in the Index: belongs with the preceding note]
 [-syl,+long] > [-long]
 $ IDX17.5.1-48 UNCONVERTED (contains '!'): V → ∅ / C_# when unstressed ! C = j
-$ IDX17.5.1-49 UNCONVERTED (contains '”'): C(…C) → ∅ / _# ! /l r/ and clusters containing them; “[t]his remained a phonologically conditioned rule in OIr”
+$ IDX17.5.1-49 UNCONVERTED (contains '“'): C(…C) → ∅ / _# ! /l r/ and clusters containing them; “[t]his remained a phonologically conditioned rule in OIr”
 $ IDX17.5.1-50: {au,eu,ou} → oː
 {a u;e u;o u} > {oː;oː;oː}
 $ IDX17.5.1-51: ei → eː
 e i > eː
 $ IDX17.5.1-52 UNCONVERTED (feature bracket without a phone): oː → ua / _[anything], when stressed
-$ IDX17.5.1-53 UNCONVERTED (contains '”'): eː → ia / _{#,Cʲ} when stressed; “ai and oi remain, but are written as <ae ai oe oi> seemingly randomly”
+$ IDX17.5.1-53 UNCONVERTED (contains '“'): eː → ia / _{#,Cʲ} when stressed; “ai and oi remain, but are written as <ae ai oe oi> seemingly randomly”
 $ IDX17.5.1-54: j → ∅
 j > ∅
 $ NOTE (Index): The second and third rule below “may well have been for the most part optional”; every one of the three “only applies to unstressed vowels” and “remained as a phonologically conditioned rule”:
@@ -97,8 +97,8 @@ $ IDX17.5.1-55: — Vː → V[-long]  [— in the Index: belongs with the preced
 $ IDX17.5.1-56: — a → e / _#  [— in the Index: belongs with the preceding note]
 a > e / __ #
 $ IDX17.5.1-57 UNCONVERTED (feature bracket without a phone): — {e,o} → a / _[anything]
-$ IDX17.5.1-58 UNCONVERTED (contains '”'): V → Vː / _#, when stressed; “[t]his remained as a phonologically conditioned rule in OIr”
-$ IDX17.5.1-59 UNCONVERTED (contains '”'): VOR → VːR; “this is a tad unclear, because in some instances it didn’t seem to apply”
+$ IDX17.5.1-58 UNCONVERTED (contains '“'): V → Vː / _#, when stressed; “[t]his remained as a phonologically conditioned rule in OIr”
+$ IDX17.5.1-59 UNCONVERTED (contains '“'): VOR → VːR; “this is a tad unclear, because in some instances it didn’t seem to apply”
 $ IDX17.5.1-60 UNCONVERTED (contains '”'): V → ∅ / #UU(_)U(U(_)U) / unstressed; this “remained as a phonologically conditioned rule in OIr”; “[t]hat’s a little unclear, so let me try and enumerate: in words of more than three syllables, every other vowel (only the even ones) dropped, if it’s unstressed. In some words, syncope didn’t apply because it would create an unwieldy consonant cluster: so PIE *komaktyom → OIr cumachte, not *cumchte”
 
 ~Old-Irish

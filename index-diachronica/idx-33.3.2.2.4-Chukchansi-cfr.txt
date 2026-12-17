@@ -11,8 +11,10 @@ $ Order = the Index order (the Index does not always claim chronological order).
 $
 $ NOTE (Index): /s ʃ ʂ/ may be a single alternating phoneme
 $ IDX33.3.2.2.4-1: ʈ ʈʰ ʈʼ → tʃ tʃʰ tʃʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): {ʈ;ʈʰ;ʈʼ} > {t͡ʃ;t͡ʃʰ;t͡ʃʼ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{ʈ;ʈʰ;ʈʼ} > {t͡ʃ;t͡ʃʰ;t͡ʃʼ}
 $ IDX33.3.2.2.4-2: tʃ tʃʰ tʃʼ → ts tsʰ tsʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): {t͡ʃ;t͡ʃʰ;t͡ʃʼ} > {t͡s;t͡sʰ;t͡sʼ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡ʃ;t͡ʃʰ;t͡ʃʼ} > {t͡s;t͡sʰ;t͡sʼ}
 
 ~Chukchansi

@@ -23,11 +23,14 @@ $ IDX44.2-3 UNCONVERTED (capital letter in a list that uses starred capitals as 
 $ IDX44.2-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Vn → Ṽ / _V (?)
 $ IDX44.2-5 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): V → Ṽ / _N (Souletin, perhaps in other dialects?)
 $ IDX44.2-6: d → l / #_ (except verbs)
-d > l / # __ ( e x c e p t v e r b s )
+$   NOTE in the Index line, removed from the rule: (except verbs)
+$ IDX44.2-6 UNCONVERTED (Index note limits where or how regularly the change applies): d → l / #_
 $ IDX44.2-7 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): n →m / u_V
 $ IDX44.2-8 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): n → ɲ / {i,ɪ}_V
 $ IDX44.2-9 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): n → h̃ / V_V
-$ IDX44.2-10 UNCONVERTED (not exactly one arrow (chain or prose)): nb → mː → m
+$ IDX44.2-10: nb → mː → m
+n b > mː
+mː > m
 $ IDX44.2-11 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): N → [+ same POA] / _C
 $ IDX44.2-12 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): b → m / _VN
 $ IDX44.2-13: {ɾ,r} → ∅ / #_
@@ -51,7 +54,8 @@ $ IDX44.2-28 UNCONVERTED (capital letter in a list that uses starred capitals as
 $ IDX44.2-29 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): u ũ → y ỹ / _{s̻,ts̺,ts̻} (but not _s̺) (Souletin)
 $ IDX44.2-30 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): õ → ũ (Souletin)
 $ IDX44.2-31: ∅ → a / #_{ra,ro} (sporadic)
-∅ > a / # __ {r a;r o} ( s p o r a d i c )
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX44.2-31 UNCONVERTED (Index note limits where or how regularly the change applies): ∅ → a / #_{ra,ro}
 $ IDX44.2-32: ∅ → e / #_r
 ∅ > e / # __ r
 $ IDX44.2-33 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ∅ → e / #_{s̺,s̻}C
@@ -79,13 +83,14 @@ $ IDX44.2-52 UNCONVERTED (capital letter in a list that uses starred capitals as
 $ IDX44.2-53 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): V → ∅ / Vj_
 $ IDX44.2-54 UNCONVERTED (unequal numbers of inputs and outputs): h → ∅ (western dialects)
 $ IDX44.2-55: {w,β}h → f
-$ DIASIM-REJECTED (Mismatch between presence of disjunction opener and closer for parsing the sequentional phonic segs to make a SChangePho): {w;β} h > f
+{w h;β h} > {f;f}
 $ NOTE (Index): *h may have metathesized given that it’s only found in the first two syllables of proto-forms
 $ IDX44.2-56 UNCONVERTED (contains '”'): h…h → ∅…h (“affect[s] both the oral /h/ and the nasalized aspiration”)
 $ IDX44.2-57 UNCONVERTED (contains '+'/'-' outside feature brackets): *-ɾ → -h stuff in compounds
 $ IDX44.2-58 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): l n →ʎ ɲ / E_
 $ IDX44.2-59: {ɾ,r} → ʎ / {i,j}_ (eastern dialects)
-{ɾ;r} > {ʎ;ʎ} / {i;j} __ ( e a s t e r n d i a l e c t͡s )
+$   NOTE in the Index line, removed from the rule: (eastern dialects)
+$ IDX44.2-59 UNCONVERTED (Index note limits where or how regularly the change applies): {ɾ,r} → ʎ / {i,j}_
 $ IDX44.2-60 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): s̻ ts̻ → ʃ tʃ / {E,j}_ (mostly Biscayan)
 $ IDX44.2-61 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): t → c / {E,j}_ (“some areas”)
 $ IDX44.2-62 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): t → tʃ / {E,j}_ (partially spread amongst Biscayan and Guipuscoan)
@@ -129,7 +134,7 @@ $ IDX44.2-93: e → j / #_a
 e > j / # __ a
 $ IDX44.2-94: e → ∅ / #_e
 e > ∅ / # __ e
-$ IDX44.2-95 UNCONVERTED (contains '”'): ʊa → o “especially after a velar stop”
+$ IDX44.2-95 UNCONVERTED (contains '“'): ʊa → o “especially after a velar stop”
 $ IDX44.2-96: ʊe → e
 ʊ e > e
 $ IDX44.2-97 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): C[- voice] → C[+ voice] / {l,N}_ (not Roncalese or Souletin)

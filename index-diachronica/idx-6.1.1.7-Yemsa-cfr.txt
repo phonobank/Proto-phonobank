@@ -14,7 +14,8 @@ b > w / [+syl] __ [+syl]
 $ IDX6.1.1.7-2: p → f
 p > f
 $ IDX6.1.1.7-3: pʼ → b
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): pʼ > b
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+pʼ > b
 $ IDX6.1.1.7-4: z → d / V_
 z > d / [+syl] __
 $ IDX6.1.1.7-5 UNCONVERTED (index digit): x1 → k
@@ -28,7 +29,8 @@ t͡s > s / # __
 $ IDX6.1.1.7-11: sx → ʃ
 s x > ʃ
 $ IDX6.1.1.7-12: tʃʼ → tʃ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t???): t͡ʃʼ > t͡ʃ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡ʃʼ > t͡ʃ
 $ IDX6.1.1.7-13: ɲ → n
 ɲ > n
 $ IDX6.1.1.7-14 UNCONVERTED (variable outcome {..} in output): h1 → {h,∅} / #_
@@ -37,7 +39,8 @@ $ IDX6.1.1.7-15: h2 → w / #_
 $ IDX6.1.1.7-16: l → n / #_VC
 l > n / # __ [+syl] [-syl]
 $ IDX6.1.1.7-17: dʼ → t
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : d?): dʼ > t
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+dʼ > t
 $ IDX6.1.1.7-18 UNCONVERTED (variable outcome {..} in output): r → {r,lː} / V_
 
 ~Yemsa

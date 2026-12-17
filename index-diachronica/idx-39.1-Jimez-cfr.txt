@@ -20,10 +20,12 @@ $ IDX39.1-4: {tʰ,tsʰ} → ʃ
 $ IDX39.1-5: s → c
 s > c
 $ IDX39.1-6: tsʼ → tʼ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?s?): t͡sʼ > tʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡sʼ > tʼ
 $ IDX39.1-7: d → n / _V[+nas]
 d > n / __ [+syl,+nas]
 $ IDX39.1-8: k(ʷ)ʰ kʷ(ʼ) ɡ ɡʷ → h ɡ k kʷ
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : k??): {kʷʰ;kʰ;kʷʼ;kʷ;ɡ;ɡʷ} > {h;h;ɡ;ɡ;k;kʷ}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{kʷʰ;kʰ;kʷʼ;kʷ;ɡ;ɡʷ} > {h;h;ɡ;ɡ;k;kʷ}
 
 ~Jimez

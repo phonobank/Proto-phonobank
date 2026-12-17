@@ -45,7 +45,9 @@ $ IDX8.3-25 UNCONVERTED (environment without exactly one _): tʃ → d / #
 $ IDX8.3-26: tʃʰ → tʃ
 t͡ʃʰ > t͡ʃ
 $ IDX8.3-27 UNCONVERTED (contains '!'): ɡ → h / ! {C,V}_h
-$ IDX8.3-28 UNCONVERTED (contains '!'): k → ɡ / ! #_
+$ IDX8.3-28: k → ɡ / ! #_
+$   "! #_" (not word-initial) encoded as "@ __" (@ = not a word boundary in DiaSim), per Clayton Marr
+k > ɡ / @ __
 $ IDX8.3-29: kʰ → ɡ / {C,V}_h
 kʰ > ɡ / {[-syl];[+syl]} __ h
 $ IDX8.3-30 UNCONVERTED (environment without exactly one _): kʰ → k / else

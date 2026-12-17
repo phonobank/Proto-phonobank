@@ -17,9 +17,11 @@ l > d
 $ IDX26.7-3: z → s
 z > s
 $ IDX26.7-4: {k,ɡ,kp} {kpʼ,ɡb} → s b
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {k;ɡ;k p;k pʼ;ɡ b} > {s;s;s;b;b}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{k;ɡ;k p;k pʼ;ɡ b} > {s;s;s;b;b}
 $ IDX26.7-5: tʼ kʼ → t k
-$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : t?): {tʼ;kʼ} > {t;k}
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{tʼ;kʼ} > {t;k}
 $ IDX26.7-6: ŋ → ɲ
 ŋ > ɲ
 $ IDX26.7-7: w j → k dʒ

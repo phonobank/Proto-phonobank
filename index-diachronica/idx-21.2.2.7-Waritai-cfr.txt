@@ -15,7 +15,8 @@ $ IDX21.2.2.7-2: V → ∅ / di_
 $ IDX21.2.2.7-3: C → ∅ / _#
 [-syl] > ∅ / __ #
 $ IDX21.2.2.7-4: iC uC → î û / _{C,#}
-$ DIASIM-REJECTED (As of August 2023, use of disjunctions along with feature matrices in the input is not currently supported. Hopefully th): {i [-syl];u [-syl]} > {î;û} / __ {[-syl];#}
+$ DIASIM-REJECTED (Tried to parse illegitimate phone symbol : i?): i [-syl] > î / __ {[-syl];#}
+$ DIASIM-REJECTED (Tried to parse illegitimate phone symbol : u?): u [-syl] > û / __ {[-syl];#}
 $ IDX21.2.2.7-5 UNCONVERTED (contains '!'): ɾ → ∅ / ! C_
 $ IDX21.2.2.7-6 UNCONVERTED (modifier without base: ̂): k → ∅ / _V̂
 $ IDX21.2.2.7-7: ∅ → dz / î_V
