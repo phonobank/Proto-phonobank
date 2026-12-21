@@ -1,0 +1,46 @@
+$= Proto-Eskimo
+$ idx-15.2.5-Kuskokwim-Yupik-cfr.txt
+$ DiaSim minicascade: Proto-Eskimo to Kuskokwim Yup’ik
+$ Extracted from: Index Diachronica, section 15.2.5 "Proto-Eskimo to Kuskokwim Yup’ik" - https://chridd.nfshost.com/diachronica/all#Kuskokwim-Yup’ik
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, International Journal of American Linguistics, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 23 in the Index; 10 converted to DiaSim rules; 13 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX15.2.5-1 UNCONVERTED (class letter in output (feature removal not expressible)): Cː → C
+$ IDX15.2.5-2 UNCONVERTED (contains '…'): C → Cː / _V(…V) except in #U
+$ IDX15.2.5-3: S → ∅ / #_F
+[-son,-cont,-delrel] > ∅ / # __ [-son,+cont]
+$ IDX15.2.5-4 UNCONVERTED (contains '?'): s → ts / in certain situations?
+$ IDX15.2.5-5 UNCONVERTED (environment without exactly one _): C[+voice] → C[-voice] / adjacent to {S,s,l̥}
+$ IDX15.2.5-6: ɣ ʁ → k q / _#
+{ɣ;ʁ} > {k;q} / __ #
+$ IDX15.2.5-7: ə → a / _#
+ə > a / __ #
+$ IDX15.2.5-8: ə → ∅
+ə > ∅
+$ IDX15.2.5-9 UNCONVERTED (feature not mapped: [+dental]): i → ∅ / #C[+dental]_C[+dental]V
+$ IDX15.2.5-10 UNCONVERTED (environment without exactly one _): F[+voice] → F[-voice] / adjacent to {S,ts}
+$ IDX15.2.5-11 UNCONVERTED (unequal numbers of inputs and outputs): F[+voice] → S[+same POA] / l̥_
+$ IDX15.2.5-12: t → s / _{k,q}
+t > s / __ {k;q}
+$ IDX15.2.5-13 UNCONVERTED (environment without exactly one _): i a u → ii aa uu / C_ in U[+open -initial -final] such that U[+open]_
+$ IDX15.2.5-14: ə → i / u_
+ə > i / u __
+$ IDX15.2.5-15 UNCONVERTED (feature bracket on a specific phone): v → ∅ / u[+short]_V[+short]
+$ IDX15.2.5-16 UNCONVERTED (feature not mapped: [+short]): v → ∅ / V[+short]_u[+short]
+$ IDX15.2.5-17: u → ∅ / #_vV
+u > ∅ / # __ v [+syl]
+$ IDX15.2.5-18: iv → j / #_u
+i v > j / # __ u
+$ IDX15.2.5-19: s → dʒ / {i,u}_V
+s > d͡ʒ / {i;u} __ [+syl]
+$ IDX15.2.5-20: dʒ → ∅ / i_i
+d͡ʒ > ∅ / i __ i
+$ IDX15.2.5-21 UNCONVERTED (environment without exactly one _): ə → ∅ / _dʒ{a,u}, except in #U
+$ IDX15.2.5-22 UNCONVERTED (environment without exactly one _): a → ∅ / _dʒa, except in #U
+$ IDX15.2.5-23 UNCONVERTED (contains '?'): in → dʒ / _u (possibly only word-initially?)
+
+~Kuskokwim-Yupik

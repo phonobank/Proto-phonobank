@@ -1,0 +1,23 @@
+$= Proto-Bali-Sasak-Sumbawan
+$ idx-10.1.1.2-Sasak-cfr.txt
+$ DiaSim minicascade: Proto-Bali-Sasak-Sumbawan to Sasak
+$ Extracted from: Index Diachronica, section 10.1.1.2 "Proto-Bali-Sasak-Sumbawan to Sasak" - https://chridd.nfshost.com/diachronica/all#Sasak
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   TinyMusic, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. Oceanic Linguistics 44(2):357 – 388
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 2 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.1.1.2-1 UNCONVERTED (contains '’'): h → q / _# (might’ve been a retention?)
+$ IDX10.1.1.2-2: h → ∅
+h > ∅
+$ IDX10.1.1.2-3: iw ow ej → i o e / _#
+{i w;o w;e j} > {i;o;e} / __ #
+$ NOTE (Index): “*i and *u often become mid-vowels”
+$ IDX10.1.1.2-4 UNCONVERTED (contains '’'): V(h) → V(q) / _# (again, might’ve been a retention?)
+$ IDX10.1.1.2-5 UNCONVERTED (contains '+'/'-' outside feature brackets): a →ə / _# (Meno-mene and Mriak-mriku only)
+$ IDX10.1.1.2-6 UNCONVERTED (contains '+'/'-' outside feature brackets): d → r / medial (Meno-mene and Mriak-mriku only)
+$ IDX10.1.1.2-7 UNCONVERTED (contains '+'/'-' outside feature brackets): r → h / _# (Meno-mene and Mriak-mriku only)
+
+~Sasak

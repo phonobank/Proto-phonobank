@@ -1,0 +1,40 @@
+$= Proto-Oceanic
+$ idx-10.3.3-Lemerig-cfr.txt
+$ DiaSim minicascade: Proto-Oceanic to Lemerig
+$ Extracted from: Index Diachronica, section 10.3.3 "Proto-Oceanic to Lemerig" - https://chridd.nfshost.com/diachronica/all#Lemerig
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from François, Alexander (2005), “Unraveling the history of the vowels of seventeen north Vanuatu languages”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 21 in the Index; 5 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.3-1: p pʷ k q → β w ɣ ∅
+{p;pʷ;k;q} > {β;w;ɣ;∅}
+$ IDX10.3.3-2 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): VV → V
+$ IDX10.3.3-3 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ndr *R → d r
+$ IDX10.3.3-4: {c,*j} ɲ → s n
+{c;j;ɲ} > {s;s;n}
+$ IDX10.3.3-5 UNCONVERTED (contains '“'): t → ʔ “often”
+$ IDX10.3.3-6: b bʷ d ɡ → p kpʷ t k
+{b;bʷ;d;ɡ} > {p;k pʷ;t;k}
+$ IDX10.3.3-7: mʷ → ŋmʷ
+mʷ > ŋ mʷ
+$ NOTE (Index): thetha says “intervening consonants sometimes optional in the [following] sound changes”:
+$ IDX10.3.3-8 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — iCV[- high] → aC
+$ IDX10.3.3-9 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — eCV[+ mid] → ɛC
+$ IDX10.3.3-10 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — eCV[+ low] → aC
+$ IDX10.3.3-11 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — aCV[+ high] → {ɛ,œ}C
+$ IDX10.3.3-12 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — aCa → {ɘ,a}C
+$ IDX10.3.3-13 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — oCV[+ high] → øC
+$ IDX10.3.3-14 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — oCo → œC (sporadic)
+$ IDX10.3.3-15 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — oCV[- high] → ɔC
+$ IDX10.3.3-16 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — uCV[- high] → oC
+$ IDX10.3.3-17: o e → ʊ ɪ
+{o;e} > {ʊ;ɪ}
+$ IDX10.3.3-18 UNCONVERTED (contains '”'): ia → ɪ “(only somoetimes?)”
+$ IDX10.3.3-19 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): V → ∅ / #_C”V
+$ IDX10.3.3-20 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): V → ∅ / CVC_C”V
+$ IDX10.3.3-21 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): CV1C”V2 → CV2C”V2
+
+~Lemerig

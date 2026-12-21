@@ -1,0 +1,57 @@
+$= Proto-Iroquoian
+$ idx-37.1.1-Cherokee-cfr.txt
+$ DiaSim minicascade: Proto-Iroquoian to Cherokee
+$ Extracted from: Index Diachronica, section 37.1.1 "Proto-Iroquoian to Cherokee" - https://chridd.nfshost.com/diachronica/all#Cherokee
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 25 in the Index; 18 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.1-1: k kʷ → ts k / _i
+{k;kʷ} > {t͡s;k} / __ i
+$ IDX37.1.1-2: w → ∅ / h_i
+w > ∅ / h __ i
+$ IDX37.1.1-3: w → ∅ / t(h)_
+w > ∅ / t ( h ) __
+$ IDX37.1.1-4 UNCONVERTED (unequal numbers of inputs and outputs): {wV,jV} → Vː[+low falling tone]
+$ IDX37.1.1-5: V → ∅ / C_hC
+[+syl] > ∅ / [-syl] __ h [-syl]
+$ IDX37.1.1-6 UNCONVERTED (unequal numbers of inputs and outputs): Vʔ → Vː[+low falling tone] / _C
+$ IDX37.1.1-7 UNCONVERTED (class letter in output): {Vh,Vʔ} → Vː / _#
+$ IDX37.1.1-8 UNCONVERTED (optional element outside the environment): a(ː)wẽ(ː) → a(ː)ma(ː)
+$ IDX37.1.1-9 UNCONVERTED (unequal numbers of inputs and outputs): V[+nas] → aː[+high rising tone]
+$ IDX37.1.1-10 UNCONVERTED (contains '”'): ∅ → Vː[+high rising tone] / C_# (“usually one of [/aː iː ʌ̃ː/ with this tone], the conditions are unclear”)
+$ IDX37.1.1-11: iji → iː
+i j i > iː
+$ IDX37.1.1-12: tsn → hst
+t͡s n > h s t
+$ IDX37.1.1-13: n → h / _st
+n > h / __ s t
+$ IDX37.1.1-14: {n,r} → ∅ / _j
+{n;r} > {∅;∅} / __ j
+$ IDX37.1.1-15: t → ∅ / _{k,n}
+t > ∅ / __ {k;n}
+$ IDX37.1.1-16: t → ∅ / n_
+t > ∅ / n __
+$ IDX37.1.1-17: j → ∅ / ts_
+j > ∅ / t͡s __
+$ IDX37.1.1-18: ∅ → i / C_R
+∅ > i / [-syl] __ [+son,-syl]
+$ IDX37.1.1-19: s → ∅ / #h_V
+s > ∅ / # h __ [+syl]
+$ IDX37.1.1-20: ts → s / h_
+t͡s > s / h __
+$ IDX37.1.1-21: ks → ts / _V
+k s > t͡s / __ [+syl]
+$ IDX37.1.1-22: nh → hn
+n h > h n
+$ IDX37.1.1-23 UNCONVERTED (optional element in output): ẽ(ː) õ(ː) → o(ː) ʌ̃(ː)
+$ IDX37.1.1-24: r → l
+r > l
+$ NOTE (Index): “Some additional changes seem to have taken place in one or more Cherokee dialects, affecting consonant clusters whose reconstructed identity is in most cases uncertain. Example correspondences include /hs ~ lh ~ thl/ (probably < */hsɹ/) or /ts ~ tl ~ thl/ (maybe < */tsɹ/?)” “[A] synchronic allophonic rule:”
+$ IDX37.1.1-25: t ts k kʷ → d dz ɡ ɡʷ / _V
+{t;t͡s;k;kʷ} > {d;d͡z;ɡ;ɡʷ} / __ [+syl]
+
+~Cherokee

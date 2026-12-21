@@ -1,0 +1,25 @@
+$= Greek
+$ idx-46.8-Greek-Vowel-Shift-cfr.txt
+$ DiaSim minicascade: Greek Vowel Shift
+$ Extracted from: Index Diachronica, section 46.8 "Greek Vowel Shift" - https://chridd.nfshost.com/diachronica/all#Greek-Vowel-Shift
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Chris Zoller, from Trask, R.L. (1996), Historical Linguistics
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 5 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX46.8-1 UNCONVERTED (optional element in output): u(ː) → y(ː)
+$ IDX46.8-2: oː → uː
+oː > uː
+$ IDX46.8-3: eː ɛː → iː eː
+{eː;ɛː} > {iː;eː}
+$ IDX46.8-4: ai ɔi → ɛ yː
+{a i;ɔ i} > {ɛ;yː}
+$ IDX46.8-5: eː → iː
+eː > iː
+$ IDX46.8-6 UNCONVERTED (optional element in output): y(ː) ɔː → i(ː) ɔ
+$ IDX46.8-7: ɛu au → ɛv av
+{ɛ u;a u} > {ɛ v;a v}
+
+~Greek-Vowel-Shift

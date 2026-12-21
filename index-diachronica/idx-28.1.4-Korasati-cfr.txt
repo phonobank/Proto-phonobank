@@ -1,0 +1,24 @@
+$= Proto-Eastern Muskogean
+$ idx-28.1.4-Korasati-cfr.txt
+$ DiaSim minicascade: Proto-Eastern Muskogean to Korasati
+$ Extracted from: Index Diachronica, section 28.1.4 "Proto-Eastern Muskogean to Korasati" - https://chridd.nfshost.com/diachronica/all#Korasati
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., Native Languages of the Southeastern United States 246 – 298
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 5 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX28.1.4-1: ʃ → ts
+ʃ > t͡s
+$ IDX28.1.4-2 UNCONVERTED (class letter in output): VkV → ”V / _#
+$ IDX28.1.4-3: k → ∅
+k > ∅
+$ IDX28.1.4-4: ts → s / _C
+t͡s > s / __ [-syl]
+$ IDX28.1.4-5: nt → tː
+n t > tː
+$ IDX28.1.4-6: x → h
+x > h
+
+~Korasati

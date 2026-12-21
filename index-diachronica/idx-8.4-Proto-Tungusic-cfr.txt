@@ -1,0 +1,50 @@
+$= Proto-Altaic
+$ idx-8.4-Proto-Tungusic-cfr.txt
+$ DiaSim minicascade: Proto-Altaic to Proto-Tungusic
+$ Extracted from: Index Diachronica, section 8.4 "Proto-Altaic to Proto-Tungusic" - https://chridd.nfshost.com/diachronica/all#Proto-Tungusic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2011), “Altaic languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Altaic_languages&oldid=453651228>, citing Sarostin, Sergei A., Anna V. Dybo, and Oleg A. Mudrak (2003), Etymological Dictionary of the Altaic Languages. Leiden: Brill Academic Publishers
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 22 in the Index; 12 converted to DiaSim rules; 10 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include clusters.
+$ IDX8.4-1 UNCONVERTED (variable outcome {..} in output): o → {o,u} / _CV
+$ IDX8.4-2: æ → i / {s,ʃ,x}_Ca
+æ > i / {s;ʃ;x} __ [-syl] a
+$ IDX8.4-3 UNCONVERTED (variable outcome {..} in output): {u,ø,y} æ → {o,u} ia / _Ca
+$ IDX8.4-4: y → u / P_C{e,i}
+y > u / [+lab,-syl] __ [-syl] {e;i}
+$ IDX8.4-5 UNCONVERTED (variable outcome {..} in output): æ ø → i {o,u} / _Ce
+$ IDX8.4-6: æ → i / {s,ʃ,x}_Ci
+æ > i / {s;ʃ;x} __ [-syl] i
+$ IDX8.4-7 UNCONVERTED (variable outcome {..} in output): æ ø y → ia {o,u} i / _Ci
+$ IDX8.4-8 UNCONVERTED (variable outcome {..} in output): {u,æ} ø → {o,u} i / _Co
+$ IDX8.4-9: ø → i / {s,ʃ,x}_Cu
+ø > i / {s;ʃ;x} __ [-syl] u
+$ IDX8.4-10 UNCONVERTED (variable outcome {..} in output): {u,æ,y} ø → {o,u} ia / _Cu
+$ IDX8.4-11: p → b / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+p > b / @ __ @
+$ IDX8.4-12: pʰ → p
+pʰ > p
+$ IDX8.4-13: t → dʒ / #_{æ,ø,y}
+t > d͡ʒ / # __ {æ;ø;y}
+$ IDX8.4-14: t → d / #_
+t > d / # __
+$ IDX8.4-15: tʰ tʃʰ → t tʃ
+{tʰ;t͡ʃʰ} > {t;t͡ʃ}
+$ IDX8.4-16 UNCONVERTED (variable outcome {..} in output): k → {k,ɡ} / #_
+$ IDX8.4-17: k → ɡ
+k > ɡ
+$ IDX8.4-18: kʰ → x / #_
+kʰ > x / # __
+$ IDX8.4-19 UNCONVERTED (variable outcome {..} in output): kʰ → {x,k}
+$ IDX8.4-20: z → s
+z > s
+$ IDX8.4-21: rʲ lʲ → r l
+{rʲ;lʲ} > {r;l}
+$ IDX8.4-22 UNCONVERTED (unequal numbers of inputs and outputs): U[-long +low pitch] U[+long -low pitch] → U[+long] U[-long]
+
+~Proto-Tungusic

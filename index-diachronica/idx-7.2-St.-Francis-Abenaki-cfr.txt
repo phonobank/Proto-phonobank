@@ -1,0 +1,53 @@
+$= Proto-Algonquian
+$ idx-7.2-St.-Francis-Abenaki-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to St. Francis Abenaki
+$ Extracted from: Index Diachronica, section 7.2 "Proto-Algonquian to St. Francis Abenaki" - https://chridd.nfshost.com/diachronica/all#St.-Francis-Abenaki
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man with acknowledgment to dhok, from Warne, Janet Leila (1973), “A Historical Phonology of Abenaki”. <http://digitool.library.mcgill.ca/R/?func=dbin-jump-full&object_id=46078&local_base=GEN01-MCG02>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 24 in the Index; 16 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.2-1 UNCONVERTED (variable outcome {..} in output): nθ nl → sː {sː,hl}
+$ IDX7.2-2: ʔ → h / _l
+ʔ > h / __ l
+$ IDX7.2-3: N → ∅ / _RO
+[+nas,-syl] > ∅ / __ [+son,-syl] [-son]
+$ IDX7.2-4: aː → a / _OO
+aː > a / __ [-son] [-son]
+$ IDX7.2-5: aː → ɔ̃
+aː > ɔ̃
+$ IDX7.2-6 UNCONVERTED (feature not mapped: []): V[- high - long] → ∅ / #C_OO
+$ IDX7.2-7: a → ∅ / #_OO
+a > ∅ / # __ [-son] [-son]
+$ IDX7.2-8: V → ∅ / _#
+[+syl] > ∅ / __ #
+$ IDX7.2-9: iw → o / _#
+i w > o / __ #
+$ IDX7.2-10 UNCONVERTED (contains '!'): w → ∅ / _# ! k(ː)_
+$ IDX7.2-11 UNCONVERTED (contains '!'): j → ∅ / _# ! p_
+$ IDX7.2-12 UNCONVERTED (contains '!'): w → ∅ / C_ ! C = K
+$ IDX7.2-13: j → ∅ / C_
+j > ∅ / [-syl] __
+$ IDX7.2-14 UNCONVERTED (contains '?'): {R,h} → ∅ / V_V (sporadic?)
+$ IDX7.2-15: θ → n / #_
+θ > n / # __
+$ IDX7.2-16: θ → s / _k
+θ > s / __ k
+$ IDX7.2-17: θ → l
+θ > l
+$ IDX7.2-18: ʃ tʃ → s ts
+{ʃ;t͡ʃ} > {s;t͡s}
+$ IDX7.2-19: nj → i / #_
+n j > i / # __
+$ IDX7.2-20 UNCONVERTED (class letter in output): {x,h}S → Sː
+$ IDX7.2-21: ʔs ʔts → sː tsː
+{ʔ s;ʔ t͡s} > {sː;t͡sː}
+$ IDX7.2-22 UNCONVERTED (contains '!'): sk → kː / ! _a
+$ IDX7.2-23: i → e / _R
+i > e / __ [+son,-syl]
+$ IDX7.2-24: oː eː iː → o a i
+{oː;eː;iː} > {o;a;i}
+
+~St-Francis-Abenaki

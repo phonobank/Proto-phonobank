@@ -1,0 +1,32 @@
+$= Proto-Circassian
+$ idx-12.2.1-Adyghe-cfr.txt
+$ DiaSim minicascade: Proto-Circassian to Adyghe
+$ Extracted from: Index Diachronica, section 12.2.1 "Proto-Circassian to Adyghe" - https://chridd.nfshost.com/diachronica/all#Adyghe
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2014), “Proto-Circassian language”. Wikipedia, the Free Encyclopedia, <http://en.wikipedia.org/w/index.php?title=Proto-Circassian_language&oldid=591849172>; and Wikipedia contributors (2014), “Adyghe language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Adyghe_language&oldid=593857358>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 6 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): — Stress changes: ”Ca.Ca →CaːC ”Ca.Cə →CaC ”Cə.Ca →CəC ”Cə.Cə →CəC Ca.”Ca →Caː.Ca Ca.”Cə →Ca.Cə Cə.”Ca →Cə.Ca Cə.”Cə →Cə.Cə
+$ NOTE (Index): — Consonant correspondences:
+$ IDX12.2.1-1: tsʲ → tɕ
+t͡sʲ > t ɕ
+$ IDX12.2.1-2: tsʷ → tsʲʷ
+t͡sʷ > t͡sʲʷ
+$ IDX12.2.1-3: tʃ tɕ → ʃ ʂ
+{t͡ʃ;t ɕ} > {ʃ;ʂ}
+$ IDX12.2.1-4 UNCONVERTED (contains '~'): ʔ(ʷ)~qʼ(ʷ) → ʔ(ʷ)
+$ IDX12.2.1-5: dɮ → ɣ
+d ɮ > ɣ
+$ IDX12.2.1-6: dzʲ dzʷ → dʑ ʑʷ
+{d͡zʲ;d͡zʷ} > {d ʑ;ʑʷ}
+$ IDX12.2.1-7 UNCONVERTED (contains '~'): tsʲʼ → ɕʼ~ʃʼ
+$ IDX12.2.1-8 UNCONVERTED (contains '~'): sʷ ɕ → ɕʷ~ʃʷ ɕ~ʃ
+$ IDX12.2.1-9 UNCONVERTED (contains '?'): xʷ χʲ → f~ɸ? ħ
+$ IDX12.2.1-10: ɮ → l
+ɮ > l
+$ IDX12.2.1-11 UNCONVERTED (contains '~'): zʷ → ʑʷ~ʒʷ
+
+~Adyghe

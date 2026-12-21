@@ -1,0 +1,26 @@
+$= Proto-Tanoan
+$ idx-39.3-Taos-cfr.txt
+$ DiaSim minicascade: Proto-Tanoan to Taos
+$ Extracted from: Index Diachronica, section 39.3 "Proto-Tanoan to Taos" - https://chridd.nfshost.com/diachronica/all#Taos
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2012), “Tanoan languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Tanoan_languages&oldid=496916321>, citing Hale, Kenneth (1967), “Toward a Reconstruction of Kiowa-Tanoan Phonology”. International Journal of American Linguistics, 33.2:112 – 120
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 6 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX39.3-1: b → m
+b > m
+$ IDX39.3-2: s → ɬ
+s > ɬ
+$ IDX39.3-3: ts tsʰ tsʼ dz → tʃ s tʃʼ j
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡s;t͡sʰ;t͡sʼ;d͡z} > {t͡ʃ;s;t͡ʃʼ;j}
+$ IDX39.3-4: d → l / _V[-nas]
+d > l / __ [+syl,-nas]
+$ IDX39.3-5: d → n / _V[+nas]
+d > n / __ [+syl,+nas]
+$ IDX39.3-6: kʰ kʰʷ ɡ ɡʷ → x xʷ k w
+{kʰ;kʰʷ;ɡ;ɡʷ} > {x;xʷ;k;w}
+
+~Taos

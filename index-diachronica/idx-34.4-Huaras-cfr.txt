@@ -1,0 +1,39 @@
+$= Proto-Quechumaran
+$ idx-34.4-Huaras-cfr.txt
+$ DiaSim minicascade: Proto-Quechumaran to Huarás
+$ Extracted from: Index Diachronica, section 34.4 "Proto-Quechumaran to Huarás" - https://chridd.nfshost.com/diachronica/all#Huarás
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. Language 44(3):528 – 555
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 12 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX34.4-1: pʼ tʼ tʃʼ kʼ qʼ → p t ts k q
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{pʼ;tʼ;t͡ʃʼ;kʼ;qʼ} > {p;t;t͡s;k;q}
+$ IDX34.4-2: h → ∅ / p_
+h > ∅ / p __
+$ IDX34.4-3: tʰ → t
+tʰ > t
+$ IDX34.4-4: q → q͡χ
+q > q͡χ
+$ IDX34.4-5: ts(h) tʃ → tʃ ts
+{t͡s h;t͡s;t͡ʃ} > {t͡ʃ;t͡ʃ;t͡s}
+$ IDX34.4-6: tʃ → ts / _q
+t͡ʃ > t͡s / __ q
+$ IDX34.4-7: ʈʂ → s / _K
+ʈ͡ʂ > s / __ [+cons,+hi,+back,-syl]
+$ IDX34.4-8: ʈʂ → tʃ / _V
+ʈ͡ʂ > t͡ʃ / __ [+syl]
+$ IDX34.4-9 UNCONVERTED (unknown character ','): ɸ(ʼ,ʰ) → p
+$ IDX34.4-10: ʂ → ʃ / _a
+ʂ > ʃ / __ a
+$ IDX34.4-11: ʂ → h / _{i,u}
+ʂ > h / __ {i;u}
+$ IDX34.4-12: ɲ → n
+ɲ > n
+$ IDX34.4-13: aw aj {uj,ij} → uː eː iː
+{a w;a j;u j;i j} > {uː;eː;iː;iː}
+
+~Huaras

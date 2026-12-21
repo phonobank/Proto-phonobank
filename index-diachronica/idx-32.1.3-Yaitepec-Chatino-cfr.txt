@@ -1,0 +1,58 @@
+$= Proto-Chatino
+$ idx-32.1.3-Yaitepec-Chatino-cfr.txt
+$ DiaSim minicascade: Proto-Chatino to Yaitepec Chatino
+$ Extracted from: Index Diachronica, section 32.1.3 "Proto-Chatino to Yaitepec Chatino" - https://chridd.nfshost.com/diachronica/all#Yaitepec-Chatino
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Upson, B.W., and Robert E. Longacre (1965), “Proto-Chatino Phonology”. International Journal of American Linguistics 31(4):312 – 322
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 28 in the Index; 15 converted to DiaSim rules; 13 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX32.1.3-1: tʲ → tj
+tʲ > t j
+$ NOTE (Index): Some consonant disharmony involving reflexes of *k, *kʷ
+$ IDX32.1.3-2 UNCONVERTED (modifier without base: ʷ): k → tʃ / _Ek(ʷ)
+$ IDX32.1.3-3: kʲ → k / _{a,ã}
+kʲ > k / __ {a;ã}
+$ IDX32.1.3-4 UNCONVERTED (environment without exactly one _): kʲ → kj / else
+$ IDX32.1.3-5: kʷ → w / _eːj
+kʷ > w / __ eː j
+$ IDX32.1.3-6: kʷ → w / _ek
+kʷ > w / __ e k
+$ IDX32.1.3-7: kʷ → ʍ / ku_ (medial)
+$   NOTE in the Index line, removed from the rule: (medial)
+$ IDX32.1.3-7 UNCONVERTED (Index note limits where or how regularly the change applies): kʷ → ʍ / ku_
+$ IDX32.1.3-8 UNCONVERTED (environment without exactly one _): kʷ → kw / else
+$ IDX32.1.3-9: ts → tʃ / #_{a,õ}ʔ
+t͡s > t͡ʃ / # __ {a;õ} ʔ
+$ IDX32.1.3-10: ts → tʃ / V[+high]_
+t͡s > t͡ʃ / [+syl,+hi] __
+$ IDX32.1.3-11: ts → ʃ / #_ẽ
+t͡s > ʃ / # __ ẽ
+$ IDX32.1.3-12: c → ts
+c > t͡s
+$ IDX32.1.3-13: tʃ → ts / a_
+t͡ʃ > t͡s / a __
+$ IDX32.1.3-14: s → ʃ / V_V
+s > ʃ / [+syl] __ [+syl]
+$ IDX32.1.3-15 UNCONVERTED (more than one slash): s → ʃ / if /l/ is present in the same syllable
+$ IDX32.1.3-16: s → tʃ / #_a
+s > t͡ʃ / # __ a
+$ IDX32.1.3-17 UNCONVERTED (unknown character 'ı'): ʃ → s / _{ik,e,ı̃,ẽ}
+$ IDX32.1.3-18 UNCONVERTED (environment without exactly one _): ʃ → ts / _i, in monosyllables
+$ IDX32.1.3-19 UNCONVERTED (class letter U has no fixed definition): lʲ → l / #_ in U[-long -stress]
+$ IDX32.1.3-20 UNCONVERTED (environment without exactly one _): lʲ → lj / else
+$ IDX32.1.3-21 UNCONVERTED (contains '?'): nʲ → j / _ã (with some exceptions?)
+$ IDX32.1.3-22 UNCONVERTED (environment without exactly one _): nʲ → nj / else
+$ IDX32.1.3-23: h → ʔ / _ã
+h > ʔ / __ ã
+$ IDX32.1.3-24: ç → hj
+ç > h j
+$ IDX32.1.3-25: hʷ → ʍ
+hʷ > ʍ
+$ IDX32.1.3-26 UNCONVERTED (unknown character 'ı'): ẽ → ı̃ / {t,h}_#
+$ IDX32.1.3-27 UNCONVERTED (unknown character 'ı'): ẽ → ı̃ / _ʔ#
+$ IDX32.1.3-28 UNCONVERTED (contains '“'): ẽ → ı̃ / ʔ_# “in one case”
+
+~Yaitepec-Chatino

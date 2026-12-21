@@ -1,0 +1,32 @@
+$= Southwest Tai
+$ idx-38.1.1.5.3-Shan-cfr.txt
+$ DiaSim minicascade: Southwest Tai to Shan
+$ Extracted from: Index Diachronica, section 38.1.1.5.3 "Southwest Tai to Shan" - https://chridd.nfshost.com/diachronica/all#Shan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. Oceanic Linguistics Special Publications (15), i – 389
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 9 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX38.1.1.5.3-1 UNCONVERTED (unknown character 'ɓ'): ɓ ɗ → b l
+$ IDX38.1.1.5.3-2: bl br → p pʰ
+{b l;b r} > {p;pʰ}
+$ IDX38.1.1.5.3-3: r̥ → h
+r̥ > h
+$ IDX38.1.1.5.3-4: ts → sʲ
+t͡s > sʲ
+$ IDX38.1.1.5.3-5: dʒ → s
+d͡ʒ > s
+$ IDX38.1.1.5.3-6: ɡl ɡr → k kʰ
+{ɡ l;ɡ r} > {k;kʰ}
+$ IDX38.1.1.5.3-7: ɡ ɣ → k kʰ
+{ɡ;ɣ} > {k;kʰ}
+$ IDX38.1.1.5.3-8: xʷ → kʷ
+xʷ > kʷ
+$ IDX38.1.1.5.3-9: {uɨ̯,ua̯,ue̯} {ɨa̯,ɨe̯} ie̯ → o ə e
+{u ɨ̯;u a̯;u e̯;ɨ a̯;ɨ e̯;i e̯} > {o;o;o;ə;ə;e}
+$ IDX38.1.1.5.3-10: əi → ai
+ə i > a i
+
+~Shan

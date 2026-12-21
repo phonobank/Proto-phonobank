@@ -1,0 +1,47 @@
+$= Proto-Eskimo
+$ idx-15.2.7-Siberian-Yupik-cfr.txt
+$ DiaSim minicascade: Proto-Eskimo to Siberian Yup’ik
+$ Extracted from: Index Diachronica, section 15.2.7 "Proto-Eskimo to Siberian Yup’ik" - https://chridd.nfshost.com/diachronica/all#Siberian-Yup’ik
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Swadesh, Morris (1952), “Unaaliq and Proto Eskimo IV: Diachronic Notes”, International Journal of American Linguistics, Vol. 18, No. 3 (Jul., 1952), pp. 166–171
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 24 in the Index; 10 converted to DiaSim rules; 14 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX15.2.7-1 UNCONVERTED (class letter in output (feature removal not expressible)): Cː → C
+$ IDX15.2.7-2: S → ∅ / #_F
+[-son,-cont,-delrel] > ∅ / # __ [-son,+cont]
+$ IDX15.2.7-3 UNCONVERTED (contains '?'): s → ts → tʃ / in some dialects?
+$ IDX15.2.7-4 UNCONVERTED (environment without exactly one _): C[+voice] → C[-voice] / next to {S,s,l̥}
+$ IDX15.2.7-5: ɣ ʁ → k q / _#
+{ɣ;ʁ} > {k;q} / __ #
+$ IDX15.2.7-6 UNCONVERTED (empty environment): ə → a /
+$ IDX15.2.7-7: ə → ∅ / #_
+ə > ∅ / # __
+$ IDX15.2.7-8 UNCONVERTED (feature not mapped: [+dental]): i → ∅ / #C[+dental]_C[+dental]V
+$ IDX15.2.7-9 UNCONVERTED (feature not mapped: [+velar]): a → ∅ / C[+velar]_C[+velar]
+$ IDX15.2.7-10 UNCONVERTED (environment without exactly one _): F[+voice] → F[-voice] / adjacent to {S,ts}
+$ IDX15.2.7-11 UNCONVERTED (class letter in output): F[+voice] → S / l̥_
+$ IDX15.2.7-12 UNCONVERTED (contains '’'): ∅→ n / #_iN (This one is sort of a guess, given a singular example in the text that isn’t really commented upon)
+$ IDX15.2.7-13: t → s / _{k,q}
+t > s / __ {k;q}
+$ IDX15.2.7-14: u → a / a_
+u > a / a __
+$ IDX15.2.7-15: ə → i / {u,a}_
+ə > i / {u;a} __
+$ IDX15.2.7-16 UNCONVERTED (feature bracket on a specific phone): v → ∅ / u[+short]_V[+short]
+$ IDX15.2.7-17 UNCONVERTED (feature not mapped: [+short]): v → ∅ / V[+short]_u[+short]
+$ IDX15.2.7-18: u → ∅ / #_vV
+u > ∅ / # __ v [+syl]
+$ IDX15.2.7-19: iv → j / #_u
+i v > j / # __ u
+$ IDX15.2.7-20: s → dʒ / {i,u}_V
+s > d͡ʒ / {i;u} __ [+syl]
+$ IDX15.2.7-21: dʒ → ∅ / i_i
+d͡ʒ > ∅ / i __ i
+$ IDX15.2.7-22 UNCONVERTED (class letter U has no fixed definition): ə → ∅ / _dʒ{a,u} except in #U
+$ IDX15.2.7-23 UNCONVERTED (contains '?'): a → ∅ / _dʒa (except in #U?)
+$ IDX15.2.7-24 UNCONVERTED (contains '?'): in → dʒ / _u (possibly only word-initially?)
+
+~Siberian-Yupik

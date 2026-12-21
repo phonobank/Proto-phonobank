@@ -1,0 +1,43 @@
+$= Proto-Indo-European
+$ idx-17.9-Hittite_2-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Hittite
+$ Extracted from: Index Diachronica, section 17.9 "Proto-Indo-European to Hittite" - https://chridd.nfshost.com/diachronica/all#Hittite_2
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Goatface
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 19 in the Index; 9 converted to DiaSim rules; 10 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.9-1: ḱ ɡ́ ɡ́ʱ → k ɡ ɡʱ
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{c;ɟ;ɟʰ} > {k;ɡ;ɡʱ}
+$ IDX17.9-2: bʱ dʱ ɡʱ → p t k
+{bʱ;dʱ;ɡʱ} > {p;t;k}
+$ IDX17.9-3: kʷ ɡʷ ɡʷʱ → ku ɡu ku
+{kʷ;ɡʷ;ɡʷʱ} > {k u;ɡ u;k u}
+$ IDX17.9-4: t → ts / _{i,e}
+t > t͡s / __ {i;e}
+$ IDX17.9-5: m → ∅ / _#
+m > ∅ / __ #
+$ IDX17.9-6 UNCONVERTED (optional element in output): e(ː) → a(ː) / _h2
+$ IDX17.9-7 UNCONVERTED (optional element in output): e(ː) → a(ː) / h2_
+$ IDX17.9-8 UNCONVERTED (optional element in output): e(ː) → o(ː) / _h3
+$ IDX17.9-9 UNCONVERTED (optional element in output): e(ː) → o(ː) / h3_
+$ IDX17.9-10 UNCONVERTED (contains '”'): h3 → ∅ / _o “(according to Kortlandt)”
+$ IDX17.9-11 UNCONVERTED (contains '?'): h2 → x (or some sort of dorsal or laryngeal fricative?)
+$ IDX17.9-12 UNCONVERTED (optional element in output): o(ː) → a(ː)
+$ IDX17.9-13: {uː,eu,au} → u
+{uː;e u;a u} > {u;u;u}
+$ IDX17.9-14: m̩ n̩ r̩ l̩ → am an ar al
+{m̩;n̩;r̩;l̩} > {a m;a n;a r;a l}
+$ IDX17.9-15: w → m / u_
+w > m / u __
+$ NOTE (Index): “Changes I’m less sure of”
+$ IDX17.9-16: — r → ∅ / #_  [— in the Index: belongs with the preceding note]
+r > ∅ / # __
+$ IDX17.9-17 UNCONVERTED (contains '“'): — r → ∅ / _# “sometimes??”
+$ IDX17.9-18 UNCONVERTED (contains '“'): — e(ː) → a(ː) / _R “sometimes??”
+$ IDX17.9-19 UNCONVERTED (contains '“'): — e(ː) → a(ː) / “when unstressed?”
+
+~Hittite

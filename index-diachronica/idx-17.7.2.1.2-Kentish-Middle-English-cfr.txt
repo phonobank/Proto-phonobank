@@ -1,0 +1,42 @@
+$= Old English
+$ idx-17.7.2.1.2-Kentish-Middle-English-cfr.txt
+$ DiaSim minicascade: Old English to Kentish Middle English
+$ Extracted from: Index Diachronica, section 17.7.2.1.2 "Old English to Kentish Middle English" - https://chridd.nfshost.com/diachronica/all#Kentish-Middle-English
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Moore, Samuel (1919), Historical Outlines of English Phonology and Midd le English Grammar for Courses in Chaucer, Middle English, and the History of the English Language; and Wikipedia contributors (2011), “Middle English phonology”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Middle_English_phonology&oldid=456896605>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 9 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.1.2-1 UNCONVERTED (contains '“'): Vː → V[-long] / _C{ː,C} ! _st{#,V} or when preceding a cluster which had triggered a vowel to become long in Old English; the book gives “Christ” vs. “Christmas” as an example
+$ IDX17.7.2.1.2-2: eɑ eːɑ eo eːo → ɑ ɛː e eː
+{e ɑ;eː ɑ;e o;eː o} > {ɑ;ɛː;e;eː}
+$ IDX17.7.2.1.2-3: æj → aj → ej
+æ j > a j
+a j > e j
+$ IDX17.7.2.1.2-4 UNCONVERTED (optional element outside the environment): {æːj,e(ː)j} → ej
+$ IDX17.7.2.1.2-5: ɑɣ → ɑw
+ɑ ɣ > ɑ w
+$ IDX17.7.2.1.2-6: {eɑh,eɑç,eɑx,eɑʝ,eɑɣ} → ɑw
+{e ɑ h;e ɑ ç;e ɑ x;e ɑ ʝ;e ɑ ɣ} > {ɑ w;ɑ w;ɑ w;ɑ w;ɑ w}
+$ IDX17.7.2.1.2-7: eːɑw iːw → ew ju
+{eː ɑ w;iː w} > {e w;j u}
+$ IDX17.7.2.1.2-8: {ɑːw,ɑːɣ,oːw} → ɔːw
+{ɑː w;ɑː ɣ;oː w} > {ɔː w;ɔː w;ɔː w}
+$ IDX17.7.2.1.2-9: oɣ → ɔːw / _V
+o ɣ > ɔː w / __ [+syl]
+$ IDX17.7.2.1.2-10 UNCONVERTED (optional element outside the environment): {o(ː)ht,ɑːht} → ow
+$ IDX17.7.2.1.2-11 UNCONVERTED (optional element in output): ɑː y(ː) → ɔː e(ː)
+$ IDX17.7.2.1.2-12 UNCONVERTED (contains '!'): ɑ e o → ɑː ɛː oː / in U[+open] ! in #U with the following U containing /iː/ or ending in one of /m n r l/
+$ NOTE (Index): eːɑ eːo iːe become sounds of uncertain identity; Moore says they were probably diphthongs
+$ IDX17.7.2.1.2-13 UNCONVERTED (more than one slash): Vː → V[-long] / in #U before a U with /iː/
+$ IDX17.7.2.1.2-14 UNCONVERTED (not exactly one arrow (chain or prose)): m → n → ∅ / _# when unstressed
+$ IDX17.7.2.1.2-15: hn {wl,hl} hr → w l r
+{h n;w l;h l;h r} > {w;l;l;r}
+$ IDX17.7.2.1.2-16: ɣ → ɡ / #_
+ɣ > ɡ / # __
+$ IDX17.7.2.1.2-17: ɣ → w / C_V
+ɣ > w / [-syl] __ [+syl]
+
+~Kentish-Middle-English

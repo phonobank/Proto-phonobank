@@ -1,0 +1,55 @@
+$= Early Modern English
+$ idx-17.7.2.1.6-Australian-English-cfr.txt
+$ DiaSim minicascade: Early Modern English to Australian English
+$ Extracted from: Index Diachronica, section 17.7.2.1.6 "Early Modern English to Australian English" - https://chridd.nfshost.com/diachronica/all#Australian-English
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from FireSpeakerWiki contributors (2013), “English sound changes”. FireSpeakerWiki. <http://wiki.firespeaker.org/English_sound_changes>; and my Phonetic Description class
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 30 in the Index; 8 converted to DiaSim rules; 22 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.1.6-1 UNCONVERTED (contains '+'/'-' outside feature brackets): ɜːɹ ɑːɹ ɔːɹ eːɹ oːɹ iːɹ uːɹ → ɜː ɑː ɔː ɛə ɔə ɪə ʊə / syllable-finally
+$ IDX17.7.2.1.6-2: ɑ → ɒ
+ɑ > ɒ
+$ IDX17.7.2.1.6-3: æ → æː → ɑː / _{F[-voiced],N[-voiced]}
+æ > æː / __ {[-son,+cont,-voi];[+nas,-syl,-voi]}
+æː > ɑː / __ {[-son,+cont,-voi];[+nas,-syl,-voi]}
+$ IDX17.7.2.1.6-4: ɒ → ɒː → ɔː / _F[-voiced]
+ɒ > ɒː / __ [-son,+cont,-voi]
+ɒː > ɔː / __ [-son,+cont,-voi]
+$ IDX17.7.2.1.6-5: ʍ → w
+ʍ > w
+$ IDX17.7.2.1.6-6 UNCONVERTED (unequal numbers of inputs and outputs): l → ɫ (the conditions of this are not elaborated upon)
+$ IDX17.7.2.1.6-7: oʊ iː → ɔʊ ɪə / _ɫ
+{o ʊ;iː} > {ɔ ʊ;ɪ ə} / __ ɫ
+$ IDX17.7.2.1.6-8 UNCONVERTED (environment without exactly one _): oʊ iː → əʊ ɪi / else
+$ IDX17.7.2.1.6-9 UNCONVERTED (contains '!'): uː → ʊə → uː / _ɫ ! in Queensland and New South Wales
+$ IDX17.7.2.1.6-10 UNCONVERTED (not exactly one arrow (chain or prose)): uː → ʊʉ → ʉː / else
+$ IDX17.7.2.1.6-11 UNCONVERTED (contains '!'): ɫ → əɫ / ! if one of the above vowel changes after the formation of /ɫ/ apply
+$ IDX17.7.2.1.6-12 UNCONVERTED (# inside the environment): ɪ → iː / _# when unstressed
+$ IDX17.7.2.1.6-13 UNCONVERTED (contains '“'): ɪ → iː / “unstressed foot-finally if the next syllable is stressed and begins with /k ɡ tʃ dʒ ʃ ʒ/”
+$ IDX17.7.2.1.6-14 UNCONVERTED (environment without exactly one _): ɪ → ə / unstressed
+$ IDX17.7.2.1.6-15: ə → ɪ / _{k,ɡ,tʃ,dʒ,ʃ,ʒ,v}
+ə > ɪ / __ {k;ɡ;t͡ʃ;d͡ʒ;ʃ;ʒ;v}
+$ IDX17.7.2.1.6-16 UNCONVERTED (feature not mapped: [-stress]): t d → ɾ / V_V[-stress]
+$ IDX17.7.2.1.6-17: ɔə → ɔː
+ɔ ə > ɔː
+$ IDX17.7.2.1.6-18 UNCONVERTED (unequal numbers of inputs and outputs): ɛə ʊə → ɛː ɔː (ongoing)
+$ IDX17.7.2.1.6-19 UNCONVERTED (contains '!'): ʊə → oː / ! {j,dʒ}_
+$ IDX17.7.2.1.6-20 UNCONVERTED (contains '“'): ʊə → ʉːwə / “almost always otherwise, but see [above vowel changes after /ɫ/ is formed]”
+$ IDX17.7.2.1.6-21: oə → oː
+o ə > oː
+$ IDX17.7.2.1.6-22 UNCONVERTED (contains '%'): j → ∅ / %{θ,s,z,l}_”V
+$ IDX17.7.2.1.6-23 UNCONVERTED (contains '”'): sj zj lj → ʃ ʒ j~ɫj / else “(j~ɫj fluctuation is formality)”
+$ IDX17.7.2.1.6-24 UNCONVERTED (contains '“'): ɫj → ɫi / “after any segment after which coda-/ɫ/ is forbidden, e.g. failure [fæiɫiɐ]”
+$ IDX17.7.2.1.6-25: tj dj → tʃ dʒ
+{t j;d j} > {t͡ʃ;d͡ʒ}
+$ IDX17.7.2.1.6-26 UNCONVERTED (feature not mapped: [-stress]): ɔː → ɔ / _ɹV[-stress]
+$ IDX17.7.2.1.6-27: ɔː → ɔ / _F[-voiced]
+ɔː > ɔ / __ [-son,+cont,-voi]
+$ IDX17.7.2.1.6-28 UNCONVERTED (contains '“'): ɔ → ɔː / “in ‘gone’ and some derivatives”
+$ IDX17.7.2.1.6-29 UNCONVERTED (contains '!'): æ → æː / _{n,m,ɡ,ɫ% ! _n,m,ɡ,ɫ}%{j,w} or a form of a strong verb
+$ IDX17.7.2.1.6-30 UNCONVERTED (contains '!'): æ → æː / _d (rare) ! form of a strong verb
+
+~Australian-English

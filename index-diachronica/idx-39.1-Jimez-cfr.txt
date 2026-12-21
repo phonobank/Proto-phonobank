@@ -1,0 +1,31 @@
+$= Proto-Tanoan
+$ idx-39.1-Jimez-cfr.txt
+$ DiaSim minicascade: Proto-Tanoan to Jimez
+$ Extracted from: Index Diachronica, section 39.1 "Proto-Tanoan to Jimez" - https://chridd.nfshost.com/diachronica/all#Jimez
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2012), “Tanoan languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Tanoan_languages&oldid=496916321>, citing Hale, Kenneth (1967), “Toward a Reconstruction of Kiowa-Tanoan Phonology”. International Journal of American Linguistics, 33.2:112 – 120
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 8 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX39.1-1: h → ∅
+h > ∅
+$ IDX39.1-2: p b → ɸ ɱ
+{p;b} > {ɸ;ɱ}
+$ IDX39.1-3: ts dz → s z
+{t͡s;d͡z} > {s;z}
+$ IDX39.1-4: {tʰ,tsʰ} → ʃ
+{tʰ;t͡sʰ} > {ʃ;ʃ}
+$ IDX39.1-5: s → c
+s > c
+$ IDX39.1-6: tsʼ → tʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡sʼ > tʼ
+$ IDX39.1-7: d → n / _V[+nas]
+d > n / __ [+syl,+nas]
+$ IDX39.1-8: k(ʷ)ʰ kʷ(ʼ) ɡ ɡʷ → h ɡ k kʷ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{kʷʰ;kʰ;kʷʼ;kʷ;ɡ;ɡʷ} > {h;h;ɡ;ɡ;k;kʷ}
+
+~Jimez

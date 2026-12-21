@@ -1,0 +1,24 @@
+$= Proto-New Caledonia
+$ idx-10.3.5.2-Jawe-cfr.txt
+$ DiaSim minicascade: Proto-New Caledonia to Jawé
+$ Extracted from: Index Diachronica, section 10.3.5.2 "Proto-New Caledonia to Jawé" - https://chridd.nfshost.com/diachronica/all#Jawé
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. Oceanic Linguistics 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. Oceanic Linguistics 34(1):44 – 72
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 5 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.5.2-1: q k {ʈ,s} → k c t̪
+{q;k;ʈ;s} > {k;c;t̪;t̪}
+$ IDX10.3.5.2-2: pː pwː t̪ː tː kː cː → pʰ hʷ t̪ʰ tʰ h jʰ
+{pː;p wː;t̪ː;tː;kː;cː} > {pʰ;hʷ;t̪ʰ;tʰ;h;jʰ}
+$ IDX10.3.5.2-3: t̪ → l / V_V
+t̪ > l / [+syl] __ [+syl]
+$ IDX10.3.5.2-4 UNCONVERTED (modifier without base: ʰ): Cː → Cʰ
+$ IDX10.3.5.2-5: t̪ t̪ʰ t tʰ → t tʰ c s
+{t̪;t̪ʰ;t;tʰ} > {t;tʰ;c;s}
+$ IDX10.3.5.2-6: jʰ → h / _i
+jʰ > h / __ i
+
+~Jawe

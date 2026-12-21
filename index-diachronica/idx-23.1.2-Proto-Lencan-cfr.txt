@@ -1,0 +1,22 @@
+$= Proto-Lenmichian
+$ idx-23.1.2-Proto-Lencan-cfr.txt
+$ DiaSim minicascade: Proto-Lenmichian to Proto-Lencan
+$ Extracted from: Index Diachronica, section 23.1.2 "Proto-Lenmichian to Proto-Lencan" - https://chridd.nfshost.com/diachronica/all#Proto-Lencan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2015), “Macro-Chibchan languages”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Macro-Chibchan_languages&oldid=672637970>, presumably citing Constenla UmaÃ±a, Adolfo (2005), “?‘Existe relación genealógica entre las lenguas misumalpas y las chibchenses?”. Estudios de LingÃ¼Ã­stica Chibcha 24:7 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 3 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX23.1.2-1 UNCONVERTED (contains '”'): b d → m n / _V[+ nasal] (I’m inferring this from the statement that “[t]here are also a series…of nasal vowels”)
+$ IDX23.1.2-2: b d → p l
+{b;d} > {p;l}
+$ IDX23.1.2-3: {ʔ,h} → ∅
+{ʔ;h} > {∅;∅}
+$ IDX23.1.2-4: {s,ts} → tsʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{s;t͡s} > {t͡sʼ;t͡sʼ}
+$ IDX23.1.2-5 UNCONVERTED (variable outcome {..} in output): o a → {u,o} {a,e}
+
+~Proto-Lencan

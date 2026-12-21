@@ -1,0 +1,18 @@
+$= Proto-Erythrean
+$ idx-6.2.1-Proto-Cushitic-cfr.txt
+$ DiaSim minicascade: Proto-Erythrean to Proto-Cushitic
+$ Extracted from: Index Diachronica, section 6.2.1 "Proto-Erythrean to Proto-Cushitic" - https://chridd.nfshost.com/diachronica/all#Proto-Cushitic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 2 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.1-1: b → m / #_Vn
+b > m / # __ [+syl] n
+$ IDX6.2.1-2: ɡ → k / #{d,w}V_
+ɡ > k / # {d;w} [+syl] __
+$ IDX6.2.1-3 UNCONVERTED (contains '$'): ɣ → ɡ / #_Vx$
+
+~Proto-Cushitic

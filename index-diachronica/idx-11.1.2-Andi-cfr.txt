@@ -1,0 +1,19 @@
+$= Proto-Avar-Andic
+$ idx-11.1.2-Andi-cfr.txt
+$ DiaSim minicascade: Proto-Avar-Andic to Andi
+$ Extracted from: Index Diachronica, section 11.1.2 "Proto-Avar-Andic to Andi" - https://chridd.nfshost.com/diachronica/all#Andi
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&oldid=351133322>, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson 207 – 251
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 1 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX11.1.2-1 UNCONVERTED (variable outcome {..} in output): {ts,st} dz → s {tsːʼ,z}
+$ IDX11.1.2-2: stː → sː
+s tː > sː
+$ IDX11.1.2-3 UNCONVERTED (variable outcome {..} in output): dʒ → {tʃːʼ,dʒ}
+$ IDX11.1.2-4 UNCONVERTED (optional element in output): tɬ tɬ(ː) tɬ(ː)(ʼ) dʒ → ɬ tɬ(ː) tɬ(ː)(ʼ) tɬː
+$ IDX11.1.2-5 UNCONVERTED (variable outcome {..} in output): q ɢ → x {qːʼ,ɣ}
+
+~Andi

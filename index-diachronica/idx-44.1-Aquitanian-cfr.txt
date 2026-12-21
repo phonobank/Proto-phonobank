@@ -1,0 +1,28 @@
+$= Proto-Vasconic
+$ idx-44.1-Aquitanian-cfr.txt
+$ DiaSim minicascade: Proto-Vasconic to Aquitanian
+$ Extracted from: Index Diachronica, section 44.1 "Proto-Vasconic to Aquitanian" - https://chridd.nfshost.com/diachronica/all#Aquitanian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Egurtzegi, Ander (2013), “Phonetics and Phonology”, in Basque and Proto-Basque. <https://www.academia.edu/3570162/2013a_-_Basque_and_Proto-Basque_Phonetics_and_Phonology>; Owstrowski, Manfred, “History of the Basque Language”. <http://hisp462.tamu.edu/Classes/603/Lects/BasqueHist.pdf>; Wikipedia contributors (2014), “Aquitanian langauge”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Aquitanian_language&oldid=609638407>; Wikipedia contributors (2014), ”Basque language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Basque_language&oldid=610796497>; and Wikipedia contributors (2014), “Vasconic languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Vasconic_languages&oldid=607530415>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 2 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX44.1-1 UNCONVERTED (variable outcome {..} in output): ś → {s(ː),ʃ} / _#
+$ IDX44.1-2: ś → s
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : s?): ś > s
+$ IDX44.1-3: s → ʃ / i_#
+s > ʃ / i __ #
+$ NOTE (Index): ts may become ʃs or sː? The written forms are 〈xs〉 and 〈ss〉
+$ IDX44.1-4 UNCONVERTED (contains '’'): S[+ fortis] → S[- voice]ː (specifically, the source lists t[+ fortis] k[+ fortis] → t(ː) k(ː), both of the tokens with optional length suffixes and *aTa → 〈atta〉, so I’m extrapolating)
+$ IDX44.1-5 UNCONVERTED (feature bracket on a specific phone): n[+ fortis] → n(ː) / V_V
+$ IDX44.1-6 UNCONVERTED (contains '?'): n[- fortis] n[+ fortis] → {n,r}(?) n
+$ IDX44.1-7 UNCONVERTED (unequal numbers of inputs and outputs): N → [+ same POA] / _S
+$ IDX44.1-8 UNCONVERTED (feature bracket on a specific phone): r[+ fortis] → ɾ / _#
+$ IDX44.1-9 UNCONVERTED (feature bracket on a specific phone): r[+ fortis] → r
+$ NOTE (Index): Fortis *L is of uncertain outcome, being written as 〈l〉 or 〈ll〉
+$ IDX44.1-10 UNCONVERTED (contains '?'): ɡ → k / #_ (sometimes?)
+$ NOTE (Index): There seem to have been a few (variant?) forms which possibly show height assimilation in vowels
+
+~Aquitanian

@@ -1,0 +1,44 @@
+$= Proto-New Caledonia
+$ idx-10.3.5.5-Nyelayu-cfr.txt
+$ DiaSim minicascade: Proto-New Caledonia to Nyelâyu
+$ Extracted from: Index Diachronica, section 10.3.5.5 "Proto-New Caledonia to Nyelâyu" - https://chridd.nfshost.com/diachronica/all#Nyelâyu
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. Oceanic Linguistics 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. Oceanic Linguistics 34(1):44 – 72
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 21 in the Index; 10 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.5.5-1: V → ∅ / #(C)V(C)(C)_#
+[+syl] > ∅ / # ( [-syl] ) [+syl] ( [-syl] ) ( [-syl] ) __ #
+$ IDX10.3.5.5-2 UNCONVERTED (contains '“'): C → ∅ / _# “sometimes”
+$ IDX10.3.5.5-3: k → c
+k > c
+$ IDX10.3.5.5-4: k t s → j c t̪
+{k;t;s} > {j;c;t̪}
+$ IDX10.3.5.5-5 UNCONVERTED (optional element in output): p pw t̪ ʈ c → v (v)w r l j / V_V
+$ IDX10.3.5.5-6: t̪ ʈ → r l / _#
+{t̪;ʈ} > {r;l} / __ #
+$ IDX10.3.5.5-7 UNCONVERTED (unequal numbers of inputs and outputs): pw → w (sporadic)
+$ IDX10.3.5.5-8: {t̪,ʈ} → t
+{t̪;ʈ} > {t;t}
+$ IDX10.3.5.5-9: ɴq → ŋk
+ɴ q > ŋ k
+$ IDX10.3.5.5-10: pː pwː tː qː cː → pʰ pwʰ tʰ h cʰ
+{pː;p wː;tː;qː;cː} > {pʰ;p wʰ;tʰ;h;cʰ}
+$ IDX10.3.5.5-11: q → ∅
+q > ∅
+$ IDX10.3.5.5-12: jʰ j → h ∅ / _i
+{jʰ;j} > {h;∅} / __ i
+$ IDX10.3.5.5-13 UNCONVERTED (unequal numbers of inputs and outputs): w → ɣ (sporadic, conditioning unknown)
+$ IDX10.3.5.5-14 UNCONVERTED (modifier without base: ⁿ): ⁿS → N / _#
+$ IDX10.3.5.5-15 UNCONVERTED (unequal numbers of inputs and outputs): SN → N[- voice]
+$ IDX10.3.5.5-16 UNCONVERTED (unknown character 'Ṽ'): VnV → ṼlṼ
+$ IDX10.3.5.5-17 UNCONVERTED (unknown character 'Ṽ'): V → Ṽ / _N
+$ IDX10.3.5.5-18 UNCONVERTED (modifier without base: ⁿ): ⁿS → N / _Ṽ
+$ IDX10.3.5.5-19 UNCONVERTED (contains '“'): u → i “often”
+$ IDX10.3.5.5-20 UNCONVERTED (unequal numbers of inputs and outputs): u i → o e (not always)
+$ IDX10.3.5.5-21: ŋ → n
+ŋ > n
+
+~Nyelayu

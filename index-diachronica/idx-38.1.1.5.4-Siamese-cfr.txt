@@ -1,0 +1,56 @@
+$= Southwest Tai
+$ idx-38.1.1.5.4-Siamese-cfr.txt
+$ DiaSim minicascade: Southwest Tai to Siamese
+$ Extracted from: Index Diachronica, section 38.1.1.5.4 "Southwest Tai to Siamese" - https://chridd.nfshost.com/diachronica/all#Siamese
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. Oceanic Linguistics Special Publications (15), i – 389
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 24 in the Index; 19 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX38.1.1.5.4-1: b → pʰ / _{l,r}
+b > pʰ / __ {l;r}
+$ IDX38.1.1.5.4-2 UNCONVERTED (unknown character 'ɓ'): ɓ ɗ → m d
+$ IDX38.1.1.5.4-3: r̥ → h
+r̥ > h
+$ IDX38.1.1.5.4-4 UNCONVERTED (variable outcome {..} in output): ŋ ɡ ɣ → {h,ʃ} kʰ ɡ
+$ IDX38.1.1.5.4-5: xʷ ɣʷ → kʷ ɡʷ
+{xʷ;ɣʷ} > {kʷ;ɡʷ}
+$ IDX38.1.1.5.4-6 UNCONVERTED (braces inside a list item): u{o,ə} ɨu → uː ɨː
+$ IDX38.1.1.5.4-7: {u̯o,u̯ɨ} u̯ɔ → o ɔː
+{u̯ o;u̯ ɨ;u̯ ɔ} > {o;o;ɔː}
+$ IDX38.1.1.5.4-8: u̯a → aː
+u̯ a > aː
+$ IDX38.1.1.5.4-9: ɨ̯u i̯o → uː u
+{ɨ̯ u;i̯ o} > {uː;u}
+$ IDX38.1.1.5.4-10 UNCONVERTED (contains '%'): e → o / _{m,p}%
+$ IDX38.1.1.5.4-11: i̯e → e
+i̯ e > e
+$ IDX38.1.1.5.4-12 UNCONVERTED (optional element outside the environment): {(i)ɛ,i̯ɛ} → ɛː
+$ IDX38.1.1.5.4-13: {ɨɔ,ɨ̯ɔ} → ɔː
+{ɨ ɔ;ɨ̯ ɔ} > {ɔː;ɔː}
+$ IDX38.1.1.5.4-14: a → aː / _i
+a > aː / __ i
+$ IDX38.1.1.5.4-15: ɨ̯ai → aːi
+ɨ̯ a i > aː i
+$ IDX38.1.1.5.4-16: {u̯əi,ɔi} → ɔːi
+{u̯ ə i;ɔ i} > {ɔː i;ɔː i}
+$ IDX38.1.1.5.4-17: əɨ → ai
+ə ɨ > a i
+$ IDX38.1.1.5.4-18: {ɛɨ,eɨ} → ai
+{ɛ ɨ;e ɨ} > {a i;a i}
+$ IDX38.1.1.5.4-19: oɨ → ai
+o ɨ > a i
+$ IDX38.1.1.5.4-20: {o,ə} ɛ → a ɛː / _u
+{o;ə;ɛ} > {a;a;ɛː} / __ u
+$ IDX38.1.1.5.4-21: eu → uː
+e u > uː
+$ IDX38.1.1.5.4-22: ɨ̯əu au → au aːu
+{ɨ̯ ə u;a u} > {a u;aː u}
+$ IDX38.1.1.5.4-23: ɨ → ə / _i
+ɨ > ə / __ i
+$ IDX38.1.1.5.4-24: uəi → uai
+u ə i > u a i
+
+~Siamese

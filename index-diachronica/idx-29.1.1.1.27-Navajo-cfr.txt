@@ -1,0 +1,33 @@
+$= Proto-Western Southern Athabaskan
+$ idx-29.1.1.1.27-Navajo-cfr.txt
+$ DiaSim minicascade: Proto-Western Southern Athabaskan to Navajo
+$ Extracted from: Index Diachronica, section 29.1.1.1.27 "Proto-Western Southern Athabaskan to Navajo" - https://chridd.nfshost.com/diachronica/all#Navajo
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. American Anthropologist 40:75 – 87
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 4 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.27-1 UNCONVERTED (environment without exactly one _): {ɣ,h} → j / in prefixes related to word derivation
+$ IDX29.1.1.1.27-2: xʲ(ʔ) j(ʔ) → h ʔ / _#
+{xʲ ʔ;xʲ;j ʔ;j} > {h;h;ʔ;ʔ} / __ #
+$ IDX29.1.1.1.27-3: x ɣ → h ʔ / _#
+{x;ɣ} > {h;ʔ} / __ #
+$ IDX29.1.1.1.27-4 UNCONVERTED (contains '”'): {x,ɣ}ʔ → {ʔ,ɡ} (Hoijer notes a reflex “-g-”)
+$ IDX29.1.1.1.27-5: xʲ → s
+xʲ > s
+$ IDX29.1.1.1.27-6: j → ɣ / _E
+j > ɣ / __ [+syl,+front]
+$ IDX29.1.1.1.27-7 UNCONVERTED (optional element outside the environment): {s,z}(ʔ) {ʃ,ʒ}(ʔ) {ɬ,ɮ}(ʔ) → s ʃ ɬ / _#
+$ Added from Index section 47.1 "List 1: Simple Consonant Changes" (in 47 "Most-Wanted Sound Changes";
+$   no attribution for this list; the Index says section 47 reproduces the "Most wanted sound changes"
+$   article from Knee Quickie, not consulted) - https://chridd.nfshost.com/diachronica/all#List-1:-Simple-Consonant-Changes
+$   Integrated here at Clayton Marr's request (Dec 2026). The Index gives no date or ordering, so the
+$   rule is placed LAST, after all rules of this section; its true position is unknown.
+$ NOTE: List 1 gives "simple" changes, so the rule is unconditioned, as in the Index. The Index line
+$   also names "some Polynesian languages"; not part of this file.
+$ IDX47.1-1: w → p (Navajo, some Polynesian languages)
+w > p
+
+~Navajo

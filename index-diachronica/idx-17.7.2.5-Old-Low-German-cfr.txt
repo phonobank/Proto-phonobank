@@ -1,0 +1,37 @@
+$= West Germanic
+$ idx-17.7.2.5-Old-Low-German-cfr.txt
+$ DiaSim minicascade: West Germanic to Old Low German
+$ Extracted from: Index Diachronica, section 17.7.2.5 "West Germanic to Old Low German" - https://chridd.nfshost.com/diachronica/all#Old-Low-German
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2014), “Old Saxon phonology”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Old_Saxon_phonology&oldid=598609310>; Wikipedia contributors (2014), “Old Saxon”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Old_Saxon&oldid=598557577>; and Wikipedia contributors (2014), “Germanic umlaut”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Germanic_umlaut&oldid=602634218>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 8 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.5-1: ai au → eː oː
+{a i;a u} > {eː;oː}
+$ IDX17.7.2.5-2: β → v
+β > v
+$ IDX17.7.2.5-3 UNCONVERTED (unequal numbers of inputs and outputs): vː ɣː hː → bː ɡː xː (perhaps not strictly a sound change, but worth noting)
+$ IDX17.7.2.5-4 UNCONVERTED (contains '+'/'-' outside feature brackets): f θ s → v ð z / syllable-initially
+$ IDX17.7.2.5-5 UNCONVERTED (contains '!'): v → f / _C ! _d
+$ IDX17.7.2.5-6: b d → p t / _C[-voice]
+{b;d} > {p;t} / __ [-syl,-voi]
+$ IDX17.7.2.5-7 UNCONVERTED (contains '?'): k → ts / _E (ɡ → dz here?)
+$ IDX17.7.2.5-8: n → ŋ / _{k,ɡ}
+n > ŋ / __ {k;ɡ}
+$ IDX17.7.2.5-9: ɡ → k / ŋ_#
+ɡ > k / ŋ __ #
+$ IDX17.7.2.5-10: ɡ → ʝ / _E (singleton only)
+$   NOTE in the Index line, removed from the rule: (singleton only)
+$ IDX17.7.2.5-10 UNCONVERTED (Index note limits where or how regularly the change applies): ɡ → ʝ / _E
+$ IDX17.7.2.5-11: ɡ → ɣ / _V (singleton only)
+$   NOTE in the Index line, removed from the rule: (singleton only)
+$ IDX17.7.2.5-11 UNCONVERTED (Index note limits where or how regularly the change applies): ɡ → ɣ / _V
+$ IDX17.7.2.5-12: ɡ → x / _#
+ɡ > x / __ #
+$ IDX17.7.2.5-13 UNCONVERTED (contains '?'): F[-voice] → F[+voice] / X[+voiced]_X[+voiced]?
+$ NOTE (Index): Umlaut applies; going by the orthography, only a → e / _(C…){i(ː),j} is often marked (and even then haphazardly), but based upon reflexes in the daughter languages it seems that the umlaut had to apply to the other back vowels too
+
+~Old-Low-German

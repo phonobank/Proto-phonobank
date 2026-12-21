@@ -1,0 +1,26 @@
+$= Proto-Utupua
+$ idx-10.3.9.1-Asuboa-cfr.txt
+$ DiaSim minicascade: Proto-Utupua to Asuboa
+$ Extracted from: Index Diachronica, section 10.3.9.1 "Proto-Utupua to Asuboa" - https://chridd.nfshost.com/diachronica/all#Asuboa
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. Oceanic Linguistics 46(II):456 – 498
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 2 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): PU *p had occasional reflexes of p or ∅
+$ IDX10.3.9.1-1 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): p → w / _B
+$ IDX10.3.9.1-2: pʷ mʷ → w m
+{pʷ;mʷ} > {w;m}
+$ IDX10.3.9.1-3 UNCONVERTED (variable outcome {..} in output): dr s l → {d,ɟ} {∅,s} {n,∅}
+$ IDX10.3.9.1-4 UNCONVERTED (variable outcome {..} in output): c ɲ → ∅ {ɲ,j}
+$ IDX10.3.9.1-5 UNCONVERTED (variable outcome {..} in output): t r l → {j,s} {j,∅} j / _u
+$ IDX10.3.9.1-6: t → s / _i
+t > s / __ i
+$ IDX10.3.9.1-7 UNCONVERTED (variable outcome {..} in output): k → {k,∅} / #_
+$ IDX10.3.9.1-8 UNCONVERTED (variable outcome {..} in output): k → {∅,s} / _#
+$ IDX10.3.9.1-9 UNCONVERTED (variable outcome {..} in output): r → {l,n,∅}
+$ IDX10.3.9.1-10 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *R → {l,∅}
+
+~Asuboa

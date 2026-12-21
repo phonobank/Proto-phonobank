@@ -1,0 +1,24 @@
+$= South Omotic
+$ idx-6.1.2.1-Aari-cfr.txt
+$ DiaSim minicascade: South Omotic to Aari
+$ Extracted from: Index Diachronica, section 6.1.2.1 "South Omotic to Aari" - https://chridd.nfshost.com/diachronica/all#Aari
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 3 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.1.2.1-1 UNCONVERTED (variable outcome {..} in output): pʼ → {b,p}ʼ
+$ IDX6.1.2.1-2 UNCONVERTED (variable outcome {..} in output): z → {d,z} / V_
+$ IDX6.1.2.1-3 UNCONVERTED (index digit): {x1,x2} → ɡ
+$ IDX6.1.2.1-4: kʼ → q
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+kʼ > q
+$ IDX6.1.2.1-5: tʃ → ts
+t͡ʃ > t͡s
+$ IDX6.1.2.1-6 UNCONVERTED (index digit): s1 s2 s3 → ʃ z tʃ
+$ IDX6.1.2.1-7: h1 → ∅
+h > ∅
+
+~Aari

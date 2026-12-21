@@ -1,0 +1,22 @@
+$= Proto-Lakes Plain
+$ idx-21.1-Proto-Far-West-cfr.txt
+$ DiaSim minicascade: Proto-Lakes Plain to Proto-Far West
+$ Extracted from: Index Diachronica, section 21.1 "Proto-Lakes Plain to Proto-Far West" - https://chridd.nfshost.com/diachronica/all#Proto-Far-West
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. IRIAN: Bulletin of Irian Jaya XXI:1 – 17
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 3 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX21.1-1: ɾ → ∅
+ɾ > ∅
+$ IDX21.1-2: ku →∅ / #_
+k u > ∅ / # __
+$ IDX21.1-3: d → ɾ / V_V
+d > ɾ / [+syl] __ [+syl]
+$ IDX21.1-4 UNCONVERTED (unequal numbers of inputs and outputs): ∅ → echo vowel / C_CV
+$ IDX21.1-5 UNCONVERTED (environment without exactly one _): CV → ∅ / _# (possibly only when CV_#, possibly sporadic)
+$ IDX21.1-6 UNCONVERTED (contains '?'): e o → ɛ ɔ (?)
+
+~Proto-Far-West

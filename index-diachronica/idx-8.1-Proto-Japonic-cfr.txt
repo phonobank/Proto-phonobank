@@ -1,0 +1,61 @@
+$= Proto-Altaic
+$ idx-8.1-Proto-Japonic-cfr.txt
+$ DiaSim minicascade: Proto-Altaic to Proto-Japonic
+$ Extracted from: Index Diachronica, section 8.1 "Proto-Altaic to Proto-Japonic" - https://chridd.nfshost.com/diachronica/all#Proto-Japonic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2011), “Altaic languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Altaic_languages&oldid=453651228>, citing Sarostin, Sergei A., Anna V. Dybo, and Oleg A. Mudrak (2003), Etymological Dictionary of the Altaic Languages. Leiden: Brill Academic Publishers
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 29 in the Index; 18 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include clusters.
+$ IDX8.1-1: a → ə / _Ce
+a > ə / __ [-syl] e
+$ IDX8.1-2: a → i / _Ci
+a > i / __ [-syl] i
+$ IDX8.1-3: a → u / _Cu
+a > u / __ [-syl] u
+$ IDX8.1-4: V → a / _Ca
+[+syl] > a / __ [-syl] a
+$ IDX8.1-5: u → a / P_Ce
+u > a / [+lab,-syl] __ [-syl] e
+$ IDX8.1-6 UNCONVERTED (variable outcome {..} in output): {a,e,o,æ} i u y ø → ə i ua {u,ə} {ə,u} / _Ce
+$ IDX8.1-7: {a,æ,e,ø,i,y} o → i u / _Ci
+{a;æ;e;ø;i;y;o} > {i;i;i;i;i;i;u} / __ [-syl] i
+$ IDX8.1-8 UNCONVERTED (variable outcome {..} in output): e i {o,u} æ ø y → {ə,a} {i,ə} ə a {ə,u} {u,ə} / _Co
+$ IDX8.1-9: V → u / _Cu
+[+syl] > u / __ [-syl] u
+$ IDX8.1-10: pʰ tʰ kʰ → p t k
+{pʰ;tʰ;kʰ} > {p;t;k}
+$ IDX8.1-11: b → p / #_
+b > p / # __
+$ IDX8.1-12 UNCONVERTED (contains '!'): b → w / ! _{a,ə,Vj}
+$ IDX8.1-13: tʃʰ → t
+t͡ʃʰ > t
+$ IDX8.1-14: tʃ dʒ → t d / #_
+{t͡ʃ;d͡ʒ} > {t;d} / # __
+$ IDX8.1-15 UNCONVERTED (contains '!'): tʃ → s / maybe ! _#?
+$ IDX8.1-16: dʒ → j
+d͡ʒ > j
+$ IDX8.1-17: ɡ → ∅ / iV_
+ɡ > ∅ / i [+syl] __
+$ IDX8.1-18 UNCONVERTED (environment without exactly one _): ɡ → k / else
+$ IDX8.1-19: {ʃ,z} → s
+{ʃ;z} > {s;s}
+$ IDX8.1-20: n → m / #_
+n > m / # __
+$ IDX8.1-21: ŋ → m / #_{æ,ø,y}
+ŋ > m / # __ {æ;ø;y}
+$ IDX8.1-22 UNCONVERTED (unequal numbers of inputs and outputs): ŋ → {∅,n} #_ else
+$ IDX8.1-23 UNCONVERTED (variable outcome {..} in output): N → {m,n}
+$ IDX8.1-24: r → t / _{i,u}
+r > t / __ {i;u}
+$ IDX8.1-25 UNCONVERTED (variable outcome {..} in output): rʲ → {r,t}
+$ IDX8.1-26: l(ʲ) → n / #_
+{lʲ;l} > {n;n} / # __
+$ IDX8.1-27 UNCONVERTED (environment without exactly one _): l lʲ → r s / else
+$ IDX8.1-28 UNCONVERTED (variable outcome {..} in output): j → {j,∅}
+$ IDX8.1-29 UNCONVERTED (class letter U has no fixed definition): U[+long] → U[-long]
+
+~Proto-Japonic

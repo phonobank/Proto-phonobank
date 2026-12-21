@@ -1,0 +1,37 @@
+$= Proto-Uto-Aztecan
+$ idx-43.3-Luiseno-cfr.txt
+$ DiaSim minicascade: Proto-Uto-Aztecan to Luiseño
+$ Extracted from: Index Diachronica, section 43.3 "Proto-Uto-Aztecan to Luiseño" - https://chridd.nfshost.com/diachronica/all#Luiseño
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Radius Solis, from from Voegelin, Charles F., Florence M. Voegelin, & Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. International Journal of American Linguistics 28: Memoir 17
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 7 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX43.3-1 UNCONVERTED (contains '”'): p → v / {Vn,ɨ}_ (the latter “sometimes”)
+$ IDX43.3-2 UNCONVERTED (contains '“'): p → v / “other conditions not known”
+$ IDX43.3-3: t → l / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t > l / @ __ @
+$ IDX43.3-4: ts → tʃ
+t͡s > t͡ʃ
+$ IDX43.3-5: k → q / #_V[+low]
+k > q / # __ [+syl,+lo]
+$ IDX43.3-6: k → q / an_
+k > q / a n __
+$ NOTE (Index): “[I]solated other instances of k → q occur with uncertain conditions”
+$ IDX43.3-7: k → x / a_
+k > x / a __
+$ IDX43.3-8: ʔ → ∅ / #_
+ʔ > ∅ / # __
+$ IDX43.3-9: s → ʃ
+s > ʃ
+$ IDX43.3-10: l → n / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+l > n / @ __ @
+$ IDX43.3-11: o ɨ → e o
+{o;ɨ} > {e;o}
+$ IDX43.3-12 UNCONVERTED (contains '”'): V → ∅ / “in some final syllables (conditions are unknown and it varies by dialect)”
+
+~Luiseno

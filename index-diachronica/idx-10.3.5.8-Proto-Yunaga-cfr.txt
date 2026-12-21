@@ -1,0 +1,36 @@
+$= Proto-New Caledonia
+$ idx-10.3.5.8-Proto-Yunaga-cfr.txt
+$ DiaSim minicascade: Proto-New Caledonia to Proto-Yunaga
+$ Extracted from: Index Diachronica, section 10.3.5.8 "Proto-New Caledonia to Proto-Yunaga" - https://chridd.nfshost.com/diachronica/all#Proto-Yunaga
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. Oceanic Linguistics 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. Oceanic Linguistics 34(1):44 – 72
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 15 in the Index; 8 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.5.8-1: q k s → k c t̪
+{q;k;s} > {k;c;t̪}
+$ IDX10.3.5.8-2: pː pwː t̪ː tː ʈː cː kː → pʰ pwʰ t̪ʰ tʰ ʈʰ jʰ h
+{pː;p wː;t̪ː;tː;ʈː;cː;kː} > {pʰ;p wʰ;t̪ʰ;tʰ;ʈʰ;jʰ;h}
+$ IDX10.3.5.8-3 UNCONVERTED (modifier without base: ʰ): Cː → Cʰ
+$ IDX10.3.5.8-4: k → ∅ / _{o,a}
+k > ∅ / __ {o;a}
+$ IDX10.3.5.8-5 UNCONVERTED (optional element in output): t(ʰ) → k(ʰ)
+$ IDX10.3.5.8-6: jʰ → h / _i
+jʰ > h / __ i
+$ IDX10.3.5.8-7: p pw t̪ ʈ k c → v w ð l ∅ j / V_V
+{p;p w;t̪;ʈ;k;c} > {v;w;ð;l;∅;j} / [+syl] __ [+syl]
+$ IDX10.3.5.8-8: V → ∅ / _#
+[+syl] > ∅ / __ #
+$ IDX10.3.5.8-9 UNCONVERTED (unequal numbers of inputs and outputs): SN → N[- voice]
+$ IDX10.3.5.8-10 UNCONVERTED (modifier without base: ⁿ): ⁿS → N / _#
+$ IDX10.3.5.8-11 UNCONVERTED (environment without exactly one _): u i → o e / in monosyllables
+$ IDX10.3.5.8-12: au ai → ɔ ɛ
+{a u;a i} > {ɔ;ɛ}
+$ IDX10.3.5.8-13 UNCONVERTED (contains '“'): o → ɔ “sometimes”
+$ IDX10.3.5.8-14 UNCONVERTED (contains '“'): a → {ɛ,e} “in some words”
+$ IDX10.3.5.8-15: ŋ → n
+ŋ > n
+
+~Proto-Yunaga

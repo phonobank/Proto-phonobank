@@ -1,0 +1,38 @@
+$= Proto-Quechumaran
+$ idx-34.5-Putamayo-cfr.txt
+$ DiaSim minicascade: Proto-Quechumaran to Putamayo
+$ Extracted from: Index Diachronica, section 34.5 "Proto-Quechumaran to Putamayo" - https://chridd.nfshost.com/diachronica/all#Putamayo
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Orr, Carolyn, and Robert E. Longacre (1968), “Proto-Quechumaran”. Language 44(3):528 – 555
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 11 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX34.5-1: pʼ tʼ kʼ qʼ → p t k q
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{pʼ;tʼ;kʼ;qʼ} > {p;t;k;q}
+$ IDX34.5-2: p → b / m_
+p > b / m __
+$ IDX34.5-3: t(ʰ) → d / n_
+{tʰ;t} > {d;d} / n __
+$ IDX34.5-4: tʰ → t
+tʰ > t
+$ IDX34.5-5: k → ɡ / n_
+k > ɡ / n __
+$ IDX34.5-6: k → ɡ / _{L,j}
+k > ɡ / __ {[+son,+cons,-nas,-syl];j}
+$ IDX34.5-7: h → ∅ / ts_
+h > ∅ / t͡s __
+$ IDX34.5-8: tʃʼ → tʃ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡ʃʼ > t͡ʃ
+$ IDX34.5-9: ʈʂ → tʃ / _V
+ʈ͡ʂ > t͡ʃ / __ [+syl]
+$ IDX34.5-10 UNCONVERTED (unknown character ','): ɸ(ʼ,ʰ) → p
+$ IDX34.5-11: ʂ → s
+ʂ > s
+$ IDX34.5-12: h → ∅ / #_
+h > ∅ / # __
+
+~Putamayo

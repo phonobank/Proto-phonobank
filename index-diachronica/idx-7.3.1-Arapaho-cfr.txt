@@ -1,0 +1,42 @@
+$= Proto-Arapaho-Atsina
+$ idx-7.3.1-Arapaho-cfr.txt
+$ DiaSim minicascade: Proto-Arapaho-Atsina to Arapaho
+$ Extracted from: Index Diachronica, section 7.3.1 "Proto-Arapaho-Atsina to Arapaho" - https://chridd.nfshost.com/diachronica/all#Arapaho
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Goddard, Ives (1974), “An Outline of the Historical Phonology of Arapaho and Atsina”. International Journal of American Linguistics, 40:102 – 116
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 12 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.3.1-1: hʔ → ʔh
+h ʔ > ʔ h
+$ IDX7.3.1-2 UNCONVERTED (optional element outside the environment): ({C,#}V)ʔ → ({C,#}Vː)∅ / _C
+$ IDX7.3.1-3 UNCONVERTED (optional element in output): i(ː) → u(ː) / o(ː)(C[-dental])(C[-dental])_
+$ IDX7.3.1-4: ∅ → ʔ / CV[-long]_#
+∅ > ʔ / [-syl] [+syl,-long] __ #
+$ IDX7.3.1-5: ʃ m → x w / _B
+{ʃ;m} > {x;w} / __ [+syl,+back]
+$ IDX7.3.1-6: ʃ m → x w / B_#
+{ʃ;m} > {x;w} / [+syl,+back] __ #
+$ IDX7.3.1-7 UNCONVERTED (modifier without base: ː): ʃ m → x b / o(ː)_e(ː)
+$ IDX7.3.1-8: ʃ k m → s tʃ b / _{E,j}
+{ʃ;k;m} > {s;t͡ʃ;b} / __ {[+syl,+front];j}
+$ IDX7.3.1-9: ʃ k m → s tʃ b / E_#
+{ʃ;k;m} > {s;t͡ʃ;b} / [+syl,+front] __ #
+$ IDX7.3.1-10: (V[-long])N → ∅ / _#
+[+syl,-long] [+nas,-syl] > ∅ / __ #
+[+nas,-syl] > ∅ / __ #
+$ IDX7.3.1-11: ∅ → h / #_V
+∅ > h / # __ [+syl]
+$ IDX7.3.1-12: eː → ei / j_
+eː > e i / j __
+$ IDX7.3.1-13 UNCONVERTED (optional element in output): o(ː) → e(ː) / Cj_ (sporadic)
+$ IDX7.3.1-14: n → ∅ / _j
+n > ∅ / __ j
+$ IDX7.3.1-15: j → ∅ / C_
+j > ∅ / [-syl] __
+$ IDX7.3.1-16: h → ∅ / _#
+h > ∅ / __ #
+
+~Arapaho

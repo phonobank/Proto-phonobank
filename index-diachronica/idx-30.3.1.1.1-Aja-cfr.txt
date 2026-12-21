@@ -1,0 +1,27 @@
+$= Proto-Gbe
+$ idx-30.3.1.1.1-Aja-cfr.txt
+$ DiaSim minicascade: Proto-Gbe to Ajá
+$ Extracted from: Index Diachronica, section 30.3.1.1.1 "Proto-Gbe to Ajá" - https://chridd.nfshost.com/diachronica/all#Ajá
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Capo, Hounkpati B.C. (1991), A Comparative Phonology of Gbe
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 6 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX30.3.1.1.1-1: ɛ ɛ̃ → e ẽ
+{ɛ;ɛ̃} > {e;ẽ}
+$ IDX30.3.1.1.1-2: {o,ɔ} {ɛ,e} → u i / _i
+{o;ɔ;ɛ;e} > {u;u;i;i} / __ i
+$ IDX30.3.1.1.1-3 UNCONVERTED (unequal numbers of inputs and outputs): V[+ nas - high] → [+ high] / _i
+$ IDX30.3.1.1.1-4 UNCONVERTED (variable outcome {..} in output): j{ã,ẽ} → {ɥ,ɥ̃} / _E
+$ IDX30.3.1.1.1-5: j → ɲ / _V[+ nas]
+j > ɲ / __ [+syl,+nas]
+$ IDX30.3.1.1.1-6: ʁ → j / _i
+ʁ > j / __ i
+$ IDX30.3.1.1.1-7: χ ʁ → s z / _{i,j}
+{χ;ʁ} > {s;z} / __ {i;j}
+$ IDX30.3.1.1.1-8: χʷ hʷ → w p
+{χʷ;hʷ} > {w;p}
+
+~Aja

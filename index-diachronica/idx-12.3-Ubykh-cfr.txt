@@ -1,0 +1,82 @@
+$= Proto-Northwest Caucasian
+$ idx-12.3-Ubykh-cfr.txt
+$ DiaSim minicascade: Proto-Northwest Caucasian to Ubykh
+$ Extracted from: Index Diachronica, section 12.3 "Proto-Northwest Caucasian to Ubykh" - https://chridd.nfshost.com/diachronica/all#Ubykh
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2014), “Proto-Northwest Caucasian language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Proto-Northwest_Caucasian_language&oldid=596995618>, presumably citing Starostin, Sergei A. and Sergei L. Nikolayev (1994), A North Caucasian Etymological Dictionary
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 40 in the Index; 21 converted to DiaSim rules; 19 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX12.3-1 UNCONVERTED (optional element in output): pʲ(ː) bʲ → t(ː) d
+$ IDX12.3-2: pʲʼ → tʷʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+pʲʼ > tʷʼ
+$ IDX12.3-3: {pʷ,bʷ} → f
+{pʷ;bʷ} > {f;f}
+$ IDX12.3-4 UNCONVERTED (contains '~'): pʲː → tʷ~dʷ
+$ IDX12.3-5: pʷʲ bʷʲ → tʷ dʷ
+{pʷʲ;bʷʲ} > {tʷ;dʷ}
+$ IDX12.3-6: pʷʲʼ pˤ pˤː pˤʼ bˤ → tʷʼ vˤ bˤ pˤʼ bˤ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{pʷʲʼ;pˤ;pˤː;pˤʼ;bˤ} > {tʷʼ;vˤ;bˤ;pˤʼ;bˤ}
+$ IDX12.3-7 UNCONVERTED (optional element in output): t(ʷ)ː tʷʲʼ → t(ʷ) tʷʼ
+$ IDX12.3-8: {r,l} lʲ → d r / #_
+{r;l;lʲ} > {d;d;r} / # __
+$ IDX12.3-9 UNCONVERTED (contains '~'): l lʲ → ∅~j l~ɣʲ
+$ IDX12.3-10 UNCONVERTED (contains '~'): r rʲ → r~ʁ ɮ
+$ IDX12.3-11: ts(ʲ)ː tsʷː dzʲ → ts tsʷ dz
+{t͡sʲː;t͡sː;t͡sʷː;d͡zʲ} > {t͡s;t͡s;t͡sʷ;d͡z}
+$ IDX12.3-12 UNCONVERTED (contains '~'): z(ʲ) zʷ → dz(ʲ)~z(ʲ) dzʷ~zʷ
+$ IDX12.3-13: sʷʲ zʷʲ tsʷʲʼ dzʷʲ → tʃʷ ʒʷ tʃʲʼ dʒʲ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{sʷʲ;zʷʲ;t͡sʷʲʼ;d͡zʷʲ} > {t͡ʃʷ;ʒʷ;t͡ʃʲʼ;d͡ʒʲ}
+$ IDX12.3-14 UNCONVERTED (optional element in output): tʃ(ʼ) dʒ → ts(ʼ) dz
+$ IDX12.3-15 UNCONVERTED (contains '~'): ʃ(~ʃː) ʒ → s z
+$ IDX12.3-16: ɕː tɕː → ɕ tɕ
+{ɕː;t ɕː} > {ɕ;t ɕ}
+$ IDX12.3-17 UNCONVERTED (optional element in output): ʃʷ(ː) ʒʷ tʃʷ(ʼ) dʒ → ʃ ʒ tʃ(ʼ) dʒ
+$ IDX12.3-18: tɕʷ(ː) tɕʷʼ → tɕ tɕʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t ɕʷː;t ɕʷ;t ɕʷʼ} > {t ɕ;t ɕ;t ɕʼ}
+$ IDX12.3-19: ɕʷ ɕʷː ʑʷ → ʃʷ sʷ ʒʷ
+{ɕʷ;ɕʷː;ʑʷ} > {ʃʷ;sʷ;ʒʷ}
+$ IDX12.3-20 UNCONVERTED (optional element in output): tɬ tɬː tɬʼ dɮ → ɕ (sʲ) tsʲʼ ɮ
+$ IDX12.3-21: ɬ(ː) → sʲ
+{ɬː;ɬ} > {sʲ;sʲ}
+$ IDX12.3-22 UNCONVERTED (contains '~'): tɬʲ tɬʲʼ dɮʲ → ɕ tɬʼ ɕ ʁ(~zʲ)
+$ IDX12.3-23 UNCONVERTED (contains '~'): ɬʲ(~ɬʲʼː) → ɬ
+$ IDX12.3-24: ɮ → ʑ
+ɮ > ʑ
+$ IDX12.3-25: tɬʼ → tsʲʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t ɬʼ > t͡sʲʼ
+$ IDX12.3-26: {ɮʲ,lʲ} → ɮ
+{ɮʲ;lʲ} > {ɮ;ɮ}
+$ IDX12.3-27 UNCONVERTED (optional element in output): tɬʷ(ː) tɬʷʼ dɮʷ → tsʷ ts(ʷ)ʼ w
+$ IDX12.3-28 UNCONVERTED (optional element in output): ɬʷ ɬʷː → sʷ s(ʷ)
+$ IDX12.3-29: tɬʷʲ tɬʷʲː tɬʷʲʼ dɮʷʲ → f dʑ tsʼ dʒ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t ɬʷʲ;t ɬʷʲː;t ɬʷʲʼ;d ɮʷʲ} > {f;d ʑ;t͡sʼ;d͡ʒ}
+$ IDX12.3-30 UNCONVERTED (contains '~'): ɬʷʲ(~ɬʷː) ɮʷʲ → ʃʷ ʒʷ
+$ IDX12.3-31 UNCONVERTED (contains '~'): k kʼ ɡ x ɣ → kʲ kʲʼ ɡʲ ɕ ɣ~ʁ
+$ IDX12.3-32: xʲ ɣʲ → sʲ zʲ
+{xʲ;ɣʲ} > {sʲ;zʲ}
+$ IDX12.3-33: kʷː xʷ → ɡʷ x
+{kʷː;xʷ} > {ɡʷ;x}
+$ IDX12.3-34 UNCONVERTED (contains '?'): kʲʷː xʲʷ ɣʲʷ(?) → ɡʲ kʲʼ xʲ ʁʲ
+$ IDX12.3-35: ɣ → ʁ
+ɣ > ʁ
+$ IDX12.3-36 UNCONVERTED (optional element in output): qʲː(ʼ) ɢʲ χʲ → qʲ(ʼ) ʁʲ xʲ
+$ IDX12.3-37: qʷː ɢʷ → qʷ ʁʷ
+{qʷː;ɢʷ} > {qʷ;ʁʷ}
+$ IDX12.3-38: qʲʷ qʲʷː qʲʷʼ ɢʲʷ χʲʷ ʁʲʷ → xʲ qʲ qʲʼ ʁʲ χʲ ʁʲ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{qʲʷ;qʲʷː;qʲʷʼ;ɢʲʷ;χʲʷ;ʁʲʷ} > {xʲ;qʲ;qʲʼ;ʁʲ;χʲ;ʁʲ}
+$ IDX12.3-39 UNCONVERTED (optional element in output): qˤʲ → q(ˤ)
+$ IDX12.3-40: qˤʲʷ {qˤʲʷː,qˤʲʷ} ʁˤʲʷ → χʷ qʷʼ w
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{qˤʲʷ;qˤʲʷː;qˤʲʷ;ʁˤʲʷ} > {χʷ;qʷʼ;qʷʼ;w}
+
+~Ubykh

@@ -1,0 +1,47 @@
+$= Proto-Algonquian
+$ idx-7.6-Northern-East-Cree-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Northern East Cree
+$ Extracted from: Index Diachronica, section 7.6 "Proto-Algonquian to Northern East Cree" - https://chridd.nfshost.com/diachronica/all#Northern-East-Cree
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf and Wikipedia contributors (2015), “Cree language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Cree_language&oldid=690521189>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 18 in the Index; 16 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.6-1: we → o
+w e > o
+$ IDX7.6-2: e eː → i aː
+{e;eː} > {i;aː}
+$ IDX7.6-3: ja → aː / C_
+j a > aː / [-syl] __
+$ IDX7.6-4: ʃjeː → seː
+ʃ j eː > s eː
+$ IDX7.6-5: lwi → jo
+l w i > j o
+$ IDX7.6-6: wi → o / C_
+w i > o / [-syl] __
+$ IDX7.6-7: {n,q,h} → ∅ / _s
+{n;q;h} > {∅;∅;∅} / __ s
+$ IDX7.6-8: q → h / _tʃ
+q > h / __ t͡ʃ
+$ IDX7.6-9: N → h / _S
+[+nas,-syl] > h / __ [-son,-cont,-delrel]
+$ IDX7.6-10: (t)ʃp → sp
+{t͡ʃ p;ʃ p} > {s p;s p}
+$ IDX7.6-11: {q,ʃ} → s / _t
+{q;ʃ} > {s;s} / __ t
+$ IDX7.6-12: θ → s / _k
+θ > s / __ k
+$ IDX7.6-13: l → h / _k
+l > h / __ k
+$ IDX7.6-14 UNCONVERTED (braces inside a list item): {n,q,h}ʃ {n,q,h}l → s {h,j,hj}
+$ IDX7.6-15: k → tʃ / _i
+k > t͡ʃ / __ i
+$ IDX7.6-16 UNCONVERTED (environment without exactly one _): a → i / in some unaccented syllables (short only)
+$ IDX7.6-17: θ → t
+θ > t
+$ IDX7.6-18: l → j
+l > j
+
+~Northern-East-Cree

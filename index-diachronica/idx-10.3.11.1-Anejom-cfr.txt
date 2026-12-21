@@ -1,0 +1,57 @@
+$= Proto-Southern Vanuatu
+$ idx-10.3.11.1-Anejom-cfr.txt
+$ DiaSim minicascade: Proto-Southern Vanuatu to Anejom
+$ Extracted from: Index Diachronica, section 10.3.11.1 "Proto-Southern Vanuatu to Anejom" - https://chridd.nfshost.com/diachronica/all#Anejom
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Lynch, John (2001), The Linguistic History of Southern Vanuatu
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 27 in the Index; 16 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.11.1-1 UNCONVERTED (contains '!'): C → ∅ / _# ! C = t
+$ IDX10.3.11.1-2: t → s / _#
+t > s / __ #
+$ IDX10.3.11.1-3: v(ʷ) → h
+{vʷ;v} > {h;h}
+$ IDX10.3.11.1-4 UNCONVERTED (contains '?'): k → ∅ / V_V (sporadic?)
+$ IDX10.3.11.1-5 UNCONVERTED (optional element in output): b(ʷ) ɡ → p(ʷ) k
+$ IDX10.3.11.1-6 UNCONVERTED (contains '“'): s → h / “rarely”
+$ IDX10.3.11.1-7 UNCONVERTED (contains '!'): s → θ / ! _i, occasionally
+$ IDX10.3.11.1-8: d {c,*j} → tʃ s
+{d;c;j} > {t͡ʃ;s;s}
+$ IDX10.3.11.1-9: {n,ŋ} → ɲ / _E
+{n;ŋ} > {ɲ;ɲ} / __ [+syl,+front]
+$ IDX10.3.11.1-10: w → v
+w > v
+$ IDX10.3.11.1-11: l → tʃ / _{o,E}
+l > t͡ʃ / __ {o;[+syl,+front]}
+$ IDX10.3.11.1-12: q → ∅
+q > ∅
+$ IDX10.3.11.1-13 UNCONVERTED (# inside the environment): V → ∅ / _# (with very few exceptions)
+$ IDX10.3.11.1-14: {r,h} → ∅ / _#
+{r;h} > {∅;∅} / __ #
+$ NOTE (Index): “a lot of word medial vowels get elided, sometimes even when they should be stressed”
+$ IDX10.3.11.1-15: {i,o} → e
+{i;o} > {e;e}
+$ IDX10.3.11.1-16: u → o
+u > o
+$ IDX10.3.11.1-17: i → o / {u,w}_
+i > o / {u;w} __
+$ IDX10.3.11.1-18: u → e / {θ,ɣ}_
+u > e / {θ;ɣ} __
+$ IDX10.3.11.1-19: u → e / _θ
+u > e / __ θ
+$ IDX10.3.11.1-20: ai → i / _C
+a i > i / __ [-syl]
+$ IDX10.3.11.1-21: ei → i
+e i > i
+$ IDX10.3.11.1-22: ua → ou
+u a > o u
+$ IDX10.3.11.1-23 UNCONVERTED (contains '“'): au → {u,o} “sometimes”
+$ IDX10.3.11.1-24 UNCONVERTED (contains '“'): e → i / Ḱ_ “[tendency]”
+$ IDX10.3.11.1-25 UNCONVERTED (contains '“'): e → i / _Ḱ “[tendency]”
+$ IDX10.3.11.1-26 UNCONVERTED (contains '“'): a → o / P_ “[tendency]”
+$ IDX10.3.11.1-27 UNCONVERTED (contains '“'): a → o / _P “[tendency]”
+
+~Anejom

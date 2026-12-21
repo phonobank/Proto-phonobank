@@ -1,0 +1,25 @@
+$= Proto-Vanikoro
+$ idx-10.3.10.1-Buma-cfr.txt
+$ DiaSim minicascade: Proto-Vanikoro to Buma
+$ Extracted from: Index Diachronica, section 10.3.10.1 "Proto-Vanikoro to Buma" - https://chridd.nfshost.com/diachronica/all#Buma
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. Oceanic Linguistics 46(II):456 – 498
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 3 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.10.1-1 UNCONVERTED (variable outcome {..} in output): p t → ∅ {s,k} / _u
+$ IDX10.3.10.1-2: p → ∅ / _#
+p > ∅ / __ #
+$ IDX10.3.10.1-3: k → ∅ / #_
+k > ∅ / # __
+$ IDX10.3.10.1-4: r → l / ! _#
+$   "! _#" (not word-final) encoded as "__ @" (@ = not a word boundary in DiaSim), per Clayton Marr
+r > l / __ @
+$ IDX10.3.10.1-5: pʷ bw mʷ → p b m
+{pʷ;b w;mʷ} > {p;b;m}
+$ IDX10.3.10.1-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): c *R → ∅ {l,∅}
+$ IDX10.3.10.1-7 UNCONVERTED (unequal numbers of inputs and outputs): ŋ → {ŋ,ɡ} (ŋ remains when _i)
+
+~Buma

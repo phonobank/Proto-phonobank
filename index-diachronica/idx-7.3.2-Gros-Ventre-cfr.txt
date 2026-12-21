@@ -1,0 +1,28 @@
+$= Proto-Arapaho-Atsina
+$ idx-7.3.2-Gros-Ventre-cfr.txt
+$ DiaSim minicascade: Proto-Arapaho-Atsina to Gros Ventre
+$ Extracted from: Index Diachronica, section 7.3.2 "Proto-Arapaho-Atsina to Gros Ventre" - https://chridd.nfshost.com/diachronica/all#Gros-Ventre
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Goddard, Ives (1974), “An Outline of the Historical Phonology of Arapaho and Atsina”. International Journal of American Linguistics, 40:102 – 116
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 4 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.3.2-1: hʔ → ʔh
+h ʔ > ʔ h
+$ IDX7.3.2-2 UNCONVERTED (unequal numbers of inputs and outputs): ({C,#}V[-long])ʔ → ({C,#}Vː[+falling tone])∅ / _C
+$ IDX7.3.2-3 UNCONVERTED (environment without exactly one _): j → ∅ / {ʃ,θ}
+$ IDX7.3.2-4 UNCONVERTED (modifier without base: ː): i → u / o(ː)_
+$ IDX7.3.2-5 UNCONVERTED (modifier without base: ː): ʃ θ m → θ t w / _o(ː)
+$ IDX7.3.2-6 UNCONVERTED (modifier without base: ː): ʃ θ m k → θ t b tʃ / _e(ː)
+$ IDX7.3.2-7 UNCONVERTED (modifier without base: ː): ʃ {θ,t} m k → s ts tʲ bʲ / _{i(ː),j,#}
+$ IDX7.3.2-8: (V[-long])N → ∅ / _#
+[+syl,-long] [+nas,-syl] > ∅ / __ #
+[+nas,-syl] > ∅ / __ #
+$ IDX7.3.2-9: ∅ → ʔ / #_V
+∅ > ʔ / # __ [+syl]
+$ IDX7.3.2-10: n → ∅ / _j
+n > ∅ / __ j
+
+~Gros-Ventre

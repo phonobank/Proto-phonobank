@@ -1,0 +1,39 @@
+$= Proto-Tabla-Sentani
+$ idx-16.1.3-Eastern-Sentani-cfr.txt
+$ DiaSim minicascade: Proto-Tabla-Sentani to Eastern Sentani
+$ Extracted from: Index Diachronica, section 16.1.3 "Proto-Tabla-Sentani to Eastern Sentani" - https://chridd.nfshost.com/diachronica/all#Eastern-Sentani
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Gregerson, Kenneth, and Margaret Hartzler (1987), “Towards a Reconstruction of Proto-Tabla-Sentani Phonology”. Oceanic Linguistics, Vol. 26, No. 1/2 (Summer – Winter, 1987), 1 – 29.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 9 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX16.1.3-1: p k → b ɡ / V_V
+{p;k} > {b;ɡ} / [+syl] __ [+syl]
+$ IDX16.1.3-2 UNCONVERTED (variable outcome {..} in output): p t → f {s,h} / #_
+$ IDX16.1.3-3: d → l / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+d > l / @ __ @
+$ IDX16.1.3-4: N → m / _#
+[+nas,-syl] > m / __ #
+$ IDX16.1.3-5: e → i / _(C)i
+e > i / __ ( [-syl] ) i
+$ IDX16.1.3-6: e → æ / {P,K}_
+e > æ / {[+lab,-syl];[+cons,+hi,+back,-syl]} __
+$ IDX16.1.3-7: e → æ / _P
+e > æ / __ [+lab,-syl]
+$ IDX16.1.3-8: e → ə / _C{a,ə,u} (seems to have become a in a few instances)
+$   NOTE in the Index line, removed from the rule: (seems to have become a in a few instances)
+e > ə / __ [-syl] {a;ə;u}
+$ IDX16.1.3-9: ə → o / _(C)o
+ə > o / __ ( [-syl] ) o
+$ IDX16.1.3-10 UNCONVERTED (feature not mapped: [+palatal]): ə → e / _{C[+palatal],E}
+$ IDX16.1.3-11 UNCONVERTED (contains '!'): ə → æ / ! _{B,K,H}
+$ IDX16.1.3-12: a → æ / _(C)e
+a > æ / __ ( [-syl] ) e
+$ IDX16.1.3-13: a → æ / i(C)_
+a > æ / i ( [-syl] ) __
+$ IDX16.1.3-14 UNCONVERTED (unequal numbers of inputs and outputs): o → e (sporadic, highly unusual)
+
+~Eastern-Sentani

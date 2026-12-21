@@ -1,0 +1,20 @@
+$= Valley Yokuts
+$ idx-33.3.2.2.4-Chukchansi-cfr.txt
+$ DiaSim minicascade: Valley Yokuts to Chukchansi
+$ Extracted from: Index Diachronica, section 33.3.2.2.4 "Valley Yokuts to Chukchansi" - https://chridd.nfshost.com/diachronica/all#Chukchansi
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   CatDoom, from Whistler, Kenneth W., and Golla, Victor (1986), “Proto-Yokuts Reconsidered”. International Journal of American Linguistics Vol. 52, No. 4 (Oct. 1986)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 2 in the Index; 2 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): /s ʃ ʂ/ may be a single alternating phoneme
+$ IDX33.3.2.2.4-1: ʈ ʈʰ ʈʼ → tʃ tʃʰ tʃʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{ʈ;ʈʰ;ʈʼ} > {t͡ʃ;t͡ʃʰ;t͡ʃʼ}
+$ IDX33.3.2.2.4-2: tʃ tʃʰ tʃʼ → ts tsʰ tsʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡ʃ;t͡ʃʰ;t͡ʃʼ} > {t͡s;t͡sʰ;t͡sʼ}
+
+~Chukchansi

@@ -1,0 +1,48 @@
+$= Middle Vietnamese
+$ idx-9.1.2.2-Saigon-Vietnamese-cfr.txt
+$ DiaSim minicascade: Middle Vietnamese to Saigon Vietnamese
+$ Extracted from: Index Diachronica, section 9.1.2.2 "Middle Vietnamese to Saigon Vietnamese" - https://chridd.nfshost.com/diachronica/all#Saigon-Vietnamese
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Thompson, Laurence C. (1976), “Proto-Viet-Muong Phonology”. Oceanic Linguistics Special Publications 13, Austroasiatic Studies II:1113 – 1203; Wikipedia contributors (2012). “Hanoi”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Hanoi&oldid=509052974>; Wikipedia contributors (2012), “Vietnamese Language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Special:Cite&page=Vietnamese_language&id=509331797>; Gage, William W. (1985), “Glottal Stops and Vietnamese Tonogenesis”. Oceanic Linguistics Special Publications 20:21 – 36; and Thompson, Laurence C. (1979?), “More on Viet-Muong Tonal Developments”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 18 in the Index; 9 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Tonogenesis Reg A B/D C 1 mid trailing high rising mid rising 2 low trailing low1 high rising2
+$ NOTE (Index): 1. Level when _S#; dipping otherwise 2. Laryngealized
+$ NOTE (Index): Initials:
+$ IDX9.1.2.2-1: pʰ → f
+pʰ > f
+$ IDX9.1.2.2-2 UNCONVERTED (contains '+'/'-' outside feature brackets): kʰ → x (only seems to have occurred with first-register tones)
+$ IDX9.1.2.2-3 UNCONVERTED (contains '~'): {β,w} → bj~vj~v
+$ IDX9.1.2.2-4 UNCONVERTED (contains '?'): {bl,tl} → ʈ (?)
+$ IDX9.1.2.2-5: dʲ ɟ → z j
+{dʲ;ɟ} > {z;j}
+$ IDX9.1.2.2-6: m → ∅ / _l
+m > ∅ / __ l
+$ IDX9.1.2.2-7 UNCONVERTED (unknown character 'Ω'): Ω cʰ → ʂ ʈʂ
+$ IDX9.1.2.2-8 UNCONVERTED (contains '?'): ɹ → ʐ (sometimes?)
+$ NOTE (Index): Finals:
+$ IDX9.1.2.2-9 UNCONVERTED (more than one slash): c ɲ t n → t n k ŋ / a_ (short /a/ only)
+$ IDX9.1.2.2-10: c ɲ → t n / {i,e}_
+{c;ɲ} > {t;n} / {i;e} __
+$ IDX9.1.2.2-11 UNCONVERTED (environment without exactly one _): {c,ɲ} → ∅ / else
+$ NOTE (Index): Vowels:
+$ IDX9.1.2.2-12 UNCONVERTED (contains '.'): ə → ∅ / {i,ɨ}_{p,m.w}
+$ IDX9.1.2.2-13: ə → ∅ / ɨ_j
+ə > ∅ / ɨ __ j
+$ IDX9.1.2.2-14: ə → ∅ / u_{m,j}
+ə > ∅ / u __ {m;j}
+$ NOTE (Index): The contrast between short /a/ and short /ə/ is neutralized when _w{k,ŋ}
+$ IDX9.1.2.2-15: a → aː / _{w,j}
+a > aː / __ {w;j}
+$ IDX9.1.2.2-16: ə(ː) ɛ → ɨ ɛə / _K
+{əː;ə;ɛ} > {ɨ;ɨ;ɛ ə} / __ [+cons,+hi,+back,-syl]
+$ IDX9.1.2.2-17 UNCONVERTED (feature not mapped: [+palatal]): ɛ → a / _C[+palatal]
+$ NOTE (Index): Miscellanea:
+$ IDX9.1.2.2-18: w → ∅ / tV_wk (conjectured)
+$   NOTE in the Index line, removed from the rule: (conjectured)
+w > ∅ / t [+syl] __ w k
+
+~Saigon-Vietnamese

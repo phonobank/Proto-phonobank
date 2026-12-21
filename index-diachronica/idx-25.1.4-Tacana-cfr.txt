@@ -1,0 +1,34 @@
+$= Proto-Tacanan
+$ idx-25.1.4-Tacana-cfr.txt
+$ DiaSim minicascade: Proto-Tacanan to Tacana
+$ Extracted from: Index Diachronica, section 25.1.4 "Proto-Tacanan to Tacana" - https://chridd.nfshost.com/diachronica/all#Tacana
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Key, Mary Ritchie (1968), Comparative Tacanan Phonology with Cavineña Phonology and Notes on Pano-Tacanan Relationship
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 10 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX25.1.4-1: k → kʷ / _a
+k > kʷ / __ a
+$ IDX25.1.4-2: k → kʷ / #_i
+k > kʷ / # __ i
+$ IDX25.1.4-3: ∅ → j / k_e
+∅ > j / k __ e
+$ IDX25.1.4-4: tɕ → dʑ
+t ɕ > d ʑ
+$ IDX25.1.4-5: tʃ → ts / _E
+t͡ʃ > t͡s / __ [+syl,+front]
+$ IDX25.1.4-6: ɕ → s
+ɕ > s
+$ IDX25.1.4-7: x → h / #_
+x > h / # __
+$ IDX25.1.4-8 UNCONVERTED (variable outcome {..} in output): x → {h,∅}
+$ IDX25.1.4-9: w → β / _E
+w > β / __ [+syl,+front]
+$ IDX25.1.4-10: j → tʃ / V_V
+j > t͡ʃ / [+syl] __ [+syl]
+$ IDX25.1.4-11: *ŕ → ∅
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): ŕ > ∅
+
+~Tacana

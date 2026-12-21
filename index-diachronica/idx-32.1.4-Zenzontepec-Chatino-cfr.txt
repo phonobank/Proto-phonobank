@@ -1,0 +1,22 @@
+$= Proto-Chatino
+$ idx-32.1.4-Zenzontepec-Chatino-cfr.txt
+$ DiaSim minicascade: Proto-Chatino to Zenzontepec Chatino
+$ Extracted from: Index Diachronica, section 32.1.4 "Proto-Chatino to Zenzontepec Chatino" - https://chridd.nfshost.com/diachronica/all#Zenzontepec-Chatino
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Upson, B.W., and Robert E. Longacre (1965), “Proto-Chatino Phonology”. International Journal of American Linguistics 31(4):312 – 322
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 3 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: This set is likely very incomplete.
+$ IDX32.1.4-1: kʲ → tʃ
+kʲ > t͡ʃ
+$ IDX32.1.4-2: e → i / l_ when unstressed
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+e > i / l __
+$ IDX32.1.4-3: e → i / kʲ_ when stressed
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+ˈe > ˈi / kʲ __
+
+~Zenzontepec-Chatino

@@ -1,0 +1,59 @@
+$= Proto-Chatino
+$ idx-32.1.1-Papabuco-Chatino-cfr.txt
+$ DiaSim minicascade: Proto-Chatino to Papabuco Chatino
+$ Extracted from: Index Diachronica, section 32.1.1 "Proto-Chatino to Papabuco Chatino" - https://chridd.nfshost.com/diachronica/all#Papabuco-Chatino
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Upson, B.W., and Robert E. Longacre (1965), “Proto-Chatino Phonology”. International Journal of American Linguistics 31(4):312 – 322
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 29 in the Index; 13 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX32.1.1-1: t → ɾ / _{u,ẽ} when unstressed
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+t > ɾ / __ {u;ẽ}
+$ IDX32.1.1-2: t → ɾ / _”a
+t > ɾ / __ ˈa
+$ IDX32.1.1-3 UNCONVERTED (stress mark before a disjunction or optional group): t → tʃ / _”{e,iʔ}
+$ IDX32.1.1-4: t → ʃ / i_i
+t > ʃ / i __ i
+$ IDX32.1.1-5 UNCONVERTED (contains '”'): t → s / ! “in cluster with š” (presumably [ʃ])
+$ IDX32.1.1-6: tʲ → s / _u
+tʲ > s / __ u
+$ IDX32.1.1-7 UNCONVERTED (environment without exactly one _): tʲ → tʃ / else
+$ IDX32.1.1-8: k → ɡ / a_a
+k > ɡ / a __ a
+$ IDX32.1.1-9: kʷ → ɾ / #_ek
+kʷ > ɾ / # __ e k
+$ IDX32.1.1-10 UNCONVERTED (environment without exactly one _): kʷ → b / else
+$ IDX32.1.1-11 UNCONVERTED (contains '?'): ʔ → ∅ (?)
+$ IDX32.1.1-12: {c,tʃ} → ʃ
+{c;t͡ʃ} > {ʃ;ʃ}
+$ IDX32.1.1-13 UNCONVERTED (contains '?'): s → tʃ (in certain cases? Not a lot of data available on this one)
+$ IDX32.1.1-14 UNCONVERTED (contains '“'): l → {lʲ,n} “under obscure conditions”
+$ IDX32.1.1-15: n → nʲ
+n > nʲ
+$ IDX32.1.1-16: nʲ → l / #_i
+nʲ > l / # __ i
+$ IDX32.1.1-17 UNCONVERTED (contains '…'): h → d / _a (…lolwut)
+$ IDX32.1.1-18 UNCONVERTED (contains '…'): h → t / else (…again, lolwut)
+$ IDX32.1.1-19 UNCONVERTED (contains '”'): j → nʲ “under obscure conditions (PC morphophonemics?)”
+$ IDX32.1.1-20: i → e / tʃ_
+i > e / t͡ʃ __
+$ IDX32.1.1-21 UNCONVERTED (unknown character 'ı'): ı̃ → i
+$ IDX32.1.1-22: e → a / _{l,ʔn} when unstressed
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+e > a / __ {l;ʔ n}
+$ IDX32.1.1-23: e → i / {kʲ,nt}_ when stressed
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+ˈe > ˈi / {kʲ;n t} __
+$ IDX32.1.1-24 UNCONVERTED (contains '”'): e → i / in a few data sets “where obscure morphological developments (in the ultimate or penultimate syllable) have resulted in regressive assimilation of vowel quality”
+$ IDX32.1.1-25: ẽ → a / tʲ_
+ẽ > a / tʲ __
+$ IDX32.1.1-26: ẽ → i / h_
+ẽ > i / h __
+$ IDX32.1.1-27 UNCONVERTED (environment without exactly one _): ẽ → i / in U[+long -stress]
+$ IDX32.1.1-28 UNCONVERTED (environment without exactly one _): ẽ → e / else
+$ IDX32.1.1-29 UNCONVERTED (contains '“'): a → {i,e} “under special conditions”
+
+~Papabuco-Chatino

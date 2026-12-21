@@ -1,0 +1,36 @@
+$= Proto-Central Salish
+$ idx-35.1.2-Chilliwack-Halkomelem-cfr.txt
+$ DiaSim minicascade: Proto-Central Salish to Chilliwack Halkomelem
+$ Extracted from: Index Diachronica, section 35.1.2 "Proto-Central Salish to Chilliwack Halkomelem" - https://chridd.nfshost.com/diachronica/all#Chilliwack-Halkomelem
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 20 in the Index; 3 converted to DiaSim rules; 17 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX35.1.2-1: n → l
+n > l
+$ IDX35.1.2-2: ʔn → ∅ / m_
+ʔ n > ∅ / m __
+$ IDX35.1.2-3 UNCONVERTED (optional element in output): ts(ʼ) tʃ(ʼ) → θ(ʼ) ts(ʼ)
+$ IDX35.1.2-4: lʲ → l
+lʲ > l
+$ IDX35.1.2-5 UNCONVERTED (index digit): V3h → V3ː / _C
+$ IDX35.1.2-6 UNCONVERTED (index digit): V3ʔ → V3(ː) / _#
+$ IDX35.1.2-7 UNCONVERTED (index digit): ʔ → ∅ / V1_#
+$ IDX35.1.2-8 UNCONVERTED (index digit): V3ʔ → V3ː / _O
+$ IDX35.1.2-9 UNCONVERTED (index digit): ∅ → V0 / ”V03_
+$ IDX35.1.2-10 UNCONVERTED (index digit): V3ʔR → V3ːR
+$ IDX35.1.2-11 UNCONVERTED (index digit): ʔ → ∅ / VR_V3
+$ IDX35.1.2-12 UNCONVERTED (index digit): lʔn → lː / V3_V
+$ IDX35.1.2-13 UNCONVERTED (index digit): ʔ → ∅ / V1_#
+$ IDX35.1.2-14 UNCONVERTED (index digit): u3 {u1,a1} a3 i1 → a3 ə1 ɛ3 {i1,ə1}
+$ IDX35.1.2-15 UNCONVERTED (contains '~'): {u3~ə3} → {o3,ə3,a3}
+$ IDX35.1.2-16 UNCONVERTED (contains '~'): {a3~ə3} → {ɛ3,ə3}
+$ IDX35.1.2-17 UNCONVERTED (contains '~'): {a3~i3} → ɛ3
+$ IDX35.1.2-18 UNCONVERTED (contains '~'): {i3~e3} → {ə3,i3}
+$ IDX35.1.2-19 UNCONVERTED (contains '~'): {i3~ə1} → ə1
+$ IDX35.1.2-20 UNCONVERTED (contains '~'): {i1~ə1} → ə1
+
+~Chilliwack-Halkomelem

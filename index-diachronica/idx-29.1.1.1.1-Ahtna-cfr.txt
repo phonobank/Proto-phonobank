@@ -1,0 +1,19 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.1-Ahtna-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Ahtna
+$ Extracted from: Index Diachronica, section 29.1.1.1.1 "Proto-Athabaskan to Ahtna" - https://chridd.nfshost.com/diachronica/all#Ahtna
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 1 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.1-1 UNCONVERTED (unknown character 'Š'): {TŠ,TŠʷ} → TS
+$ IDX29.1.1.1.1-2 UNCONVERTED (unknown character 'Š'): K → TŠ / in Mentasta Ahtna
+$ IDX29.1.1.1.1-3 UNCONVERTED (optional element outside the environment): {ʃ(ʷ),x} → s
+$ IDX29.1.1.1.1-4: ɑ ə ʊ → a e o
+{ɑ;ə;ʊ} > {a;e;o}
+$ IDX29.1.1.1.1-5 UNCONVERTED (modifier without base: ˀ): Vˀ → V[-glottalized]
+
+~Ahtna

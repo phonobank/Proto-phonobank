@@ -1,0 +1,21 @@
+$= Proto-Mayan
+$ idx-27.3-Huastecan-cfr.txt
+$ DiaSim minicascade: Proto-Mayan to Huastecan
+$ Extracted from: Index Diachronica, section 27.3 "Proto-Mayan to Huastecan" - https://chridd.nfshost.com/diachronica/all#Huastecan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Proto-Mayan language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&oldid=571518268>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 3 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX27.3-1: w → b
+w > b
+$ IDX27.3-2: h → w / _{o,u}
+h > w / __ {o;u}
+$ IDX27.3-3 UNCONVERTED (optional element in output): q(ʼ) → k(ʼ)
+$ IDX27.3-4: ŋ → h
+ŋ > h
+$ IDX27.3-5 UNCONVERTED (feature not mapped: [+glide]): kV[+round]C[+glide] → kʷ
+
+~Huastecan

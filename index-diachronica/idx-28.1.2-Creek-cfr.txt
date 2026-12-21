@@ -1,0 +1,35 @@
+$= Proto-Eastern Muskogean
+$ idx-28.1.2-Creek-cfr.txt
+$ DiaSim minicascade: Proto-Eastern Muskogean to Creek
+$ Extracted from: Index Diachronica, section 28.1.2 "Proto-Eastern Muskogean to Creek" - https://chridd.nfshost.com/diachronica/all#Creek
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., Native Languages of the Southeastern United States 246 – 298
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 7 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX28.1.2-1 UNCONVERTED (index digit): V1kV2 → V2ː / #((C)V(C))(C)_#
+$ IDX28.1.2-2 UNCONVERTED (index digit): V1k → ∅ / _#
+$ IDX28.1.2-3: ʃ → ts
+ʃ > t͡s
+$ IDX28.1.2-4: kʷ → k / #_
+kʷ > k / # __
+$ IDX28.1.2-5: kʷ → b
+kʷ > b
+$ IDX28.1.2-6 UNCONVERTED (unequal numbers of inputs and outputs): S → S[+ voice] / V_V
+$ IDX28.1.2-7 UNCONVERTED (contains '%'): h → x / _%
+$ IDX28.1.2-8 UNCONVERTED (index digit): V0xV0 → V0ː
+$ NOTE (Index): Initial vowels lost?
+$ IDX28.1.2-9: x → w / a_o
+x > w / a __ o
+$ IDX28.1.2-10: x → h
+x > h
+$ IDX28.1.2-11: m → ŋ / _k
+m > ŋ / __ k
+$ NOTE (Index): ts and t alternate before k
+$ IDX28.1.2-12: kl → kː
+k l > kː
+$ IDX28.1.2-13 UNCONVERTED (unequal numbers of inputs and outputs): Cː → C[- long]
+
+~Creek

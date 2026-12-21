@@ -1,0 +1,70 @@
+$= Proto-Finnic
+$ idx-42.1.2-Livonian-cfr.txt
+$ DiaSim minicascade: Proto-Finnic to Livonian
+$ Extracted from: Index Diachronica, section 42.1.2 "Proto-Finnic to Livonian" - https://chridd.nfshost.com/diachronica/all#Livonian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Tropylium, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http://www.sgr.fi/sust/sust253/sust253_kallio.pdf>; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. Mémoires de la Société Finno-Ougrienne 253. <http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 36 in the Index; 20 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX42.1.2-1 UNCONVERTED (optional element in output): t ts s(C) n l r → tʲ tsʲ sʲ(C) nʲ lʲ rʲ / _i
+$ IDX42.1.2-2 UNCONVERTED (contains '!'): ts(ʲ) → s(ʲ) / ! n_
+$ IDX42.1.2-3: e → ɤ / _C(C){a,o,u}
+e > ɤ / __ [-syl] ( [-syl] ) {a;o;u}
+$ IDX42.1.2-4 UNCONVERTED (environment without exactly one _): æ → ɑ / unstressed
+$ IDX42.1.2-5: h → ∅ / {#,C}_
+h > ∅ / {#;[-syl]} __
+$ IDX42.1.2-6 UNCONVERTED (class letter in output): Vn → Vː / _s
+$ IDX42.1.2-7 UNCONVERTED (contains '…'): ɑ æ → æe / _(C…)i
+$ IDX42.1.2-8 UNCONVERTED (contains '!'): V → ə / unstressed ! V = ɑ
+$ IDX42.1.2-9 UNCONVERTED (# inside the environment): ɑ → ə / VC(C)ɑC(C)_# when unstressed
+$ IDX42.1.2-10 UNCONVERTED (contains '!'): Vh → Vːɦ / _C, except maybe ! _j and/or _ʋ
+$ IDX42.1.2-11 UNCONVERTED (class letter in output): LV → VL / {#,V,O}_
+$ IDX42.1.2-12 UNCONVERTED (contains '!'): p t(ʲ) s(ʲ) k → b d(ʲ) z(ʲ) ɡ / ! #_ or adjacent to C[-voice]
+$ IDX42.1.2-13: ∅ → ʔ / (C)V_CV
+∅ > ʔ / ( [-syl] ) [+syl] __ [-syl] [+syl]
+$ IDX42.1.2-14: ə → ∅ / _#
+ə > ∅ / __ #
+$ IDX42.1.2-15: ə → ∅ / VC_CV
+ə > ∅ / [+syl] [-syl] __ [-syl] [+syl]
+$ IDX42.1.2-16: C → Cː / ʔ_V
+[-syl] > [+long] / ʔ __ [+syl]
+$ IDX42.1.2-17: dj lj rj ɡj → dʲ lːʲ rːʲ jɡ
+{d j;l j;r j;ɡ j} > {dʲ;lːʲ;rːʲ;j ɡ}
+$ IDX42.1.2-18: ʋ → ∅ / {d,z}_
+ʋ > ∅ / {d;z} __
+$ IDX42.1.2-19: lʋ rʋ jʋ → lː rː jː
+{l ʋ;r ʋ;j ʋ} > {lː;rː;jː}
+$ IDX42.1.2-20: ʋ → ∅ / C_
+ʋ > ∅ / [-syl] __
+$ IDX42.1.2-21 UNCONVERTED (class letter in output): VCːɑ → VːCɑ
+$ IDX42.1.2-22 UNCONVERTED (contains '!'): Cː → C[- long] / ! in verbal forms when V_ə
+$ IDX42.1.2-23 UNCONVERTED (contains '?'): ɑː au → ɔː ɔu (though sometimes ɑː develops, apparently at least partially due to metathesis?)
+$ IDX42.1.2-24 UNCONVERTED (optional element in output): eː øː oː ɤ(ː) → iːe yːø uːo ɨ(ː)
+$ IDX42.1.2-25: ɦ → ʔ
+ɦ > ʔ
+$ IDX42.1.2-26: sʲ tsʲ zʲ dzʲ → ʃʲ tʃʲ ʒʲ dʒʲ
+{sʲ;t͡sʲ;zʲ;d͡zʲ} > {ʃʲ;t͡ʃʲ;ʒʲ;d͡ʒʲ}
+$ IDX42.1.2-27: æy ey → æu eu
+{æ y;e y} > {æ u;e u}
+$ IDX42.1.2-28 UNCONVERTED (environment without exactly one _): y ø → i e / else
+$ IDX42.1.2-29: V → Vː / _RC(C)ɑ (includes diphthongs)
+$   NOTE in the Index line, removed from the rule: (includes diphthongs)
+[+syl] > [+long] / __ [+son,-syl] [-syl] ( [-syl] ) ɑ
+$ IDX42.1.2-30: a → aː / VC_
+a > aː / [+syl] [-syl] __
+$ IDX42.1.2-31: e o → eː oː / _Cɑ
+{e;o} > {eː;oː} / __ [-syl] ɑ
+$ IDX42.1.2-32: o → oː / _{RC#,i}
+o > oː / __ {[+son,-syl] [-syl] #;i}
+$ IDX42.1.2-33: eː oː → je wo
+{eː;oː} > {j e;w o}
+$ IDX42.1.2-34: w → ʋ / #_o
+w > ʋ / # __ o
+$ IDX42.1.2-35: wo → ʊ / P_
+w o > ʊ / [+lab,-syl] __
+$ IDX42.1.2-36 UNCONVERTED (optional element in output): ɔ(ː) → o(ː)
+
+~Livonian

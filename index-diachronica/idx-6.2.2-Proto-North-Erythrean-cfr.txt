@@ -1,0 +1,21 @@
+$= Proto-Erythrean
+$ idx-6.2.2-Proto-North-Erythrean-cfr.txt
+$ DiaSim minicascade: Proto-Erythrean to Proto-North Erythrean
+$ Extracted from: Index Diachronica, section 6.2.2 "Proto-Erythrean to Proto-North Erythrean" - https://chridd.nfshost.com/diachronica/all#Proto-North-Erythrean
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 3 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.2-1 UNCONVERTED (class letter in output): V{j,w} → Vː / C_C
+$ IDX6.2.2-2: eː oː → i u
+{eː;oː} > {i;u}
+$ IDX6.2.2-3: {e,o} {i,u} → a ə
+{e;o;i;u} > {a;a;ə;ə}
+$ IDX6.2.2-4 UNCONVERTED (contains '”'): $VC$ → $CV$ “(This last rule turned all VC roots into CV)”
+$ IDX6.2.2-5: in → ŋ / #_C
+i n > ŋ / # __ [-syl]
+
+~Proto-North-Erythrean

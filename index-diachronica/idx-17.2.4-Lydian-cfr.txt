@@ -1,0 +1,49 @@
+$= Common Anatolian
+$ idx-17.2.4-Lydian-cfr.txt
+$ DiaSim minicascade: Common Anatolian to Lydian
+$ Extracted from: Index Diachronica, section 17.2.4 "Common Anatolian to Lydian" - https://chridd.nfshost.com/diachronica/all#Lydian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Alces, from http://www.unc.edu/~melchert/anathistphon.pdf (link is dead)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 23 in the Index; 12 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.2.4-1: d → tʃ / _{i,u}
+d > t͡ʃ / __ {i;u}
+$ IDX17.2.4-2: d → t / {#,N}_
+d > t / {#;[+nas,-syl]} __
+$ IDX17.2.4-3 UNCONVERTED (class letter in output): p d D → f ð T
+$ IDX17.2.4-4 UNCONVERTED (class letter in output): T → D / N_
+$ IDX17.2.4-5 UNCONVERTED (unknown character 'Ḱ'): Ḱ → K
+$ IDX17.2.4-6 UNCONVERTED (modifier without base: ʷ): Kʷ → K / _V[+round]
+$ IDX17.2.4-7: ʃ → s
+ʃ > s
+$ IDX17.2.4-8: s → ʃ / _{i,e}
+s > ʃ / __ {i;e}
+$ IDX17.2.4-9: s → ʃ / i_
+s > ʃ / i __
+$ IDX17.2.4-10: {h2,h3} → ∅
+{χ;xʷ} > {∅;∅}
+$ IDX17.2.4-11 UNCONVERTED (contains '”'): {m,n} → ʋ / _# “(that’s a Greek nu, I’m not sure what it’s supposed to represent)”
+$ IDX17.2.4-12: l → ʎ / _{i,j}
+l > ʎ / __ {i;j}
+$ IDX17.2.4-13 UNCONVERTED (contains '?'): w (→ v?) → f / s_
+$ IDX17.2.4-14: j → ∅ / C_
+j > ∅ / [-syl] __
+$ IDX17.2.4-15: j u → ð w / #_
+{j;u} > {ð;w} / # __
+$ IDX17.2.4-16: j → ð / V_V
+j > ð / [+syl] __ [+syl]
+$ IDX17.2.4-17: e → i / j_
+e > i / j __
+$ IDX17.2.4-18 UNCONVERTED (class letter U has no fixed definition): {e,a,o} → ē / _N in ”U[+closed]
+$ IDX17.2.4-19 UNCONVERTED (class letter U has no fixed definition): {e,a,o} → ā / _N in ”U[+open]
+$ IDX17.2.4-20 UNCONVERTED (environment without exactly one _): {e,o} → a / in U[-stress]
+$ IDX17.2.4-21 UNCONVERTED (contains '”'): n → ∅ / _P “(leaves nasalization on the previous vowel)”
+$ IDX17.2.4-22 UNCONVERTED (optional element in output): o(ː) eː æː → a(ː) iː aː
+$ IDX17.2.4-23: Vː → V[-long]
+[+syl,+long] > [-long]
+$ NOTE (Index): “[P]lus lots of syncope which he doesn’t elaborate on”
+
+~Lydian

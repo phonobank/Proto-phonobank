@@ -1,0 +1,20 @@
+$= Anglo-Frisian
+$ idx-17.7.2.1.14-Old-Frisian-cfr.txt
+$ DiaSim minicascade: Anglo-Frisian to Old Frisian
+$ Extracted from: Index Diachronica, section 17.7.2.1.14 "Anglo-Frisian to Old Frisian" - https://chridd.nfshost.com/diachronica/all#Old-Frisian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2011), “Old Frisian”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Old_Frisian&oldid=461768402>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 3 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.1.14-1: k ɡ → tʃ j / _E
+{k;ɡ} > {t͡ʃ;j} / __ [+syl,+front]
+$ IDX17.7.2.1.14-2: ɡ → j / E_
+ɡ > j / [+syl,+front] __
+$ IDX17.7.2.1.14-3 UNCONVERTED (variable outcome {..} in output): aj aw ew → {eː,aː} aː ja
+$ IDX17.7.2.1.14-4: h → ∅ / V_V
+h > ∅ / [+syl] __ [+syl]
+
+~Old-Frisian

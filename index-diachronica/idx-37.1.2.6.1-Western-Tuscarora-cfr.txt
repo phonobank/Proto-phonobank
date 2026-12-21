@@ -1,0 +1,21 @@
+$= Tuscarora
+$ idx-37.1.2.6.1-Western-Tuscarora-cfr.txt
+$ DiaSim minicascade: Tuscarora to Western Tuscarora
+$ Extracted from: Index Diachronica, section 37.1.2.6.1 "Tuscarora to Western Tuscarora" - https://chridd.nfshost.com/diachronica/all#Western-Tuscarora
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 4 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2.6.1-1: θ → s
+θ > s
+$ IDX37.1.2.6.1-2: w → ∅ / _j
+w > ∅ / __ j
+$ IDX37.1.2.6.1-3: jʔ → ʔj
+j ʔ > ʔ j
+$ IDX37.1.2.6.1-4: r̥ w̥ j̊ → s f ʃ
+{r̥;w̥;j̊} > {s;f;ʃ}
+
+~Western-Tuscarora

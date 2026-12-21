@@ -1,0 +1,45 @@
+$= Proto-Algonquian
+$ idx-7.8-Plains-Cree-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Plains Cree
+$ Extracted from: Index Diachronica, section 7.8 "Proto-Algonquian to Plains Cree" - https://chridd.nfshost.com/diachronica/all#Plains-Cree
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf and Wikipedia contributors (2015), “Cree language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Cree_language&oldid=690521189>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 15 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.8-1: we → o
+w e > o
+$ IDX7.8-2 UNCONVERTED (unequal numbers of inputs and outputs): e → i (short only in southern dialects, both short and long in northern dialects)
+$ IDX7.8-3: ja → aː / C_
+j a > aː / [-syl] __
+$ IDX7.8-4: ʃjeː → seː
+ʃ j eː > s eː
+$ IDX7.8-5: lwi → jo
+l w i > j o
+$ IDX7.8-6: wi → o / C_
+w i > o / [-syl] __
+$ IDX7.8-7: {n,q,h} → ∅ / _s
+{n;q;h} > {∅;∅;∅} / __ s
+$ IDX7.8-8: q → h / _tʃ
+q > h / __ t͡ʃ
+$ IDX7.8-9: N → h / _S
+[+nas,-syl] > h / __ [-son,-cont,-delrel]
+$ IDX7.8-10: (t)ʃp → sp
+{t͡ʃ p;ʃ p} > {s p;s p}
+$ IDX7.8-11: {q,ʃ} → s / _t
+{q;ʃ} > {s;s} / __ t
+$ IDX7.8-12: θ → s / _k
+θ > s / __ k
+$ IDX7.8-13: l → h / _k
+l > h / __ k
+$ IDX7.8-14 UNCONVERTED (braces inside a list item): {n,q,h}ʃ {n,q,h}l → s {h,j,hj}
+$ IDX7.8-15: ʃ tʃ → s ts
+{ʃ;t͡ʃ} > {s;t͡s}
+$ IDX7.8-16: θ → t
+θ > t
+$ IDX7.8-17: l → j
+l > j
+
+~Plains-Cree

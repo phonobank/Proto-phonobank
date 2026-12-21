@@ -1,0 +1,68 @@
+$= Proto-Indo-European
+$ idx-17.13-Proto-Tocharian-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Proto-Tocharian
+$ Extracted from: Index Diachronica, section 17.13 "Proto-Indo-European to Proto-Tocharian" - https://chridd.nfshost.com/diachronica/all#Proto-Tocharian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Nortaneous, from http://www.utexas.edu/cola/centers/lrc/eieol/tokol-TC-X.html and https://azargoshnasp.net/history/Tocharian/positionoftocharian.pdf
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 39 in the Index; 13 converted to DiaSim rules; 26 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.13-1 UNCONVERTED (unknown character 'Ḱ'): Ḱ → K
+$ IDX17.13-2 UNCONVERTED (class letter in output): Ch → C / _(V)Ch
+$ IDX17.13-3: d → ∅ / _N
+d > ∅ / __ [+nas,-syl]
+$ IDX17.13-4: dz → ∅ / B_
+d͡z > ∅ / [+syl,+back] __
+$ IDX17.13-5: dz → ts
+d͡z > t͡s
+$ IDX17.13-6 UNCONVERTED (contains '!'): Kʷ → K / _{C,o,a} ! C = syllabic
+$ IDX17.13-7 UNCONVERTED (modifier without base: ʷ): Kʷ → ɕ / _e(ː)
+$ IDX17.13-8 UNCONVERTED (modifier without base: ʷ): Kʷy → ɕ
+$ IDX17.13-9 UNCONVERTED (unequal numbers of inputs and outputs): p {ts,k(ʷ)} m n l r y → pj sʲ ʂ mj ɲ lj rj wj / _{E(:),y}
+$ IDX17.13-10 UNCONVERTED (modifier without base: ː): {t,dʱ} → tʲ / _E(ː)
+$ IDX17.13-11: {t,dʱ} → ts / _y
+{t;dʱ} > {t͡s;t͡s} / __ y
+$ IDX17.13-12 UNCONVERTED (modifier without base: ʱ): D(ʱ) → T
+$ IDX17.13-13: n̩ → ə → ∅ / C_#
+n̩ > ə / [-syl] __ #
+ə > ∅ / [-syl] __ #
+$ IDX17.13-14 UNCONVERTED (class letter in output): R H → uR ɨ / C_{C,#} when syllabic
+$ IDX17.13-15 UNCONVERTED (class letter in output): R Hn̩ → ɛR ɨn / #_C
+$ IDX17.13-16 UNCONVERTED (contains '='): H → ɛ / _R, when R = syllabic
+$ IDX17.13-17 UNCONVERTED (class letter H has no fixed definition): H → ∅ / V_V
+$ IDX17.13-18: h2e → ə / _#
+χ e > ə / __ #
+$ IDX17.13-19: h2e a → a ɨ
+{χ e;a} > {a;ɨ}
+$ IDX17.13-20 UNCONVERTED (class letter H has no fixed definition): {eh2,aH} aː → aː ɔ
+$ IDX17.13-21: h3e o → o ɛ
+{xʷ e;o} > {o;ɛ}
+$ IDX17.13-22 UNCONVERTED (class letter H has no fixed definition): {eh3,oH} → oː
+$ IDX17.13-23 UNCONVERTED (unknown character ','): oː(s,y) oːn → u {u,õ}
+$ NOTE (Index): Something about *õ and umlaut
+$ IDX17.13-24: õ oː → o a
+{õ;oː} > {o;a}
+$ IDX17.13-25: u → wə / #_
+u > w ə / # __
+$ IDX17.13-26 UNCONVERTED (variable outcome {..} in output): u → {ə,u}
+$ IDX17.13-27 UNCONVERTED (not exactly one arrow (chain or prose)): uh1 u{h2,h3} → uː → wə wɨ
+$ IDX17.13-28 UNCONVERTED (modifier without base: ʷ): i → ə / {P,K(ʷ),s}_
+$ IDX17.13-29 UNCONVERTED (modifier without base: ʲ): Ci → Cʲə
+$ IDX17.13-30: s → sʲ / _tʲ
+s > sʲ / __ tʲ
+$ IDX17.13-31 UNCONVERTED (braces inside a list item): ih1 i{h2,h3} → jə jɨ
+$ IDX17.13-32: (h1)e (h1)eː → jə jɛː / #_
+{h e;e;h eː;eː} > {j ə;j ə;j ɛː;j ɛː} / # __
+$ IDX17.13-33 UNCONVERTED (modifier without base: ʲ): Ce Ceː → Cʲə Cʲɛ
+$ IDX17.13-34 UNCONVERTED (class letter H has no fixed definition): eH → eː
+$ IDX17.13-35: ow aw ew → ɛu au əw
+{o w;a w;e w} > {ɛ u;a u;ə w}
+$ IDX17.13-36: oy ay ey → ɛi ai əj
+{o y;a y;e y} > {ɛ i;a i;ə j}
+$ IDX17.13-37 UNCONVERTED (contains '$'): ɛ → o / _$B
+$ IDX17.13-38 UNCONVERTED (contains '$'): ɛ → ə / _$ɨ
+$ IDX17.13-39 UNCONVERTED (unequal numbers of inputs and outputs): ”ɨ ”ə ɨ[- stress] ə[- stress] → ɨ a a ə
+
+~Proto-Tocharian

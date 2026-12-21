@@ -1,0 +1,17 @@
+$= Proto-Chumash
+$ idx-13.3-Inseno-cfr.txt
+$ DiaSim minicascade: Proto-Chumash to Inseño
+$ Extracted from: Index Diachronica, section 13.3 "Proto-Chumash to Inseño" - https://chridd.nfshost.com/diachronica/all#Inseño
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   CatDoom, from Klar, Kathryn (1977), Topics in Historical Chumash Grammar. <http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 2 in the Index; 1 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX13.3-1: tʼ qʼ → t q
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{tʼ;qʼ} > {t;q}
+$ IDX13.3-2 UNCONVERTED (modifier without base: ˀ): ˀN ˀw → N w
+
+~Inseno

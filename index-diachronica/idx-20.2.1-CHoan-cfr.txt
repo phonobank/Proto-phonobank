@@ -1,0 +1,31 @@
+$= Proto-Kx’a
+$ idx-20.2.1-CHoan-cfr.txt
+$ DiaSim minicascade: Proto-Kx’a to ÇHoan
+$ Extracted from: Index Diachronica, section 20.2.1 "Proto-Kx’a to ÇHoan" - https://chridd.nfshost.com/diachronica/all#ÇHoan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Heine, Bernd and Henry Honken (2010), “The Kx’a family: A New Khoisan Genealogy”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 10 in the Index; 6 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): “Something about word-initial glottal stops”
+$ IDX20.2.1-1: ∅ → a / o_m
+∅ > a / o __ m
+$ IDX20.2.1-2: a → ∅ / _e (sporadic)
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX20.2.1-2 UNCONVERTED (Index note limits where or how regularly the change applies): a → ∅ / _e
+$ IDX20.2.1-3: o → ∅ / u_
+o > ∅ / u __
+$ IDX20.2.1-4: u → ∅ / o_
+u > ∅ / o __
+$ IDX20.2.1-5: iaɔ → iu
+i a ɔ > i u
+$ IDX20.2.1-6: o → ∅ / a(C)_
+o > ∅ / a ( [-syl] ) __
+$ IDX20.2.1-7 UNCONVERTED (class letter in output): Vn ŋ → V[+nas] ∅ / _#
+$ IDX20.2.1-8 UNCONVERTED (variable outcome {..} in output): t d s → {c,tʃ} ɟ ʃ
+$ IDX20.2.1-9 UNCONVERTED (contains '!'): !! → ǁ
+$ IDX20.2.1-10 UNCONVERTED (modifier without base: ⁿ): ⁿQʰ Q͡ɢ → Qʰ Q
+
+~CHoan

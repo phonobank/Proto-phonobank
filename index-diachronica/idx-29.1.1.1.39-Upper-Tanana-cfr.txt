@@ -1,0 +1,25 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.39-Upper-Tanana-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Upper Tanana
+$ Extracted from: Index Diachronica, section 29.1.1.1.39 "Proto-Athabaskan to Upper Tanana" - https://chridd.nfshost.com/diachronica/all#Upper-Tanana
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 0 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.39-1 UNCONVERTED (contains '!'): K → TŠ / ! _$
+$ IDX29.1.1.1.39-2 UNCONVERTED (class letter H has no fixed definition): TS TŠ TŠʷ Q → TH TS TṢ K
+$ IDX29.1.1.1.39-3 UNCONVERTED (contains '’'): S’ → S / _$
+$ NOTE (Index): Acquisition of phonemic length in some unreduced vowels, but this is not explored
+$ IDX29.1.1.1.39-4 UNCONVERTED (class letter in output): Vɲ → V[+nas]
+$ IDX29.1.1.1.39-5 UNCONVERTED (modifier without base: ⁿ): {n,ɲ} → ⁿd
+$ IDX29.1.1.1.39-6 UNCONVERTED (contains '$'): {A,F} → ∅ / _$; diphthongs sometimes lengthen in comparison
+$ IDX29.1.1.1.39-7 UNCONVERTED (contains '“'): ʃ → h / in the “1sg subject prefix”
+$ IDX29.1.1.1.39-8 UNCONVERTED (environment without exactly one _): ɬ → h / in the grammatical classifier
+$ IDX29.1.1.1.39-9 UNCONVERTED (optional element in output): {a,ɑ} e i u ʊ → e(a) {i,ea} ju {a,ɨ} o
+$ IDX29.1.1.1.39-10 UNCONVERTED (not exactly one arrow (chain or prose)): ə → {a,ɨ} (→ ø in the Northway dialect)
+$ IDX29.1.1.1.39-11 UNCONVERTED (contains '”'): Vˀ → V[+low tone] (→ V[-tone] in “young speakers by 1980”)
+
+~Upper-Tanana

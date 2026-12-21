@@ -1,0 +1,30 @@
+$= Late Proto-Finnic
+$ idx-46.10-Savonian-Vowel-Shift-cfr.txt
+$ DiaSim minicascade: Late Proto-Finnic to Savonian Vowel Shift
+$ Extracted from: Index Diachronica, section 46.10 "Late Proto-Finnic to Savonian Vowel Shift" - https://chridd.nfshost.com/diachronica/all#Savonian-Vowel-Shift
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   PM_Vanhanen
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 7 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): “Long close-mid vowels have become diphthongs:”
+$ IDX46.10-1: eː øː oː → ie yø uo
+{eː;øː;oː} > {i e;y ø;u o}
+$ NOTE (Index): “In some dialects, they have shifted further to /uɑ/, /yæ/ and /iæ/ or /iɑ/ depending on front-back vowel harmony: /tieto/ to /tiɑto/ but /tietæ/ to /tiætæ/.”
+$ NOTE (Index): “These shifts have occurred in some eastern dialects.”
+$ IDX46.10-2: ɑː æː ɑi æi → uɑ iæ ɑe æe
+{ɑː;æː;ɑ i;æ i} > {u ɑ;i æ;ɑ e;æ e}
+$ IDX46.10-3: ei oi øi → eː oe øe
+{e i;o i;ø i} > {eː;o e;ø e}
+$ IDX46.10-4: ɑu ou → ɑː oː
+{ɑ u;o u} > {ɑː;oː}
+$ IDX46.10-5: æy øy → æː øː
+{æ y;ø y} > {æː;øː}
+$ IDX46.10-6: eu → eo
+e u > e o
+$ IDX46.10-7: li ni ri si → lʲi nʲi rʲi sʲi
+{l i;n i;r i;s i} > {lʲ i;nʲ i;rʲ i;sʲ i}
+
+~Savonian-Vowel-Shift

@@ -1,0 +1,43 @@
+$= Proto-Indo-Aryan
+$ idx-17.10.1.1-Central-Middle-Indo-Aryan-cfr.txt
+$ DiaSim minicascade: Proto-Indo-Aryan to Central Middle Indo-Aryan
+$ Extracted from: Index Diachronica, section 17.10.1.1 "Proto-Indo-Aryan to Central Middle Indo-Aryan" - https://chridd.nfshost.com/diachronica/all#Central-Middle-Indo-Aryan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Shukla, Shaligram (1974), “Phonological change and dialect variation in Middle-Indo-Aryan”. In Anderson, J., and C. Jones (Eds.), Historical Linguistics II:391-401.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 12 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.10.1.1-1: C(C) → ∅ / C_#
+[-syl] [-syl] > ∅ / [-syl] __ #
+[-syl] > ∅ / [-syl] __ #
+$ IDX17.10.1.1-2 UNCONVERTED (class letter in output): VN VC[-nas] → V[+nas] Vː / _#
+$ IDX17.10.1.1-3 UNCONVERTED (optional element outside the environment): a{i,j}(a) a{u,w}(a) → e o
+$ IDX17.10.1.1-4: j w → dʒ b / V_V
+{j;w} > {d͡ʒ;b} / [+syl] __ [+syl]
+$ IDX17.10.1.1-5: C → C[+voiced] / V_V
+[-syl] > [+voi] / [+syl] __ [+syl]
+$ IDX17.10.1.1-6: {bʱ,dʱ,ɡʱ} {j,v} → h ∅ / V_V
+{bʱ;dʱ;ɡʱ;j;v} > {h;h;h;∅;∅} / [+syl] __ [+syl]
+$ IDX17.10.1.1-7 UNCONVERTED (not exactly one arrow (chain or prose)): Vm → Vv → V[+nas]v / _V
+$ IDX17.10.1.1-8: e o → i u / _#
+{e;o} > {i;u} / __ #
+$ IDX17.10.1.1-9: Vː → V[-long] / _#
+[+syl,+long] > [-long] / __ #
+$ IDX17.10.1.1-10: ah → o
+a h > o
+$ IDX17.10.1.1-11: ɽ → i
+ɽ > i
+$ IDX17.10.1.1-12: ʂ → x / k_
+ʂ > x / k __
+$ IDX17.10.1.1-13: {ʂ,ç} → s
+{ʂ;ç} > {s;s}
+$ IDX17.10.1.1-14: v → ∅ / {t,d}_
+v > ∅ / {t;d} __
+$ IDX17.10.1.1-15 UNCONVERTED (index digit): C1C2 → C2C2 / V_V
+$ IDX17.10.1.1-16 UNCONVERTED (contains '!'): Cn → CC / V_V ! C = dʒ
+$ IDX17.10.1.1-17: dʒɲ → ɳː / V_V
+d͡ʒ ɲ > ɳː / [+syl] __ [+syl]
+
+~Central-Middle-Indo-Aryan

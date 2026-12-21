@@ -1,0 +1,31 @@
+$= Proto-Central Salish
+$ idx-35.1.15-Twana-cfr.txt
+$ DiaSim minicascade: Proto-Central Salish to Twana
+$ Extracted from: Index Diachronica, section 35.1.15 "Proto-Central Salish to Twana" - https://chridd.nfshost.com/diachronica/all#Twana
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 15 in the Index; 3 converted to DiaSim rules; 12 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX35.1.15-1: m n → b d
+{m;n} > {b;d}
+$ IDX35.1.15-2: lʲ → l
+lʲ > l
+$ IDX35.1.15-3 UNCONVERTED (variable outcome {..} in output): s → {ʃ,s} / _xʷ
+$ IDX35.1.15-4: xʲ → ʃ
+xʲ > ʃ
+$ IDX35.1.15-5 UNCONVERTED (variable outcome {..} in output): ʔR → ʔ{R,b} / V3_V
+$ IDX35.1.15-6 UNCONVERTED (class letter in output): Rʔ → ʔR / V3_#
+$ IDX35.1.15-7 UNCONVERTED (index digit): ʔ → ∅ / V1R_#
+$ IDX35.1.15-8 UNCONVERTED (index digit): ʔ → ∅ / V3R_C
+$ IDX35.1.15-9 UNCONVERTED (index digit): u3 u1 → o3 ə1
+$ IDX35.1.15-10 UNCONVERTED (contains '~'): {a3~ə3} → {ə3,a3}
+$ IDX35.1.15-11 UNCONVERTED (contains '~'): {a3~i3} → a3
+$ IDX35.1.15-12 UNCONVERTED (contains '~'): {a1~i1} → {i1,ə1}
+$ IDX35.1.15-13 UNCONVERTED (contains '~'): {i3~e3} → {i3,ə3}
+$ IDX35.1.15-14 UNCONVERTED (contains '~'): {i3~ə1} → {i3,i1}
+$ IDX35.1.15-15 UNCONVERTED (contains '~'): {i1~ə1} → i1
+
+~Twana

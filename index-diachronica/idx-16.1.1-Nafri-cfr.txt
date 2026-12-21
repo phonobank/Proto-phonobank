@@ -1,0 +1,36 @@
+$= Proto-Tabla-Sentani
+$ idx-16.1.1-Nafri-cfr.txt
+$ DiaSim minicascade: Proto-Tabla-Sentani to Nafri
+$ Extracted from: Index Diachronica, section 16.1.1 "Proto-Tabla-Sentani to Nafri" - https://chridd.nfshost.com/diachronica/all#Nafri
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Gregerson, Kenneth, and Margaret Hartzler (1987), “Towards a Reconstruction of Proto-Tabla-Sentani Phonology”. Oceanic Linguistics, Vol. 26, No. 1/2 (Summer – Winter, 1987), 1 – 29.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 9 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX16.1.1-1: p k → b ɡ / V_V
+{p;k} > {b;ɡ} / [+syl] __ [+syl]
+$ IDX16.1.1-2 UNCONVERTED (variable outcome {..} in output): p t → f {s,h} / #_
+$ IDX16.1.1-3: N → ŋ / _#
+[+nas,-syl] > ŋ / __ #
+$ IDX16.1.1-4: e → i / _(C)i
+e > i / __ ( [-syl] ) i
+$ IDX16.1.1-5: e → æ / {P,K}_
+e > æ / {[+lab,-syl];[+cons,+hi,+back,-syl]} __
+$ IDX16.1.1-6: e → æ / _P
+e > æ / __ [+lab,-syl]
+$ IDX16.1.1-7: e → ə / _C{a,ə,u} (seems to have become a in a few instances)
+$   NOTE in the Index line, removed from the rule: (seems to have become a in a few instances)
+e > ə / __ [-syl] {a;ə;u}
+$ IDX16.1.1-8: ə → o / _(C)o
+ə > o / __ ( [-syl] ) o
+$ IDX16.1.1-9 UNCONVERTED (feature not mapped: [+palatal]): ə → e / _{C[+palatal],E}
+$ IDX16.1.1-10 UNCONVERTED (contains '!'): ə → æ / ! _{B,K,H}
+$ IDX16.1.1-11: a → æ / _(C)e
+a > æ / __ ( [-syl] ) e
+$ IDX16.1.1-12: a → æ / i(C)_
+a > æ / i ( [-syl] ) __
+$ IDX16.1.1-13 UNCONVERTED (unequal numbers of inputs and outputs): o → e (sporadic, highly unusual)
+
+~Nafri

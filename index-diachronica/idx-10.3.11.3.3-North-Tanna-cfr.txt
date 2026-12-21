@@ -1,0 +1,40 @@
+$= Proto-Tanna
+$ idx-10.3.11.3.3-North-Tanna-cfr.txt
+$ DiaSim minicascade: Proto-Tanna to North Tanna
+$ Extracted from: Index Diachronica, section 10.3.11.3.3 "Proto-Tanna to North Tanna" - https://chridd.nfshost.com/diachronica/all#North-Tanna
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Lynch, John (2001), The Linguistic History of Southern Vanuatu
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 15 in the Index; 11 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.11.3.3-1: kʷ → p / _#
+kʷ > p / __ #
+$ IDX10.3.11.3.3-2: kʷ → ∅ / _u
+kʷ > ∅ / __ u
+$ IDX10.3.11.3.3-3: kʷ → ∅ / _a (rare)
+$   NOTE in the Index line, removed from the rule: (rare)
+$ IDX10.3.11.3.3-3 UNCONVERTED (Index note limits where or how regularly the change applies): kʷ → ∅ / _a
+$ IDX10.3.11.3.3-4 UNCONVERTED (variable outcome {..} in output): kʷ → {w,u}
+$ IDX10.3.11.3.3-5: v → ∅ / _i
+v > ∅ / __ i
+$ IDX10.3.11.3.3-6 UNCONVERTED (contains '”'): v → {w,u} (“sporadically”)
+$ IDX10.3.11.3.3-7: ɣ → ∅ / #_
+ɣ > ∅ / # __
+$ IDX10.3.11.3.3-8: ɣ → ∅ / _E
+ɣ > ∅ / __ [+syl,+front]
+$ IDX10.3.11.3.3-9: ɣ → ŋ
+ɣ > ŋ
+$ IDX10.3.11.3.3-10: r → l / _{o,E}
+r > l / __ {o;[+syl,+front]}
+$ IDX10.3.11.3.3-11: r → i
+r > i
+$ IDX10.3.11.3.3-12 UNCONVERTED (unequal numbers of inputs and outputs): d → t (often)
+$ IDX10.3.11.3.3-13: d → k / _ŋ
+d > k / __ ŋ
+$ IDX10.3.11.3.3-14: z → r
+z > r
+$ IDX10.3.11.3.3-15 UNCONVERTED (variable outcome {..} in output): {s,c} → {h,s}
+
+~North-Tanna

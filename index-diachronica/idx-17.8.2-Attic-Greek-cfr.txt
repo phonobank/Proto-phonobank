@@ -1,0 +1,95 @@
+$= Proto-Indo-European
+$ idx-17.8.2-Attic-Greek-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Attic Greek
+$ Extracted from: Index Diachronica, section 17.8.2 "Proto-Indo-European to Attic Greek" - https://chridd.nfshost.com/diachronica/all#Attic-Greek
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. The American Journal of Philology 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&oldid=575325271>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 43 in the Index; 35 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.8.2-1 UNCONVERTED (class letter H has no fixed definition): {Hx,m̩,n̩} → a
+$ IDX17.8.2-2: bʱ dʱ ɡʱ → pʰ tʰ kʰ
+{bʱ;dʱ;ɡʱ} > {pʰ;tʰ;kʰ}
+$ IDX17.8.2-3: s → h / #_
+s > h / # __
+$ IDX17.8.2-4: s → h / V_V
+s > h / [+syl] __ [+syl]
+$ IDX17.8.2-5: t → ts / _i
+t > t͡s / __ i
+$ IDX17.8.2-6: j → h
+j > h
+$ IDX17.8.2-7: kʷ kʰʷ ɡʷ → t tʰ d / _E
+{kʷ;kʰʷ;ɡʷ} > {t;tʰ;d} / __ [+syl,+front]
+$ IDX17.8.2-8: kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+{kʷ;kʰʷ;ɡʷ} > {p;pʰ;b} / __ {a;o;[-syl]}
+$ IDX17.8.2-9: kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+{kʷ;kʰʷ;ɡʷ} > {k;kʰ;ɡ} / __ u
+$ IDX17.8.2-10: kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+{kʷ;kʰʷ;ɡʷ} > {k;kʰ;ɡ} / u __
+$ IDX17.8.2-11: ts → s
+t͡s > s
+$ IDX17.8.2-12: h → ∅
+h > ∅
+$ IDX17.8.2-13: ɑː → æː
+ɑː > æː
+$ IDX17.8.2-14 UNCONVERTED (class letter in output): Vns → Vːs
+$ IDX17.8.2-15: n → ∅ / _s
+n > ∅ / __ s
+$ IDX17.8.2-16: tʃ → t / #_
+t͡ʃ > t / # __
+$ IDX17.8.2-17: tʃ → tː / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t͡ʃ > tː / @ __ @
+$ IDX17.8.2-18: w → ∅
+w > ∅
+$ NOTE (Index): Vowel contraction (on which the author does not elaborate much) Some “metathesis of quality as well as of quantity” with regards to vowels
+$ IDX17.8.2-19 UNCONVERTED (optional element outside the environment): u(ː)(j) → y(ː)(j)
+$ IDX17.8.2-20 UNCONVERTED (unequal numbers of inputs and outputs): æː → ɛː (includes diphthongs)
+$ IDX17.8.2-21: ej ow → eː oː
+{e j;o w} > {eː;oː}
+$ IDX17.8.2-22: eː → iː / _C
+eː > iː / __ [-syl]
+$ IDX17.8.2-23: j → ∅ / Vː_
+j > ∅ / [+syl,+long] __
+$ IDX17.8.2-24: eː → iː / _V
+eː > iː / __ [+syl]
+$ IDX17.8.2-25: ɛː → eː
+ɛː > eː
+$ IDX17.8.2-26: ɑj → ɛː
+ɑ j > ɛː
+$ IDX17.8.2-27: h → ∅
+h > ∅
+$ IDX17.8.2-28 UNCONVERTED (not exactly one arrow (chain or prose)): oj → øj → yj (→ yː sometimes)
+$ IDX17.8.2-29: e o → ɛ ɔ
+{e;o} > {ɛ;ɔ}
+$ IDX17.8.2-30: pʰ tʰ kʰ → f θ x
+{pʰ;tʰ;kʰ} > {f;θ;x}
+$ NOTE (Index): Pitch-accent lost
+$ IDX17.8.2-31: b d ɡ → v ð ɣ / V_V
+{b;d;ɡ} > {v;ð;ɣ} / [+syl] __ [+syl]
+$ IDX17.8.2-32: dz → z
+d͡z > z
+$ IDX17.8.2-33: Vː → V[-long]
+[+syl,+long] > [-long]
+$ IDX17.8.2-34: Cː → C[-long]
+[-syl,+long] > [-long]
+$ IDX17.8.2-35: ɑu ɛu eu → ɑv ɛv ev
+{ɑ u;ɛ u;e u} > {ɑ v;ɛ v;e v}
+$ IDX17.8.2-36 UNCONVERTED (contains '+'/'-' outside feature brackets): ɔ → ∅ / in the suffixes -ios and -ion
+$ IDX17.8.2-37: n → ∅ / _#
+n > ∅ / __ #
+$ IDX17.8.2-38: e → i
+e > i
+$ IDX17.8.2-39: p t k → b d ɡ / N_
+{p;t;k} > {b;d;ɡ} / [+nas,-syl] __
+$ IDX17.8.2-40: y → i
+y > i
+$ IDX17.8.2-41: ɡ x → j ç / _{ɛ,i}
+{ɡ;x} > {j;ç} / __ {ɛ;i}
+$ IDX17.8.2-42: p k → f x / _t
+{p;k} > {f;x} / __ t
+$ IDX17.8.2-43 UNCONVERTED (stress mark before a disjunction or optional group): ”{i,e}V → j”V
+
+~Attic-Greek

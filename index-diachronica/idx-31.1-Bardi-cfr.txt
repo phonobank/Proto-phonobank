@@ -1,0 +1,41 @@
+$= Proto-Nyulnyulan
+$ idx-31.1-Bardi-cfr.txt
+$ DiaSim minicascade: Proto-Nyulnyulan to Bardi
+$ Extracted from: Index Diachronica, section 31.1 "Proto-Nyulnyulan to Bardi" - https://chridd.nfshost.com/diachronica/all#Bardi
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Bowern, Claire Louise (2004), “Bardi Verb Morphology in Historical Perspective”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 10 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX31.1-1: {w,j} → ∅ / #_
+{w;j} > {∅;∅} / # __
+$ IDX31.1-2 UNCONVERTED (index digit): {w,j} → ∅ / V0_V0
+$ IDX31.1-3: awu → o
+a w u > o
+$ IDX31.1-4 UNCONVERTED (environment without exactly one _): aji → iː / when unstressed
+$ IDX31.1-5 UNCONVERTED (environment without exactly one _): i{w,j} → ∅ / _a, when unstressed
+$ IDX31.1-6: i → u / _ju
+i > u / __ j u
+$ IDX31.1-7: u → i / _j
+u > i / __ j
+$ IDX31.1-8: j → ∅ / i_
+j > ∅ / i __
+$ IDX31.1-9: ɟ → j / V_V
+ɟ > j / [+syl] __ [+syl]
+$ IDX31.1-10: ɲ → ∅ / _#
+ɲ > ∅ / __ #
+$ IDX31.1-11 UNCONVERTED (environment without exactly one _): ubu aba → uː aː / when stressed
+$ IDX31.1-12 UNCONVERTED (environment without exactly one _): ib → ∅ / _i, when unstressed
+$ IDX31.1-13: b → w / a_u
+b > w / a __ u
+$ IDX31.1-14: aɡu → o
+a ɡ u > o
+$ IDX31.1-15: i(ː)b ik → iw ij / _a
+{iː b;i b;i k} > {i w;i w;i j} / __ a
+$ IDX31.1-16 UNCONVERTED (index digit): V0 → ∅ / V(C)(C)V0(C)(C)_# (with some exceptions)
+$ NOTE (Index): Some vowel deletions, the conditioning of which the author does not elaborate upon
+$ IDX31.1-17 UNCONVERTED (contains '?'): V → Vː / when stressed ?
+
+~Bardi

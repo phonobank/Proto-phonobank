@@ -1,0 +1,74 @@
+$= Proto-rGyalrongic
+$ idx-36.3.2.1.1-Chos-Kia-cfr.txt
+$ DiaSim minicascade: Proto-rGyalrongic to Chos Kia
+$ Extracted from: Index Diachronica, section 36.3.2.1.1 "Proto-rGyalrongic to Chos Kia" - https://chridd.nfshost.com/diachronica/all#Chos-Kia
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 37 in the Index; 21 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Initials:
+$ IDX36.3.2.1.1-1: b → m / _j
+b > m / __ j
+$ IDX36.3.2.1.1-2 UNCONVERTED (contains '.'): p çp (ç)b rP Np Nb pr {br,pj} → p. ç.w (ç)p rp. kj m.p n.br p.j
+$ IDX36.3.2.1.1-3: P → p / l_
+[+lab,-syl] > p / l __
+$ IDX36.3.2.1.1-4 UNCONVERTED (contains '.'): t st tr d sd (ç)dr Nt çT KT → t. s.d tr. t s.t (ç.)tr m.t. n.dr ɡ.t
+$ IDX36.3.2.1.1-5: r → ∅ / _t
+r > ∅ / __ t
+$ IDX36.3.2.1.1-6 UNCONVERTED (contains '.'): çK → ç.k
+$ IDX36.3.2.1.1-7: N → ∅ / _ɡ
+[+nas,-syl] > ∅ / __ ɡ
+$ IDX36.3.2.1.1-8: sk rK → j sɡ
+s k > j
+r [+cons,+hi,+back,-syl] > s ɡ
+$ IDX36.3.2.1.1-9 UNCONVERTED (contains '.'): kj Nkj ʔkj ɡj sɡj → kj. nj ɡ.tsʰ kj skj.
+$ IDX36.3.2.1.1-10 UNCONVERTED (contains '.'): kr (s)ɡr → n.br (s)kr
+$ IDX36.3.2.1.1-11 UNCONVERTED (feature not mapped: []): C[+ sibilant] → s / _w
+$ IDX36.3.2.1.1-12 UNCONVERTED (contains '.'): K → ɡ. / _ç
+$ IDX36.3.2.1.1-13 UNCONVERTED (contains '.'): Nç → n.pj.
+$ IDX36.3.2.1.1-14: çl → sj
+ç l > s j
+$ IDX36.3.2.1.1-15 UNCONVERTED (contains '.'): Kts → ɡ.tsʰ.
+$ IDX36.3.2.1.1-16 UNCONVERTED (contains '.'): lTS → l.dz
+$ IDX36.3.2.1.1-17 UNCONVERTED (contains '.'): ts (r)dz dʒ PTS KTS sTS çTS → {tsʰ,s} (r)ts tsʰ ɡ.ts s.{ts,pj} {s.ts,br}
+$ IDX36.3.2.1.1-18: rm rn → mj rw
+{r m;r n} > {m j;r w}
+$ IDX36.3.2.1.1-19 UNCONVERTED (contains '.'): çm çnj → ç.n
+$ IDX36.3.2.1.1-20 UNCONVERTED (contains '.'): N → m. / _ŋ
+$ IDX36.3.2.1.1-21: Nn → m / _j
+[+nas,-syl] n > m / __ j
+$ IDX36.3.2.1.1-22: w → ∅ / ŋ_
+w > ∅ / ŋ __
+$ IDX36.3.2.1.1-23 UNCONVERTED (contains '.'): rnj → r.mj
+$ IDX36.3.2.1.1-24: j → ∅ / n_
+j > ∅ / n __
+$ NOTE (Index): Rhymes:
+$ IDX36.3.2.1.1-25: ut uk → ud oɡ
+{u t;u k} > {u d;o ɡ}
+$ IDX36.3.2.1.1-26: s → ∅ / u_
+s > ∅ / u __
+$ IDX36.3.2.1.1-27: uj → ui
+u j > u i
+$ IDX36.3.2.1.1-28: ok → iɡ
+o k > i ɡ
+$ IDX36.3.2.1.1-29: o → e / _l
+o > e / __ l
+$ IDX36.3.2.1.1-30: oj → oi
+o j > o i
+$ IDX36.3.2.1.1-31 UNCONVERTED (contains '.'): a ap at ar am aj → e eb e(d) er om e.i
+$ IDX36.3.2.1.1-32: {k,j} → ∅ / i_
+{k;j} > {∅;∅} / i __
+$ IDX36.3.2.1.1-33: e → i / _#
+e > i / __ #
+$ IDX36.3.2.1.1-34 UNCONVERTED (contains '.'): et ej → o e.i
+$ IDX36.3.2.1.1-35: iw → jo
+i w > j o
+$ IDX36.3.2.1.1-36: i → e / _m
+i > e / __ m
+$ IDX36.3.2.1.1-37: ip it → ib o
+{i p;i t} > {i b;o}
+
+~Chos-Kia

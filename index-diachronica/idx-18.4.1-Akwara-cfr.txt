@@ -1,0 +1,30 @@
+$= Proto-Tupí-Guaraní
+$ idx-18.4.1-Akwara-cfr.txt
+$ DiaSim minicascade: Proto-Tupí-Guaraní to Akwára
+$ Extracted from: Index Diachronica, section 18.4.1 "Proto-Tupí-Guaraní to Akwára" - https://chridd.nfshost.com/diachronica/all#Akwára
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In Tupi Studies I, from Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 5 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.4.1-1: p → k / _w
+p > k / __ w
+$ IDX18.4.1-2 UNCONVERTED (unknown character 'ı'): t → tʃ / _{i,ı̃}
+$ IDX18.4.1-3 UNCONVERTED (variable outcome {..} in output): k b r → {ŋ,∅} {w,m} {n,r,t} / _#
+$ IDX18.4.1-4: b → w
+b > w
+$ IDX18.4.1-5 UNCONVERTED (variable outcome {..} in output): ts → {h,∅}
+$ IDX18.4.1-6 UNCONVERTED (variable outcome {..} in output): a → {ɨ,o} / _N#
+$ IDX18.4.1-7 UNCONVERTED (contains '!'): o → a / ! o(C…)_(C…)#
+$ IDX18.4.1-8: u → ∅ / k_w
+u > ∅ / k __ w
+$ IDX18.4.1-9 UNCONVERTED (contains '!'): a → o / ! Cw_
+$ IDX18.4.1-10: ã → a / Cw_
+ã > a / [-syl] w __
+$ IDX18.4.1-11: ã → õ
+ã > õ
+$ IDX18.4.1-12 UNCONVERTED (unknown character 'ı'): {ẽ,ı̃} ɨ̃ {u,ũ,õ} → i ɨ o
+
+~Akwara

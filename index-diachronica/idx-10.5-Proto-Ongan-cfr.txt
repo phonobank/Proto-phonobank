@@ -1,0 +1,30 @@
+$= Proto-Austronesian
+$ idx-10.5-Proto-Ongan-cfr.txt
+$ DiaSim minicascade: Proto-Austronesian to Proto-Ongan
+$ Extracted from: Index Diachronica, section 10.5 "Proto-Austronesian to Proto-Ongan" - https://chridd.nfshost.com/diachronica/all#Proto-Ongan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Blevins, Juliette (2007), “A Long Lost Sister of Proto-Austronesian? Proto-Ongan, Mother of Jarawa and Onge of the Andaman Islands”. Oceanic Linguistics 46(I):154 – 198
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 3 converted to DiaSim rules; 10 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Blevins floats the idea that Proto-Ongan was a sister of rather than a daughter of Proto-Austronesian, but for reasons of simplicity in editing this document it is placed here.
+$ IDX10.5-1: b → ∅ / #_{u,i}
+b > ∅ / # __ {u;i}
+$ IDX10.5-2 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): q → ∅ / #_V
+$ IDX10.5-3: q → k
+q > k
+$ IDX10.5-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): {qʷ,ku,qu} → kʷ (note that PAn might have had *qʷ *kʷ → q {k,w} instead; may be a change from POn-PAn, if it existed)
+$ IDX10.5-5 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): {c,*C,s,*S} → c (again, possibly a change from POn-PAn, if it existed)
+$ IDX10.5-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): S → ∅ / _#
+$ IDX10.5-7 UNCONVERTED (variable outcome {..} in output): u a ə → {u,o} {a,e} e
+$ IDX10.5-8 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ɟ ɡ *N *R → {ɟ,j} {ɟ,ɡ} {l,j} {l,r}
+$ IDX10.5-9 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): z → c (again, possibly evidence of a change from POn-PAn, if it existed)
+$ IDX10.5-10 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): h → {h,j,∅} (Blevins has marked what apparently is *ɟ but I’m assuming it’s an error)
+$ IDX10.5-11 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): e → ə / _N when unstressed ! Ḱ_ (?; included here based on a comment earlier in the paper, but not listed on the correspondence list)
+$ IDX10.5-12 UNCONVERTED (contains '”'): {m,ɲ} n → {ɲ,∅} {ŋ,∅} / _# (first change marked “in progress?”)
+$ IDX10.5-13: aj → e
+a j > e
+
+~Proto-Ongan

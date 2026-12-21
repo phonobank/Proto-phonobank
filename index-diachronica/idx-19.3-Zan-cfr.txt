@@ -1,0 +1,23 @@
+$= Proto-Kartvelian
+$ idx-19.3-Zan-cfr.txt
+$ DiaSim minicascade: Proto-Kartvelian to Zan
+$ Extracted from: Index Diachronica, section 19.3 "Proto-Kartvelian to Zan" - https://chridd.nfshost.com/diachronica/all#Zan
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Kartvelian languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Kartvelian_languages&oldid=580201868>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 3 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX19.3-1: ɛ ɑ → ɑ ɔ
+{ɛ;ɑ} > {ɑ;ɔ}
+$ IDX19.3-2 UNCONVERTED (variable outcome {..} in output): q qʼ → x {kʼ,qʼ,ʔ}
+$ IDX19.3-3 UNCONVERTED (variable outcome {..} in output): ɬ ʃ ʂ → ∅ {sk,ʃk} ʃ
+$ IDX19.3-4 UNCONVERTED (variable outcome {..} in output): tʃ ʈʂ {tɬʼ,ʈʂʼ} tʃʼʼ → tʃk tʃ tʃʼ {tsʼkʼ,tʃʼkʼ}
+$ IDX19.3-5 UNCONVERTED (variable outcome {..} in output): dʒ ɖʐ → {dʒɡ,dzɡ} dʒ
+$ IDX19.3-6: ʐ → ʒ
+ʐ > ʒ
+$ IDX19.3-7: w → v
+w > v
+
+~Zan

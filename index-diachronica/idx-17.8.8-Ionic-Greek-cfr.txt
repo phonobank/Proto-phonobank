@@ -1,0 +1,70 @@
+$= Proto-Indo-European
+$ idx-17.8.8-Ionic-Greek-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Ionic Greek
+$ Extracted from: Index Diachronica, section 17.8.8 "Proto-Indo-European to Ionic Greek" - https://chridd.nfshost.com/diachronica/all#Ionic-Greek
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Tucker, R. Whitney (1969), “Chronology of Greek Sound Changes”. The American Journal of Philology 90(1):36 – 47; and Wikipedia contributors (2013), “Ancient Greek dialects”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Ancient_Greek_dialects&oldid=575325271>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 31 in the Index; 22 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.8.8-1 UNCONVERTED (class letter H has no fixed definition): {Hx,m̩,n̩} → a
+$ IDX17.8.8-2: bʱ dʱ ɡʱ → pʰ tʰ kʰ
+{bʱ;dʱ;ɡʱ} > {pʰ;tʰ;kʰ}
+$ IDX17.8.8-3: s → h / #_
+s > h / # __
+$ IDX17.8.8-4: s → h / V_V
+s > h / [+syl] __ [+syl]
+$ IDX17.8.8-5: t → ts / _i
+t > t͡s / __ i
+$ IDX17.8.8-6: j → h
+j > h
+$ IDX17.8.8-7: kʷ kʰʷ ɡʷ → t tʰ d / _E
+{kʷ;kʰʷ;ɡʷ} > {t;tʰ;d} / __ [+syl,+front]
+$ IDX17.8.8-8: kʷ kʰʷ ɡʷ → p pʰ b / _{a,o,C}
+{kʷ;kʰʷ;ɡʷ} > {p;pʰ;b} / __ {a;o;[-syl]}
+$ IDX17.8.8-9: kʷ kʰʷ ɡʷ → k kʰ ɡ / _u
+{kʷ;kʰʷ;ɡʷ} > {k;kʰ;ɡ} / __ u
+$ IDX17.8.8-10: kʷ kʰʷ ɡʷ → k kʰ ɡ / u_
+{kʷ;kʰʷ;ɡʷ} > {k;kʰ;ɡ} / u __
+$ IDX17.8.8-11: ts → s
+t͡s > s
+$ IDX17.8.8-12: h → ∅
+h > ∅
+$ IDX17.8.8-13: ɑː → æː
+ɑː > æː
+$ IDX17.8.8-14 UNCONVERTED (class letter in output): Vns → Vːs
+$ IDX17.8.8-15: n → ∅ / _s
+n > ∅ / __ s
+$ IDX17.8.8-16: tʃ → s / #_
+t͡ʃ > s / # __
+$ IDX17.8.8-17: tʃ → sː / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t͡ʃ > sː / @ __ @
+$ IDX17.8.8-18 UNCONVERTED (class letter in output): VCw → VːC
+$ IDX17.8.8-19: w → ∅
+w > ∅
+$ IDX17.8.8-20 UNCONVERTED (unequal numbers of inputs and outputs): h → ∅ (in Eastern Ionic)
+$ NOTE (Index): Vowel contraction (on which the author does not elaborate much)
+$ IDX17.8.8-21: æː → ɛː
+æː > ɛː
+$ IDX17.8.8-22 UNCONVERTED (contains '“'): ej ow → eː oː happened “in the various Ionic dialects at various dates”
+$ NOTE (Index): Some “metathesis of quality as well as of quantity” with regards to vowels; did not occur to the same degree as it did in Attic
+$ IDX17.8.8-23 UNCONVERTED (optional element outside the environment): u(ː)(j) → y(ː)(j)
+$ IDX17.8.8-24 UNCONVERTED (contains '?'): oː → uː (?)
+$ IDX17.8.8-25: j → ∅ / Vː_
+j > ∅ / [+syl,+long] __
+$ IDX17.8.8-26: eː → iː / _V
+eː > iː / __ [+syl]
+$ IDX17.8.8-27: ɛː → eː
+ɛː > eː
+$ IDX17.8.8-28: ɑj → ɛː
+ɑ j > ɛː
+$ IDX17.8.8-29: h → ∅
+h > ∅
+$ IDX17.8.8-30 UNCONVERTED (not exactly one arrow (chain or prose)): oj → øj → yj (→ yː sometimes)
+$ IDX17.8.8-31: e o → ɛ ɔ
+{e;o} > {ɛ;ɔ}
+
+~Ionic-Greek

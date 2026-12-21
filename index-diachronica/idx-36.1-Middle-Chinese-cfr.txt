@@ -1,0 +1,26 @@
+$= Proto-Sino-Tibetan
+$ idx-36.1-Middle-Chinese-cfr.txt
+$ DiaSim minicascade: Proto-Sino-Tibetan to Middle Chinese
+$ Extracted from: Index Diachronica, section 36.1 "Proto-Sino-Tibetan to Middle Chinese" - https://chridd.nfshost.com/diachronica/all#Middle-Chinese
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Ran & thedukeofnuke, from Handel, Z. (1998), The Medial Systems of Old Chinese and Proto-Sino-Tibetan
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 0 converted to DiaSim rules; 12 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: “P T Ṭ K represent labial, dental, retroflex, and velar obstruents respectively. *r is reconstructed as being an approximant ɹ. . . .PST and OC lacked any initial/medial clusters of the form Tr- and Tl-. . . .The initials and medials for Old Chinese are the same as those for PST. Note that initial consonants separated by a hyphen (e.g., C-r-) are derived from prefixes and are not true consonant clusters.
+$ IDX36.1-1 UNCONVERTED (contains '+'/'-' outside feature brackets): (C-)r- → l-
+$ IDX36.1-2 UNCONVERTED (contains '+'/'-' outside feature brackets): s(-)r → ʂ-
+$ IDX36.1-3 UNCONVERTED (contains '+'/'-' outside feature brackets): r → ∅ / C_-
+$ IDX36.1-4 UNCONVERTED (contains '+'/'-' outside feature brackets): r-T- → Ṭ
+$ IDX36.1-5 UNCONVERTED (contains '+'/'-' outside feature brackets): (C-)l- → {d,ji}-
+$ IDX36.1-6 UNCONVERTED (contains '+'/'-' outside feature brackets): s-l- → {tʰ,z}-
+$ IDX36.1-7 UNCONVERTED (contains '+'/'-' outside feature brackets): l → ∅ / s_-
+$ IDX36.1-8 UNCONVERTED (contains '+'/'-' outside feature brackets): {m,ŋ}l- → dʑ-
+$ IDX36.1-9 UNCONVERTED (contains '+'/'-' outside feature brackets): Cl- → T(ʑ)-
+$ IDX36.1-10 UNCONVERTED (contains '+'/'-' outside feature brackets): Kw → Kʷ- / _a-
+$ IDX36.1-11 UNCONVERTED (contains '+'/'-' outside feature brackets): Kwə- → Kʷɨ-
+$ IDX36.1-12 UNCONVERTED (contains '+'/'-' outside feature brackets): w → r → ∅ / P_-
+
+~Middle-Chinese

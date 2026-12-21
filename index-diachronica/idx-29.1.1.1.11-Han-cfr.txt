@@ -1,0 +1,21 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.11-Han-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Han
+$ Extracted from: Index Diachronica, section 29.1.1.1.11 "Proto-Athabaskan to Han" - https://chridd.nfshost.com/diachronica/all#Han
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 0 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.11-1 UNCONVERTED (class letter H has no fixed definition): TS TŠ TŠʷ K Q → TH TS TṢ TŠ K
+$ NOTE (Index): Occasional palatalization in front of high vowels
+$ IDX29.1.1.1.11-2 UNCONVERTED (contains '$'): n → (ⁿ)d / $_V[-nas]
+$ IDX29.1.1.1.11-3 UNCONVERTED (contains '$'): j → ʒ / $_
+$ IDX29.1.1.1.11-4 UNCONVERTED (variable outcome {..} in output): a ɑ ə ʊ → æ a {ə,ë} o
+$ NOTE (Index): Acquisition of vowel length, but how this occurs is not described
+$ IDX29.1.1.1.11-5 UNCONVERTED (unequal numbers of inputs and outputs): Vˀ → V[+low tone]
+$ NOTE (Index): Majority of stem-final consonants lost; the only stem-finals permitted in comtemporary Han are /t k w j r n h ʔ/, with the addition of /l/ in Dawson Han
+
+~Han

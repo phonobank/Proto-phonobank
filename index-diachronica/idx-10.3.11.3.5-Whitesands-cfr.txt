@@ -1,0 +1,33 @@
+$= Proto-Tanna
+$ idx-10.3.11.3.5-Whitesands-cfr.txt
+$ DiaSim minicascade: Proto-Tanna to Whitesands
+$ Extracted from: Index Diachronica, section 10.3.11.3.5 "Proto-Tanna to Whitesands" - https://chridd.nfshost.com/diachronica/all#Whitesands
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Lynch, John (2001), The Linguistic History of Southern Vanuatu
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 7 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.11.3.5-1 UNCONVERTED (variable outcome {..} in output): r → {l,i}
+$ IDX10.3.11.3.5-2: d → r / _ŋ (occasionally elsewhere as well)
+$   NOTE in the Index line, removed from the rule: (occasionally elsewhere as well)
+d > r / __ ŋ
+$ IDX10.3.11.3.5-3 UNCONVERTED (optional element in output): b(ʷ) d → p(ʷ) t
+$ IDX10.3.11.3.5-4: kʷ → ∅ / u_
+kʷ > ∅ / u __
+$ IDX10.3.11.3.5-5: kʷ → ∅ / _u
+kʷ > ∅ / __ u
+$ NOTE (Index): kʷ / {w,u}
+$ IDX10.3.11.3.5-6: ɣ → ∅ / {#,E}_
+ɣ > ∅ / {#;[+syl,+front]} __
+$ IDX10.3.11.3.5-7: ɣ → ∅ / _E
+ɣ > ∅ / __ [+syl,+front]
+$ IDX10.3.11.3.5-8: ɣ → ŋ
+ɣ > ŋ
+$ IDX10.3.11.3.5-9 UNCONVERTED (variable outcome {..} in output): c *j → s {z,s}
+$ IDX10.3.11.3.5-10 UNCONVERTED (contains '“'): s → h “often”
+$ IDX10.3.11.3.5-11: z → r
+z > r
+
+~Whitesands

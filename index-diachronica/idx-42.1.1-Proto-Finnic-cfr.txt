@@ -1,0 +1,80 @@
+$= Pre-Finnic
+$ idx-42.1.1-Proto-Finnic-cfr.txt
+$ DiaSim minicascade: Pre-Finnic to Proto-Finnic
+$ Extracted from: Index Diachronica, section 42.1.1 "Pre-Finnic to Proto-Finnic" - https://chridd.nfshost.com/diachronica/all#Proto-Finnic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Tropylium, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http://www.sgr.fi/sust/sust253/sust253_kallio.pdf>; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. Mémoires de la Société Finno-Ougrienne 253. <http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 47 in the Index; 18 converted to DiaSim rules; 29 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX42.1.1-1: V → Vː / _#
+[+syl] > [+long] / __ #
+$ IDX42.1.1-2 UNCONVERTED (class letter X has no fixed definition): ê ô → e o / _(X)Ci
+$ IDX42.1.1-3 UNCONVERTED (class letter X has no fixed definition): ê → y / _(X)CA
+$ IDX42.1.1-4 UNCONVERTED (not exactly one arrow (chain or prose)): ô → ɯ → i / _(X)CA
+$ IDX42.1.1-5 UNCONVERTED (environment without exactly one _): ej → i / unstressed
+$ IDX42.1.1-6 UNCONVERTED (environment without exactly one _): æ → e / _j, unstressed
+$ IDX42.1.1-7 UNCONVERTED (stress mark before a disjunction or optional group): ɑ → e / ”{o,u}(X)C_j
+$ IDX42.1.1-8 UNCONVERTED (stress mark before a disjunction or optional group): ɑ → o / ”{a,e,i}(X)C_j
+$ IDX42.1.1-9: ixi uxu → øː oː
+{i x i;u x u} > {øː;oː}
+$ IDX42.1.1-10 UNCONVERTED (contains '@'): xi → @ / else
+$ IDX42.1.1-11 UNCONVERTED (class letter U has no fixed definition): x → w / {U,O}_C
+$ IDX42.1.1-12 UNCONVERTED (class letter I has no fixed definition): x → j / {I,E}_C
+$ IDX42.1.1-13 UNCONVERTED (class letter U has no fixed definition): UŋA eŋi → Oː øː
+$ IDX42.1.1-14 UNCONVERTED (contains '@'): ŋi → @ / V_
+$ IDX42.1.1-15 UNCONVERTED (contains '?'): ŋ → n / _t (?)
+$ IDX42.1.1-16 UNCONVERTED (contains '?'): ŋ → j / _Cʲ (possibly _F instead?)
+$ IDX42.1.1-17 UNCONVERTED (class letter U has no fixed definition): ŋ → w / _{A,O,U}
+$ IDX42.1.1-18 UNCONVERTED (class letter U has no fixed definition): ŋ → w / {O,U}_
+$ IDX42.1.1-19 UNCONVERTED (contains '!'): ŋ → w / _C ! _k
+$ IDX42.1.1-20: ŋ → w / C_
+ŋ > w / [-syl] __
+$ IDX42.1.1-21 UNCONVERTED (unequal numbers of inputs and outputs): uwa → oː (*)
+$ IDX42.1.1-22 UNCONVERTED (class letter U has no fixed definition): Uwi ewi → oː øː
+$ IDX42.1.1-23: i → ∅ / æw_
+i > ∅ / æ w __
+$ IDX42.1.1-24 UNCONVERTED (class letter I has no fixed definition): wI → i
+$ IDX42.1.1-25 UNCONVERTED (class letter in output): ji → O / {i,e,y}
+$ IDX42.1.1-26: i → ∅ / Aj_#
+i > ∅ / [-son,-cont,+delrel] j __ #
+$ IDX42.1.1-27: i → ∅ / {o,u}j_
+i > ∅ / {o;u} j __
+$ IDX42.1.1-28: j → ∅ / C_i{C,#}
+j > ∅ / [-syl] __ i {[-syl];#}
+$ IDX42.1.1-29 UNCONVERTED (contains '?'): yje → øː → jø (?)
+$ IDX42.1.1-30: uw ij → ow ej / _C
+{u w;i j} > {o w;e j} / __ [-syl]
+$ IDX42.1.1-31: tʃ tsʲ → ʃ sʲ / #_
+{t͡ʃ;t͡sʲ} > {ʃ;sʲ} / # __
+$ IDX42.1.1-32 UNCONVERTED (optional element in output): ðʲ sʲ tsʲ(ː) lʲ → ð s ts(ː) l
+$ IDX42.1.1-33: nʲ → ni / #(C)i_V
+nʲ > n i / # ( [-syl] ) i __ [+syl]
+$ IDX42.1.1-34: nʲ → in / V_V
+nʲ > i n / [+syl] __ [+syl]
+$ IDX42.1.1-35 UNCONVERTED (environment without exactly one _): nʲ → n / else
+$ IDX42.1.1-36: n → ∅ / _tː
+n > ∅ / __ tː
+$ IDX42.1.1-37: w → ∅ / o_st (*)
+w > ∅ / o __ s t
+$ IDX42.1.1-38: ð → t
+ð > t
+$ IDX42.1.1-39 UNCONVERTED (environment without exactly one _): tʃ → ts / _k, in South Estonian
+$ IDX42.1.1-40 UNCONVERTED (contains '?'): tk → k / in Pre-Livonian (?)
+$ IDX42.1.1-41: tʃ tʃː → t tʃ
+{t͡ʃ;t͡ʃː} > {t;t͡ʃ}
+$ IDX42.1.1-42 UNCONVERTED (contains '“'): t → ts / _i ! following a coronal obstruent or “before a derivational suffix”
+$ IDX42.1.1-43 UNCONVERTED (contains '“'): tj → ts / ! following a coronal obstruent or “before a derivational suffix”
+$ IDX42.1.1-44: ʃ → ʂ → x
+ʃ > ʂ
+ʂ > x
+$ IDX42.1.1-45: s → x / _l
+s > x / __ l
+$ IDX42.1.1-46: n → ∅ / _{s,ts}
+n > ∅ / __ {s;t͡s}
+$ IDX42.1.1-47: w → ʋ
+w > ʋ
+
+~Proto-Finnic

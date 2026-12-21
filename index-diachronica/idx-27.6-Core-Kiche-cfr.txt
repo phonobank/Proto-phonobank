@@ -1,0 +1,17 @@
+$= Proto-Mayan
+$ idx-27.6-Core-Kiche-cfr.txt
+$ DiaSim minicascade: Proto-Mayan to Core K’iche’
+$ Extracted from: Index Diachronica, section 27.6 "Proto-Mayan to Core K’iche’" - https://chridd.nfshost.com/diachronica/all#Core-K’iche’
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Proto-Mayan language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Proto-Mayan_language&oldid=571518268>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 1 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX27.6-1: ŋ → x
+ŋ > x
+$ IDX27.6-2 UNCONVERTED (class letter in output): CVʔVC → CVʔC
+$ IDX27.6-3 UNCONVERTED (optional element in output): tʲ(ʼ) → tʃ(ʼ)
+
+~Core-Kiche

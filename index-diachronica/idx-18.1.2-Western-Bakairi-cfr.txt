@@ -1,0 +1,26 @@
+$= Pre-Bakairi
+$ idx-18.1.2-Western-Bakairi-cfr.txt
+$ DiaSim minicascade: Pre-Bakairi to Western Bakairi
+$ Extracted from: Index Diachronica, section 18.1.2 "Pre-Bakairi to Western Bakairi" - https://chridd.nfshost.com/diachronica/all#Western-Bakairi
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Meira, Sérgio (2005), “Reconstructing Pre-Bakairi Segmental Phonology”. Anthropological Linguistics 47(3):261 – 291
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 5 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.1.2-1 UNCONVERTED (feature not mapped: []): V[- stress]NV → ṼṼ
+$ IDX18.1.2-2: z → h / V_a
+z > h / [+syl] __ a
+$ IDX18.1.2-3: z → ∅ / V_V
+z > ∅ / [+syl] __ [+syl]
+$ IDX18.1.2-4 UNCONVERTED (feature not mapped: []): C[+ fricative - voiced] → ∅ / ʔ_
+$ IDX18.1.2-5: ɨ → ə / P_
+ɨ > ə / [+lab,-syl] __
+$ IDX18.1.2-6: ɨ → i
+ɨ > i
+$ IDX18.1.2-7: ʒ → ∅
+ʒ > ∅
+$ IDX18.1.2-8 UNCONVERTED (environment without exactly one _): ɾ → ∅ / V_V, where at least one of the vowels is nasalized
+
+~Western-Bakairi

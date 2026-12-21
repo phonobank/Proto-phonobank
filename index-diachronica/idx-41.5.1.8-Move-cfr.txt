@@ -1,0 +1,18 @@
+$= Proto-Gorokan
+$ idx-41.5.1.8-Move-cfr.txt
+$ DiaSim minicascade: Proto-Gorokan to Move
+$ Extracted from: Index Diachronica, section 41.5.1.8 "Proto-Gorokan to Move" - https://chridd.nfshost.com/diachronica/all#Move
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Haiman, John (1987), “Proto-Gorokan Syllable Structure”. Language and Linguistics in Melanesia 16(1 – 2):1 – 22 (Pogostick Man is not sure if it’s supposed to be 1985; the Web site says “1987, for 1985”); Ford, Kevin (1993), “A Preliminary Comparison of Kamano-Yagaria”. Language and Linguistics in Melanesia 24(2):191 – 202; and Lewis, M. Paul, Gary F. Simons, and Charles D. Fennig (eds.) (2014). “Gorokan”. Ethnologue: Languages of the World, Seventeenth edition. Dallas, Texas: SIL International. Online version: <http://www.ethnologue.com/17/subgroups/gorokan/>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 1 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX41.5.1.8-1: N → ʔ / _{#,C}
+[+nas,-syl] > ʔ / __ {#;[-syl]}
+$ IDX41.5.1.8-2 UNCONVERTED (variable outcome {..} in output): ʔv ʔm ʔɡ ʔr ʔh → p b k t {s,f}
+$ IDX41.5.1.8-3 UNCONVERTED (feature not mapped: []): V[+ low tone] → ∅ / C_hV[+ high tone]
+$ IDX41.5.1.8-4 UNCONVERTED (feature not mapped: []): V[+ low tone] → ∅ / C_CV[+ high tone] if both vowels are the same
+
+~Move

@@ -1,0 +1,24 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.7-Deg-Hitan-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Deg Hit’an
+$ Extracted from: Index Diachronica, section 29.1.1.1.7 "Proto-Athabaskan to Deg Hit’an" - https://chridd.nfshost.com/diachronica/all#Deg-Hit’an
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 2 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.7-1 UNCONVERTED (class letter H has no fixed definition): TS TŠ → TH TS
+$ IDX29.1.1.1.7-2 UNCONVERTED (not exactly one arrow (chain or prose)): TŠʷ → TṢ (→ TS in Kuskokwim dialect)
+$ IDX29.1.1.1.7-3 UNCONVERTED (variable outcome {..} in output): K → {K,TŠ}
+$ IDX29.1.1.1.7-4 UNCONVERTED (not exactly one arrow (chain or prose)): w → v (→ w in Shageluk dialect)
+$ IDX29.1.1.1.7-5: ɲ → ŋ
+ɲ > ŋ
+$ IDX29.1.1.1.7-6 UNCONVERTED (# inside the environment): R F → R[-voiced] F[-voiced] / _# in suffixes
+$ IDX29.1.1.1.7-7: e u a {ɑ,ʊ} → a i u ə
+{e;u;a;ɑ;ʊ} > {a;i;u;ə;ə}
+$ IDX29.1.1.1.7-8 UNCONVERTED (contains '’'): C’ → C / _$
+$ IDX29.1.1.1.7-9 UNCONVERTED (modifier without base: ˀ): Vˀ → V[-glottalized]
+
+~Deg-Hitan

@@ -1,0 +1,127 @@
+$= Old Norse
+$ idx-17.7.3.1.2-Orkney-Norn-cfr.txt
+$ DiaSim minicascade: Old Norse to Orkney Norn
+$ Extracted from: Index Diachronica, section 17.7.3.1.2 "Old Norse to Orkney Norn" - https://chridd.nfshost.com/diachronica/all#Orkney-Norn
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man and Marcas Brian MacStiofáin Ó Mhaitiú Ó Domhnaill, from http://nornlanguage.x10.mx/index.php?ork_phon, citing Marwick, Hugh, “Orkney Norn”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 67 in the Index; 46 converted to DiaSim rules; 21 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: For the most part, these changes are not in chronological order and are often tendencies more than strict sound-change laws.
+$ IDX17.7.3.1.2-1: ny → in
+n y > i n
+$ IDX17.7.3.1.2-2: f → m / _n
+f > m / __ n
+$ IDX17.7.3.1.2-3: n → ∅ / m_
+n > ∅ / m __
+$ IDX17.7.3.1.2-4 UNCONVERTED (optional element in output): p(ː) t(ː) k(ː) → b(ː) d(ː) ɡ(ː) / {V,R}_{V,R}
+$ IDX17.7.3.1.2-5: {t,d}j → tʃ
+{t j;d j} > {t͡ʃ;t͡ʃ}
+$ IDX17.7.3.1.2-6 UNCONVERTED (# inside the environment): d → ∅ / n_# (sometimes)
+$ IDX17.7.3.1.2-7: b d ɡ → p t k / #_
+{b;d;ɡ} > {p;t;k} / # __
+$ IDX17.7.3.1.2-8: k → s / _n
+k > s / __ n
+$ IDX17.7.3.1.2-9 UNCONVERTED (# inside the environment): ɡ → k / _# (sporadic)
+$ IDX17.7.3.1.2-10: ɡn ɡl → nj lj
+{ɡ n;ɡ l} > {n j;l j}
+$ IDX17.7.3.1.2-11: k ɡ → c ɟ / _{E,j}
+{k;ɡ} > {c;ɟ} / __ {[+syl,+front];j}
+$ IDX17.7.3.1.2-12: f → ∅ / _{l,b,v,n,#}
+f > ∅ / __ {l;b;v;n;#}
+$ IDX17.7.3.1.2-13: f → ∅ / Vː_V
+f > ∅ / [+syl,+long] __ [+syl]
+$ IDX17.7.3.1.2-14: fd → dː
+f d > dː
+$ IDX17.7.3.1.2-15: h → ∅ / _{l,n,r}
+h > ∅ / __ {l;n;r}
+$ IDX17.7.3.1.2-16 UNCONVERTED (variable outcome {..} in output): hw hj → {w,ʍ} ʃ
+$ IDX17.7.3.1.2-17: h → x / _i
+h > x / __ i
+$ IDX17.7.3.1.2-18: θ → h / #_B
+θ > h / # __ [+syl,+back]
+$ IDX17.7.3.1.2-19: θ → ð / V_V
+θ > ð / [+syl] __ [+syl]
+$ IDX17.7.3.1.2-20: θ → t
+θ > t
+$ IDX17.7.3.1.2-21: ð → θ / _#
+ð > θ / __ #
+$ IDX17.7.3.1.2-22: ð → ∅ /{a,E}_
+ð > ∅ / {a;[+syl,+front]} __
+$ IDX17.7.3.1.2-23 UNCONVERTED (contains '!'): ð → d / ! V_V
+$ IDX17.7.3.1.2-24 UNCONVERTED (variable outcome {..} in output): sk → {sk,ʃ,ks}
+$ IDX17.7.3.1.2-25: s → ∅ / {t,k,r}_l
+s > ∅ / {t;k;r} __ l
+$ IDX17.7.3.1.2-26 UNCONVERTED (contains '?'): s → ʃ / _Vr ?
+$ IDX17.7.3.1.2-27: ɣ → ∅
+ɣ > ∅
+$ IDX17.7.3.1.2-28: l → ∅ / V_V
+l > ∅ / [+syl] __ [+syl]
+$ IDX17.7.3.1.2-29: l → ∅ / _{m,s,k}
+l > ∅ / __ {m;s;k}
+$ IDX17.7.3.1.2-30 UNCONVERTED (contains '?'): l → ∅ / _# ?
+$ IDX17.7.3.1.2-31 UNCONVERTED (unequal numbers of inputs and outputs): lm → ml (sporadic)
+$ IDX17.7.3.1.2-32: lː → ʎ
+lː > ʎ
+$ IDX17.7.3.1.2-33: v → w
+v > w
+$ IDX17.7.3.1.2-34: u a e eː → ʌ ɑ ɪ ɛ / _Cː
+{u;a;e;eː} > {ʌ;ɑ;ɪ;ɛ} / __ [-syl,+long]
+$ IDX17.7.3.1.2-35 UNCONVERTED (modifier without base: ː): u → ø / _l(ː)
+$ IDX17.7.3.1.2-36 UNCONVERTED (modifier without base: ː): u → ʌ / _C{ː,CC}
+$ IDX17.7.3.1.2-37: uː → øː / _CC
+uː > øː / __ [-syl] [-syl]
+$ IDX17.7.3.1.2-38: o a → ø ɛ / _(C)(C)i
+{o;a} > {ø;ɛ} / __ ( [-syl] ) ( [-syl] ) i
+$ IDX17.7.3.1.2-39: o → ø / _Cr
+o > ø / __ [-syl] r
+$ IDX17.7.3.1.2-40: oː → øː / _(C)(C)#
+oː > øː / __ ( [-syl] ) ( [-syl] ) #
+$ IDX17.7.3.1.2-41 UNCONVERTED (optional element in output): oː → u(ː)
+$ IDX17.7.3.1.2-42 UNCONVERTED (contains '’'): joː → {u,o,ø} (looks like being in the ultima or the penult may have had something to do with it, but it isn’t clear to me)
+$ IDX17.7.3.1.2-43 UNCONVERTED (modifier without base: ː): ɒ → ɔ / _C(ː)C
+$ IDX17.7.3.1.2-44 UNCONVERTED (modifier without base: ː): ɒ → ʌ / _r(ː)
+$ IDX17.7.3.1.2-45 UNCONVERTED (variable outcome {..} in output): ɒ → {ɛ,e} / _CːV (V can be a syllabic consonant)
+$ IDX17.7.3.1.2-46: ɒ → ɪ / _rC
+ɒ > ɪ / __ r [-syl]
+$ IDX17.7.3.1.2-47 UNCONVERTED (optional element in output): au → (ɔ)u
+$ IDX17.7.3.1.2-48: a aː → ɛ øː / _r
+{a;aː} > {ɛ;øː} / __ r
+$ IDX17.7.3.1.2-49: a → ɔ / _{l,nd}C
+a > ɔ / __ {l;n d} [-syl]
+$ IDX17.7.3.1.2-50: ja → i
+j a > i
+$ IDX17.7.3.1.2-51: æ → eː / _{ð,r}
+æ > eː / __ {ð;r}
+$ IDX17.7.3.1.2-52: æ → ɛː
+æ > ɛː
+$ IDX17.7.3.1.2-53: œ → ɛː / _CC
+œ > ɛː / __ [-syl] [-syl]
+$ IDX17.7.3.1.2-54: œ → ø / _l
+œ > ø / __ l
+$ IDX17.7.3.1.2-55: œ → iː / _N
+œ > iː / __ [+nas,-syl]
+$ IDX17.7.3.1.2-56: œ → eː
+œ > eː
+$ IDX17.7.3.1.2-57: yː → ø / _j
+yː > ø / __ j
+$ IDX17.7.3.1.2-58: yː → i
+yː > i
+$ IDX17.7.3.1.2-59 UNCONVERTED (variable outcome {..} in output): y → {ɪ,i}
+$ IDX17.7.3.1.2-60 UNCONVERTED (optional element in output): e iː → ɛ i(ː)
+$ IDX17.7.3.1.2-61: ey → eː / _F
+e y > eː / __ [-son,+cont]
+$ IDX17.7.3.1.2-62: ey → ɛ / _r
+e y > ɛ / __ r
+$ IDX17.7.3.1.2-63: ey → ai
+e y > a i
+$ IDX17.7.3.1.2-64 UNCONVERTED (modifier without base: ː): ei → eː / _C(ː,V)# (V can be a syllabic consonant)
+$ IDX17.7.3.1.2-65: e → a / _i
+e > a / __ i
+$ IDX17.7.3.1.2-66: i → ɪ / _CC
+i > ɪ / __ [-syl] [-syl]
+$ IDX17.7.3.1.2-67 UNCONVERTED (feature not mapped: []): V[- long] → ∅ / _#
+
+~Orkney-Norn

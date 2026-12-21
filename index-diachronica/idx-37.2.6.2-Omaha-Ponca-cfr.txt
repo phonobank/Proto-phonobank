@@ -1,0 +1,35 @@
+$= Proto-Dhegiha
+$ idx-37.2.6.2-Omaha-Ponca-cfr.txt
+$ DiaSim minicascade: Proto-Dhegiha to Omaha-Ponca
+$ Extracted from: Index Diachronica, section 37.2.6.2 "Proto-Dhegiha to Omaha-Ponca" - https://chridd.nfshost.com/diachronica/all#Omaha-Ponca
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wolff, Hans (1950), “Comparative Siouan I”. International Journal of American Linguistics 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” International Journal of American Linguistics 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. International Journal of American Linguistics 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 7 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/.
+$ IDX37.2.6.2-1: p → b / V_V
+p > b / [+syl] __ [+syl]
+$ IDX37.2.6.2-2: n → θ / _{ã,ẽ,õ}
+n > θ / __ {ã;ẽ;õ}
+$ IDX37.2.6.2-3: w → m / #_
+w > m / # __
+$ IDX37.2.6.2-4: L → θ / _”V
+[+son,+cons,-nas,-syl] > θ / __ [+syl,+prim]
+$ IDX37.2.6.2-5: d → n / ”V_
+d > n / [+syl,+prim] __
+$ IDX37.2.6.2-6 UNCONVERTED (modifier without base: ʲ): Lʲ → {θ,n} / _V[+nas -stress]
+$ IDX37.2.6.2-7 UNCONVERTED (environment without exactly one _): ũ → ã / stressed
+$ IDX37.2.6.2-8: k → ∅ / _ʔ
+k > ∅ / __ ʔ
+$ IDX37.2.6.2-9: pr sr tʲr kr → bθ sn ʃn ɡθ
+{p r;s r;tʲ r;k r} > {b θ;s n;ʃ n;ɡ θ}
+$ IDX37.2.6.2-10 UNCONVERTED (index digit): mn → mV0nV0 / #_
+$ IDX37.2.6.2-11: mn → bθ / {C,V}_{C,V}
+m n > b θ / {[-syl];[+syl]} __ {[-syl];[+syl]}
+$ IDX37.2.6.2-12: mt → n
+m t > n
+
+~Omaha-Ponca

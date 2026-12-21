@@ -1,0 +1,28 @@
+$= Early Modern English
+$ idx-17.7.2.1.7-British-English-cfr.txt
+$ DiaSim minicascade: Early Modern English to British English
+$ Extracted from: Index Diachronica, section 17.7.2.1.7 "Early Modern English to British English" - https://chridd.nfshost.com/diachronica/all#British-English
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from FireSpeakerWiki contributors (2013), “English sound changes”. FireSpeakerWiki. <http://wiki.firespeaker.org/English_sound_changes>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 3 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.1.7-1 UNCONVERTED (contains '+'/'-' outside feature brackets): ɜːɹ ɑːɹ ɔːɹ eːɹ oːɹ iːɹ uːɹ → ɜː ɑː ɔː ɛə ɔə ɪə ʊə / syllable-finally
+$ IDX17.7.2.1.7-2: ɑ → ɒ
+ɑ > ɒ
+$ IDX17.7.2.1.7-3: æ → æː → ɑː / _{F[-voiced],N[-voiced]}
+æ > æː / __ {[-son,+cont,-voi];[+nas,-syl,-voi]}
+æː > ɑː / __ {[-son,+cont,-voi];[+nas,-syl,-voi]}
+$ IDX17.7.2.1.7-4: ɒ → ɒː → ɔː / _F[-voiced]
+ɒ > ɒː / __ [-son,+cont,-voi]
+ɒː > ɔː / __ [-son,+cont,-voi]
+$ IDX17.7.2.1.7-5: ʍ → w
+ʍ > w
+$ IDX17.7.2.1.7-6 UNCONVERTED (contains '“'): l → ɫ / “in coda”
+$ IDX17.7.2.1.7-7: oʊ → əʊ
+o ʊ > ə ʊ
+$ NOTE (Index): “LOT-CLOTH split reversed properly”
+
+~British-English

@@ -1,0 +1,21 @@
+$= Classical Arabic
+$ idx-6.2.2.1.17-Tunisian-Arabic-cfr.txt
+$ DiaSim minicascade: Classical Arabic to Tunisian Arabic
+$ Extracted from: Index Diachronica, section 6.2.2.1.17 "Classical Arabic to Tunisian Arabic" - https://chridd.nfshost.com/diachronica/all#Tunisian-Arabic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://en.wikipedia.org/wiki/Tunisian_Arabic
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 1 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.2.1.17-1 UNCONVERTED (environment without exactly one _): a → ɑ / near emphatics
+$ IDX6.2.2.1.17-2 UNCONVERTED (unequal numbers of inputs and outputs): a → ɛ (sometimes)
+$ IDX6.2.2.1.17-3 UNCONVERTED (variable outcome {..} in output): dˤ q → ðˤ {ɡ,q}
+$ IDX6.2.2.1.17-4: dʒ x ɣ → ʒ χ ʁ
+{d͡ʒ;x;ɣ} > {ʒ;χ;ʁ}
+$ IDX6.2.2.1.17-5 UNCONVERTED (variable outcome {..} in output): aj aw → {aj,eː,iː aw,oː,uː}
+$ IDX6.2.2.1.17-6 UNCONVERTED (# inside the environment): Vː → V[-long] / _# (except as below)
+$ IDX6.2.2.1.17-7 UNCONVERTED (class letter in output (feature removal not expressible)): V(ː) → Vː / in accented or stressed monosyllables
+
+~Tunisian-Arabic

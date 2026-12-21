@@ -1,0 +1,21 @@
+$= Proto-Muskogean
+$ idx-28-Muskogean-cfr.txt
+$ DiaSim minicascade: Muskogean
+$ Extracted from: Index Diachronica, section 28 "Muskogean" - https://chridd.nfshost.com/diachronica/all#Muskogean
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   The following Proto-Muskogean phonemic inventory is adapted from Wikipedia contributors (2016), citing Booker (2005). Labial Alveolar Palatal Velar Rounded Velar Nasal m n Stop p t k kʷ Affricate ts tʃ Fricative s ʃ x xʷ Lateral Fricative ɬ Approximant l j w Unknown θ
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 1 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): In addition, Booker (2005) posits two phonemes of unknown value. These phonemes dropped out in all positions in Eastern Muskogean, and only survived in the final syllable in Western Muskogean, where they yielded a glottal stop (/ʔ/) and a glottal fricative (/h/) before developing further in the respective languages. I have termed the progenitor phonemes “weak” (namely C1[+ weak] and C2[+ weak]). (I tentatively hypothesize that these were *ʔ *h, respectively, but am not sure.)
+$ NOTE (Index): I would like to take the unusual step of asking for help. I had to go to the library to find Booker’s paper, and in my notes I failed to write down the languages for which the following sound changes occurred:
+$ IDX28-1: l → j / a_i
+l > j / a __ i
+$ IDX28-2 UNCONVERTED (contains '!'): k → ∅ / V_C ! penult
+$ IDX28-3 UNCONVERTED (contains '?'): V → V̂ː / _Cko, ko lost?
+$ NOTE (Index): If anyone has a copy of Booker’s paper and can double-check, please contact me via one of the methods listed in the appropriate section.
+$ NOTE (Index): (From Wikipedia contributors (2016), “Muskogean languages”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Muskogean_languages&oldid=704652062>, citing Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., Native Languages of the Southeastern United States 246 – 298; and Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., Native Languages of the Southeastern United States 246 – 298)
+
+~Muskogean

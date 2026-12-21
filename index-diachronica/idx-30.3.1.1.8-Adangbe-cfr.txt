@@ -1,0 +1,19 @@
+$= Proto-Vhe
+$ idx-30.3.1.1.8-Adangbe-cfr.txt
+$ DiaSim minicascade: Proto-Vhe to Adángbe
+$ Extracted from: Index Diachronica, section 30.3.1.1.8 "Proto-Vhe to Adángbe" - https://chridd.nfshost.com/diachronica/all#Adángbe
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Capo, Hounkpati B.C. (1991), A Comparative Phonology of Gbe
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 2 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX30.3.1.1.8-1 UNCONVERTED (unequal numbers of inputs and outputs): V → V[+ nas] / N_
+$ IDX30.3.1.1.8-2 UNCONVERTED (contains '!'): V[+ nas] → V[- nas] / C_ ! C = N
+$ IDX30.3.1.1.8-3: ts dz → s z
+{t͡s;d͡z} > {s;z}
+$ IDX30.3.1.1.8-4: k ɡ → tʃ dʒ / _i
+{k;ɡ} > {t͡ʃ;d͡ʒ} / __ i
+
+~Adangbe

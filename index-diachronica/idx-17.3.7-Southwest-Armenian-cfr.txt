@@ -1,0 +1,65 @@
+$= Proto-Indo-European
+$ idx-17.3.7-Southwest-Armenian-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Southwest Armenian
+$ Extracted from: Index Diachronica, section 17.3.7 "Proto-Indo-European to Southwest Armenian" - https://chridd.nfshost.com/diachronica/all#Southwest-Armenian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau & Pogostick Man, the latter citing Wikipedia contributors (2013), “Armenian Language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Armenian_language&oldid=582063933>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 33 in the Index; 17 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: The changes in plosives are the most contentious; the Wikipedia article gives differences between the seven dialects in initial position for only the alveolar series by way of comparison, so take plosive changes with a huge grain of salt.
+$ IDX17.3.7-1 UNCONVERTED (modifier without base: ː): {e,i}ː {u,o}ː → i u
+$ IDX17.3.7-2 UNCONVERTED (braces inside a list item): {e,o}j ɛw → ɛj ow
+$ IDX17.3.7-3 UNCONVERTED (unequal numbers of inputs and outputs): {e,o} → a (rare)
+$ IDX17.3.7-4: aː → a
+aː > a
+$ IDX17.3.7-5: e → ɛ
+e > ɛ
+$ IDX17.3.7-6: ɛ o → i u / _N
+{ɛ;o} > {i;u} / __ [+nas,-syl]
+$ IDX17.3.7-7: ej ia → e ɛa
+{e j;i a} > {e;ɛ a}
+$ IDX17.3.7-8 UNCONVERTED (environment without exactly one _): {i,u} → ə / in some unstressed syllables
+$ IDX17.3.7-9 UNCONVERTED (environment without exactly one _): e oj ɛa → i u ɛ / when unstressed
+$ IDX17.3.7-10 UNCONVERTED (contains '?'): p t → h tʰ / #_ (?)
+$ IDX17.3.7-11: t → tʰ / {aw,ow}_
+t > tʰ / {a w;o w} __
+$ IDX17.3.7-12: kʷ → tʃʰ / _{e,i}
+kʷ > t͡ʃʰ / __ {e;i}
+$ IDX17.3.7-13: t k(ʷ) → d ɡ / {N,L}_
+{t;kʷ;k} > {d;ɡ;ɡ} / {[+nas,-syl];[+son,+cons,-nas,-syl]} __
+$ IDX17.3.7-14 UNCONVERTED (variable outcome {..} in output): p ḱ k(ʷ) → {w,v} s kʰ
+$ IDX17.3.7-15 UNCONVERTED (contains '?'): ɡ́ → ts (?)
+$ IDX17.3.7-16: b d ɡ(ʷ) → p t k
+{b;d;ɡʷ;ɡ} > {p;t;k;k}
+$ IDX17.3.7-17: ɡʷʱ → dʒ / #_{e,i}
+ɡʷʱ > d͡ʒ / # __ {e;i}
+$ IDX17.3.7-18: bʱ ɡ́ʱ ɡʷʱ → b j ɡ / #_
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{bʱ;ɟʰ;ɡʷʱ} > {b;j;ɡ} / # __
+$ IDX17.3.7-19 UNCONVERTED (variable outcome {..} in output): bʱ dʱ ɡ́ʱ ɡʱ ɡʷʱ → {w,v} d z ɡ ʒ
+$ IDX17.3.7-20: j → w / _o
+j > w / __ o
+$ IDX17.3.7-21 UNCONVERTED (contains '?'): j → ?
+$ IDX17.3.7-22 UNCONVERTED (contains '?'): {sk,ks} kj → tsʰ tʃʰ (?)
+$ IDX17.3.7-23: {sr,rs} → rː
+{s r;r s} > {rː;rː}
+$ IDX17.3.7-24: r → rː / _N
+r > rː / __ [+nas,-syl]
+$ IDX17.3.7-25: l → ɫ / {C,lV}_
+l > ɫ / {[-syl];l [+syl]} __
+$ IDX17.3.7-26: l → ɫ / V_V
+l > ɫ / [+syl] __ [+syl]
+$ IDX17.3.7-27 UNCONVERTED (class letter in output): Ns sN → s N
+$ IDX17.3.7-28: N → w / S_S
+[+nas,-syl] > w / [-son,-cont,-delrel] __ [-son,-cont,-delrel]
+$ IDX17.3.7-29 UNCONVERTED (contains '?'): VN → V[+nasal] → V → (?) / _#, in polysyllables
+$ IDX17.3.7-30 UNCONVERTED (environment without exactly one _): N → n / _#, in monosyllables
+$ IDX17.3.7-31 UNCONVERTED (modifier without base: ̩): N̩ → n / _#
+$ IDX17.3.7-32: m̩ n̩ r̩ l̩ → am an ar aɫ
+{m̩;n̩;r̩;l̩} > {a m;a n;a r;a ɫ}
+$ IDX17.3.7-33 UNCONVERTED (contains '?'): V → (?) / _(C)#
+
+~Southwest-Armenian

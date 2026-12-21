@@ -1,0 +1,25 @@
+$= Proto-New Caledonia
+$ idx-10.3.5.7-Pwapwa-cfr.txt
+$ DiaSim minicascade: Proto-New Caledonia to Pwapwâ
+$ Extracted from: Index Diachronica, section 10.3.5.7 "Proto-New Caledonia to Pwapwâ" - https://chridd.nfshost.com/diachronica/all#Pwapwâ
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. Oceanic Linguistics 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. Oceanic Linguistics 34(1):44 – 72
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 4 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.5.7-1 UNCONVERTED (contains '?'): V → ∅ / _# (sporadic?)
+$ IDX10.3.5.7-2: q k {ʈ,s} → k c t̪
+{q;k;ʈ;s} > {k;c;t̪;t̪}
+$ IDX10.3.5.7-3: pː pwː t̪ː tː kː cː → pʰ xʷ t̪ʰ tʰ x s
+{pː;p wː;t̪ː;tː;kː;cː} > {pʰ;xʷ;t̪ʰ;tʰ;x;s}
+$ IDX10.3.5.7-4: t̪(ʰ) t(ʰ) → cʰ tʰ
+{t̪ʰ;t̪;tʰ;t} > {cʰ;cʰ;tʰ;tʰ}
+$ IDX10.3.5.7-5 UNCONVERTED (modifier without base: ʰ): Cː → Cʰ
+$ IDX10.3.5.7-6 UNCONVERTED (variable outcome {..} in output): p pw t {k,c} → {v,∅} w l ∅ / V_V
+$ IDX10.3.5.7-7: j → z
+j > z
+$ IDX10.3.5.7-8 UNCONVERTED (not exactly one arrow (chain or prose)): bw mw → ɡw ŋw (→ ɡ ŋ / _V[+ rounded])
+
+~Pwapwa

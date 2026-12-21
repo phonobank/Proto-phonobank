@@ -1,0 +1,22 @@
+$= Proto-Ofaié-Jê
+$ idx-18.2.1-Proto-Je-cfr.txt
+$ DiaSim minicascade: Proto-Ofaié-Jê to Proto-Jê
+$ Extracted from: Index Diachronica, section 18.2.1 "Proto-Ofaié-Jê to Proto-Jê" - https://chridd.nfshost.com/diachronica/all#Proto-Jê
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Gudschinsky, Sarah C. (1971), “Ofai?-Xavante, a J? Language”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 3 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.2.1-1 UNCONVERTED (unknown character 'Ṽ'): Vm → Ṽ / _#
+$ IDX18.2.1-2: VS → r / C_V
+[+syl] [-son,-cont,-delrel] > r / [-syl] __ [+syl]
+$ IDX18.2.1-3 UNCONVERTED (variable outcome {..} in output): c → {c,z}
+$ IDX18.2.1-4: ŋʷ {kʷ,hʷ} → m p
+{ŋʷ;kʷ;hʷ} > {m;p;p}
+$ IDX18.2.1-5: ə → ∅ / C_CV (not sure if this happened all the time or not)
+$   NOTE in the Index line, removed from the rule: "not sure if this happened all the time or not" (treated as functionally provisionally)
+ə > ∅ / [-syl] __ [-syl] [+syl]
+
+~Proto-Je

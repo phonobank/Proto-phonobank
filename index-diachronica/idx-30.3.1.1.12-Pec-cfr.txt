@@ -1,0 +1,18 @@
+$= Proto-Vhe
+$ idx-30.3.1.1.12-Pec-cfr.txt
+$ DiaSim minicascade: Proto-Vhe to Pecı́
+$ Extracted from: Index Diachronica, section 30.3.1.1.12 "Proto-Vhe to Pecı́" - https://chridd.nfshost.com/diachronica/all#Pecı́
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Capo, Hounkpati B.C. (1991), A Comparative Phonology of Gbe
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 2 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX30.3.1.1.12-1: ə ə̃ → ɛ ɛ̃
+{ə;ə̃} > {ɛ;ɛ̃}
+$ IDX30.3.1.1.12-2: {k,ts} {ɡ,dz} → tʃ dʒ / _i
+{k;t͡s;ɡ;d͡z} > {t͡ʃ;t͡ʃ;d͡ʒ;d͡ʒ} / __ i
+$ IDX30.3.1.1.12-3 UNCONVERTED (unequal numbers of inputs and outputs): V → [+ round] / w_
+
+~Pec

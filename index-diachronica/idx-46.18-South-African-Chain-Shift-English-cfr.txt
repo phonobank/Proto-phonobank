@@ -1,0 +1,16 @@
+$= English
+$ idx-46.18-South-African-Chain-Shift-English-cfr.txt
+$ DiaSim minicascade: South African Chain Shift (English)
+$ Extracted from: Index Diachronica, section 46.18 "South African Chain Shift (English)" - https://chridd.nfshost.com/diachronica/all#South-African-Chain-Shift-English
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Mesthrie, Rajend (2002), Language in South Africa
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 1 in the Index; 1 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: The author gives ı̆ as the shifted vowel but calls it “centralized”; based on this description, I’m calling it /ɨ/.
+$ IDX46.18-1: æ ɛ ɪ → ɛ e ɨ
+{æ;ɛ;ɪ} > {ɛ;e;ɨ}
+
+~South-African-Chain-Shift-English

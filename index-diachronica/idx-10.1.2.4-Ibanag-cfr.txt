@@ -1,0 +1,30 @@
+$= Proto-Philippine
+$ idx-10.1.2.4-Ibanag-cfr.txt
+$ DiaSim minicascade: Proto-Philippine to Ibanag
+$ Extracted from: Index Diachronica, section 10.1.2.4 "Proto-Philippine to Ibanag" - https://chridd.nfshost.com/diachronica/all#Ibanag
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. Archipel 9(1):29 – 42; and from other changes and information from this document
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 5 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.1.2.4-1: ə → a
+ə > a
+$ NOTE (Index): Something happens to final voiceless stops but it isn’t clear in the paper
+$ IDX10.1.2.4-2 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *D → r
+$ IDX10.1.2.4-3 UNCONVERTED (contains '?'): *j → ɡ / possible exception in word-initial position?
+$ IDX10.1.2.4-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *Z → r
+$ IDX10.1.2.4-5 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): z → r / V_V
+$ IDX10.1.2.4-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *R → ɡ
+$ IDX10.1.2.4-7 UNCONVERTED (contains '?'): r → d / #_ (?)
+$ IDX10.1.2.4-8: {s,c} → t
+{s;c} > {t;t}
+$ IDX10.1.2.4-9: {q,h} → ∅
+{q;h} > {∅;∅}
+$ IDX10.1.2.4-10: uj → i
+u j > i
+$ IDX10.1.2.4-11: iw → uj
+i w > u j
+
+~Ibanag

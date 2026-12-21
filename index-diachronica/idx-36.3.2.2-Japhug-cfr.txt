@@ -1,0 +1,29 @@
+$= Proto-rGyalrongic
+$ idx-36.3.2.2-Japhug-cfr.txt
+$ DiaSim minicascade: Proto-rGyalrongic to Japhug
+$ Extracted from: Index Diachronica, section 36.3.2.2 "Proto-rGyalrongic to Japhug" - https://chridd.nfshost.com/diachronica/all#Japhug
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Jacques, Guillaume (2004), “Phonologie et Morphologie du Japhug (rGyalrong)”. UniversitÃ© Paris-Diderot - Paris VII <tel-00138568>. <https://tel.archives-ouvertes.fr/file/index/docid/138568/filename/these-japhug.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 7 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: This source is in French and looks to at least sometimes use a transcription that isn’t IPA.
+$ IDX36.3.2.2-1: u o → ɯ u / _#
+{u;o} > {ɯ;u} / __ #
+$ IDX36.3.2.2-2: aŋ → o / _#
+a ŋ > o / __ #
+$ IDX36.3.2.2-3: ɔk → ɤɣ / _#
+ɔ k > ɤ ɣ / __ #
+$ IDX36.3.2.2-4 UNCONVERTED (environment without exactly one _): ɔ → ɤ / _{t,r}# (possibly also _s# dialectally)
+$ IDX36.3.2.2-5: a → o / _m#
+a > o / __ m #
+$ IDX36.3.2.2-6: ʑ j → ndʑ ʑ
+{ʑ;j} > {n d ʑ;ʑ}
+$ IDX36.3.2.2-7: b → w / #{z,r}_
+b > w / # {z;r} __
+$ IDX36.3.2.2-8: ŋ → m / #_kʰ
+ŋ > m / # __ kʰ
+
+~Japhug

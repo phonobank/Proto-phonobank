@@ -1,0 +1,37 @@
+$= North Omotic
+$ idx-6.1.1.8-Zayse-Zergulla-cfr.txt
+$ DiaSim minicascade: North Omotic to Zayse-Zergulla
+$ Extracted from: Index Diachronica, section 6.1.1.8 "North Omotic to Zayse-Zergulla" - https://chridd.nfshost.com/diachronica/all#Zayse-Zergulla
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 15 in the Index; 7 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.1.1.8-1: b → w / V_V
+b > w / [+syl] __ [+syl]
+$ IDX6.1.1.8-2: pʼ → ʔp
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+pʼ > ʔ p
+$ IDX6.1.1.8-3: z → ts / Vj_
+z > t͡s / [+syl] j __
+$ IDX6.1.1.8-4: tsʼ → sʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+t͡sʼ > sʼ
+$ IDX6.1.1.8-5 UNCONVERTED (index digit): x1 → k
+$ IDX6.1.1.8-6 UNCONVERTED (index digit): x2 → h / #_
+$ IDX6.1.1.8-7 UNCONVERTED (index digit): x2 → ∅ / V_V
+$ IDX6.1.1.8-8 UNCONVERTED (index digit): x2 → ɡ / n_
+$ IDX6.1.1.8-9 UNCONVERTED (index digit): x3 → ɡ / V_#
+$ IDX6.1.1.8-10: tsː → ts / V_
+t͡sː > t͡s / [+syl] __
+$ IDX6.1.1.8-11 UNCONVERTED (index digit): {s1,s3} → ʃ
+$ IDX6.1.1.8-12 UNCONVERTED (index digit): s2 → tʃ / V_
+$ IDX6.1.1.8-13 UNCONVERTED (variable outcome {..} in output): tsʼ → {tʃʼ,s}
+$ IDX6.1.1.8-14: ɲ → n
+ɲ > n
+$ IDX6.1.1.8-15: l → n / #_VN
+l > n / # __ [+syl] [+nas,-syl]
+
+~Zayse-Zergulla

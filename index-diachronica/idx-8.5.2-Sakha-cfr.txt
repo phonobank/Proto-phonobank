@@ -1,0 +1,26 @@
+$= Proto-Turkic
+$ idx-8.5.2-Sakha-cfr.txt
+$ DiaSim minicascade: Proto-Turkic to Sakha
+$ Extracted from: Index Diachronica, section 8.5.2 "Proto-Turkic to Sakha" - https://chridd.nfshost.com/diachronica/all#Sakha
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Firespeaker.org wiki contributors (2014), “Turkic sound changes”. <http://wiki.firespeaker.org/Turkic_sound_changes>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 4 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX8.5.2-1 UNCONVERTED (contains ';'): {e,ɤ}ː → je (the second one is conjectured based on my admittedly sparse knowledge of Turkish; I can only guess that 〈ė〉 is some sort of back unrounded vowel)
+$ IDX8.5.2-2: o oɡ ø øɡ iɡ → wo ɥø oː øː iː
+{o;o ɡ;ø;ø ɡ;i ɡ} > {w o;ɥ ø;oː;øː;iː}
+$ IDX8.5.2-3 UNCONVERTED (optional element outside the environment): a{ɡ̌(ɯ),b} {o{ɡ̌,b},aɡ̌u} u{ɡ̌,b} → ɰa wo uː
+$ IDX8.5.2-4 UNCONVERTED (contains '?'): iɡ̌ → ɯː → iː (but original ɯː unaffected?)
+$ IDX8.5.2-5 UNCONVERTED (variable outcome {..} in output): eɡ → {je,iː,ji}
+$ IDX8.5.2-6: d s {ʃ,z} → t ∅ s / V_V
+{d;s;ʃ;z} > {t;∅;s;s} / [+syl] __ [+syl]
+$ IDX8.5.2-7: s → ∅ / #_
+s > ∅ / # __
+$ IDX8.5.2-8: {z,ʃ} → h
+{z;ʃ} > {h;h}
+$ IDX8.5.2-9 UNCONVERTED (contains '?'): j → s (possibly only initially?)
+
+~Sakha

@@ -1,0 +1,23 @@
+$= Proto-Totozoquean
+$ idx-40.1-Proto-Mixe-Zoquean-cfr.txt
+$ DiaSim minicascade: Proto-Totozoquean to Proto-Mixe-Zoquean
+$ Extracted from: Index Diachronica, section 40.1 "Proto-Totozoquean to Proto-Mixe-Zoquean" - https://chridd.nfshost.com/diachronica/all#Proto-Mixe-Zoquean
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Brown, Cecil H., David Beck, Grzegorz Kondrak, James K. Watters, and SÃ¸ren Wichmann, “Linking proto-Totonacan and proto-Mixe-Zoquean”. <http://www.ualberta.ca/~dbeck/TzEILNXI.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 4 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX40.1-1: l → j
+l > j
+$ IDX40.1-2: q → ʔ
+q > ʔ
+$ IDX40.1-3 UNCONVERTED (unequal numbers of inputs and outputs): nʲ tʲ tʃ kʲ → n t s ts k
+$ IDX40.1-4: x {ɬ,tɬ} → h j
+{x;ɬ;t ɬ} > {h;j;j}
+$ IDX40.1-5 UNCONVERTED (feature not mapped: []): V[+ creaky voice] → V[- creaky voice]
+$ IDX40.1-6: ɨ ɔ → ə o
+{ɨ;ɔ} > {ə;o}
+
+~Proto-Mixe-Zoquean

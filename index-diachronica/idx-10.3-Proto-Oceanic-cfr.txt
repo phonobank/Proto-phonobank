@@ -1,0 +1,25 @@
+$= Proto-Austronesian
+$ idx-10.3-Proto-Oceanic-cfr.txt
+$ DiaSim minicascade: Proto-Austronesian to Proto-Oceanic
+$ Extracted from: Index Diachronica, section 10.3 "Proto-Austronesian to Proto-Oceanic" - https://chridd.nfshost.com/diachronica/all#Proto-Oceanic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2011), “Proto-Austronesian language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Proto-Austronesian_language&oldid=453318098>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 6 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3-1: mb → p
+m b > p
+$ IDX10.3-2: {nts,ns,nz,nɡʲ} {ts,z,ɡʲ} → ɡʲ s
+{n t͡s;n s;n z;n ɡʲ;t͡s;z;ɡʲ} > {ɡʲ;ɡʲ;ɡʲ;ɡʲ;s;s;s}
+$ IDX10.3-3: {ŋk,ŋɡ} ɡ → ɡ k
+{ŋ k;ŋ ɡ;ɡ} > {ɡ;ɡ;k}
+$ IDX10.3-4: d → r
+d > r
+$ IDX10.3-5: e {uj,iw} → o i
+{e;u j;i w} > {o;i;i}
+$ IDX10.3-6: aw → o / _#
+a w > o / __ #
+
+~Proto-Oceanic

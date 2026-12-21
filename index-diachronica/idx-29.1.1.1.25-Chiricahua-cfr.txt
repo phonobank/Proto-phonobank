@@ -1,0 +1,24 @@
+$= Proto-Western Southern Athabaskan
+$ idx-29.1.1.1.25-Chiricahua-cfr.txt
+$ DiaSim minicascade: Proto-Western Southern Athabaskan to Chiricahua
+$ Extracted from: Index Diachronica, section 29.1.1.1.25 "Proto-Western Southern Athabaskan to Chiricahua" - https://chridd.nfshost.com/diachronica/all#Chiricahua
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hoijer, Harry (1938), “The Southern Athapaskan Languages”. American Anthropologist 40:75 – 87
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 4 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.25-1: d → ∅ / _#
+d > ∅ / __ #
+$ IDX29.1.1.1.25-2: xʲ j → ʃ ∅ / _#
+{xʲ;j} > {ʃ;∅} / __ #
+$ IDX29.1.1.1.25-3: {xʲ,j}ʔ → ∅ / _#
+{xʲ ʔ;j ʔ} > {∅;∅} / __ #
+$ IDX29.1.1.1.25-4: {x,ɣ} → ∅ / _(ʔ)#
+{x;ɣ} > {∅;∅} / __ ( ʔ ) #
+$ IDX29.1.1.1.25-5 UNCONVERTED (unequal numbers of inputs and outputs): Vnʔ → V[+ nas] / _#
+$ IDX29.1.1.1.25-6 UNCONVERTED (modifier without base: ⁿ): n → ⁿd
+$ IDX29.1.1.1.25-7 UNCONVERTED (optional element outside the environment): {s,z}(ʔ) {ʃ,ʒ}(ʔ) {ɬ,ɮ}(ʔ) → s ʃ ɬ / _#
+
+~Chiricahua

@@ -1,0 +1,24 @@
+$= Proto-Reefs/Santa Cruz
+$ idx-10.3.6.3-Natugu-cfr.txt
+$ DiaSim minicascade: Proto-Reefs/Santa Cruz to Natügu
+$ Extracted from: Index Diachronica, section 10.3.6.3 "Proto-Reefs/Santa Cruz to Natügu" - https://chridd.nfshost.com/diachronica/all#Natügu
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Ross, Malcolm, and Åshlid Næss (2007), “An Oceanic Origin for Äiwoo, the Language of the Reef Islands?”. Oceanic Linguistics 46(II):456 – 498
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 4 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.6.3-1: mʷ → m
+mʷ > m
+$ IDX10.3.6.3-2 UNCONVERTED (variable outcome {..} in output): t → {t,l} / #_
+$ IDX10.3.6.3-3: t → l / _{u,i}
+t > l / __ {u;i}
+$ IDX10.3.6.3-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): t k → l ∅ / V_V
+$ IDX10.3.6.3-5: r → l / _{u,#}
+r > l / __ {u;#}
+$ IDX10.3.6.3-6: ŋ → n / _i
+ŋ > n / __ i
+$ IDX10.3.6.3-7 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): q *R → ∅ {l,∅}
+
+~Natugu

@@ -1,0 +1,39 @@
+$= Proto-Siouan
+$ idx-37.2.2-Dakota-cfr.txt
+$ DiaSim minicascade: Proto-Siouan to Dakota
+$ Extracted from: Index Diachronica, section 37.2.2 "Proto-Siouan to Dakota" - https://chridd.nfshost.com/diachronica/all#Dakota
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wolff, Hans (1950), “Comparative Siouan I”. International Journal of American Linguistics 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” International Journal of American Linguistics 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. International Journal of American Linguistics 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 5 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.
+$ IDX37.2.2-1 UNCONVERTED (variable outcome {..} in output): ç x → x {ʃ,ʒ}
+$ IDX37.2.2-2 UNCONVERTED (variable outcome {..} in output): p → {p,b,m,w}
+$ IDX37.2.2-3 UNCONVERTED (environment without exactly one _): tʲ → ʃ / in ”U
+$ IDX37.2.2-4 UNCONVERTED (environment without exactly one _): tʲ → ʒ / else
+$ IDX37.2.2-5 UNCONVERTED (environment without exactly one _): s → z / in U[-stress]
+$ IDX37.2.2-6: s → z / V_V
+s > z / [+syl] __ [+syl]
+$ IDX37.2.2-7: r → d / s_
+r > d / s __
+$ IDX37.2.2-8 UNCONVERTED (variable outcome {..} in output): tʲr → {st,ʃt}
+$ IDX37.2.2-9: r → d / x_
+r > d / x __
+$ IDX37.2.2-10 UNCONVERTED (index digit): mn → mV0nV0 / #_
+$ IDX37.2.2-11 UNCONVERTED (index digit): km → kV0mV0
+$ IDX37.2.2-12: w → p / _t
+w > p / __ t
+$ IDX37.2.2-13: t → ∅ / _k, when medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t > ∅ / @ __ k @
+$ IDX37.2.2-14: hk →tʃ
+h k > t͡ʃ
+$ IDX37.2.2-15: k → ∅ / _x”V
+k > ∅ / __ x [+syl,+prim]
+$ IDX37.2.2-16: x → ʔ / ”Vk_
+x > ʔ / [+syl,+prim] k __
+
+~Dakota

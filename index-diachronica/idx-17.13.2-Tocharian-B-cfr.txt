@@ -1,0 +1,29 @@
+$= Proto-Tocharian
+$ idx-17.13.2-Tocharian-B-cfr.txt
+$ DiaSim minicascade: Proto-Tocharian to Tocharian B
+$ Extracted from: Index Diachronica, section 17.13.2 "Proto-Tocharian to Tocharian B" - https://chridd.nfshost.com/diachronica/all#Tocharian-B
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Nortaneous, from http://www.utexas.edu/cola/centers/lrc/eieol/tokol-TC-X.html and https://azargoshnasp.net/history/Tocharian/positionoftocharian.pdf
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 5 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.13.2-1 UNCONVERTED (braces inside a list item): {a,ɛ}u əw → au u
+$ IDX17.13.2-2 UNCONVERTED (braces inside a list item): {a,ɛ}i əj → ai i
+$ IDX17.13.2-3: ɔ ɛ → o e
+{ɔ;ɛ} > {o;e}
+$ IDX17.13.2-4: w → ∅ / _j
+w > ∅ / __ j
+$ NOTE (Index): Kʷ “usually but not always retained”
+$ IDX17.13.2-5 UNCONVERTED (feature not mapped: []): C[+ coronal]w → Cː
+$ IDX17.13.2-6: mn → nm / V_V
+m n > n m / [+syl] __ [+syl]
+$ IDX17.13.2-7: s → ∅ / n_#
+s > ∅ / n __ #
+$ IDX17.13.2-8: ∅ → t / {N,L}_S
+∅ > t / {[+nas,-syl];[+son,+cons,-nas,-syl]} __ [-son,-cont,-delrel]
+$ IDX17.13.2-9 UNCONVERTED (contains '%'): ə → ∅ / _%, when unstressed
+$ NOTE (Index): “[E]penthesis [of /ə/] to break up ‘difficult’ consonant clusters (mostly in the coda?)”
+
+~Tocharian-B

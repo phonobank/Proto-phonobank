@@ -1,0 +1,25 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.10-Easter-Gwichin-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Easter Gwich’in
+$ Extracted from: Index Diachronica, section 29.1.1.1.10 "Proto-Athabaskan to Easter Gwich’in" - https://chridd.nfshost.com/diachronica/all#Easter-Gwich’in
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 1 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Here, 〈TS〉 represents a sound that Whimemsz says “is between” the TH and TS series POA-wise.
+$ IDX29.1.1.1.10-1 UNCONVERTED (unknown character 'Š'): TS K → TŠ TS / _E
+$ IDX29.1.1.1.10-2 UNCONVERTED (class letter H has no fixed definition): TS K → TH TŠ / else
+$ IDX29.1.1.1.10-3 UNCONVERTED (unknown character 'Š'): TŠ TŠʷ Q → TS TṢ K
+$ IDX29.1.1.1.10-4: j w → ʒ v
+{j;w} > {ʒ;v}
+$ IDX29.1.1.1.10-5 UNCONVERTED (modifier without base: ⁿ): {n,ɲ} → ⁿdʒ / _E[-nas]
+$ IDX29.1.1.1.10-6 UNCONVERTED (modifier without base: ⁿ): {n,ɲ} → ⁿd / _V[-nas]
+$ IDX29.1.1.1.10-7 UNCONVERTED (unequal numbers of inputs and outputs): {i,e} → {i,ja} (this latter due to the loss of final consonants within the stem)
+$ IDX29.1.1.1.10-8 UNCONVERTED (variable outcome {..} in output): a u {ɑ,ə} ʊ → {i,e} ju a o
+$ IDX29.1.1.1.10-9 UNCONVERTED (unequal numbers of inputs and outputs): Vˀ → V[+low tone]
+$ NOTE (Index): “An ‘extensive reduction’ of stem-final consonants; however, reflexes of final *-ɲ and *-n after PA *a and *e are kept distinct”
+
+~Easter-Gwichin

@@ -1,0 +1,51 @@
+$= Proto-Oceanic
+$ idx-10.3.4-Mwotlap-cfr.txt
+$ DiaSim minicascade: Proto-Oceanic to Mwotlap
+$ Extracted from: Index Diachronica, section 10.3.4 "Proto-Oceanic to Mwotlap" - https://chridd.nfshost.com/diachronica/all#Mwotlap
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from François, Alexander (2005), “Unraveling the history of the vowels of seventeen north Vanuatu languages”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 21 in the Index; 12 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.4-1: q → ∅
+q > ∅
+$ IDX10.3.4-2 UNCONVERTED (index digit): V0V0 → V0
+$ IDX10.3.4-3: ndr → d
+n d r > d
+$ IDX10.3.4-4: R → r
+[+son,-syl] > r
+$ IDX10.3.4-5 UNCONVERTED (unequal numbers of inputs and outputs): d → r (sporadic)
+$ IDX10.3.4-6: p pʷ bʷ k ɡ → β w kpʷ ɣ k
+{p;pʷ;bʷ;k;ɡ} > {β;w;k pʷ;ɣ;k}
+$ IDX10.3.4-7: mʷ ɲ → ŋmʷ n
+{mʷ;ɲ} > {ŋ mʷ;n}
+$ IDX10.3.4-8: {c,*j} → s
+{c;j} > {s;s}
+$ IDX10.3.4-9 UNCONVERTED (contains '”'): s → h “(often)”
+$ IDX10.3.4-10: r → j
+r > j
+$ IDX10.3.4-11: o e i → ɔ ɛ ɪ / C_V[- high]
+{o;e;i} > {ɔ;ɛ;ɪ} / [-syl] __ [+syl,-hi]
+$ IDX10.3.4-12 UNCONVERTED (feature not mapped: []): V[- high] → ∅ / {ɔ,ɛ,ɪ}C_
+$ NOTE (Index): oCV[+ high] / ɪC (sporadic)
+$ IDX10.3.4-13 UNCONVERTED (unequal numbers of inputs and outputs): uCi → iC (sporadic)
+$ IDX10.3.4-14: u a → ʊ ɛ / _CV[+ high]
+{u;a} > {ʊ;ɛ} / __ [-syl] [+syl,+hi]
+$ NOTE (Index): V[+ high] / {ʊ,ɛ}C_
+$ IDX10.3.4-15: o e → ʊ ɪ
+{o;e} > {ʊ;ɪ}
+$ IDX10.3.4-16 UNCONVERTED (feature not mapped: []): aCV[+ high] → ɪ / when stressed unless primarily stressed
+$ IDX10.3.4-17 UNCONVERTED (index digit): (C)V1C”V2 → (C)V2V2
+$ IDX10.3.4-18 UNCONVERTED (index digit): V1 → ∅ / _”V2
+$ IDX10.3.4-19: V → ∅ / (C)V_VC”V
+[+syl] > ∅ / ( [-syl] ) [+syl] __ [+syl] [-syl] [+syl,+prim]
+$ IDX10.3.4-20: b β d → m p n / _{C,#}
+{b;β;d} > {m;p;n} / __ {[-syl];#}
+$ IDX10.3.4-21: kpʷ → k / _C (sporadic)
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX10.3.4-21 UNCONVERTED (Index note limits where or how regularly the change applies): kpʷ → k / _C
+$ NOTE (Index): *u *o “sometimes offload their labialization onto the previous labial consonant” when they change to something else
+
+~Mwotlap

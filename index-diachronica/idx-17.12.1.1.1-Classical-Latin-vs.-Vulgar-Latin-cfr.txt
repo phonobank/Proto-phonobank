@@ -1,0 +1,43 @@
+$= Classical Latin
+$ idx-17.12.1.1.1-Classical-Latin-vs.-Vulgar-Latin-cfr.txt
+$ DiaSim minicascade: Classical Latin vs. Vulgar Latin
+$ Extracted from: Index Diachronica, section 17.12.1.1.1 "Classical Latin vs. Vulgar Latin" - https://chridd.nfshost.com/diachronica/all#Classical-Latin-vs.-Vulgar-Latin
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   “The following relate to the changes of vowels as found in the evolution to the written medieval languages of Iberia, Gallia and Italia (Anglo-Norman, Old Spanish, etc.). The Latin of Africa, Sardinia and the easternmost parts of the Empire exhibited different mergers.”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 13 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.12.1.1.1-1: {e,i} → j / C_V when unstressed
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+{e;i} > {j;j} / [-syl] __ [+syl]
+$ IDX17.12.1.1.1-2: {e,ai} → ɛ
+{e;a i} > {ɛ;ɛ}
+$ IDX17.12.1.1.1-3: {i,eː,oi} → e
+{i;eː;o i} > {e;e;e}
+$ IDX17.12.1.1.1-4: iː → i
+iː > i
+$ IDX17.12.1.1.1-5: o → ɔ
+o > ɔ
+$ IDX17.12.1.1.1-6: {u,oː} → o
+{u;oː} > {o;o}
+$ IDX17.12.1.1.1-7: uː → u
+uː > u
+$ IDX17.12.1.1.1-8: aː → a
+aː > a
+$ IDX17.12.1.1.1-9 UNCONVERTED (contains '”'): m → n / _# “(in certain common monosyllabic words, as well as some common compounds of them)”
+$ IDX17.12.1.1.1-10: m → ∅ / _#
+m > ∅ / __ #
+$ IDX17.12.1.1.1-11: h → ∅
+h > ∅
+$ IDX17.12.1.1.1-12: w → β
+w > β
+$ IDX17.12.1.1.1-13 UNCONVERTED (environment without exactly one _): ɛ ɔ → e o / when unstressed
+$ IDX17.12.1.1.1-14: j → ʝ / #_V
+j > ʝ / # __ [+syl]
+$ IDX17.12.1.1.1-15: j → ʝː / V_V
+j > ʝː / [+syl] __ [+syl]
+$ IDX17.12.1.1.1-16 UNCONVERTED (contains '”'): “In contrast, Romanian exhibits u, uː → u (and ultimately also ɔ, oː → o); and Sardinian and African Latin underwent a straight merger of the vowels by length without considering quality (e, eː → e; i, iː → i; u, uː → u; etc.)”
+
+~Classical-Latin-vs-Vulgar-Latin

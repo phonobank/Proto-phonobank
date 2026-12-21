@@ -1,0 +1,45 @@
+$= Huron
+$ idx-37.1.2.2.1-Wyandot-cfr.txt
+$ DiaSim minicascade: Huron to Wyandot
+$ Extracted from: Index Diachronica, section 37.1.2.2.1 "Huron to Wyandot" - https://chridd.nfshost.com/diachronica/all#Wyandot
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 20 in the Index; 12 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2.2.1-1 UNCONVERTED (contains '“'): Vː → ”V / in U#; “this change may have been present in Huron already”
+$ IDX37.1.2.2.1-2: t → k / _j
+t > k / __ j
+$ IDX37.1.2.2.1-3: xʷ → w
+xʷ > w
+$ IDX37.1.2.2.1-4: {ʔ,h} → ∅ / _nh
+{ʔ;h} > {∅;∅} / __ n h
+$ IDX37.1.2.2.1-5: n → t / _h
+n > t / __ h
+$ IDX37.1.2.2.1-6: h → ∅ / {t,ts,s,k}_
+h > ∅ / {t;t͡s;s;k} __
+$ IDX37.1.2.2.1-7 UNCONVERTED (class letter in output): Vh → Vː / _R
+$ IDX37.1.2.2.1-8 UNCONVERTED (modifier without base: ː): ∅ → w / {o(ː),õ(ː)}_V
+$ IDX37.1.2.2.1-9 UNCONVERTED (modifier without base: ː): ∅ → j / {e(ː),ẽ(ː),i(ː)}_V
+$ IDX37.1.2.2.1-10: x → ∅ / _{i,j}
+x > ∅ / __ {i;j}
+$ IDX37.1.2.2.1-11: x → e / #_r
+x > e / # __ r
+$ IDX37.1.2.2.1-12 UNCONVERTED (environment without exactly one _): w j → m ɲ / between two vowels of unlike nasality
+$ IDX37.1.2.2.1-13: j → ʒ / {#,ʔ,V}_V
+j > ʒ / {#;ʔ;[+syl]} __ [+syl]
+$ IDX37.1.2.2.1-14: x → j / _V
+x > j / __ [+syl]
+$ IDX37.1.2.2.1-15: x → ∅
+x > ∅
+$ IDX37.1.2.2.1-16: k → ∅ / _#
+k > ∅ / __ #
+$ IDX37.1.2.2.1-17 UNCONVERTED (optional element in output): ẽ(ː) õ(ː) o(ː) → ɛ̃(ː) ɔ̃(ː) u(ː)
+$ IDX37.1.2.2.1-18 UNCONVERTED (modifier without base: ⁿ): n → ⁿd / _{V[-nas],r}
+$ IDX37.1.2.2.1-19: n → ŋ / _{j,w}
+n > ŋ / __ {j;w}
+$ IDX37.1.2.2.1-20 UNCONVERTED (optional element in output): ɛ̃(ː) → ã(ː) / w_
+
+~Wyandot

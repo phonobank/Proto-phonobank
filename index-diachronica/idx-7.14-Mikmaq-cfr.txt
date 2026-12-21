@@ -1,0 +1,46 @@
+$= Proto-Algonquian
+$ idx-7.14-Mikmaq-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Mi’kmaq
+$ Extracted from: Index Diachronica, section 7.14 "Proto-Algonquian to Mi’kmaq" - https://chridd.nfshost.com/diachronica/all#Mi’kmaq
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man with acknowledgment to dhok and Alex Fink, the former citing Audrey Marie (1986), The Fundamentals of Micmac Historical Morphology, citing Hewson, John (1973), “Proto-Algonkian Reflexes in Micmac”, and Hewson, John (1983), “Some Micmac Etymologies”, and the latter citing Hewson, John (1973), “Proto-Algonkian Reflexes in Micmac”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 17 in the Index; 12 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.14-1 UNCONVERTED (contains '!'): tʃ → ʃ / ! C_
+$ IDX7.14-2 UNCONVERTED (braces inside a list item): n{θ,l} h{θ,ʃ} → ∅ s
+$ IDX7.14-3: {ʔ,h,N} → ∅ / _C
+ʔ > ∅ / __ [-syl]
+h > ∅ / __ [-syl]
+[+nas,-syl] > ∅ / __ [-syl]
+$ IDX7.14-4 UNCONVERTED (braces inside a list item): ʔ{θ,ʃ} ʔl → s ∅
+$ IDX7.14-5: x → ∅ / _{p,k}
+x > ∅ / __ {p;k}
+$ IDX7.14-6: ʃ → s
+ʃ > s
+$ IDX7.14-7: θ → l
+θ > l
+$ IDX7.14-8: k → χ / _(w)a(ː) ! #_
+$   "! #_" (not word-initial) encoded as "@ __" (@ = not a word boundary in DiaSim), per Clayton Marr
+k > χ / @ __ ( w ) {a;aː}
+$ IDX7.14-9 UNCONVERTED (modifier without base: ː): k → χ / a(ː)_
+$ IDX7.14-10: eːk → oχ / _w
+eː k > o χ / __ w
+$ IDX7.14-11: o(ː) waː eː iː → u o e i
+{oː;o;w aː;eː;iː} > {u;u;o;e;i}
+$ IDX7.14-12: aː → a
+aː > a
+$ IDX7.14-13: (aw)aha → aː
+{a w a h a;a h a} > {aː;aː}
+$ IDX7.14-14: {awa,iwa,iwi} → uː
+{a w a;i w a;i w i} > {uː;uː;uː}
+$ IDX7.14-15: {o,a}wi → oː
+{o w i;a w i} > {oː;oː}
+$ IDX7.14-16: ehi → eː
+e h i > eː
+$ IDX7.14-17: {aja,iha,iji,ihi,ija} → iː
+{a j a;i h a;i j i;i h i;i j a} > {iː;iː;iː;iː;iː}
+
+~Mikmaq

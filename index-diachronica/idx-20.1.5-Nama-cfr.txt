@@ -1,0 +1,21 @@
+$= Proto-Khoe
+$ idx-20.1.5-Nama-cfr.txt
+$ DiaSim minicascade: Proto-Khoe to Nama
+$ Extracted from: Index Diachronica, section 20.1.5 "Proto-Khoe to Nama" - https://chridd.nfshost.com/diachronica/all#Nama
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Rainer (1984), “Studying the linguistic and ethno-history of the Khoe-speaking (central Khoisan) peoples of Botswana, research in progress”. In Botswana Notes and Records 16:19 – 35.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 1 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX20.1.5-1: k → ɡ
+k > ɡ
+$ IDX20.1.5-2 UNCONVERTED (unknown character 'ǀ'): {ǀˀ,ǀxʼ} → ǀ
+$ IDX20.1.5-3 UNCONVERTED (unknown character 'ǀ'): ǀ̃(n) → {ǂ̃,ǂ}
+$ IDX20.1.5-4 UNCONVERTED (contains '!'): ! !ˀ !̃n → !ɡ ~ !̃
+$ IDX20.1.5-5 UNCONVERTED (unknown character 'ǂ'): ǂ {ǂ̃n,ǂˀ,ǂxʼ} → ǂɡ ǂ
+$ IDX20.1.5-6 UNCONVERTED (unknown character 'ǁ'): {ǁˀ,ǁxʼ} → ǁ
+$ IDX20.1.5-7 UNCONVERTED (variable outcome {..} in output): ts dz kxʼ → {ts,s} d ∅
+
+~Nama

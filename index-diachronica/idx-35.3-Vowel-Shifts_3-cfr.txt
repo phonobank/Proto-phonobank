@@ -1,0 +1,17 @@
+$= Shuswap
+$ idx-35.3-Vowel-Shifts_3-cfr.txt
+$ DiaSim minicascade: Shuswap to Eastern Shuswap Nasal-to-Vowel Shifts
+$ Extracted from: Index Diachronica, section 35.3 "Shuswap to Eastern Shuswap Nasal-to-Vowel Shifts" - https://chridd.nfshost.com/diachronica/all#Vowel-Shifts_3
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Kinkade, Dale M. “Shifts of Nasals to Vowels in Interior Salish”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 0 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX35.3-1 UNCONVERTED (class letter U has no fixed definition): em emˀ → u uʔ / w_ in U[- stressed]
+$ IDX35.3-2 UNCONVERTED (contains '’'): em emˀ → a aʔ / in U[- stressed] ! {p(’),m(ˀ)}_
+$ IDX35.3-3 UNCONVERTED (contains '’'): en enˀ → i iʔ / {ts(’),s,j(ˀ)}_ in U[- stressed]
+$ IDX35.3-4 UNCONVERTED (contains '’'): en enˀ → a ʔ / in U[- stressed] ! {t(’),lʲ,{n,l}(ˀ)}_
+
+~Eastern-Shuswap-Nasal-to-Vowel-Shifts

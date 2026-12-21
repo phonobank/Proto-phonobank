@@ -1,0 +1,16 @@
+$= Bantu
+$ idx-46.1-5-Vowel-Merger-Bantu-cfr.txt
+$ DiaSim minicascade: 7-to-5 Vowel Merger (Bantu)
+$ Extracted from: Index Diachronica, section 46.1 "7-to-5 Vowel Merger (Bantu)" - https://chridd.nfshost.com/diachronica/all#5-Vowel-Merger-Bantu
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Schadeberg, Theo C. (1995), “Spirantization and the 7-to-5 Vowel Merger in Bantu”. In Sound Change, M. Dominicy and D. Demolin (Eds.), Amsterdam: John Benjamins, 1995.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 2 in the Index; 1 converted to DiaSim rules; 1 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX46.1-1 UNCONVERTED (contains ';'): S → F / _{i,u} (Do not necessarily have to be fricatives at the same POA; in some cases, the phones go to null or to /l/)
+$ IDX46.1-2: ɪ ʊ → i u
+{ɪ;ʊ} > {i;u}
+
+~7-to-5-Vowel-Merger-Bantu

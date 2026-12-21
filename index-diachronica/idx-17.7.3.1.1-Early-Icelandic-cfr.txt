@@ -1,0 +1,95 @@
+$= Old Norse
+$ idx-17.7.3.1.1-Early-Icelandic-cfr.txt
+$ DiaSim minicascade: Old Norse to Early Icelandic
+$ Extracted from: Index Diachronica, section 17.7.3.1.1 "Old Norse to Early Icelandic" - https://chridd.nfshost.com/diachronica/all#Early-Icelandic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Theiling, Henrik, http://www.kunstsprachen.de/s17/rules.sch
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 52 in the Index; 30 converted to DiaSim rules; 22 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.3.1.1-1: k → ç / _#
+k > ç / __ #
+$ IDX17.7.3.1.1-2: n → ŋ / _{k,ɡ}
+n > ŋ / __ {k;ɡ}
+$ IDX17.7.3.1.1-3 UNCONVERTED (contains '“'): t → ð / V_# “in some verbal endings”
+$ IDX17.7.3.1.1-4: ∅ → u / C_r#
+∅ > u / [-syl] __ r #
+$ IDX17.7.3.1.1-5: waː → wo
+w aː > w o
+$ IDX17.7.3.1.1-6: ɒ ɒː → ø aː
+{ɒ;ɒː} > {ø;aː}
+$ IDX17.7.3.1.1-7: øː → æ
+øː > æ
+$ IDX17.7.3.1.1-8: u o a ø y e i → uː oː aː øi yː ei iː / _{ɲc,ɲɟ,ŋk,ŋɡ}
+{u;o;a;ø;y;e;i} > {uː;oː;aː;ø i;yː;e i;iː} / __ {ɲ c;ɲ ɟ;ŋ k;ŋ ɡ}
+$ IDX17.7.3.1.1-9: ɡ ɟ → ɣ j / V_V
+{ɡ;ɟ} > {ɣ;j} / [+syl] __ [+syl]
+$ IDX17.7.3.1.1-10: ɡ → ɣ / V_#
+ɡ > ɣ / [+syl] __ #
+$ IDX17.7.3.1.1-11: hj → ç
+h j > ç
+$ IDX17.7.3.1.1-12: u o a øː eː y i → ʏɪ oi ai øi ei yː iː / _j
+{u;o;a;øː;eː;y;i} > {ʏ ɪ;o i;a i;ø i;e i;yː;iː} / __ j
+$ IDX17.7.3.1.1-13: aː → ai / _j
+aː > a i / __ j
+$ IDX17.7.3.1.1-14: e → ei / _{ɣ,j}
+e > e i / __ {ɣ;j}
+$ IDX17.7.3.1.1-15 UNCONVERTED (feature not mapped: [-samePOA]): O → ∅ / {F[- same POA],r,l}_O
+$ IDX17.7.3.1.1-16 UNCONVERTED (feature not mapped: [+samePOA]): S → ∅ / N[+ same POA]_S
+$ IDX17.7.3.1.1-17 UNCONVERTED (optional element outside the environment): {l(ː),rl} → ɬ / v_#
+$ IDX17.7.3.1.1-18 UNCONVERTED (unequal numbers of inputs and outputs): N → N[- voice] / O_#
+$ IDX17.7.3.1.1-19 UNCONVERTED (unequal numbers of inputs and outputs): {l(ː),rl} C → ɬ C[- voice] / _{S[- voice],s}
+$ IDX17.7.3.1.1-20 UNCONVERTED (more than one slash): r → r̥ / S[- voice] / _#
+$ IDX17.7.3.1.1-21 UNCONVERTED (contains '!'): {l(ː),rl} C → ɬ C[- voice] / S_ ! Sː_
+$ IDX17.7.3.1.1-22: {l(ː),rl} rː → dɬ r̥ / _#
+{lː;l;r l;rː} > {d ɬ;d ɬ;d ɬ;r̥} / __ #
+$ IDX17.7.3.1.1-23 UNCONVERTED (unequal numbers of inputs and outputs): S[- voice]ː S[+ voice]ː → ʰS S[- voice]ː
+$ IDX17.7.3.1.1-24 UNCONVERTED (feature not mapped: []): S[- voice] → ʰS / _{l,ɬ,m,n}
+$ IDX17.7.3.1.1-25 UNCONVERTED (feature not mapped: []): S[- voice] → Sʰ / #v_V
+$ IDX17.7.3.1.1-26 UNCONVERTED (feature not mapped: []): S[+ voice] → S[- voice]
+$ IDX17.7.3.1.1-27: p t k → f θ x / _{S,F[- voice]}
+{p;t;k} > {f;θ;x} / __ {[-son,-cont,-delrel];[-son,+cont,-voi]}
+$ IDX17.7.3.1.1-28: b d {ɡ,ɣ} → p t k / _S
+{b;d;ɡ;ɣ} > {p;t;k;k} / __ [-son,-cont,-delrel]
+$ IDX17.7.3.1.1-29 UNCONVERTED (unequal numbers of inputs and outputs): F → S[- voice] / _{l,N}
+$ IDX17.7.3.1.1-30 UNCONVERTED (modifier without base: ː): u oː aː ʏɪ {y,i} {y,i}ː æː eː ey → ʏ ou au ai y ɪ i je ei
+$ IDX17.7.3.1.1-31: w → v
+w > v
+$ IDX17.7.3.1.1-32 UNCONVERTED (environment without exactly one _): V → Vː / _(C)#, in monosyllables
+$ IDX17.7.3.1.1-33 UNCONVERTED (contains '!'): V → Vː / ! _CCV, in polysyllables
+$ IDX17.7.3.1.1-34 UNCONVERTED (nested or unclosed braces): {n̥n,nn̥ → tn̥ / V_
+$ IDX17.7.3.1.1-35: nː → tn̥ / V_#
+nː > t n̥ / [+syl] __ #
+$ IDX17.7.3.1.1-36: nː → tn / V_
+nː > t n / [+syl] __
+$ IDX17.7.3.1.1-37 UNCONVERTED (unknown character ','): nn̥,n̥n → n̥
+$ IDX17.7.3.1.1-38: nː → n
+nː > n
+$ IDX17.7.3.1.1-39 UNCONVERTED (nested or unclosed braces): {r̥n,r̥n̥,rn̥ → tn̥
+$ IDX17.7.3.1.1-40: rn → tn̥ / _#
+r n > t n̥ / __ #
+$ IDX17.7.3.1.1-41: r → t / _n
+r > t / __ n
+$ IDX17.7.3.1.1-42: {r,r̥,l}ɬ → tɬ
+{r ɬ;r̥ ɬ;l ɬ} > {t ɬ;t ɬ;t ɬ}
+$ IDX17.7.3.1.1-43 UNCONVERTED (nested or unclosed braces): {ɬl,ɬː → tɬ
+$ IDX17.7.3.1.1-44: r̥l → tɬ
+r̥ l > t ɬ
+$ IDX17.7.3.1.1-45: {lː,rl} → tɬ / _#
+{lː;r l} > {t ɬ;t ɬ} / __ #
+$ IDX17.7.3.1.1-46: {lː,rl} → tl
+{lː;r l} > {t l;t l}
+$ IDX17.7.3.1.1-47: h → k / #_{v,w}
+h > k / # __ {v;w}
+$ IDX17.7.3.1.1-48: hl → ɬ / #_
+h l > ɬ / # __
+$ IDX17.7.3.1.1-49: hr hn → r̥ n̥ / #_
+{h r;h n} > {r̥;n̥} / # __
+$ IDX17.7.3.1.1-50 UNCONVERTED (modifier without base: ː): v → ∅ / {u,o,a}ː_
+$ IDX17.7.3.1.1-51: n̥ → m̥ / p_#
+n̥ > m̥ / p __ #
+$ IDX17.7.3.1.1-52 UNCONVERTED (unequal numbers of inputs and outputs): Cː → C[- long]
+
+~Early-Icelandic

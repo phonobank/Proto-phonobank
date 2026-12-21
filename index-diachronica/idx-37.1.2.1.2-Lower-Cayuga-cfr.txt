@@ -1,0 +1,25 @@
+$= Cayuga
+$ idx-37.1.2.1.2-Lower-Cayuga-cfr.txt
+$ DiaSim minicascade: Cayuga to Lower Cayuga
+$ Extracted from: Index Diachronica, section 37.1.2.1.2 "Cayuga to Lower Cayuga" - https://chridd.nfshost.com/diachronica/all#Lower-Cayuga
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 4 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2.1.2-1: ts → t / _(h)r
+t͡s > t / __ ( h ) r
+$ IDX37.1.2.1.2-2: t → k / _j
+t > k / __ j
+$ IDX37.1.2.1.2-3 UNCONVERTED (contains '”'): V → V[-voiced] / _h “(odd syllables only)”
+$ IDX37.1.2.1.2-4: tʔ tsʔ kʔ kʷʔ → tʼ tsʼ kʼ kʷʼ
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t ʔ;t͡s ʔ;k ʔ;kʷ ʔ} > {tʼ;t͡sʼ;kʼ;kʷʼ}
+$ NOTE (Index): “Allophonic changes:”
+$ IDX37.1.2.1.2-5: s → ʃ / _{r,j}
+s > ʃ / __ {r;j}
+$ IDX37.1.2.1.2-6 UNCONVERTED (contains '!'): t k kʷ → d ɡ ɡʷ / _{V,R} ! _V[-voiced]
+
+~Lower-Cayuga

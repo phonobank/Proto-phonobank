@@ -1,0 +1,76 @@
+$= Proto-Indo-European
+$ idx-17.1.1-Gheg-Albanian-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Gheg Albanian
+$ Extracted from: Index Diachronica, section 17.1.1 "Proto-Indo-European to Gheg Albanian" - https://chridd.nfshost.com/diachronica/all#Gheg-Albanian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2013), “Albanian language”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Albanian_language&oldid=582390175>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 33 in the Index; 15 converted to DiaSim rules; 18 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.1.1-1: d dʱ → ð / V_V
+{d;dʱ} > {ð;ð} / [+syl] __ [+syl]
+$ IDX17.1.1-2: d dʱ → ð / r_
+{d;dʱ} > {ð;ð} / r __
+$ IDX17.1.1-3: ḱ → s / _{u̯,u,i̯,i}
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+c > s / __ {u̯;u;i̯;i}
+$ IDX17.1.1-4: ḱ → k / _R
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+c > k / __ [+son,-syl]
+$ IDX17.1.1-5 UNCONVERTED (contains '”'): ḱ → {ts,tʃ} (“[a]rchaic relic”)
+$ IDX17.1.1-6: ḱ → θ
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+c > θ
+$ IDX17.1.1-7 UNCONVERTED (contains '?'): kʷ → s / _”E?
+$ IDX17.1.1-8 UNCONVERTED (contains '?'): kʷ → c / _B?
+$ IDX17.1.1-9 UNCONVERTED (contains '?'): kʷ → k / else?
+$ IDX17.1.1-10 UNCONVERTED (contains '%'): ɡ́(ʱ) → d / %_C[+sibilant]
+$ IDX17.1.1-11 UNCONVERTED (variable outcome {..} in output): ɡʷ(ʱ) → {ɡ,z}
+$ IDX17.1.1-12: bʱ dʱ ɡ́(ʱ) → b d dh
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{bʱ;dʱ;ɟʰ;ɟ} > {b;d;d h;d h}
+$ IDX17.1.1-13: s → ɟ / #_
+s > ɟ / # __
+$ IDX17.1.1-14: s → ʃ / V{i̯,u̯,r,k}_V
+s > ʃ / [+syl] {i̯;u̯;r;k} __ [+syl]
+$ IDX17.1.1-15: sd → θ / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+s d > θ / @ __ @
+$ IDX17.1.1-16: sḱ → h / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+s c > h / @ __ @
+$ IDX17.1.1-17: sp → f / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+s p > f / @ __ @
+$ IDX17.1.1-18: st → ʃt / medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+s t > ʃ t / @ __ @
+$ IDX17.1.1-19 UNCONVERTED (contains '“'): s → θ / sometimes, involving “[d]issimilation with following vowel”
+$ IDX17.1.1-20: s → h / V_V
+s > h / [+syl] __ [+syl]
+$ IDX17.1.1-21: i̯ → ɟ / {a,e,i}_
+i̯ > ɟ / {a;e;i} __
+$ IDX17.1.1-22: i̯ → j / _B
+i̯ > j / __ [+syl,+back]
+$ IDX17.1.1-23: i̯ → ∅ / E_
+i̯ > ∅ / [+syl,+front] __
+$ IDX17.1.1-24: i̯ → h / V_
+i̯ > h / [+syl] __
+$ IDX17.1.1-25: u̯ → v
+u̯ > v
+$ IDX17.1.1-26 UNCONVERTED (contains '?'): Vn → V[+nasal] / _C?
+$ IDX17.1.1-27 UNCONVERTED (contains '?'): n → ɲ (sometimes?)
+$ IDX17.1.1-28 UNCONVERTED (optional element in output): l r → l(ː) r(ː)
+$ IDX17.1.1-29 UNCONVERTED (variable outcome {..} in output): {m̩,n̩} l̩ r̩ → e uj {ri,ir}
+$ NOTE (Index): Loss of laryngeals, with the possible exception of h4, if it existed; h3 and h4 seem to have possibly fronted a following back vowel
+$ IDX17.1.1-30 UNCONVERTED (variable outcome {..} in output): eː iː oː uː → o i e {y,i}
+$ IDX17.1.1-31 UNCONVERTED (variable outcome {..} in output): a e i o → {a,e} (j)e {e,i} a
+$ NOTE (Index): Gheg seems to have maintained or innovated vowel length whereas Tosk has not
+$ IDX17.1.1-32: ə → ∅ / _#
+ə > ∅ / __ #
+$ IDX17.1.1-33 UNCONVERTED (unequal numbers of inputs and outputs): c ɟ → tʃ dʒ (for most speakers)
+
+~Gheg-Albanian

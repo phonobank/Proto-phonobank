@@ -1,0 +1,28 @@
+$= Proto-Philippine
+$ idx-10.1.2.2-Cebuano-cfr.txt
+$ DiaSim minicascade: Proto-Philippine to Cebuano
+$ Extracted from: Index Diachronica, section 10.1.2.2 "Proto-Philippine to Cebuano" - https://chridd.nfshost.com/diachronica/all#Cebuano
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Llamzon, Teodoro A. (1975), “Proto-Philippine Phonology”. Archipel 9(1):29 – 42; and from other changes and information from this document
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 6 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.1.2.2-1: ə → u
+ə > u
+$ IDX10.1.2.2-2 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *D d → l r / V_V
+$ IDX10.1.2.2-3: *j → d / #_
+j > d / # __
+$ IDX10.1.2.2-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): {*j,*Z} z → l r / V_V
+$ IDX10.1.2.2-5: h *j → ∅ d / _#
+{h;j} > {∅;d} / __ #
+$ IDX10.1.2.2-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *R → ɡ
+$ IDX10.1.2.2-7: q → ∅
+q > ∅
+$ IDX10.1.2.2-8: h → ∅ / _#
+h > ∅ / __ #
+$ IDX10.1.2.2-9: iw → uj
+i w > u j
+
+~Cebuano

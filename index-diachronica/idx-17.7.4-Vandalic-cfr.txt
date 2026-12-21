@@ -1,0 +1,27 @@
+$= Common Germanic
+$ idx-17.7.4-Vandalic-cfr.txt
+$ DiaSim minicascade: Common Germanic to Vandalic
+$ Extracted from: Index Diachronica, section 17.7.4 "Common Germanic to Vandalic" - https://chridd.nfshost.com/diachronica/all#Vandalic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Jaceb Kilpatrick & Pogostick Man, from Wikipedia contributors (2015), “Vandalic language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Vandalic_language&oldid=686359598>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 4 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: This is likely incomplete.
+$ IDX17.7.4-1: h → ∅ / #_
+h > ∅ / # __
+$ IDX17.7.4-2 UNCONVERTED (environment without exactly one _): eː → i / unstressed
+$ IDX17.7.4-3 UNCONVERTED (contains '!'): e → i / ! {w,r,h}_
+$ IDX17.7.4-4: oː → u
+oː > u
+$ IDX17.7.4-5: wː → ɡ
+wː > ɡ
+$ IDX17.7.4-6 UNCONVERTED (variable outcome {..} in output): w → {ɡw,v} / #_
+$ IDX17.7.4-7: tj → tsj
+t j > t͡s j
+$ IDX17.7.4-8 UNCONVERTED (contains ';'): θ ð → t d (not a complete change; apparently due to Latin)
+$ IDX17.7.4-9 UNCONVERTED (unequal numbers of inputs and outputs): z → ∅ (seems to have been complete by the Sixth Century)
+
+~Vandalic

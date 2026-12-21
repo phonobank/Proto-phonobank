@@ -1,0 +1,37 @@
+$= Proto-Kx’a
+$ idx-20.2.2-Northwestern-_Xun-cfr.txt
+$ DiaSim minicascade: Proto-Kx’a to Northwestern !Xun
+$ Extracted from: Index Diachronica, section 20.2.2 "Proto-Kx’a to Northwestern !Xun" - https://chridd.nfshost.com/diachronica/all#Northwestern-!Xun
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Heine, Bernd and Henry Honken (2010), “The Kx’a family: A New Khoisan Genealogy”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 9 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX20.2.2-1: a → ∅ / #_m
+a > ∅ / # __ m
+$ IDX20.2.2-2 UNCONVERTED (contains '?'): ui → o (?)
+$ IDX20.2.2-3: i → ∅ / V_
+i > ∅ / [+syl] __
+$ IDX20.2.2-4: a → ∅ / _e (sporadic)
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX20.2.2-4 UNCONVERTED (Index note limits where or how regularly the change applies): a → ∅ / _e
+$ IDX20.2.2-5: u → ∅ / _o
+u > ∅ / __ o
+$ IDX20.2.2-6: o → ∅ / _u
+o > ∅ / __ u
+$ IDX20.2.2-7: o → a / _Ca
+o > a / __ [-syl] a
+$ IDX20.2.2-8: a → ∅ / _(C)o
+a > ∅ / __ ( [-syl] ) o
+$ NOTE (Index): “Some weird stuff with vowel pharyngealization/glottalization; some of the pharyngealized proto-vowels stayed that way, others glottalized”
+$ IDX20.2.2-9: ʕ → ʔ / _m
+ʕ > ʔ / __ m
+$ IDX20.2.2-10: n → ∅ / _#
+n > ∅ / __ #
+$ IDX20.2.2-11 UNCONVERTED (optional element in output): ts(ʼ) s → tʃ(ʼ) ʃ
+$ IDX20.2.2-12 UNCONVERTED (contains '!'): !! ʘ → ǁ ǀ
+$ IDX20.2.2-13 UNCONVERTED (contains '!'): ǂ → !! (dialectal)
+
+~Northwestern-Xun

@@ -1,0 +1,17 @@
+$= Proto-Austronesian
+$ idx-10.1-Proto-Malayo-Polynesian-cfr.txt
+$ DiaSim minicascade: Proto-Austronesian to Proto-Malayo-Polynesian
+$ Extracted from: Index Diachronica, section 10.1 "Proto-Austronesian to Proto-Malayo-Polynesian" - https://chridd.nfshost.com/diachronica/all#Proto-Malayo-Polynesian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2011), “Proto-Austronesian lanuage”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Proto-Austronesian_language&oldid=453318098>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 2 in the Index; 2 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.1-1: e → a / _s
+e > a / __ s
+$ IDX10.1-2: s ts lʲ → h t n
+{s;t͡s;lʲ} > {h;t;n}
+
+~Proto-Malayo-Polynesian

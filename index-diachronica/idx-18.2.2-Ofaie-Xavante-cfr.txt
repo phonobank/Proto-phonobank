@@ -1,0 +1,28 @@
+$= Proto-Ofaié-Jê
+$ idx-18.2.2-Ofaie-Xavante-cfr.txt
+$ DiaSim minicascade: Proto-Ofaié-Jê to Ofaié-Xavante
+$ Extracted from: Index Diachronica, section 18.2.2 "Proto-Ofaié-Jê to Ofaié-Xavante" - https://chridd.nfshost.com/diachronica/all#Ofaié-Xavante
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Gudschinsky, Sarah C. (1971), “OfaiÃ©-Xavante, a JÃª Language”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 6 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.2.2-1: m → w / _#
+m > w / __ #
+$ IDX18.2.2-2 UNCONVERTED (variable outcome {..} in output): m → {w,p}
+$ IDX18.2.2-3 UNCONVERTED (unknown character 'Ṽ'): ɲV → jṼ
+$ IDX18.2.2-4: k(ʷ) → ʔ / _#
+{kʷ;k} > {ʔ;ʔ} / __ #
+$ IDX18.2.2-5: kʷ → k
+kʷ > k
+$ IDX18.2.2-6: ŋ → n / V_V
+ŋ > n / [+syl] __ [+syl]
+$ IDX18.2.2-7: ŋ → j̃ / #_ (not sure if this nasalizes the following vowel or not)
+$   NOTE in the Index line, removed from the rule: (not sure if this nasalizes the following vowel or not)
+ŋ > j̃ / # __
+$ IDX18.2.2-8: ŋʷ hʷ → j̃ h
+{ŋʷ;hʷ} > {j̃;h}
+
+~Ofaie-Xavante

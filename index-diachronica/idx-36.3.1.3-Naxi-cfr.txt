@@ -1,0 +1,36 @@
+$= Proto-Naish
+$ idx-36.3.1.3-Naxi-cfr.txt
+$ DiaSim minicascade: Proto-Naish to Naxi
+$ Extracted from: Index Diachronica, section 36.3.1.3 "Proto-Naish to Naxi" - https://chridd.nfshost.com/diachronica/all#Naxi
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Jacques, Guillaume, and Alexis Michaud (2011), “Approaching the historical phonology of three highly eroded Sino-Tibetan languages: Naxi, Na and Laze”. Diachronica 28:4 (2011), 468 – 498
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 20 in the Index; 3 converted to DiaSim rules; 17 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX36.3.1.3-1 UNCONVERTED (contains '%'): a iN {i,u} → e ɚɯ / T_%
+$ IDX36.3.1.3-2 UNCONVERTED (contains '%'): a → i / ŋ_%
+$ IDX36.3.1.3-3 UNCONVERTED (contains '%'): a → ɯ / {R,w}_%
+$ IDX36.3.1.3-4 UNCONVERTED (contains '%'): a → wa / {K,ŋ}w_%
+$ IDX36.3.1.3-5 UNCONVERTED (contains '!'): a → e / ! K_%
+$ IDX36.3.1.3-6 UNCONVERTED (contains '%'): a aS → ɑ {ɑ,o} / _%
+$ IDX36.3.1.3-7 UNCONVERTED (contains '%'): iN → ɚ / {P,C}r_%
+$ IDX36.3.1.3-8 UNCONVERTED (contains '%'): i → ɯ / {R,kr}_%
+$ IDX36.3.1.3-9 UNCONVERTED (contains '%'): u → ɚ / Pr_%
+$ IDX36.3.1.3-10: u o → v̩ u
+{u;o} > {v̩;u}
+$ IDX36.3.1.3-11: B → v̩ / {qʰ,(ŋ)q}_
+[+syl,+back] > v̩ / {qʰ;( ŋ ) q} __
+$ IDX36.3.1.3-12 UNCONVERTED (contains '%'): V% → mid tone / C_ru
+$ IDX36.3.1.3-13 UNCONVERTED (contains '%'): V% → high tone / else
+$ IDX36.3.1.3-14: N → ∅ / _pV
+[+nas,-syl] > ∅ / __ p [+syl]
+$ IDX36.3.1.3-15 UNCONVERTED (braces inside a list item): {r,s}pʰ {r,s}(N)p {r,s}b {r,s}mb → pʰ p b mb / _V (the paper implies similar developments occurred with stops at other POAs)
+$ IDX36.3.1.3-16 UNCONVERTED (optional element outside the environment): {r,s}(N)k → k / _V
+$ IDX36.3.1.3-17 UNCONVERTED (contains '?'): Sb Sk Sɡ → b ? ɡ / _V
+$ IDX36.3.1.3-18 UNCONVERTED (contains '%'): n̥ → l̥ → h / %_V
+$ IDX36.3.1.3-19 UNCONVERTED (contains '%'): {r,s} → ∅ / %_V
+$ IDX36.3.1.3-20 UNCONVERTED (not exactly one arrow (chain or prose)): {r,s}N → N̥ → hṼ → hV
+
+~Naxi

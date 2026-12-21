@@ -1,0 +1,27 @@
+$= Southwest Tai
+$ idx-38.1.1.5.6-White-Tai-cfr.txt
+$ DiaSim minicascade: Southwest Tai to White Tai
+$ Extracted from: Index Diachronica, section 38.1.1.5.6 "Southwest Tai to White Tai" - https://chridd.nfshost.com/diachronica/all#White-Tai
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. Oceanic Linguistics Special Publications (15), i – 389
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 5 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX38.1.1.5.6-1 UNCONVERTED (unknown character 'ɓ'): ɓ ɗ → b d
+$ IDX38.1.1.5.6-2: bl br → p pʰ
+{b l;b r} > {p;pʰ}
+$ IDX38.1.1.5.6-3: r̥ → h
+r̥ > h
+$ IDX38.1.1.5.6-4 UNCONVERTED (braces inside a list item): {kʰ,ɣ} ɡ ɡ{l,r} → x k tʃ
+$ IDX38.1.1.5.6-5 UNCONVERTED (optional element in output): kʷʰ ɣʷ → xʷ x(ʷ)
+$ IDX38.1.1.5.6-6: o → u / _N
+o > u / __ [+nas,-syl]
+$ IDX38.1.1.5.6-7 UNCONVERTED (contains '%'): e → i / _N%
+$ IDX38.1.1.5.6-8: {uɨ̯,ua̯,ue̯} {ɨa̯,ɨe̯} ie̯ → o ə e
+{u ɨ̯;u a̯;u e̯;ɨ a̯;ɨ e̯;i e̯} > {o;o;o;ə;ə;e}
+$ IDX38.1.1.5.6-9: əi → ai
+ə i > a i
+
+~White-Tai

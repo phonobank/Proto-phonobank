@@ -1,0 +1,27 @@
+$= Proto-Indo-European
+$ idx-17.12-Proto-Italic-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Proto-Italic
+$ Extracted from: Index Diachronica, section 17.12 "Proto-Indo-European to Proto-Italic" - https://chridd.nfshost.com/diachronica/all#Proto-Italic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://gillesquentel.org/docs/PIE_to_Italic_C.pdf and http://gillesquentel.org/docs/PIE_to_Italic_V.pdf
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 3 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: This is likely incomplete.
+$ IDX17.12-1 UNCONVERTED (variable outcome {..} in output): p → {p,kʷ}
+$ IDX17.12-2: ḱ ǵ → k ɡ
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{c;ɟ} > {k;ɡ}
+$ IDX17.12-3: ǵʰ gʷʰ → ɡʰ xʷ
+$   IE palatovelar(s) written as palatals c ɟ ɟʰ in the rule (per Clayton Marr; see README E13)
+{ɟʰ;gʷʰ} > {ɡʰ;xʷ}
+$ IDX17.12-4: bʰ dʰ gʰ → pʰ tʰ dʰ → ɸ θ x
+{bʰ;dʰ;gʰ} > {pʰ;tʰ;dʰ}
+{pʰ;tʰ;dʰ} > {ɸ;θ;x}
+$ IDX17.12-5 UNCONVERTED (contains '’'): s → z / medial (I’m assuming between vowels or when *s voiced in PIE)
+$ IDX17.12-6: eu → ou
+e u > o u
+
+~Proto-Italic

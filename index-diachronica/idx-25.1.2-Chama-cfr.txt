@@ -1,0 +1,27 @@
+$= Proto-Tacanan
+$ idx-25.1.2-Chama-cfr.txt
+$ DiaSim minicascade: Proto-Tacanan to Chama
+$ Extracted from: Index Diachronica, section 25.1.2 "Proto-Tacanan to Chama" - https://chridd.nfshost.com/diachronica/all#Chama
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Key, Mary Ritchie (1968), Comparative Tacanan Phonology with Cavineña Phonology and Notes on Pano-Tacanan Relationship
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 5 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX25.1.2-1 UNCONVERTED (unknown character 'ɓ'): b d → ɓ ɗ
+$ IDX25.1.2-2 UNCONVERTED (contains '!'): ɗ → {ʔ,∅} / ! #_
+$ IDX25.1.2-3: t k → k kʷ
+{t;k} > {k;kʷ}
+$ IDX25.1.2-4: tʃ → s / _i
+t͡ʃ > s / __ i
+$ IDX25.1.2-5: tɕ → ʃ
+t ɕ > ʃ
+$ IDX25.1.2-6: s ɕ → ð h
+{s;ɕ} > {ð;h}
+$ IDX25.1.2-7: n → ɲ / i_{o,a} (the former is conjectured)
+$   NOTE in the Index line, removed from the rule: (the former is conjectured)
+n > ɲ / i __ {o;a}
+$ IDX25.1.2-8 UNCONVERTED (variable outcome {..} in output): {r,*ŕ} → {∅,w,j}
+
+~Chama

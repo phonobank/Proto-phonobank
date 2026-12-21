@@ -1,0 +1,33 @@
+$= Proto-Chibchan
+$ idx-23.1.1.1.1-Arhuaco-cfr.txt
+$ DiaSim minicascade: Proto-Chibchan to Arhuaco
+$ Extracted from: Index Diachronica, section 23.1.1.1.1 "Proto-Chibchan to Arhuaco" - https://chridd.nfshost.com/diachronica/all#Arhuaco
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wheeler, Alva (1972), “Proto-Chibchan”. In Matteson, Esther, ed., Comparative Studies in Amerindian Languages 93 – 108
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 7 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX23.1.1.1.1-1: s → kh / _(V)k
+s > k h / __ ( [+syl] ) k
+$ IDX23.1.1.1.1-2: s d → z r / _(V)j
+{s;d} > {z;r} / __ ( [+syl] ) j
+$ IDX23.1.1.1.1-3: ts h → s ∅
+{t͡s;h} > {s;∅}
+$ IDX23.1.1.1.1-4: ∅ → u / w_V
+∅ > u / w __ [+syl]
+$ IDX23.1.1.1.1-5: j → ∅ / i_V
+j > ∅ / i __ [+syl]
+$ IDX23.1.1.1.1-6 UNCONVERTED (variable outcome {..} in output): j → {j,∅}
+$ IDX23.1.1.1.1-7: e → a
+e > a
+$ IDX23.1.1.1.1-8: i → ∅ / a_
+i > ∅ / a __
+$ IDX23.1.1.1.1-9 UNCONVERTED (contains '”'): ia → ə (“unspecified”)
+$ IDX23.1.1.1.1-10: i → ∅ / C”V(C)_
+i > ∅ / [-syl] [+syl,+prim] ( [-syl] ) __
+$ IDX23.1.1.1.1-11: i → ∅ / _(C)”V
+i > ∅ / __ ( [-syl] ) [+syl,+prim]
+
+~Arhuaco

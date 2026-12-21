@@ -1,0 +1,27 @@
+$= Proto-Iroquoian
+$ idx-37.1.2-Proto-Northern-Iroquoian-cfr.txt
+$ DiaSim minicascade: Proto-Iroquoian to Proto-Northern Iroquoian
+$ Extracted from: Index Diachronica, section 37.1.2 "Proto-Iroquoian to Proto-Northern Iroquoian" - https://chridd.nfshost.com/diachronica/all#Proto-Northern-Iroquoian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 3 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2-1 UNCONVERTED (optional element in output): o(ː) u(ː) → a(ː) o(ː)
+$ IDX37.1.2-2 UNCONVERTED (contains '”'): iji(ː) → hi(ː) / {k,s}_ “(possibly after all non-glottal obstruents)”
+$ IDX37.1.2-3 UNCONVERTED (contains '”'): i → e / ! _hCC (“short only”)
+$ IDX37.1.2-4 UNCONVERTED (optional element in output): ∅ → i(ː) / #_(C)(C)CVC(C)(C)#
+$ IDX37.1.2-5 UNCONVERTED (contains '“'): V → ”V / “in antepenultimate syllables, if the vowel of the penultimate syllable was short */a/ followed by a single non-glottal consonant”
+$ IDX37.1.2-6 UNCONVERTED (contains '“'): V → ”V / “in penultimate syllables not preceded by an accented antepenult”
+$ IDX37.1.2-7 UNCONVERTED (contains '!'): Vː → V[-long] / ! in U#
+$ IDX37.1.2-8 UNCONVERTED (contains '“'): ”V → ”Vː / “in open penultimate syllables followed by a non-glottal consonant”
+$ IDX37.1.2-9: h → ∅ / #_s
+h > ∅ / # __ s
+$ IDX37.1.2-10: n → ∅ / _ti
+n > ∅ / __ t i
+$ IDX37.1.2-11: t → ∅ / n_V
+t > ∅ / n __ [+syl]
+
+~Proto-Northern-Iroquoian

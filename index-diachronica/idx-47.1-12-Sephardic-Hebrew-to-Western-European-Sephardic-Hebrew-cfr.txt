@@ -1,0 +1,21 @@
+$= Sephardic Hebrew
+$ idx-47.1-12-Sephardic-Hebrew-to-Western-European-Sephardic-Hebrew-cfr.txt
+$ DiaSim minicascade: Sephardic Hebrew to Western European Sephardic Hebrew (one change)
+$ Extracted from: Index Diachronica, section 47.1 "List 1: Simple Consonant Changes" (in section 47
+$   "Most-Wanted Sound Changes") - https://chridd.nfshost.com/diachronica/all#List-1:-Simple-Consonant-Changes
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution: none for this list. The Index says section 47 reproduces the "Most wanted sound
+$   changes" article from Knee Quickie (not consulted). The line itself cites (not consulted):
+$   https://en.wikipedia.org/wiki/Hebrew_language#Varieties_of_ayin,
+$   http://sites.google.com/site/londonsephardiminhag/pronunciation, http://www.forward.com/articles/105938/
+$ The Index says "European Hebrew, both Sephardic and Ashkenazi". Restriction of this cascade to
+$   Western European Sephardic Hebrew, and the source stage "Sephardic Hebrew": Clayton Marr (Dec 2026).
+$   The Ashkenazi half of the Index line is not part of this file.
+$ Conversion conventions: README-index-diachronica.md in this folder.
+$
+$ NOTE: List 1 gives "simple" changes, so the rule is unconditioned, as in the Index.
+$ NOTE (Index): "allegedly ... but possibly not a sound change so much as a substitution".
+$ IDX47.1-12: ʕ → ŋ (allegedly in European Hebrew, both Sephardic and Ashkenazi, but possibly not a sound change so much as a substitution) (https://en.wikipedia.org/wiki/Hebrew_language#Varieties_of_ayin, http://sites.google.com/site/londonsephardiminhag/pronunciation, http://www.forward.com/articles/105938/)
+ʕ > ŋ
+
+~Western-European-Sephardic-Hebrew

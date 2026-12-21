@@ -1,0 +1,38 @@
+$= Proto-Central Salish
+$ idx-35.1.7-Nooksack-cfr.txt
+$ DiaSim minicascade: Proto-Central Salish to Nooksack
+$ Extracted from: Index Diachronica, section 35.1.7 "Proto-Central Salish to Nooksack" - https://chridd.nfshost.com/diachronica/all#Nooksack
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 22 in the Index; 3 converted to DiaSim rules; 19 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX35.1.7-1: n → ∅ / mʔ_
+n > ∅ / m ʔ __
+$ IDX35.1.7-2: lʲ → l
+lʲ > l
+$ IDX35.1.7-3 UNCONVERTED (variable outcome {..} in output): s → {s,ʃ} / _xʷ
+$ IDX35.1.7-4 UNCONVERTED (nested or unclosed braces): s → ʃ / #_{xʲ,w{i,a},qʷa}
+$ IDX35.1.7-5: xʲ → ʃ
+xʲ > ʃ
+$ IDX35.1.7-6 UNCONVERTED (index digit): ∅ → V0 / ”V03ʔ_
+$ IDX35.1.7-7 UNCONVERTED (variable outcome {..} in output): ʔR → {ʔS,R} / V3_V
+$ IDX35.1.7-8 UNCONVERTED (index digit): ʔ → ∅ / VR_V3
+$ IDX35.1.7-9 UNCONVERTED (index digit): ʔ → ∅ / V3R_{C,#}
+$ IDX35.1.7-10 UNCONVERTED (index digit): ʔ → ∅ / V1R_#
+$ IDX35.1.7-11 UNCONVERTED (index digit): ʔ → ∅ / V1_#
+$ IDX35.1.7-12 UNCONVERTED (index digit): a1 u3 u1 i1 → æ2 o3 o1 i2
+$ IDX35.1.7-13 UNCONVERTED (index digit): ə1 → æ2 / a3C(C)_
+$ IDX35.1.7-14 UNCONVERTED (index digit): ə1 → æ2 / _C(C)a3
+$ IDX35.1.7-15 UNCONVERTED (index digit): ə1 → æ2 / in some other unspecified circumstances
+$ IDX35.1.7-16 UNCONVERTED (contains '~'): {u3~ə3} → o3
+$ IDX35.1.7-17 UNCONVERTED (contains '~'): {a3~ə3} → æ3
+$ IDX35.1.7-18 UNCONVERTED (contains '~'): {a3~i3} → æ3
+$ IDX35.1.7-19 UNCONVERTED (contains '~'): {a1~i1} → æ2
+$ IDX35.1.7-20 UNCONVERTED (contains '~'): {i3~e3} → {i3.ə3}
+$ IDX35.1.7-21 UNCONVERTED (contains '~'): {i3~ə1} → i3
+$ IDX35.1.7-22 UNCONVERTED (contains '~'): {i1~ə1} → {i2,ə1}
+
+~Nooksack

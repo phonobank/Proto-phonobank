@@ -1,0 +1,20 @@
+$= Proto-Athabaskan
+$ idx-29.1.1.1.29-Bearlake-Slavey-Hare-cfr.txt
+$ DiaSim minicascade: Proto-Athabaskan to Bearlake Slavey-Hare
+$ Extracted from: Index Diachronica, section 29.1.1.1.29 "Proto-Athabaskan to Bearlake Slavey-Hare" - https://chridd.nfshost.com/diachronica/all#Bearlake-Slavey-Hare
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Krauss, Michael and Victor Golla (1981), “Northern Athapaskan Languages”. Handbook of North American Indians, Vol. 6 (Subarctic), 67 – 85
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 2 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1.1.1.29-1 UNCONVERTED (variable outcome {..} in output): C → {h,ʔ} / _#
+$ IDX29.1.1.1.29-2: ɑ ə ʊ → a ɛ o
+{ɑ;ə;ʊ} > {a;ɛ;o}
+$ IDX29.1.1.1.29-3 UNCONVERTED (unknown character 'Š'): {TŠ,TŠʷ} K Q → TS TŠ K
+$ IDX29.1.1.1.29-4: ts tsʰ tsʼ s z → kʷ kʷʰ kʷʼ ʍ w
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡s;t͡sʰ;t͡sʼ;s;z} > {kʷ;kʷʰ;kʷʼ;ʍ;w}
+
+~Bearlake-Slavey-Hare

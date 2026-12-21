@@ -1,0 +1,44 @@
+$= Middle Chinese
+$ idx-46.11-Cantonese-Vowel-Shift-cfr.txt
+$ DiaSim minicascade: Middle Chinese to Cantonese Vowel Shift (“The Inner-Outer Flip”)
+$ Extracted from: Index Diachronica, section 46.11 "Middle Chinese to Cantonese Vowel Shift (“The Inner-Outer Flip”)" - https://chridd.nfshost.com/diachronica/all#Cantonese-Vowel-Shift
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   LoneWolf, from Newman, J. (1983). Cahiers de Linguistique Asie Orentale XII.1:65 – 79.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 11 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Relevant changes occurring before the shift:
+$ IDX46.11-1: a → ɔ / _{ŋ,k}
+a > ɔ / __ {ŋ;k}
+$ IDX46.11-2: uə yə → ɔ œ / _{n,t}
+{u ə;y ə} > {ɔ;œ} / __ {n;t}
+$ IDX46.11-3: ə → ∅ / i_{ŋ,k}
+ə > ∅ / i __ {ŋ;k}
+$ IDX46.11-4 UNCONVERTED (feature not mapped: [+labiovelar]): ∅ → ə / C[+ labiovelar]_i
+$ IDX46.11-5: ∅ → ə / _u
+∅ > ə / __ u
+$ IDX46.11-6: V → Vː / _#
+[+syl] > [+long] / __ #
+$ NOTE (Index): The actual vowel shift:
+$ IDX46.11-7: ə → a
+ə > a
+$ IDX46.11-8 UNCONVERTED (contains '”'): a → {aː,ə} “(the environments for these respective changes are somewhat unclear)”
+$ IDX46.11-9: ə → a / _{i,u}
+ə > a / __ {i;u}
+$ IDX46.11-10: iəu → au
+i ə u > a u
+$ IDX46.11-11: a → aː / _{i,u}
+a > aː / __ {i;u}
+$ IDX46.11-12: a → ə → ∅ / i_u
+a > ə / i __ u
+ə > ∅ / i __ u
+$ NOTE (Index): Other relevant changes occurring at the same time:
+$ IDX46.11-13: ə → ∅ / W_
+ə > ∅ / [-syl,-cons,+son] __
+$ IDX46.11-14: W → ∅ / C_
+[-syl,-cons,+son] > ∅ / [-syl] __
+$ NOTE (Index): (Apparently, /i u/ either were or became glides in the appropriate positions)
+
+~Cantonese-Vowel-Shift-The-Inner-Outer-Flip

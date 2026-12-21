@@ -1,0 +1,20 @@
+$= Proto-Paman
+$ idx-24.1.1-AritinAitiE-cfr.txt
+$ DiaSim minicascade: Proto-Paman to AritinÅitiÉ£
+$ Extracted from: Index Diachronica, section 24.1.1 "Proto-Paman to AritinÅitiÉ£" - https://chridd.nfshost.com/diachronica/all#AritinÅitiÉ£
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hale, Kenneth (1964), “Classification of Northern Paman Languages, Cape York Peninsula, Australia: A Research Report”. Oceanic Linguistics Vol. 3, No. 2, 248 – 265
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 1 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX24.1.1-1: C → ∅ / #_
+[-syl] > ∅ / # __
+$ IDX24.1.1-2 UNCONVERTED (contains '!'): i[-long]C → Cj / #_ ! _i
+$ IDX24.1.1-3 UNCONVERTED (feature bracket on a specific phone): u[-long]C → Cw / #_
+$ IDX24.1.1-4 UNCONVERTED (contains '!'): a[-long]C → Ca / #_ (! _a?)
+$ IDX24.1.1-5 UNCONVERTED (contains '?'): u i → w j / a_ when this a is a result of metathesis (?)
+$ IDX24.1.1-6 UNCONVERTED (environment without exactly one _): Vː → V[-long] / in #U
+
+~AritinAitiE

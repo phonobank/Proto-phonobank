@@ -1,0 +1,242 @@
+$= Proto-Slavic
+$ idx-17.11.1-Polish-cfr.txt
+$ DiaSim minicascade: Proto-Slavic to Polish
+$ Extracted from: Index Diachronica, section 17.11.1 "Proto-Slavic to Polish" - https://chridd.nfshost.com/diachronica/all#Polish
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Xiądz Faust, in http://pittmirg.ovh.org/inne/psc.pdf http://pittmirg.ovh.org/inne/psc.pdf, mainly citing Klemensewicz et al. (1955), “Gramatyka historyczna języka polskiego”, and Dubisz and Długosz-Kurczabowa (2003?), “Gramatyka historyczna języka polskiego”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 140 in the Index; 71 converted to DiaSim rules; 69 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: The original document heavily uses Slavistic notation as opposed to IPA; I’ve done the best I could in figuring this stuff out but be warned of possible errors.
+$ IDX17.11.1-1: sk x → ɕtɕ ɕ / _E
+{s k;x} > {ɕ t ɕ;ɕ} / __ [+syl,+front]
+$ IDX17.11.1-2: x → ɕ / E_
+x > ɕ / [+syl,+front] __
+$ IDX17.11.1-3 UNCONVERTED (contains '”'): ɛl → lɔ / T_T “in certain cases (mostly after a PSl. palato-alveolar”)
+$ IDX17.11.1-4: ɔl ɔr ɛl ɛr → lɔ rɔ lɛ rɛ / T_T
+{ɔ l;ɔ r;ɛ l;ɛ r} > {l ɔ;r ɔ;l ɛ;r ɛ} / [-son,-cont,-delrel,-voi] __ [-son,-cont,-delrel,-voi]
+$ IDX17.11.1-5 UNCONVERTED (contains '“'): ɔr ɔl → ra la / #_T “in syllables with long vowels”
+$ IDX17.11.1-6: ɔr ɔl → rɔ lɔ / #_T
+{ɔ r;ɔ l} > {r ɔ;l ɔ} / # __ [-son,-cont,-delrel,-voi]
+$ IDX17.11.1-7 UNCONVERTED (contains '!'): C → Cʲ / _E ! /j ɕ ʑ
+$ IDX17.11.1-8: j → lʲ / {p,b,m,v}_ (sporadic)
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX17.11.1-8 UNCONVERTED (Index note limits where or how regularly the change applies): j → lʲ / {p,b,m,v}_
+$ IDX17.11.1-9 UNCONVERTED (contains '+'/'-' outside feature brackets): ɛ ɛ̃ ɛː → ɔ ɔ̃ a / _C[-palatalized +dental] (also sporadically before plain non-dentals)
+$ IDX17.11.1-10: ɛː → ɛ
+ɛː > ɛ
+$ NOTE (Index): Havlik’s law:
+$ IDX17.11.1-11 UNCONVERTED (unknown character 'ь'): — {ь,ъ} → e / iambic counting from U# or a syllable not containing a yer
+$ IDX17.11.1-12 UNCONVERTED (unknown character 'ь'): — {ь,ъ} → ∅] / in even syllables counting iambic from U# or a syllable not containing a yer
+$ NOTE (Index): — “[H]owever: in the vicinity of *j the development of yers did not comply with the aforementioned law”
+$ IDX17.11.1-13 UNCONVERTED (unknown character 'ъ'): ъ → aː / _r
+$ IDX17.11.1-14 UNCONVERTED (unknown character 'ъ'): ъl → ɔ(ː)ɫ / P_
+$ IDX17.11.1-15 UNCONVERTED (unknown character 'ъ'): ъl → ɛɫ / K_
+$ IDX17.11.1-16 UNCONVERTED (unknown character 'ъ'): ъl → ɫu / else
+$ IDX17.11.1-17 UNCONVERTED (unknown character 'ь'): ьl → ɫu / C[+dental]_
+$ IDX17.11.1-18 UNCONVERTED (unknown character 'ь'): ьl → ɛɫ / P_C[+dental -palatalized]
+$ IDX17.11.1-19 UNCONVERTED (unknown character 'ь'): ьl → il / P_
+$ IDX17.11.1-20 UNCONVERTED (unknown character 'ь'): ьl → ɔ(ː)ɫ
+$ IDX17.11.1-21 UNCONVERTED (unknown character 'ь'): ь → aː / r_C[+dental -palatalized]
+$ IDX17.11.1-22 UNCONVERTED (not exactly one arrow (chain or prose)): ьr → i(ː)ʐ → {ɛ(ː)r,ɛ(ː)ʐ} → {ɛr,ɛʐ}
+$ IDX17.11.1-23: {ɛ̃,ɔ̃} → ã
+{ɛ̃;ɔ̃} > {ã;ã}
+$ IDX17.11.1-24 UNCONVERTED (contains '.'): a ɛ i ɔ u ɨ ã → aː ɛː iː ɔː uː ɨː ãː / _{C/U}[+voiced][lost yer] (i.e., a voiced consonant or a cluster with one)
+$ IDX17.11.1-25 UNCONVERTED (unequal numbers of inputs and outputs): ajɛ → ɛː in adjectives, aː in verbs
+$ IDX17.11.1-26: {aja,ɔja} {ɔjɛ,ɨjɛ} ɨjɛ → aː ɛː iː
+{a j a;ɔ j a;ɔ j ɛ;ɨ j ɛ;ɨ j ɛ} > {aː;aː;ɛː;ɛː;iː}
+$ IDX17.11.1-27 UNCONVERTED (optional element outside the environment): {ɛ(ː)jɛ,ьjɛ,ɔjɛ,ujɛ,ɨjɛ} → ɛː
+$ IDX17.11.1-28 UNCONVERTED (unknown character 'ь'): {ɔjɔ̃,ɔ̃jɔ̃,ьjɔ̃} → ɔ̃ː
+$ IDX17.11.1-29 UNCONVERTED (unknown character 'ь'): ьjь ъjь → i ɨ
+$ IDX17.11.1-30 UNCONVERTED (contains '.'): jь → i / utterance-initially (cf. English utterance-initial glottal stops before vowels)
+$ IDX17.11.1-31 UNCONVERTED (unknown character 'ь'): ь ъ → i ɨ / _j
+$ IDX17.11.1-32: ji → i / #_
+j i > i / # __
+$ IDX17.11.1-33 UNCONVERTED (unknown character 'ь'): {aja,ɛja,ьja,ɔja} → aː
+$ IDX17.11.1-34: iji ɨjɨ → i ɨ
+{i j i;ɨ j ɨ} > {i;ɨ}
+$ IDX17.11.1-35: ɔvi → ∅
+ɔ v i > ∅
+$ IDX17.11.1-36 UNCONVERTED (unknown character ','): O[+voice] → O[-voice] / _# (unless followed by some type of voiced consonant, be it any type of consonant or just an obstruent—this differs by location)
+$ IDX17.11.1-37 UNCONVERTED (unknown character ','): ɔ → ɔː / _{r,l} (sporadic, perhaps analogical)
+$ IDX17.11.1-38 UNCONVERTED (unknown character 'ъ'): ∅ → h / _ъ
+$ NOTE (Index): Mobile stress → initial stress → penultimate stress (in most areas)
+$ IDX17.11.1-39 UNCONVERTED (environment without exactly one _): V → ∅ / unstressed (sporadic)
+$ IDX17.11.1-40 UNCONVERTED (contains '“'): i → ∅ / _# “in the infinite and imperative desinences. . .some verbs have never been affected due to a potential ‘difficult’ cluster that would result, instead they got an analogical final -j extension”
+$ IDX17.11.1-41: tsi ʐi → tɕ ʐ / V_
+{t͡s i;ʐ i} > {t ɕ;ʐ} / [+syl] __
+$ IDX17.11.1-42: i u → u i / {lʲ,j}_ (sporadic)
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX17.11.1-42 UNCONVERTED (Index note limits where or how regularly the change applies): i u → u i / {lʲ,j}_
+$ IDX17.11.1-43 UNCONVERTED (more than one slash): tʲ dʲ sʲ zʲ nʲ rʲ l lʲ → tɕ dʒ ɕ ʑ ȵ r ɫ l (this last probably not before /i/)
+$ IDX17.11.1-44: iː uː ɨː → i u ɨ
+{iː;uː;ɨː} > {i;u;ɨ}
+$ IDX17.11.1-45 UNCONVERTED (environment without exactly one _): ã → ɛ̃ / short only
+$ IDX17.11.1-46: ãː → ã → ɔ̃
+ãː > ã
+ã > ɔ̃
+$ IDX17.11.1-47: aː ɔː ɛː → ɒ o e
+{aː;ɔː;ɛː} > {ɒ;o;e}
+$ IDX17.11.1-48 UNCONVERTED (contains '+'/'-' outside feature brackets): Vː → V in certain frequently-used words
+$ NOTE (Index): Sporadic (de)nasalization of vowels; “there were certain environments which favoured nasality changes: in the vicinity of nasal consonants. . .and before sibilants”
+$ IDX17.11.1-49 UNCONVERTED (feature not mapped: [+rhotic]): {i,ɨ} → ɛ / _C[+rhotic]
+$ IDX17.11.1-50: k ɡ → kʲ ɡʲ / _ɛ where the vowel is from a yer or a borrowing
+$ IDX17.11.1-50 UNCONVERTED (condition "where the vowel is from a yer or a borrowing" not expressible): k ɡ → kʲ ɡʲ / _ɛ where the vowel is from a yer or a borrowing
+$ IDX17.11.1-51: kɨ ɡɨ → kʲi ɡʲi
+{k ɨ;ɡ ɨ} > {kʲ i;ɡʲ i}
+$ IDX17.11.1-52: ʃi ʒi tʃi dʒi ɕi ʑi → ʂɨ ʐɨ ʈʂɨ ɖʐɨ tsɨ ʒɨ
+{ʃ i;ʒ i;t͡ʃ i;d͡ʒ i;ɕ i;ʑ i} > {ʂ ɨ;ʐ ɨ;ʈ͡ʂ ɨ;ɖ͡ʐ ɨ;t͡s ɨ;ʒ ɨ}
+$ IDX17.11.1-53: ʃ ʒ tʃ dʒ ɕ ʑ → ʂ ʐ ʈʂ ɖʐ ts ʒ
+{ʃ;ʒ;t͡ʃ;d͡ʒ;ɕ;ʑ} > {ʂ;ʐ;ʈ͡ʂ;ɖ͡ʐ;t͡s;ʒ}
+$ IDX17.11.1-54: r̝ → ʂ / C[-voiced]_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): r̝ > ʂ / [-syl,-voi] __
+$ IDX17.11.1-55: r̝ → ʂ / _C[+voiced]
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): r̝ > ʂ / __ [-syl,+voi]
+$ IDX17.11.1-56 UNCONVERTED (environment without exactly one _): ŕ → ʐ / else
+$ IDX17.11.1-57: ɛ → ɔ / _ɫ (if the vowel was from a yer)
+$   NOTE in the Index line, removed from the rule: (if the vowel was from a yer)
+$ IDX17.11.1-57 UNCONVERTED (Index note limits where or how regularly the change applies): ɛ → ɔ / _ɫ
+$ IDX17.11.1-58 UNCONVERTED (unequal numbers of inputs and outputs): {ɛ,a} → ɔ (sporadic)
+$ IDX17.11.1-59 UNCONVERTED (unequal numbers of inputs and outputs): V → ɛ (sporadic, analogical)
+$ IDX17.11.1-60: ɫ → w
+ɫ > w
+$ IDX17.11.1-61: ɒ e → a ɛ
+{ɒ;e} > {a;ɛ}
+$ IDX17.11.1-62: o → ɔ / _N
+o > ɔ / __ [+nas,-syl]
+$ IDX17.11.1-63 UNCONVERTED (environment without exactly one _): o → u / else
+$ IDX17.11.1-64 UNCONVERTED (unequal numbers of inputs and outputs): u → ɔ (rare, sporadic)
+$ IDX17.11.1-65: pʲ mʲ fʲ → p m f / _#
+{pʲ;mʲ;fʲ} > {p;m;f} / __ #
+$ IDX17.11.1-66: {i,ɨ} → ∅ / _jV when unstressed
+$   ("when stressed"/"when unstressed" encoded on the vowel: ˈV = stressed on both sides of the rule; a plain vowel symbol matches only unstressed vowels in DiaSim, and V becomes [+syl,-stres].)
+{i;ɨ} > {∅;∅} / __ j [+syl]
+$ IDX17.11.1-67: ɛ̃ → ɛ / _{#,l,ɫ}
+ɛ̃ > ɛ / __ {#;l;ɫ}
+$ IDX17.11.1-68: ɔ̃ → ɔ / _{l,ɫ}
+ɔ̃ > ɔ / __ {l;ɫ}
+$ IDX17.11.1-69 UNCONVERTED (# inside the environment): ɔ̃ → ɔ / _# (in some regions or dialects)
+$ IDX17.11.1-70 UNCONVERTED (class letter in output): ɛ̃ ɔ̃ → ɛ̃N ɔ̃N / _{S,A}
+$ IDX17.11.1-71 UNCONVERTED (feature not mapped: [-palatal]): ɛ̃ ɔ̃ → ɛɰ̃ ɔɰ̃ / _F[-palatal]
+$ IDX17.11.1-72 UNCONVERTED (more than one slash): ɔ̃ → ɔɰ̃ / _# (in standard registers/pronunciations)
+$ IDX17.11.1-73 UNCONVERTED (feature not mapped: [+palatal]): ɛ̃ ɔ̃ → ɛj̃ ɔj̃ / _F[+palatal]
+$ IDX17.11.1-74 UNCONVERTED (unknown character 'ȵ'): ȵ → j̃ / _F
+$ IDX17.11.1-75 UNCONVERTED (feature not mapped: [+velar]): n → ŋ / _S[+velar] (regional)
+$ NOTE (Index): “The following sections are structured according to respective sound change types without much chronology, as the sound changes tend to sporadic, irregular or inconsistent or to be trends spreading over considerable time spans.”
+$ IDX17.11.1-76 UNCONVERTED (modifier without base: ʲ): Cʲ → C / _C[+dental] with developments of yers in ablaut environments
+$ IDX17.11.1-77 UNCONVERTED (unequal numbers of inputs and outputs): Cʲ → C in select words due to prestige influence of Czech in the Middle Ages
+$ IDX17.11.1-78 UNCONVERTED (unequal numbers of inputs and outputs): Cʲ → C in select words otherwise, possibly by analogy
+$ IDX17.11.1-79: t → r / tV_
+t > r / t [+syl] __
+$ IDX17.11.1-80: n → m / {b,p}{l,r,ʐ}V_
+n > m / {b;p} {l;r;ʐ} [+syl] __
+$ IDX17.11.1-81 UNCONVERTED (contains '“'): j → ∅ / _ɛ “in participial and deverbal forms originally with alveolopalatal consonants in the onsets of two consecutive syllables”
+$ NOTE (Index): Oscillations involving: — Dentals and postalveolars — Postalveolars and alveolopalatals — Voicing
+$ IDX17.11.1-82 UNCONVERTED (class letter in output): OR → RO / V_C
+$ IDX17.11.1-83 UNCONVERTED (class letter in output): RO → OR / C_V
+$ IDX17.11.1-84 UNCONVERTED (class letter in output): vC → Cv / _V
+$ IDX17.11.1-85 UNCONVERTED (class letter in output): Cv → vC / _C
+$ IDX17.11.1-86: tɕts ʑr̝ → jts jr̝
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): {t ɕ t͡s;ʑ r̝} > {j t͡s;j r̝}
+$ IDX17.11.1-87: ɕtɕ → js / _{t͜s,s}
+ɕ t ɕ > j s / __ {t͡s;s}
+$ IDX17.11.1-88: zʐ → ʐɖʐ
+z ʐ > ʐ ɖ͡ʐ
+$ IDX17.11.1-89: ʑ z → dʑ dz / _v
+{ʑ;z} > {d ʑ;d͡z} / __ v
+$ IDX17.11.1-90: ∅ → d / r_z
+∅ > d / r __ z
+$ NOTE (Index): Regressive voicing/devoicing of obstruents in consonantal clusters
+$ IDX17.11.1-91: v r̝ → f r̥ / C[-voiced]_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): {v;r̝} > {f;r̥} / [-syl,-voi] __
+$ IDX17.11.1-92: v r̝ → f r̥ / _{C[-voiced],#}
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): {v;r̝} > {f;r̥} / __ {[-syl,-voi];#}
+$ IDX17.11.1-93: r̝̊ r̝ → ʂ ʐ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r??): {r̝̊;r̝} > {ʂ;ʐ}
+$ IDX17.11.1-94 UNCONVERTED (contains '“'): Lv → L[-voiced]f / O[-voiced]_ “for many speakers”
+$ IDX17.11.1-95: v → ∅ / x_o
+v > ∅ / x __ o
+$ IDX17.11.1-96: {xv,pv} → f
+{x v;p v} > {f;f}
+$ IDX17.11.1-97: plv → pf
+p l v > p͡f
+$ IDX17.11.1-98: p → ∅ / #_p
+p > ∅ / # __ p
+$ IDX17.11.1-99: ʈʂs → ts
+ʈ͡ʂ s > t͡s
+$ IDX17.11.1-100: {z,s,ʂ} → ∅ / _sC
+{z;s;ʂ} > {∅;∅;∅} / __ s [-syl]
+$ IDX17.11.1-101 UNCONVERTED (contains '“'): x → ∅ / _r “in the word ‘robak’”
+$ IDX17.11.1-102: r̝ → r / {ɕ,ʑ}_
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : r?): r̝ > r / {ɕ;ʑ} __
+$ IDX17.11.1-103: ʐr → ʑr
+ʐ r > ʑ r
+$ IDX17.11.1-104 UNCONVERTED (contains '“'): ɕr̝ ʑr̝ → ʂr ʐr / “‘szron’ and ‘żreć’”, respectively
+$ IDX17.11.1-105: t → ∅ / s_{ɫ,w}
+t > ∅ / s __ {ɫ;w}
+$ IDX17.11.1-106: ʈʂ → t / _r̝
+$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): ʈ͡ʂ > t / __ r̝
+$ IDX17.11.1-107: ɕ → ∅ / tr̝_tɕ
+$ DIASIM-REJECTED (Error: had to preempt attempted construction of a FeatMatrix instance with an invalid entrance for the list of feature s): ɕ > ∅ / t r̝ __ t ɕ
+$ IDX17.11.1-108: ɡ → ∅ / _d
+ɡ > ∅ / __ d
+$ IDX17.11.1-109: w → ∅ / {r,b}_
+w > ∅ / {r;b} __
+$ IDX17.11.1-110: d → ∅ / ɫ_ɲ
+d > ∅ / ɫ __ ɲ
+$ IDX17.11.1-111: d → ∅ / r_ts
+d > ∅ / r __ t͡s
+$ IDX17.11.1-112 UNCONVERTED (contains '“'): d → ∅ / _n “in arch. ‘jeno’”
+$ IDX17.11.1-113 UNCONVERTED (contains '“'): ∅ → t / s_r “in ‘stręczyć’”
+$ IDX17.11.1-114: st ʂʈʂ → z ʐ / _b
+{s t;ʂ ʈ͡ʂ} > {z;ʐ} / __ b
+$ IDX17.11.1-115 UNCONVERTED (contains '“'): {b,p} → ∅ / _n “in verbs in -nąć”
+$ IDX17.11.1-116: v → ∅ / _stv
+v > ∅ / __ s t v
+$ IDX17.11.1-117 UNCONVERTED (contains '“'): t → ∅ / ʈʂ_v in “czworo”
+$ IDX17.11.1-118 UNCONVERTED (contains '“'): s → ∅ / _ɫza in “słza”
+$ IDX17.11.1-119 UNCONVERTED (contains '“'): trk → kr / in the name of the river “Skrwa”
+$ IDX17.11.1-120 UNCONVERTED (variable outcome {..} in output): zdʲ stʲ → {ʑ,ɕ} {s,ɕ} / _n
+$ IDX17.11.1-121: dʲ → ∅ / r_n
+dʲ > ∅ / r __ n
+$ IDX17.11.1-122: stʲ → ɕ / _l
+s tʲ > ɕ / __ l
+$ IDX17.11.1-123: slʲ → ∅ / _s
+s lʲ > ∅ / __ s
+$ IDX17.11.1-124: pv → f
+p v > f
+$ IDX17.11.1-125: ʈʂ → ʂ / _p
+ʈ͡ʂ > ʂ / __ p
+$ IDX17.11.1-126 UNCONVERTED (not exactly one arrow (chain or prose)): stʲkl → ɕtɕkl → {ɕ,s}kɫ → ʂkɫ
+$ IDX17.11.1-127: dz ts → d͜z t͜s
+{d͡z;t͡s} > {d͡z;t͡s}
+$ IDX17.11.1-128 UNCONVERTED (feature not mapped: [+sibilant]): C[+sibilant]P → C[+alveolopalatal] / _C[+coronal]
+$ IDX17.11.1-129 UNCONVERTED (feature not mapped: [+sibilant]): C[+sibilant]P → C[+dental]
+$ IDX17.11.1-130: w → ∅ / C_#
+w > ∅ / [-syl] __ #
+$ IDX17.11.1-131: w → ∅ / C_C (sporadic)
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX17.11.1-131 UNCONVERTED (Index note limits where or how regularly the change applies): w → ∅ / C_C
+$ NOTE (Index): “Oscillations between dental and alveo[lo]palatals” / _C
+$ IDX17.11.1-132 UNCONVERTED (contains '+'/'-' outside feature brackets): n → s → ɕ / k_ɛ̃ where the vowel was from Proto-Slavic
+$ IDX17.11.1-133: n → s / k_Vn
+n > s / k __ [+syl] n
+$ IDX17.11.1-134: d → ɡ / _n
+d > ɡ / __ n
+$ IDX17.11.1-135: ʈʂ → t / _r
+ʈ͡ʂ > t / __ r
+$ IDX17.11.1-136: ɕ → ∅ / t_ɕtɕ
+ɕ > ∅ / t __ ɕ t ɕ
+$ NOTE (Index): “Insertion of epenthetic vowels” in some situations, typically one of /ɛ u/, the latter written as either 〈u〉 or 〈ó〉 Epenthetic d ɡ appears in some circumstances
+$ IDX17.11.1-137 UNCONVERTED (modifier without base: ʲ): Pʲ → P / _C
+$ IDX17.11.1-138: rʲ → r / _{s,t͜s,l,w,n,ɲ}
+rʲ > r / __ {s;t͡s;l;w;n;ɲ}
+$ IDX17.11.1-139: tʲ dʲ → t d / _{l,n,ɲ,r,ʐ}
+{tʲ;dʲ} > {t;d} / __ {l;n;ɲ;r;ʐ}
+$ IDX17.11.1-140: ɕ ʑ → s z / _C (sometimes)
+$   NOTE in the Index line, removed from the rule: "sometimes" (treated as functionally provisionally)
+{ɕ;ʑ} > {s;z} / __ [-syl]
+
+~Polish

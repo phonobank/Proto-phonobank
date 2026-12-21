@@ -1,0 +1,20 @@
+$= Proto-Tariku
+$ idx-21.2.3-Proto-West-Tariku-cfr.txt
+$ DiaSim minicascade: Proto-Tariku to Proto-West Tariku
+$ Extracted from: Index Diachronica, section 21.2.3 "Proto-Tariku to Proto-West Tariku" - https://chridd.nfshost.com/diachronica/all#Proto-West-Tariku
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Clouse, Duane (1993), “Languages of the Western Lakes Plains”. IRIAN: Bulletin of Irian Jaya XXI:1 – 17
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 2 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX21.2.3-1: p → ɸ
+p > ɸ
+$ IDX21.2.3-2 UNCONVERTED (contains '~'): ɾ → ɾ~∅ / V_V
+$ IDX21.2.3-3 UNCONVERTED (contains '~'): k → k~∅
+$ IDX21.2.3-4: iC uC → î û / _{C,#}
+$ DIASIM-REJECTED (Tried to parse illegitimate phone symbol : i?): i [-syl] > î / __ {[-syl];#}
+$ DIASIM-REJECTED (Tried to parse illegitimate phone symbol : u?): u [-syl] > û / __ {[-syl];#}
+
+~Proto-West-Tariku

@@ -1,0 +1,21 @@
+$= Proto-Avar-Andic
+$ idx-11.1.1-Akhvakh-cfr.txt
+$ DiaSim minicascade: Proto-Avar-Andic to Akhvakh
+$ Extracted from: Index Diachronica, section 11.1.1 "Proto-Avar-Andic to Akhvakh" - https://chridd.nfshost.com/diachronica/all#Akhvakh
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&oldid=351133322>, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson 207 – 251
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 2 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX11.1.1-1: p → h
+p > h
+$ IDX11.1.1-2 UNCONVERTED (variable outcome {..} in output): dz dʒ → {tsːʼ,z} {tsːʼ,dʒ}
+$ IDX11.1.1-3: {ts,st} → tʃ
+{t͡s;s t} > {t͡ʃ;t͡ʃ}
+$ IDX11.1.1-4 UNCONVERTED (optional element in output): tɬː dɮ → tɬ(ː) tɬː
+$ IDX11.1.1-5 UNCONVERTED (variable outcome {..} in output): kː ɢ → xʲ {qːʼ,ɣ}
+$ IDX11.1.1-6 UNCONVERTED (unequal numbers of inputs and outputs): {l,r} → ∅ (sometimes, only from original *l)
+
+~Akhvakh

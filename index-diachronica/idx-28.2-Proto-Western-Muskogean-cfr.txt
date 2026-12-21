@@ -1,0 +1,31 @@
+$= Proto-Muskogean
+$ idx-28.2-Proto-Western-Muskogean-cfr.txt
+$ DiaSim minicascade: Proto-Muskogean to Proto-Western Muskogean
+$ Extracted from: Index Diachronica, section 28.2 "Proto-Muskogean to Proto-Western Muskogean" - https://chridd.nfshost.com/diachronica/all#Proto-Western-Muskogean
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Booker, Karen (2005), “Muskogean Historical Phonology”. In Hardy, Heather Kay, and Janine Scancarelli, eds., Native Languages of the Southeastern United States 246 – 298
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 7 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX28.2-1: ts tʃ → s ts
+{t͡s;t͡ʃ} > {s;t͡s}
+$ IDX28.2-2: θ → n
+θ > n
+$ IDX28.2-3: s → ʃ
+s > ʃ
+$ IDX28.2-4: x → h
+x > h
+$ IDX28.2-5 UNCONVERTED (unequal numbers of inputs and outputs): C1[+ weak] C2[+ weak] → ʔ h / V_V#
+$ IDX28.2-6: V → ∅ / V{k,ʔ,h}_#
+[+syl] > ∅ / [+syl] {k;ʔ;h} __ #
+$ IDX28.2-7 UNCONVERTED (contains '%'): xʷ → h / %_{o,i}(C)#
+$ IDX28.2-8: a → o / xʷ_#
+a > o / xʷ __ #
+$ IDX28.2-9 UNCONVERTED (variable outcome {..} in output): oj aj → iː {aː,iː}
+$ IDX28.2-10 UNCONVERTED (# inside the environment): i → ∅ / #(C)V(C)(C)V(C)(C)_# (sporadic in the case of other vowels)
+$ IDX28.2-11: tl st → lː tː
+{t l;s t} > {lː;tː}
+
+~Proto-Western-Muskogean

@@ -1,0 +1,35 @@
+$= Early Middle Japanese
+$ idx-8.1.1-Modern-Japanese-cfr.txt
+$ DiaSim minicascade: Early Middle Japanese to Modern Japanese
+$ Extracted from: Index Diachronica, section 8.1.1 "Early Middle Japanese to Modern Japanese" - https://chridd.nfshost.com/diachronica/all#Modern-Japanese
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Zhen Lin
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 11 in the Index; 9 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: The ordering of these changes may be slightly anachronic.
+$ IDX8.1.1-1: p → ɸ
+p > ɸ
+$ IDX8.1.1-2: ɸ → w / V_V
+ɸ > w / [+syl] __ [+syl]
+$ IDX8.1.1-3: (w)e → je
+{w e;e} > {j e;j e}
+$ IDX8.1.1-4: ∅ → w / _o
+∅ > w / __ o
+$ IDX8.1.1-5 UNCONVERTED (contains '!'): w → ∅ / ! _{a,o}
+$ IDX8.1.1-6: au iu uu eu ou → ɔː juː uː joː oː
+{a u;i u;u u;e u;o u} > {ɔː;j uː;uː;j oː;oː}
+$ IDX8.1.1-7: j → ∅ / _e
+j > ∅ / __ e
+$ IDX8.1.1-8: w → ∅ / _o
+w > ∅ / __ o
+$ IDX8.1.1-9: w → ∅ / k_a
+w > ∅ / k __ a
+$ IDX8.1.1-10 UNCONVERTED (contains '!'): ɸ → h / ! _u
+$ IDX8.1.1-11: ɔː → oː
+ɔː > oː
+$ NOTE (Index): “Affrication of /ti di/ probably happened very early. Denasalization of the prenasalized stops happened relatively later. Final /m/ merged with /n/ at some point, and [dʒ] (from */dj/) and [ʒ] (< */zj/) also merged.”
+
+~Modern-Japanese

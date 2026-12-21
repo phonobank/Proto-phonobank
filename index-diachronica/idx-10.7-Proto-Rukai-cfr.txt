@@ -1,0 +1,17 @@
+$= Proto-Austronesian
+$ idx-10.7-Proto-Rukai-cfr.txt
+$ DiaSim minicascade: Proto-Austronesian to Proto-Rukai
+$ Extracted from: Index Diachronica, section 10.7 "Proto-Austronesian to Proto-Rukai" - https://chridd.nfshost.com/diachronica/all#Proto-Rukai
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Chen, Chun-Mei (2006), A Comparative Study on Formosan Phonology: Paiwan and Budai Rukai 313 – 320
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 3 in the Index; 0 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.7-1 UNCONVERTED (index digit): {t1,c} {d1,z} d3 → t d ɖ
+$ IDX10.7-2 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): R l L → {r,ʔ} ɭ l
+$ IDX10.7-3 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): S1 s d2 *C → s θ ð ts (not sure what *C stands for here)
+$ NOTE (Index): Something about echo-vowel epenthesis and stress that isn’t really clear from skimming it
+
+~Proto-Rukai

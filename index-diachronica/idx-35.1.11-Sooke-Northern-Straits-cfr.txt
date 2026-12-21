@@ -1,0 +1,40 @@
+$= Proto-Central Salish
+$ idx-35.1.11-Sooke-Northern-Straits-cfr.txt
+$ DiaSim minicascade: Proto-Central Salish to Sooke Northern Straits
+$ Extracted from: Index Diachronica, section 35.1.11 "Proto-Central Salish to Sooke Northern Straits" - https://chridd.nfshost.com/diachronica/all#Sooke-Northern-Straits
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 19 in the Index; 5 converted to DiaSim rules; 14 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX35.1.11-1 UNCONVERTED (contains '’'): p(’) m → tʃ(’) ŋ / ! _u
+$ IDX35.1.11-2: mʔn → nʔ
+m ʔ n > n ʔ
+$ IDX35.1.11-3: ts → s
+t͡s > s
+$ IDX35.1.11-4: l(ʲ) → j
+{lʲ;l} > {j;j}
+$ IDX35.1.11-5 UNCONVERTED (contains '?'): xʲ → {s,ʃ} (the latter mainly from borrowings?)
+$ IDX35.1.11-6: tʃ → s
+t͡ʃ > s
+$ IDX35.1.11-7: tʃ’ → ts’ / medially
+$   ejective mark defined (+cg) via -diacrit modifier-marks-reference.txt (README E14)
+$   "medially" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t͡ʃ’ > t͡s’ / @ __ @
+$ IDX35.1.11-8: j w → tʃ kʷ / _V
+{j;w} > {t͡ʃ;kʷ} / __ [+syl]
+$ IDX35.1.11-9 UNCONVERTED (index digit): u3 u1 → a3 ə1
+$ IDX35.1.11-10 UNCONVERTED (index digit): a3 → {a3,o3} / {{C[+ uvular],K}ʷ,w}_
+$ IDX35.1.11-11 UNCONVERTED (index digit): a3 → e3
+$ IDX35.1.11-12 UNCONVERTED (index digit): a1 → ə1
+$ IDX35.1.11-13 UNCONVERTED (contains '~'): {u3~ə3} → ə3
+$ IDX35.1.11-14 UNCONVERTED (contains '~'): {a3~ə3} → ə3
+$ IDX35.1.11-15 UNCONVERTED (contains '~'): {a3~i3} → ə3
+$ IDX35.1.11-16 UNCONVERTED (contains '~'): {a1~i1} → ə1
+$ IDX35.1.11-17 UNCONVERTED (contains '~'): {i3~e3} → ə3
+$ IDX35.1.11-18 UNCONVERTED (contains '~'): {i3~ə1} → ə1
+$ IDX35.1.11-19 UNCONVERTED (contains '~'): {i1~ə1} → ə1
+
+~Sooke-Northern-Straits

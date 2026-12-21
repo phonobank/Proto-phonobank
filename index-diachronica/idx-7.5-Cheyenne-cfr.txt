@@ -1,0 +1,30 @@
+$= Proto-Algonquian
+$ idx-7.5-Cheyenne-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Cheyenne
+$ Extracted from: Index Diachronica, section 7.5 "Proto-Algonquian to Cheyenne" - https://chridd.nfshost.com/diachronica/all#Cheyenne
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   jburke, from “Bloomfield and Leman”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 4 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.5-1: o a → e o
+{o;a} > {e;o}
+$ IDX7.5-2: e i → a e
+{e;i} > {a;e}
+$ IDX7.5-3 UNCONVERTED (variable outcome {..} in output): p t k → {hp,∅} ht {hk,∅}
+$ IDX7.5-4 UNCONVERTED (optional element outside the environment): {(t)l,θ} → t
+$ IDX7.5-5: s → h
+s > h
+$ IDX7.5-6 UNCONVERTED (variable outcome {..} in output): ʃ tʃ → {ʃ,x} s
+$ IDX7.5-7 UNCONVERTED (variable outcome {..} in output): w j → {v,o} {t,e}
+$ IDX7.5-8: {kC,Ck} → ʔ
+k [-syl] > ʔ
+[-syl] k > ʔ
+$ IDX7.5-9 UNCONVERTED (feature not mapped: []): C[- nasal] → ∅ / near nasals
+$ IDX7.5-10 UNCONVERTED (environment without exactly one _): m → ∅ / near nasals
+$ IDX7.5-11 UNCONVERTED (variable outcome {..} in output): p → {t,∅} / near consonants
+$ IDX7.5-12 UNCONVERTED (environment without exactly one _): W → ∅ / near nasals or t
+
+~Cheyenne

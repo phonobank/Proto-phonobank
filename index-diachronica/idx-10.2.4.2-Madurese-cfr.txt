@@ -1,0 +1,35 @@
+$= Proto-Malayo-Polynesian
+$ idx-10.2.4.2-Madurese-cfr.txt
+$ DiaSim minicascade: Proto-Malayo-Polynesian to Madurese
+$ Extracted from: Index Diachronica, section 10.2.4.2 "Proto-Malayo-Polynesian to Madurese" - https://chridd.nfshost.com/diachronica/all#Madurese
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   TinyMusic, from Adelaar, Alexander (2005), “Malayo-Sumbawan”. Oceanic Linguistics 44(2):357 – 388
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 7 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.2.4.2-1: ɭ → lʔ / _#
+ɭ > l ʔ / __ #
+$ IDX10.2.4.2-2: ɭ → l
+ɭ > l
+$ IDX10.2.4.2-3: z → jʰ
+z > jʰ
+$ NOTE (Index): w j fortite when non-final
+$ IDX10.2.4.2-4 UNCONVERTED (variable outcome {..} in output): b → {w,∅} / #_
+$ IDX10.2.4.2-5: R → ʔ / _#
+[+son,-syl] > ʔ / __ #
+$ IDX10.2.4.2-6: R → r
+[+son,-syl] > r
+$ IDX10.2.4.2-7 UNCONVERTED (environment without exactly one _): h → ʔ / V0V0
+$ IDX10.2.4.2-8: h → ∅
+h > ∅
+$ NOTE (Index): “Aspiration of initial and intervocalic voiced stops and *z”
+$ IDX10.2.4.2-9: {p,t,k} b d ɡ → ʔ p t k / _#
+{p;t;k;b;d;ɡ} > {ʔ;ʔ;ʔ;p;t;k} / __ #
+$ IDX10.2.4.2-10 UNCONVERTED (variable outcome {..} in output): ij uw → uj {uj,ój} / _#
+$ IDX10.2.4.2-11 UNCONVERTED (contains '?'): V → Vː / ə(C…?)_
+$ IDX10.2.4.2-12 UNCONVERTED (feature not mapped: []): C[+ voice] → C[- voice] / _#
+$ IDX10.2.4.2-13 UNCONVERTED (class letter H has no fixed definition): HəS → (h)əNS / #_
+
+~Madurese

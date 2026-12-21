@@ -1,0 +1,50 @@
+$= Early Northern Middle English
+$ idx-17.7.2.1.9-Scots-cfr.txt
+$ DiaSim minicascade: Early Northern Middle English to Scots
+$ Extracted from: Index Diachronica, section 17.7.2.1.9 "Early Northern Middle English to Scots" - https://chridd.nfshost.com/diachronica/all#Scots
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2014), “Phonological history of Scots”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Phonological_history_of_Scots&oldid=582962563>; and Wikipedia contributors (2014), “Scottish Vowel Length Rule”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Scottish_vowel_length_rule&oldid=589349104>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 25 in the Index; 6 converted to DiaSim rules; 19 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.1.9-1: b → ∅ / m_l
+b > ∅ / m __ l
+$ IDX17.7.2.1.9-2 UNCONVERTED (contains '”'): t → ∅ / {p,k}_# (“except in some inflected forms” for *kt)
+$ IDX17.7.2.1.9-3: d → ∅ / n_
+d > ∅ / n __
+$ IDX17.7.2.1.9-4: d → ∅ / l_#
+d > ∅ / l __ #
+$ IDX17.7.2.1.9-5 UNCONVERTED (contains '?'): s → ʃ / _E (E_ also?)
+$ IDX17.7.2.1.9-6 UNCONVERTED (contains '“'): f → ∅ “in certain contexts”
+$ NOTE (Index): /k ɡ/ remain unpalatalized when E_
+$ IDX17.7.2.1.9-7 UNCONVERTED (# inside the environment): {ɸ,x} → ∅ / _# (seems to be sporadic)
+$ IDX17.7.2.1.9-8 UNCONVERTED (unequal numbers of inputs and outputs): ʍ → xw (some speakers seem to have resisted this)
+$ IDX17.7.2.1.9-9: oɡ → ʌu
+o ɡ > ʌ u
+$ NOTE (Index): ul became some sort of diphthong or vowel (possibly one of uː, uw, ʌw), but the article isn’t very clear
+$ IDX17.7.2.1.9-10 UNCONVERTED (not exactly one arrow (chain or prose)): ol al → ou ɑː → ʌu {ɑ,ɔ}
+$ NOTE (Index): Vowel shift:
+$ IDX17.7.2.1.9-11 UNCONVERTED (contains '+'/'-' outside feature brackets): — ai → ɛi → əi / when stem-final
+$ IDX17.7.2.1.9-12 UNCONVERTED (contains '+'/'-' outside feature brackets): — uː → ʌu / when-stem final, in northern varieties
+$ IDX17.7.2.1.9-13 UNCONVERTED (class letter M has no fixed definition): — øː → wi / {k,ɡ}_ (in Mid Northern dialects)
+$ IDX17.7.2.1.9-14 UNCONVERTED (unequal numbers of inputs and outputs): — øː → i (in northern dialects)
+$ IDX17.7.2.1.9-15 UNCONVERTED (variable outcome {..} in output): — øː → (j){u,ʌ} / _{k,x} (outcome varies depending upon dialect)
+$ IDX17.7.2.1.9-16: — a → i / _n (in northern varieties)  [— in the Index: belongs with the preceding note]
+$   NOTE in the Index line, removed from the rule: (in northern varieties)
+$ IDX17.7.2.1.9-16 UNCONVERTED (Index note limits where or how regularly the change applies): — a → i / _n
+$ IDX17.7.2.1.9-17: — a → e / _n (otherwise)  [— in the Index: belongs with the preceding note]
+$   NOTE in the Index line, removed from the rule: (otherwise)
+$ IDX17.7.2.1.9-17 UNCONVERTED (Index note limits where or how regularly the change applies): — a → e / _n
+$ IDX17.7.2.1.9-18 UNCONVERTED (variable outcome {..} in output): — a → {ɛ,e} / _rC
+$ IDX17.7.2.1.9-19 UNCONVERTED (variable outcome {..} in output): — ai oi ui ei au ou iu ɛ(o)u → eː oe əi iː {ɑː,ɔː} ʌu ju j(ʌ)u
+$ IDX17.7.2.1.9-20 UNCONVERTED (contains '?'): — ɛː → ɛi (→ əi?) / in some northern varieties
+$ IDX17.7.2.1.9-21 UNCONVERTED (variable outcome {..} in output): — iː eː ɛː aː oː uː {øː,yː} → əi i {i,e} e o u ø
+$ IDX17.7.2.1.9-22 UNCONVERTED (feature not mapped: [+alveolar]): — æ → ɛ / _C[+alveolar]
+$ IDX17.7.2.1.9-23 UNCONVERTED (variable outcome {..} in output): — a ɔ u → {a,ɑ} ɔ ʌ
+$ NOTE (Index): Application of the Scottish vowel-length rule:
+$ IDX17.7.2.1.9-24 UNCONVERTED (contains '$'): — V → Vː / _{r,F[+voiced],$,#}
+$ IDX17.7.2.1.9-25 UNCONVERTED (contains '$'): — əi → aɪ / _{r,F[+voiced],$,#} (pursuant to the above)
+
+~Scots

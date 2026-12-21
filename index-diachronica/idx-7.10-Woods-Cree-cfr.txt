@@ -1,0 +1,42 @@
+$= Proto-Algonquian
+$ idx-7.10-Woods-Cree-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Woods Cree
+$ Extracted from: Index Diachronica, section 7.10 "Proto-Algonquian to Woods Cree" - https://chridd.nfshost.com/diachronica/all#Woods-Cree
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://home.kpn.nl/cvkolmes/ojibwe/CorrCrOj.pdf and Wikipedia contributors (2015), “Cree language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Cree_language&oldid=690521189>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 13 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX7.10-1: we → o
+w e > o
+$ IDX7.10-2 UNCONVERTED (optional element in output): e(ː) → i(ː)
+$ IDX7.10-3: ja → aː / C_
+j a > aː / [-syl] __
+$ IDX7.10-4: lwi → jo
+l w i > j o
+$ IDX7.10-5: wi → o / C_
+w i > o / [-syl] __
+$ IDX7.10-6: {n,q,h} → ∅ / _s
+{n;q;h} > {∅;∅;∅} / __ s
+$ IDX7.10-7: q → h / _tʃ
+q > h / __ t͡ʃ
+$ IDX7.10-8: N → h / _S
+[+nas,-syl] > h / __ [-son,-cont,-delrel]
+$ IDX7.10-9: (t)ʃp → sp
+{t͡ʃ p;ʃ p} > {s p;s p}
+$ IDX7.10-10: {q,ʃ} → s / _t
+{q;ʃ} > {s;s} / __ t
+$ IDX7.10-11: θ → s / _k
+θ > s / __ k
+$ IDX7.10-12: l → s / _k
+l > s / __ k
+$ IDX7.10-13 UNCONVERTED (braces inside a list item): {n,q,h}ʃ {n,q,h}l → s {h,j,hj}
+$ IDX7.10-14: ʃ tʃ → s ts
+{ʃ;t͡ʃ} > {s;t͡s}
+$ IDX7.10-15: θ → t
+θ > t
+$ IDX7.10-16 UNCONVERTED (variable outcome {..} in output): l → {r,ð}
+
+~Woods-Cree

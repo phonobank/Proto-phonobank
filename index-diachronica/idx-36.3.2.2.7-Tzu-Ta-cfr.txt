@@ -1,0 +1,76 @@
+$= Proto-rGyalrongic
+$ idx-36.3.2.2.7-Tzu-Ta-cfr.txt
+$ DiaSim minicascade: Proto-rGyalrongic to Tzu Ta
+$ Extracted from: Index Diachronica, section 36.3.2.2.7 "Proto-rGyalrongic to Tzu Ta" - https://chridd.nfshost.com/diachronica/all#Tzu-Ta
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 28 in the Index; 21 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Initials:
+$ IDX36.3.2.2.7-1: P → p / s_
+[+lab,-syl] > p / s __
+$ IDX36.3.2.2.7-2: P t → pdz tʃ / r_
+[+lab,-syl] > p d͡z / r __
+t > t͡ʃ / r __
+$ IDX36.3.2.2.7-3: Np Nb Nt Nɡ Nç → sts mp mtʰ mk ntsʰdz
+[+nas,-syl] p > s t͡s
+[+nas,-syl] b > m p
+[+nas,-syl] t > m tʰ
+[+nas,-syl] ɡ > m k
+[+nas,-syl] ç > n t͡sʰ d͡z
+$ IDX36.3.2.2.7-4: p → b / _r
+p > b / __ r
+$ IDX36.3.2.2.7-5: {d,KT} st → tʃ zdʒ
+d > t͡ʃ
+[+cons,+hi,+back,-syl] [-son,-cont,-delrel,-voi] > t͡ʃ
+s t > z d͡ʒ
+$ IDX36.3.2.2.7-6: dr çdr → ʈ ʂʈdz
+{d r;ç d r} > {ʈ;ʂ ʈ d͡z}
+$ IDX36.3.2.2.7-7: çK → ʂk
+ç [+cons,+hi,+back,-syl] > ʂ k
+$ IDX36.3.2.2.7-8: k rk kr kj Nkj ɡr → kʰdz nɡ kʰr tʃh dʒ nkʰr
+k > kʰ d͡z
+r k > n ɡ
+k r > kʰ r
+k j > t͡ʃ h
+[+nas,-syl] k j > d͡ʒ
+ɡ r > n kʰ r
+$ IDX36.3.2.2.7-9: ɡ → ∅ / _r
+ɡ > ∅ / __ r
+$ IDX36.3.2.2.7-10 UNCONVERTED (contains '.'): Pç → b.ç
+$ IDX36.3.2.2.7-11: çl → sɬ
+ç l > s ɬ
+$ IDX36.3.2.2.7-12 UNCONVERTED (unequal numbers of inputs and outputs): C[+ sibilant]w ç → swdz sdz
+$ IDX36.3.2.2.7-13 UNCONVERTED (variable outcome {..} in output): NTS KTS lTS → mʈʂ {kts,ʈʂʰ} bɖʐ
+$ IDX36.3.2.2.7-14 UNCONVERTED (variable outcome {..} in output): ts dz rdz dʒ → {ʈʂ,ʒ} tsj rtsʰ ʈʂ
+$ IDX36.3.2.2.7-15: ∅ → j / rN_
+∅ > j / r [+nas,-syl] __
+$ IDX36.3.2.2.7-16: ç → ʂ / _m
+ç > ʂ / __ m
+$ IDX36.3.2.2.7-17 UNCONVERTED (optional element in output): ŋ(w) → ȵ(wj)
+$ IDX36.3.2.2.7-18 UNCONVERTED (contains '?'): Nnj → mɲ ?
+$ IDX36.3.2.2.7-19: j → s / #_
+j > s / # __
+$ NOTE (Index): Rhymes:
+$ IDX36.3.2.2.7-20 UNCONVERTED (variable outcome {..} in output): uk uŋ → {u,o} e
+$ IDX36.3.2.2.7-21: o → e / _s
+o > e / __ s
+$ IDX36.3.2.2.7-22: s → ∅ / u_
+s > ∅ / u __
+$ IDX36.3.2.2.7-23: a → e / _(p)
+a > e / __ ( p )
+$ IDX36.3.2.2.7-24: t → ŋ / a_
+t > ŋ / a __
+$ IDX36.3.2.2.7-25: aw aj → au ai
+{a w;a j} > {a u;a i}
+$ IDX36.3.2.2.7-26: e i → i a / _m
+{e;i} > {i;a} / __ m
+$ IDX36.3.2.2.7-27: it ik → o ek
+{i t;i k} > {o;e k}
+$ IDX36.3.2.2.7-28: iw ij → iu ei
+{i w;i j} > {i u;e i}
+
+~Tzu-Ta

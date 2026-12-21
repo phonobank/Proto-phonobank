@@ -1,0 +1,31 @@
+$= Classical Arabic
+$ idx-6.2.2.1.14-Moroccan-Arabic-cfr.txt
+$ DiaSim minicascade: Classical Arabic to Moroccan Arabic
+$ Extracted from: Index Diachronica, section 6.2.2.1.14 "Classical Arabic to Moroccan Arabic" - https://chridd.nfshost.com/diachronica/all#Moroccan-Arabic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from http://en.wikipedia.org/wiki/Moroccan_Arabic
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 18 in the Index; 0 converted to DiaSim rules; 18 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.2.1.14-1 UNCONVERTED (environment without exactly one _): t → t͜s / plain t only, distinguishable from the sequence ts
+$ IDX6.2.2.1.14-2 UNCONVERTED (contains ';'): {a,i} → ə / short only; the change of short a blocked for some speakers before ħ ʕ
+$ IDX6.2.2.1.14-3 UNCONVERTED (contains '“'): u → ə / short only, except near “a labial or velar consonant”
+$ IDX6.2.2.1.14-4 UNCONVERTED (more than one slash): C[+labial/+velar] → ʷ / adjacent to short u
+$ IDX6.2.2.1.14-5 UNCONVERTED (contains '!'): {u,ə} → ∅ / ! C_C(C)#
+$ IDX6.2.2.1.14-6 UNCONVERTED (environment without exactly one _): ə → a / near ħ ʕ
+$ IDX6.2.2.1.14-7 UNCONVERTED (environment without exactly one _): ə → ɐ / near emphatics
+$ IDX6.2.2.1.14-8 UNCONVERTED (environment without exactly one _): ə → ɪ / else
+$ IDX6.2.2.1.14-9 UNCONVERTED (environment without exactly one _): u → ʊ / short only
+$ IDX6.2.2.1.14-10 UNCONVERTED (environment without exactly one _): aː iː uː → ɑː eː oː / near emphatics
+$ IDX6.2.2.1.14-11 UNCONVERTED (environment without exactly one _): aː → æː / else
+$ IDX6.2.2.1.14-12 UNCONVERTED (index digit): C1ˤC2 → C1C2ˤ
+$ IDX6.2.2.1.14-13 UNCONVERTED (modifier without base: ˤ): Cˤ → C / {#,V}_V
+$ IDX6.2.2.1.14-14 UNCONVERTED (variable outcome {..} in output): q → {q,ɡ}
+$ IDX6.2.2.1.14-15 UNCONVERTED (variable outcome {..} in output): dʒ → {d,ɡ} / if s or z occur somewhere else in the word
+$ IDX6.2.2.1.14-16 UNCONVERTED (environment without exactly one _): dʒ → ʒ / else
+$ IDX6.2.2.1.14-17 UNCONVERTED (environment without exactly one _): s → ʃ / if ʃ is somewhere in the stem after it
+$ IDX6.2.2.1.14-18 UNCONVERTED (environment without exactly one _): z → ʒ / if ʒ is somewhere in the stem after it
+
+~Moroccan-Arabic

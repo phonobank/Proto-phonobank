@@ -1,0 +1,37 @@
+$= Proto-Altaic
+$ idx-8.2-Proto-Korean-cfr.txt
+$ DiaSim minicascade: Proto-Altaic to Proto-Korean
+$ Extracted from: Index Diachronica, section 8.2 "Proto-Altaic to Proto-Korean" - https://chridd.nfshost.com/diachronica/all#Proto-Korean
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2011), “Altaic languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Altaic_languages&oldid=453651228>, citing Sarostin, Sergei A., Anna V. Dybo, and Oleg A. Mudrak (2003), Etymological Dictionary of the Altaic Languages. Leiden: Brill Academic Publishers
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 8 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include clusters.
+$ IDX8.2-1 UNCONVERTED (variable outcome {..} in output): {tʰ,d} {k,ɡ} → r {h,∅} / {C,V}_{C,V}
+$ IDX8.2-2 UNCONVERTED (variable outcome {..} in output): pʰ tʰ kʰ → p t {k,h}
+$ IDX8.2-3: b → p / #_
+b > p / # __
+$ IDX8.2-4: d → t
+d > t
+$ IDX8.2-5: {tʃʰ,dʒ} → tʃ
+{t͡ʃʰ;d͡ʒ} > {t͡ʃ;t͡ʃ}
+$ IDX8.2-6: ɡ → k / #_
+ɡ > k / # __
+$ IDX8.2-7: {ʃ,z} → s
+{ʃ;z} > {s;s}
+$ IDX8.2-8: {nʲ,ŋ} → n / #_
+{nʲ;ŋ} > {n;n} / # __
+$ IDX8.2-9 UNCONVERTED (variable outcome {..} in output): ŋ → {ŋ,∅}
+$ IDX8.2-10: rʲ → r
+rʲ > r
+$ IDX8.2-11: l(ʲ) → n / #_
+{lʲ;l} > {n;n} / # __
+$ IDX8.2-12 UNCONVERTED (environment without exactly one _): l(ʲ) → r / else
+$ IDX8.2-13 UNCONVERTED (variable outcome {..} in output): j → {j,∅}
+$ IDX8.2-14 UNCONVERTED (class letter U has no fixed definition): U[+long] → U[-long]
+$ NOTE (Index): Syllable pitches reverse, basically, for whatever reason
+
+~Proto-Korean

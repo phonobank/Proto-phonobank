@@ -1,0 +1,21 @@
+$= Proto-Agaw
+$ idx-6.2.1.1.2-Blin-cfr.txt
+$ DiaSim minicascade: Proto-Agaw to Blin
+$ Extracted from: Index Diachronica, section 6.2.1.1.2 "Proto-Agaw to Blin" - https://chridd.nfshost.com/diachronica/all#Blin
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Fallon, Paul D. (2009), “The Velar Ejective in Proto-Agaw”. In Selected Proceedings of the 39th Annual Conference on African Linguistics, Ojo, Akinloye and Lioba Moshi (Eds.), 10 – 22. Sommerville, MA: Cascadilla Proceedings Project. <http://www.lingref.com>, document #2182, citing Appleyard, David L. (2006), A comparative dictionary of the Agaw languages. (Cushitic Language studies, 24.) Cologne: Rüdiger Köppe Verlag.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 4 in the Index; 1 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include vowel developments.
+$ IDX6.2.1.1.2-1 UNCONVERTED (optional element outside the environment): {x,ɢ}(ʷ) → ∅ / at word boundaries
+$ IDX6.2.1.1.2-2 UNCONVERTED (optional element in output): ɢ(ʷ) → x(ʷ) / else
+$ IDX6.2.1.1.2-3: {ts,tʃ} z dz → ʃ d dʒ
+{t͡s;t͡ʃ;z;d͡z} > {ʃ;ʃ;d;d͡ʒ}
+$ IDX6.2.1.1.2-4: t → r / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t > r / @ __ @
+
+~Blin

@@ -1,0 +1,80 @@
+$= North Tai
+$ idx-38.1.1.4.2-Po-Ai-cfr.txt
+$ DiaSim minicascade: North Tai to Po-Ai
+$ Extracted from: Index Diachronica, section 38.1.1.4.2 "North Tai to Po-Ai" - https://chridd.nfshost.com/diachronica/all#Po-Ai
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. Oceanic Linguistics Special Publications (15), i – 389
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 42 in the Index; 25 converted to DiaSim rules; 17 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX38.1.1.4.2-1: k → tʃ / _E
+k > t͡ʃ / __ [+syl,+front]
+$ IDX38.1.1.4.2-2: {r,r̥} → l
+{r;r̥} > {l;l}
+$ IDX38.1.1.4.2-3 UNCONVERTED (unknown character 'ɗ'): ɗ → n
+$ IDX38.1.1.4.2-4: s → ɬ
+s > ɬ
+$ IDX38.1.1.4.2-5: ɨ → ∅ / _u
+ɨ > ∅ / __ u
+$ IDX38.1.1.4.2-6 UNCONVERTED (contains '%'): ɨ̆ə → ɨ̆ / _C%
+$ IDX38.1.1.4.2-7: ɨ̆ → a / _K
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): ɨ̆ > a / __ [+cons,+hi,+back,-syl]
+$ IDX38.1.1.4.2-8: ɨ̆ → ə
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : ??): ɨ̆ > ə
+$ IDX38.1.1.4.2-9: uə → ŭ
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : u?): u ə > ŭ
+$ IDX38.1.1.4.2-10: ɔː → oː
+ɔː > oː
+$ IDX38.1.1.4.2-11 UNCONVERTED (contains '~'): ɨə̯~ɨa̯ → ɨː / _%
+$ IDX38.1.1.4.2-12 UNCONVERTED (contains '~'): ɨə̯~ɨa̯ → ɨ / _C%
+$ IDX38.1.1.4.2-13: i̯o → o
+i̯ o > o
+$ IDX38.1.1.4.2-14 UNCONVERTED (contains '%'): e → o / _{m,p}%
+$ IDX38.1.1.4.2-15 UNCONVERTED (contains '%'): e → ɛ / _C%
+$ IDX38.1.1.4.2-16 UNCONVERTED (unknown character 'ı'): ɛ iɛ → eː ı̆
+$ IDX38.1.1.4.2-17: i̯e → i
+i̯ e > i
+$ IDX38.1.1.4.2-18: o → ɔ
+o > ɔ
+$ IDX38.1.1.4.2-19 UNCONVERTED (modifier without base: ʷ): Cʷə → Cɔ
+$ IDX38.1.1.4.2-20 UNCONVERTED (contains '?'): ə → {a,ɒ,ɑ,ʌ} ?
+$ IDX38.1.1.4.2-21: u̯ɨ → ɔ / m_
+u̯ ɨ > ɔ / m __
+$ IDX38.1.1.4.2-22: u̯ɨ → ɨ
+u̯ ɨ > ɨ
+$ IDX38.1.1.4.2-23 UNCONVERTED (contains '~'): ɨa̯~ɨə̯ → iː / j_
+$ IDX38.1.1.4.2-24 UNCONVERTED (contains '~'): ɨa̯~ɨə̯ → ɨː
+$ IDX38.1.1.4.2-25 UNCONVERTED (contains '~'): ua~uə → uː
+$ IDX38.1.1.4.2-26: ɔ → oː
+ɔ > oː
+$ IDX38.1.1.4.2-27 UNCONVERTED (contains '~'): ua~u@̯ → uː
+$ IDX38.1.1.4.2-28 UNCONVERTED (contains '%'): ɨɔ → ɨ / _C%
+$ IDX38.1.1.4.2-29 UNCONVERTED (contains '~'): ɨ̯a~ɨə → ɨː
+$ IDX38.1.1.4.2-30 UNCONVERTED (contains '%'): ue̯ → u / _C%
+$ IDX38.1.1.4.2-31: ue̯ → uː
+u e̯ > uː
+$ IDX38.1.1.4.2-32: ɨo̯ ɨa̯ ie̯ ɨe̯ → uː aː eː iː
+{ɨ o̯;ɨ a̯;i e̯;ɨ e̯} > {uː;aː;eː;iː}
+$ IDX38.1.1.4.2-33: ɨ a → ɨː aː / _i
+{ɨ;a} > {ɨː;aː} / __ i
+$ IDX38.1.1.4.2-34: {əi,ɛi,ei} → ai
+{ə i;ɛ i;e i} > {a i;a i;a i}
+$ IDX38.1.1.4.2-35: ɨ̯ai → ɨːi
+ɨ̯ a i > ɨː i
+$ IDX38.1.1.4.2-36 UNCONVERTED (optional element in output): u̯əi ɔi → (w)iː oːi
+$ IDX38.1.1.4.2-37: ə → a / _{u,ɨ}
+ə > a / __ {u;ɨ}
+$ IDX38.1.1.4.2-38: {ɛi,ei} → ɨː
+{ɛ i;e i} > {ɨː;ɨː}
+$ IDX38.1.1.4.2-39: {ou,oɨ} → oː
+{o u;o ɨ} > {oː;oː}
+$ IDX38.1.1.4.2-40: ɛ e i → eː a iː / _u
+{ɛ;e;i} > {eː;a;iː} / __ u
+$ IDX38.1.1.4.2-41: i̯əu → uː
+i̯ ə u > uː
+$ IDX38.1.1.4.2-42: uəi uai iau → iː oːi eːu
+{u ə i;u a i;i a u} > {iː;oː i;eː u}
+
+~Po-Ai

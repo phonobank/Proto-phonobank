@@ -1,0 +1,26 @@
+$= Proto-Agaw
+$ idx-6.2.1.1.4-Xamtanga-cfr.txt
+$ DiaSim minicascade: Proto-Agaw to Xamtanga
+$ Extracted from: Index Diachronica, section 6.2.1.1.4 "Proto-Agaw to Xamtanga" - https://chridd.nfshost.com/diachronica/all#Xamtanga
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Fallon, Paul D. (2009), “The Velar Ejective in Proto-Agaw”. In Selected Proceedings of the 39th Annual Conference on African Linguistics, Ojo, Akinloye and Lioba Moshi (Eds.), 10 – 22. Sommerville, MA: Cascadilla Proceedings Project. <http://www.lingref.com>, document #2182, citing Appleyard, David L. (2006), A comparative dictionary of the Agaw languages. (Cushitic Language studies, 24.) Cologne: Rüdiger Köppe Verlag.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 3 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include vowel developments.
+$ IDX6.2.1.1.4-1: {x,ɢ} → ∅
+{x;ɢ} > {∅;∅}
+$ IDX6.2.1.1.4-2 UNCONVERTED (environment without exactly one _): {xʷ,ɢʷ} → ∅ / at word boundaries
+$ IDX6.2.1.1.4-3 UNCONVERTED (environment without exactly one _): {xʷ,ɢʷ} → w / else
+$ IDX6.2.1.1.4-4: ts tʃ dz → sʼ tʃʼ z
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{t͡s;t͡ʃ;d͡z} > {sʼ;t͡ʃʼ;z}
+$ IDX6.2.1.1.4-5 UNCONVERTED (variable outcome {..} in output): k → {k(ʼ),q}
+$ IDX6.2.1.1.4-6 UNCONVERTED (variable outcome {..} in output): kʼ → {χʷ,qʷ} / #_
+$ IDX6.2.1.1.4-7 UNCONVERTED (environment without exactly one _): kʼ → q / else
+$ IDX6.2.1.1.4-8: ʔ → ∅
+ʔ > ∅
+
+~Xamtanga

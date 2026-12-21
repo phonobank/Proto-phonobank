@@ -1,0 +1,37 @@
+$= Proto-Malayo-Polynesian
+$ idx-10.2.6-Proto-North-Sarawak-cfr.txt
+$ DiaSim minicascade: Proto-Malayo-Polynesian to Proto-North Sarawak
+$ Extracted from: Index Diachronica, section 10.2.6 "Proto-Malayo-Polynesian to Proto-North Sarawak" - https://chridd.nfshost.com/diachronica/all#Proto-North-Sarawak
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from Blust, Robert (2002), “Kiput Historical Phonology”. Oceanic Linguistics 41(2):384 – 438; and Blust, Robert (2007), “Òma Lóngh Historical Phonology”. Oceanic Linguistics 46(1):1 – 53
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 7 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.2.6-1: q → ʔ
+q > ʔ
+$ IDX10.2.6-2: {ʔ,h} → ∅ / #_
+{ʔ;h} > {∅;∅} / # __
+$ IDX10.2.6-3 UNCONVERTED (index digit): {ʔ,h} → ∅ / V1[+high]_V2
+$ IDX10.2.6-4: h → ∅ / _#
+h > ∅ / __ #
+$ IDX10.2.6-5 UNCONVERTED (index digit): h → ʔ / V0_V0
+$ IDX10.2.6-6: h → ʔ / a_{i,u}
+h > ʔ / a __ {i;u}
+$ IDX10.2.6-7 UNCONVERTED (environment without exactly one _): ə → ∅ / adjacent to a vowel
+$ IDX10.2.6-8 UNCONVERTED (contains '…'): a → ə / _UU(U…)#
+$ IDX10.2.6-9: ə → ∅ / _V
+ə > ∅ / __ [+syl]
+$ IDX10.2.6-10 UNCONVERTED (unequal numbers of inputs and outputs): ə → ∅ VC_CV
+$ NOTE (Index): Nasal assimilation to following stops in some words; in other words it results in a geminate stop Postvocalic obstruents with different POAs become geminates of the second when “in reduplicated monosyllabic roots” and “in non-reduplicated bases which had undergone the change of schwa syncope in medial syllables”
+$ IDX10.2.6-11 UNCONVERTED (contains '?'): C → Cː / ə_V (?)
+$ IDX10.2.6-12 UNCONVERTED (optional element in output): ɟ(ː) → d(ː)
+$ IDX10.2.6-13 UNCONVERTED (contains '”'): bː dː dzː ɡː → bʱ dʱ dzʱ ɡʱ (Whimemsz says these become “voiced stops with voiceless releases. . .treated as unit phonemes, not clusters)”
+$ IDX10.2.6-14 UNCONVERTED (contains '“'): ə → ∅ / #_UU(U…)# “(i.e., in word-initial position in prepenultimate syllables)
+$ IDX10.2.6-15: pː tː cː kː → p t c k
+{pː;tː;cː;kː} > {p;t;c;k}
+$ IDX10.2.6-16: c → s
+c > s
+
+~Proto-North-Sarawak

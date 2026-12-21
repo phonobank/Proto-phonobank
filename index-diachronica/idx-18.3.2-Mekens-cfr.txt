@@ -1,0 +1,43 @@
+$= Proto-Tuparí
+$ idx-18.3.2-Mekens-cfr.txt
+$ DiaSim minicascade: Proto-Tuparí to Mekens
+$ Extracted from: Index Diachronica, section 18.3.2 "Proto-Tuparí to Mekens" - https://chridd.nfshost.com/diachronica/all#Mekens
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Moore, Denny and Ana Vilacy Galucio (1994), “Reconstruction of Proto-Tupari Consonants and Vowels”. Report 8: Survey of California and Other Indian Languages: Proceeds of the Meeting of the Society for the Study of the Indigenous Languages of the Americas, July 2 – 4, 1993, and the Hokan-Penutian Workshop, July 3, 1993, 119 – 137.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 18 in the Index; 11 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.3.2-1: t → r / _”V
+t > r / __ [+syl,+prim]
+$ IDX18.3.2-2: ɡ → k
+ɡ > k
+$ IDX18.3.2-3 UNCONVERTED (environment without exactly one _): k → ɡ / in U[+stress]
+$ IDX18.3.2-4: ɡʷ → k / _o
+ɡʷ > k / __ o
+$ IDX18.3.2-5: ɡʷ ŋɡ → kʷ k / _V[-nas]
+{ɡʷ;ŋ ɡ} > {kʷ;k} / __ [+syl,-nas]
+$ IDX18.3.2-6: ɡʷ → kʷ / #_V[+nas]
+ɡʷ > kʷ / # __ [+syl,+nas]
+$ IDX18.3.2-7 UNCONVERTED (variable outcome {..} in output): ts (n)dz → {s,ts} s
+$ IDX18.3.2-8: β → ∅ / i_
+β > ∅ / i __
+$ IDX18.3.2-9: h → ∅ / V_C
+h > ∅ / [+syl] __ [-syl]
+$ IDX18.3.2-10: ʔ → ∅
+ʔ > ∅
+$ IDX18.3.2-11 UNCONVERTED (modifier without base: ᵐ): {ᵐb,ⁿd,ð} → t / _V[+nas]
+$ IDX18.3.2-12: ð → s / _i
+ð > s / __ i
+$ IDX18.3.2-13 UNCONVERTED (environment without exactly one _): ð → h / else
+$ IDX18.3.2-14: ŋ ŋʷ → k m / _V[+nas]
+{ŋ;ŋʷ} > {k;m} / __ [+syl,+nas]
+$ IDX18.3.2-15: ŋʷ → kʷ / #_V[-nas]
+ŋʷ > kʷ / # __ [+syl,-nas]
+$ IDX18.3.2-16: ɨ → i / #_{p,βe}
+ɨ > i / # __ {p;β e}
+$ IDX18.3.2-17 UNCONVERTED (environment without exactly one _): ɨ → ∅ / else
+$ IDX18.3.2-18 UNCONVERTED (more than one slash): {{a/e},{e/a}} {ı̃,ẽ} → a ẽ
+
+~Mekens

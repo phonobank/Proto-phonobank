@@ -1,0 +1,21 @@
+$= Proto-Chumash
+$ idx-13.4-Obispeno-cfr.txt
+$ DiaSim minicascade: Proto-Chumash to Obispeño
+$ Extracted from: Index Diachronica, section 13.4 "Proto-Chumash to Obispeño" - https://chridd.nfshost.com/diachronica/all#Obispeño
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   CatDoom, from Klar, Kathryn (1977), Topics in Historical Chumash Grammar. <http://linguistics.berkeley.edu/~survey/documents/dissertations/klar-1977.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 0 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX13.4-1: Sʼ → ʔ
+$   ejective mark defined (+cg) via -diacrit modifier-marks-reference.txt (README E14)
+$   S (plosive, E2) + ʼ written as [-son,-cont,-delrel,+cg]
+[-son,-cont,-delrel,+cg] > ʔ
+$ IDX13.4-2 UNCONVERTED (unequal numbers of inputs and outputs): q k → {q,k} {k(ʃ),tʲ} (allophonic)
+$ IDX13.4-3 UNCONVERTED (unequal numbers of inputs and outputs): {ˀm,ˀn} → {∅,ʔ} (the former is more likely)
+$ IDX13.4-4 UNCONVERTED (unequal numbers of inputs and outputs): ˀw → w (may have remained glottalized)
+$ IDX13.4-5 UNCONVERTED (modifier without base: ˀ): ˀj → ∅
+
+~Obispeno

@@ -1,0 +1,23 @@
+$= Proto-Oceanic
+$ idx-10.3.5-Proto-New-Caledonia-cfr.txt
+$ DiaSim minicascade: Proto-Oceanic to Proto-New Caledonia
+$ Extracted from: Index Diachronica, section 10.3.5 "Proto-Oceanic to Proto-New Caledonia" - https://chridd.nfshost.com/diachronica/all#Proto-New-Caledonia
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Ozanne-Rivierre, Françoise (1992), “The Proto-Oceanic Consonantal System and the Languages of New Caledonia”. Oceanic Linguistics 31(2):191 – 207; and Ozanne-Rivierre, Françoise (1995), “Structural Changes in the Languages of Northern New Caledonia”. Oceanic Linguistics 34(1):44 – 72
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 3 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.5-1: c → s
+c > s
+$ IDX10.3.5-2: {l,ɲ} → n
+{l;ɲ} > {n;n}
+$ IDX10.3.5-3 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *R → ∅
+$ IDX10.3.5-4: r → ʈ
+r > ʈ
+$ IDX10.3.5-5 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): V → ∅ / _C”V
+$ IDX10.3.5-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): NS → ⁿS
+$ IDX10.3.5-7 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): CC → Cː (fortis)
+
+~Proto-New-Caledonia

@@ -1,0 +1,25 @@
+$= Proto-Arawá
+$ idx-22.3-Hypothetical-Arawan-Substrate-cfr.txt
+$ DiaSim minicascade: Proto-Arawá to Hypothetical Arawán Substrate
+$ Extracted from: Index Diachronica, section 22.3 "Proto-Arawá to Hypothetical Arawán Substrate" - https://chridd.nfshost.com/diachronica/all#Hypothetical-Arawán-Substrate
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Dixon, R.M.W. (2004), “Proto-Arawá Phonology”. Anthropological Linguistics 46(1):1 – 83
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 3 converted to DiaSim rules; 2 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX22.3-1: e → a / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+e > a / @ __ @
+$ IDX22.3-2: e → i / #_
+e > i / # __
+$ IDX22.3-3: p → ʔ
+p > ʔ
+$ IDX22.3-4: pʰ → h / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+pʰ > h / @ __ @
+$ IDX22.3-5: dz → s
+d͡z > s
+
+~Hypothetical-Arawan-Substrate

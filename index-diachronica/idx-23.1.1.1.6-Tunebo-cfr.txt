@@ -1,0 +1,38 @@
+$= Proto-Chibchan
+$ idx-23.1.1.1.6-Tunebo-cfr.txt
+$ DiaSim minicascade: Proto-Chibchan to Tunebo
+$ Extracted from: Index Diachronica, section 23.1.1.1.6 "Proto-Chibchan to Tunebo" - https://chridd.nfshost.com/diachronica/all#Tunebo
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wheeler, Alva (1972), “Proto-Chibchan”. In Matteson, Esther, ed., Comparative Studies in Amerindian Languages 93 – 108
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 15 in the Index; 8 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX23.1.1.1.6-1: ɡ ɡʷ → ∅ b
+{ɡ;ɡʷ} > {∅;b}
+$ IDX23.1.1.1.6-2 UNCONVERTED (variable outcome {..} in output): {d(V)s,n(V)j} n(V)s → r {VsV,r}
+$ IDX23.1.1.1.6-3 UNCONVERTED (optional element in output): d(V)j → r(V)
+$ IDX23.1.1.1.6-4: d → r
+d > r
+$ IDX23.1.1.1.6-5: s → h / _(V)C
+s > h / __ ( [+syl] ) [-syl]
+$ IDX23.1.1.1.6-6: ts tʃ → tʃ s
+{t͡s;t͡ʃ} > {t͡ʃ;s}
+$ IDX23.1.1.1.6-7 UNCONVERTED (variable outcome {..} in output): m n h j → b {n,r,∅} {h,∅} {j,∅}
+$ IDX23.1.1.1.6-8: e → a
+e > a
+$ IDX23.1.1.1.6-9 UNCONVERTED (environment without exactly one _): ai → e / if the *a is not stressed
+$ IDX23.1.1.1.6-10: a → ∅ / _u
+a > ∅ / __ u
+$ IDX23.1.1.1.6-11: i → a / _Ca
+i > a / __ [-syl] a
+$ IDX23.1.1.1.6-12: {a,i} → ∅ / C”V(C)_
+{a;i} > {∅;∅} / [-syl] [+syl,+prim] ( [-syl] ) __
+$ IDX23.1.1.1.6-13: i → ∅ / _(C)”V
+i > ∅ / __ ( [-syl] ) [+syl,+prim]
+$ IDX23.1.1.1.6-14: e → ∅ / u_C
+e > ∅ / u __ [-syl]
+$ IDX23.1.1.1.6-15 UNCONVERTED (contains '“'): e → i / “conditioning undetermined”
+
+~Tunebo

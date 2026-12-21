@@ -1,0 +1,31 @@
+$= Proto-Erromango
+$ idx-10.3.11.2.2-Ura-cfr.txt
+$ DiaSim minicascade: Proto-Erromango to Ura
+$ Extracted from: Index Diachronica, section 10.3.11.2.2 "Proto-Erromango to Ura" - https://chridd.nfshost.com/diachronica/all#Ura
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Lynch, John (2001), The Linguistic History of Southern Vanuatu
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 6 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.11.2.2-1: h → ∅
+h > ∅
+$ IDX10.3.11.2.2-2 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *L → l
+$ IDX10.3.11.2.2-3: nr → d
+n r > d
+$ IDX10.3.11.2.2-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): b d ɡ → m n ŋ / _C
+$ IDX10.3.11.2.2-5: b d ɡ → p t k / _#
+{b;d;ɡ} > {p;t;k} / __ #
+$ IDX10.3.11.2.2-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): p → b / V_V
+$ IDX10.3.11.2.2-7 UNCONVERTED (contains '?'): u → e / ɣ_# (? this change is a bit unclear)
+$ IDX10.3.11.2.2-8: ɣ → ∅ / _#
+ɣ > ∅ / __ #
+$ IDX10.3.11.2.2-9 UNCONVERTED (contains '’'): k → ∅ (perhaps doesn’t always happen but happens often)
+$ IDX10.3.11.2.2-10: {s,t} → h / _{n,l,r}
+{s;t} > {h;h} / __ {n;l;r}
+$ IDX10.3.11.2.2-11 UNCONVERTED (contains '!'): t → r / ! at word boundaries
+$ IDX10.3.11.2.2-12: ə → i
+ə > i
+
+~Ura

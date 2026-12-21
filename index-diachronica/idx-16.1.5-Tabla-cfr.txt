@@ -1,0 +1,27 @@
+$= Proto-Tabla-Sentani
+$ idx-16.1.5-Tabla-cfr.txt
+$ DiaSim minicascade: Proto-Tabla-Sentani to Tabla
+$ Extracted from: Index Diachronica, section 16.1.5 "Proto-Tabla-Sentani to Tabla" - https://chridd.nfshost.com/diachronica/all#Tabla
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Gregerson, Kenneth, and Margaret Hartzler (1987), “Towards a Reconstruction of Proto-Tabla-Sentani Phonology”. Oceanic Linguistics, Vol. 26, No. 1/2 (Summer – Winter, 1987), 1 – 29.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 6 in the Index; 3 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX16.1.5-1: d → r / medially
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+d > r / @ __ @
+$ IDX16.1.5-2: N → ŋ / _#
+[+nas,-syl] > ŋ / __ #
+$ IDX16.1.5-3: i → ∅ / V_ (with a few exceptions)
+$   NOTE in the Index line, removed from the rule: (with a few exceptions)
+i > ∅ / [+syl] __
+$ NOTE (Index): Some allophony triggered where p~ɸ, and probably some others
+$ IDX16.1.5-4 UNCONVERTED (contains '?'): e → ə / unstressed (possibly only in disyllables?)
+$ IDX16.1.5-5: oi → oe
+o i > o e
+$ NOTE (Index): Some vowel assimilations, mostly dealing with central vowels
+$ IDX16.1.5-6 UNCONVERTED (unequal numbers of inputs and outputs): o → e (sporadic, highly unusual)
+
+~Tabla

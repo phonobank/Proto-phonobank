@@ -1,0 +1,58 @@
+$= Proto-rGyalrongic
+$ idx-36.3.2.2.6-Tsa-Ku-Nao-cfr.txt
+$ DiaSim minicascade: Proto-rGyalrongic to Tsa Ku Nao
+$ Extracted from: Index Diachronica, section 36.3.2.2.6 "Proto-rGyalrongic to Tsa Ku Nao" - https://chridd.nfshost.com/diachronica/all#Tsa-Ku-Nao
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Nagano, Yashuiki (1979), “A Historical Study of rGyarong Initials and Prefixes”. Linguistics of the Tibeto-Burman Area 4(2):44 – 68; and Nagano, Yashuiki (1979), “A Historical Study of rGyarong Rhymes”. Linguistics of the Tibeto-Burman Area 5(1):37 – 47
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 26 in the Index; 15 converted to DiaSim rules; 11 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Initials:
+$ IDX36.3.2.2.6-1: ∅ → n / _pr
+∅ > n / __ p r
+$ IDX36.3.2.2.6-2: P → p / r_
+[+lab,-syl] > p / r __
+$ IDX36.3.2.2.6-3: çb → ʂp
+ç b > ʂ p
+$ IDX36.3.2.2.6-4 UNCONVERTED (contains '.'): Nb → p.
+$ IDX36.3.2.2.6-5: d(r) çT → t ʃt
+d r > t
+d > t
+ç [-son,-cont,-delrel,-voi] > ʃ t
+$ IDX36.3.2.2.6-6 UNCONVERTED (contains '.'): k {sɡ,çK} Nɡ rK → k. sk mɡ nk
+$ IDX36.3.2.2.6-7 UNCONVERTED (contains '.'): kj → tʃ.
+$ IDX36.3.2.2.6-8: z → ts / r_
+z > t͡s / r __
+$ IDX36.3.2.2.6-9 UNCONVERTED (feature not mapped: []): C[+ sibilant]w → sj
+$ IDX36.3.2.2.6-10 UNCONVERTED (contains '.'): (P)ç Nç çl → (b)ɕ np.j ʂl
+$ IDX36.3.2.2.6-11 UNCONVERTED (variable outcome {..} in output): ts dz NTS KTS sTS → tʃ ts {ts,m} ɡts sp
+$ IDX36.3.2.2.6-12: s → ʂ / _n
+s > ʂ / __ n
+$ IDX36.3.2.2.6-13: Nnj → mɲ
+[+nas,-syl] n j > m ɲ
+$ IDX36.3.2.2.6-14: nj rnj → nj rɲ
+{n j;r n j} > {n j;r ɲ}
+$ IDX36.3.2.2.6-15: ∅ → dz / #_j
+∅ > d͡z / # __ j
+$ NOTE (Index): Finals:
+$ IDX36.3.2.2.6-16 UNCONVERTED (braces inside a list item): ut u{k,n} ur → ud uo uɛ
+$ IDX36.3.2.2.6-17: uj → ue
+u j > u e
+$ IDX36.3.2.2.6-18 UNCONVERTED (variable outcome {..} in output): om → {on,am}
+$ IDX36.3.2.2.6-19: a(t) → ɛ / _#
+{a t;a} > {ɛ;ɛ} / __ #
+$ IDX36.3.2.2.6-20: ap → ɛk
+a p > ɛ k
+$ IDX36.3.2.2.6-21 UNCONVERTED (unknown character 'ɿ'): an → ɿɛ
+$ IDX36.3.2.2.6-22: ew e ej → ə i ei
+{e w;e;e j} > {ə;i;e i}
+$ IDX36.3.2.2.6-23: i → e / _m
+i > e / __ m
+$ IDX36.3.2.2.6-24 UNCONVERTED (variable outcome {..} in output): i i{t,k} → {ə,iɛ} ə
+$ IDX36.3.2.2.6-25 UNCONVERTED (unknown character 'ʅ'): iŋ → ʅ
+$ IDX36.3.2.2.6-26: j → ∅ / i_
+j > ∅ / i __
+
+~Tsa-Ku-Nao

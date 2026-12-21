@@ -1,0 +1,24 @@
+$= Proto-Tupí-Guaraní
+$ idx-18.4.6-Kamayura-cfr.txt
+$ DiaSim minicascade: Proto-Tupí-Guaraní to Kamayurá
+$ Extracted from: Index Diachronica, section 18.4.6 "Proto-Tupí-Guaraní to Kamayurá" - https://chridd.nfshost.com/diachronica/all#Kamayurá
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Lemle, Miriam (1971), âInternal Classification of the Tupi-Guarani Linguistic Family”. In Tupi Studies I, from Summer Institute of Linguistics Publications in Linguistics and Related Fields Publication Number 29.
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 3 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX18.4.6-1: p → h / _{o,u,w}
+p > h / __ {o;u;w}
+$ IDX18.4.6-2 UNCONVERTED (unknown character 'ı'): t → tʃ / _{i,ı̃}
+$ IDX18.4.6-3 UNCONVERTED (variable outcome {..} in output): ts → {h,j,∅}
+$ IDX18.4.6-4: b r → p t / _#
+{b;r} > {p;t} / __ #
+$ IDX18.4.6-5 UNCONVERTED (environment without exactly one _): b → w / else
+$ IDX18.4.6-6: ã → a / Cw_
+ã > a / [-syl] w __
+$ NOTE (Index): ẽ ı̃ õ lost nasalization sometimes, kept it in others
+$ IDX18.4.6-7 UNCONVERTED (contains '?'): u → õ (? possibly backwards?)
+
+~Kamayura

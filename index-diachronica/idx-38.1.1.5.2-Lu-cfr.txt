@@ -1,0 +1,37 @@
+$= Southwest Tai
+$ idx-38.1.1.5.2-Lu-cfr.txt
+$ DiaSim minicascade: Southwest Tai to Lü
+$ Extracted from: Index Diachronica, section 38.1.1.5.2 "Southwest Tai to Lü" - https://chridd.nfshost.com/diachronica/all#Lü
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. Oceanic Linguistics Special Publications (15), i – 389
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 14 in the Index; 10 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX38.1.1.5.2-1 UNCONVERTED (unknown character 'ɓ'): ɓ ɗ → b d
+$ IDX38.1.1.5.2-2: bl br → p pʰ
+{b l;b r} > {p;pʰ}
+$ IDX38.1.1.5.2-3 UNCONVERTED (contains '“'): r̥ → r̥ / “literary”
+$ IDX38.1.1.5.2-4: r̥ → h
+r̥ > h
+$ IDX38.1.1.5.2-5: dʒ → s
+d͡ʒ > s
+$ IDX38.1.1.5.2-6: ɲ → j
+ɲ > j
+$ IDX38.1.1.5.2-7: ʔ → ∅ / _j
+ʔ > ∅ / __ j
+$ IDX38.1.1.5.2-8: ɡl ɡr → k kʰ
+{ɡ l;ɡ r} > {k;kʰ}
+$ IDX38.1.1.5.2-9: {kʰ,ɣ} ɡ → x k
+{kʰ;ɣ;ɡ} > {x;x;k}
+$ IDX38.1.1.5.2-10 UNCONVERTED (optional element in output): kʷʰ ɣʷ → xʷ x(ʷ)
+$ IDX38.1.1.5.2-11: o → u / _N
+o > u / __ [+nas,-syl]
+$ IDX38.1.1.5.2-12 UNCONVERTED (contains '%'): e → i / _N%
+$ IDX38.1.1.5.2-13: {uɨ̯,ua̯,ue̯} {ɨa̯,ɨe̯} ie̯ → o ə e
+{u ɨ̯;u a̯;u e̯;ɨ a̯;ɨ e̯;i e̯} > {o;o;o;ə;ə;e}
+$ IDX38.1.1.5.2-14: əi → ai
+ə i > a i
+
+~Lu

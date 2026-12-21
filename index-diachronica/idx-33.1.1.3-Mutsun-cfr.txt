@@ -1,0 +1,24 @@
+$= Proto-Costanoan
+$ idx-33.1.1.3-Mutsun-cfr.txt
+$ DiaSim minicascade: Proto-Costanoan to Mutsun
+$ Extracted from: Index Diachronica, section 33.1.1.3 "Proto-Costanoan to Mutsun" - https://chridd.nfshost.com/diachronica/all#Mutsun
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   CatDoom, from Callaghan, Catherine A. (1983), “Proto-Utian Derivational Verb Morphology”. Proceedings of the 1982 Conference on Far Western American Indian Languages, Occasional Papers on Linguistics Number 11; and Callaghan, Catherine A. (1988), “Proto-Utian Stems” in In Honor of Mary Haas
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 4 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX33.1.1.3-1: ʂ → s̪
+ʂ > s̪
+$ IDX33.1.1.3-2 UNCONVERTED (variable outcome {..} in output): ʈ → {ʈ,ts,tʃ} / _{j,ɾ}
+$ IDX33.1.1.3-3: kʷ → k / #_
+kʷ > k / # __
+$ IDX33.1.1.3-4 UNCONVERTED (variable outcome {..} in output): kʷ → {k,w} / else
+$ IDX33.1.1.3-5: l → ɾ / V_V
+l > ɾ / [+syl] __ [+syl]
+$ IDX33.1.1.3-6: a → e / il_
+a > e / i l __
+$ IDX33.1.1.3-7 UNCONVERTED (contains '…'): o → u / _(C…)i
+
+~Mutsun

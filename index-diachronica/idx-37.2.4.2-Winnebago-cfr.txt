@@ -1,0 +1,36 @@
+$= Proto-Čiwere-Winnebago
+$ idx-37.2.4.2-Winnebago-cfr.txt
+$ DiaSim minicascade: Proto-Čiwere-Winnebago to Winnebago
+$ Extracted from: Index Diachronica, section 37.2.4.2 "Proto-Čiwere-Winnebago to Winnebago" - https://chridd.nfshost.com/diachronica/all#Winnebago
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wolff, Hans (1950), “Comparative Siouan I”. International Journal of American Linguistics 16(2):61 – 66; Wolff, Hans (1950), “Comparative Siouan II” International Journal of American Linguistics 16(3):113 – 121; Wolff, Hans (1950), “Comparative Siouan III”. International Journal of American Linguistics 16(4):168 – 178; and cedh audmanh’s changes above, which assisted me in deciphering the vintage phonetic transcription scheme
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 13 in the Index; 6 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: Does not include developments in unstressed non-nasal vowels. L was apparently either /ɹ/ or /l/; Lʲ (Lʸ in the text) was apparently /j/, or maybe /ʎ/. Also, the changes of /p/ before a consonant are unclear, as described within the text.
+$ IDX37.2.4.2-1 UNCONVERTED (variable outcome {..} in output): p → {p,b,m,w} / _C
+$ IDX37.2.4.2-2: V → ∅ / _#
+[+syl] > ∅ / __ #
+$ IDX37.2.4.2-3: p → b / V_V
+p > b / [+syl] __ [+syl]
+$ IDX37.2.4.2-4 UNCONVERTED (variable outcome {..} in output): t → {tʃ,dʒ}
+$ NOTE (Index): Wolff says that “Winnebago preserved the intermediate stages of *k reflexes”
+$ IDX37.2.4.2-5: L → r
+[+son,+cons,-nas,-syl] > r
+$ IDX37.2.4.2-6 UNCONVERTED (modifier without base: ʲ): Lʲ → n / _V[+nas]
+$ IDX37.2.4.2-7 UNCONVERTED (modifier without base: ʲ): Lʲ → r / _V[-nas]
+$ IDX37.2.4.2-8: tʲ → x / _ʔ
+tʲ > x / __ ʔ
+$ IDX37.2.4.2-9 UNCONVERTED (index digit): pr {sr,xr} sn km → pV0rV0 ʃV0rV0 sV0nV0 kV0wV0
+$ IDX37.2.4.2-10: mt → r
+m t > r
+$ IDX37.2.4.2-11 UNCONVERTED (variable outcome {..} in output): tk → {tʃk,tʃɡ} / #_
+$ IDX37.2.4.2-12: t → ∅ / _k, when medial
+$   "medial" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t > ∅ / @ __ k @
+$ IDX37.2.4.2-13: xk → ɡ
+x k > ɡ
+
+~Winnebago

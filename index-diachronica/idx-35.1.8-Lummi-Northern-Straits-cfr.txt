@@ -1,0 +1,44 @@
+$= Proto-Central Salish
+$ idx-35.1.8-Lummi-Northern-Straits-cfr.txt
+$ DiaSim minicascade: Proto-Central Salish to Lummi Northern Straits
+$ Extracted from: Index Diachronica, section 35.1.8 "Proto-Central Salish to Lummi Northern Straits" - https://chridd.nfshost.com/diachronica/all#Lummi-Northern-Straits
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Galloway, Brent (1982), “Proto-Central Salish Phonology and Sound Correspondences”. From the 17th International Conference on Salish and Neighboring Languages
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 22 in the Index; 6 converted to DiaSim rules; 16 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX35.1.8-1 UNCONVERTED (contains '’'): p(’) m → tʃ(’) ŋ / ! _u
+$ IDX35.1.8-2: mʔ → ∅ / _n
+m ʔ > ∅ / __ n
+$ IDX35.1.8-3: ts → s
+t͡s > s
+$ IDX35.1.8-4: lʲ → l
+lʲ > l
+$ IDX35.1.8-5: s → ʃ / _xʷ
+s > ʃ / __ xʷ
+$ IDX35.1.8-6: tʃ → s
+t͡ʃ > s
+$ IDX35.1.8-7: tʃ’ → ts’ / medially
+$   ejective mark defined (+cg) via -diacrit modifier-marks-reference.txt (README E14)
+$   "medially" encoded as "@ __ @" (not word-initial and not word-final; @ = not a word boundary in DiaSim), per Clayton Marr
+t͡ʃ’ > t͡s’ / @ __ @
+$ IDX35.1.8-8: j → tʃ / _V
+j > t͡ʃ / __ [+syl]
+$ IDX35.1.8-9 UNCONVERTED (index digit): ʔ → ∅ / V3l_nV
+$ IDX35.1.8-10 UNCONVERTED (variable outcome {..} in output): ʔ → {∅,ʔ} / V3R_{C,#}
+$ IDX35.1.8-11 UNCONVERTED (index digit): u3 u1 → o3 ə1
+$ IDX35.1.8-12 UNCONVERTED (index digit): a3 → o3 / {{C[+ uvular],K}ʷ,w}_
+$ IDX35.1.8-13 UNCONVERTED (index digit): a3 → o3 / _{Cu,C[+ uvular]ʷ,w}
+$ IDX35.1.8-14 UNCONVERTED (index digit): a3 → e3 / else
+$ IDX35.1.8-15 UNCONVERTED (index digit): a1 → ə1
+$ IDX35.1.8-16 UNCONVERTED (contains '~'): {u3~ə3} → ə1
+$ IDX35.1.8-17 UNCONVERTED (contains '~'): {a3~ə3} → ə3
+$ IDX35.1.8-18 UNCONVERTED (contains '~'): {a3~i3} → ə3
+$ IDX35.1.8-19 UNCONVERTED (contains '~'): {a1~i1} → ə1
+$ IDX35.1.8-20 UNCONVERTED (contains '~'): {i3~e3} → ə3
+$ IDX35.1.8-21 UNCONVERTED (contains '~'): {i3~ə1} → ə1
+$ IDX35.1.8-22 UNCONVERTED (contains '~'): {i1~ə1} → ə1
+
+~Lummi-Northern-Straits

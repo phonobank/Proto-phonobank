@@ -1,0 +1,42 @@
+$= Proto-Algonquian
+$ idx-7.15-Ojibwe-cfr.txt
+$ DiaSim minicascade: Proto-Algonquian to Ojibwe
+$ Extracted from: Index Diachronica, section 7.15 "Proto-Algonquian to Ojibwe" - https://chridd.nfshost.com/diachronica/all#Ojibwe
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Whimemsz, from his own work; http://home.kpn.nl/cvkolmes/ojibwe/corrCrOj.htm; Bloomfield, Leonard (1946), “Algonquian”; and “various asides and statements in dozens of different journal articles and conference papers dealing with Ojibwe or PA”
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 12 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: For this sound-change set, H is “either an */h/ or */ʔ/, but we don’t know which”.
+$ IDX7.15-1: we e → o i
+{w e;e} > {o;i}
+$ IDX7.15-2: w → ∅ / {t,r}_i
+w > ∅ / {t;r} __ i
+$ IDX7.15-3: {θ,s,h,ʔ} → ∅ / _{p,t,tʃ,k}
+{θ;s;h;ʔ} > {∅;∅;∅;∅} / __ {p;t;t͡ʃ;k}
+$ IDX7.15-4: θ → r
+θ > r
+$ IDX7.15-5: {ʔ,h}{s,r} → s
+{ʔ s;ʔ r;h s;h r} > {s;s;s;s}
+$ IDX7.15-6: {ʔ,h} → ∅ / _ʃ
+{ʔ;h} > {∅;∅} / __ ʃ
+$ IDX7.15-7: {n,r} → ∅ / _r
+{n;r} > {∅;∅} / __ r
+$ IDX7.15-8 UNCONVERTED (class letter H has no fixed definition): H → ∅ / _m
+$ IDX7.15-9: r → s / _k
+r > s / __ k
+$ IDX7.15-10 UNCONVERTED (contains '+'/'-' outside feature brackets): {j,w}V[-long] → ∅ / C_# in disyllables with Vː or in tri(-plus-)syllables
+$ IDX7.15-11 UNCONVERTED (contains '+'/'-' outside feature brackets): {w,j}V[-long] → ∅ / Vː_# (Whimemsz is unsure if this change is across-the-board or not)
+$ IDX7.15-12 UNCONVERTED (contains '+'/'-' outside feature brackets): V[-long] → ∅ / V[-long]{w,j}_# (Whimemsz is unsure if this change is across-the-board or not)
+$ IDX7.15-13: jeː → iː / C_
+j eː > iː / [-syl] __
+$ IDX7.15-14: ja → iː / C_C
+j a > iː / [-syl] __ [-syl]
+$ IDX7.15-15: j → ∅ / C_
+j > ∅ / [-syl] __
+$ IDX7.15-16: r → n
+r > n
+
+~Ojibwe

@@ -1,0 +1,61 @@
+$= Proto-Finnish
+$ idx-42.1.1.1.1-Standard-Finnish-cfr.txt
+$ DiaSim minicascade: Proto-Finnish to Standard Finnish
+$ Extracted from: Index Diachronica, section 42.1.1.1.1 "Proto-Finnish to Standard Finnish" - https://chridd.nfshost.com/diachronica/all#Standard-Finnish
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Tropylium, from Hakulinen, Lauri (1979), “Suomen kielen rakenne ja kehitys”. Otava; Häkkinen, Kaisa (2004), “Nykysuomen etymologinen sanakirja”. WSOY; Kallio, Petri (2007), “Kantasuomen konsonanttihistoriaa”. Mémoires de la Société Finno-Ougrienne 253. <http://www.sgr.fi/sust/sust253/sust253_kallio.pdf>; and from Janhunen, Juha (2007), “The primary laryngeal in Uralic and beyond”. Mémoires de la Société Finno-Ougrienne 253. <http://www.sgr.fi/sust/sust253/sust253_janhunen.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 36 in the Index; 10 converted to DiaSim rules; 26 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX42.1.1.1.1-1: mb nd ŋɡ → mː nː ŋː
+{m b;n d;ŋ ɡ} > {mː;nː;ŋː}
+$ IDX42.1.1.1.1-2: eː øː oː → ie yø uo
+{eː;øː;oː} > {i e;y ø;u o}
+$ IDX42.1.1.1.1-3: pˑ tˑ θˑ kˑ → p t θ k
+$ DIASIM-REJECTED (Error: tried to parse invalid symbol! Symbol : p?): {pˑ;tˑ;θˑ;kˑ} > {p;t;θ;k}
+$ IDX42.1.1.1.1-4 UNCONVERTED (environment without exactly one _): j → i / C_, when initial in a suffix
+$ IDX42.1.1.1.1-5 UNCONVERTED (contains '?'): Vh → hV / {j,v,n,r,l}_# (also some double-metathesis triggered by the condition of being m_ ?)
+$ IDX42.1.1.1.1-6: sn → ns
+s n > n s
+$ IDX42.1.1.1.1-7: V → Vː / h_hC
+[+syl] > [+long] / h __ h [-syl]
+$ IDX42.1.1.1.1-8: V → Vː / _hC (sporadic)
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX42.1.1.1.1-8 UNCONVERTED (Index note limits where or how regularly the change applies): V → Vː / _hC
+$ IDX42.1.1.1.1-9 UNCONVERTED (modifier without base: ˟): {k,x} → ˟ / _#
+$ IDX42.1.1.1.1-10: t → ∅ / s_r
+t > ∅ / s __ r
+$ IDX42.1.1.1.1-11 UNCONVERTED (not exactly one arrow (chain or prose)): p → β → U / _R
+$ IDX42.1.1.1.1-12 UNCONVERTED (not exactly one arrow (chain or prose)): t → z → U / _r{A,O}
+$ IDX42.1.1.1.1-13 UNCONVERTED (contains '@'): t → z → @ / _r{i,e}
+$ IDX42.1.1.1.1-14 UNCONVERTED (contains '@'): k → z → @ / _j
+$ IDX42.1.1.1.1-15 UNCONVERTED (unequal numbers of inputs and outputs): k → ɣ i / {i,e}_R{i,e}
+$ IDX42.1.1.1.1-16 UNCONVERTED (contains '!'): k → ɣ → U / {A,O,U}_R ! R = j
+$ IDX42.1.1.1.1-17: β → ʋ
+β > ʋ
+$ IDX42.1.1.1.1-18 UNCONVERTED (class letter U has no fixed definition): ʋ → ∅ / _UC
+$ IDX42.1.1.1.1-19: ið → j / ”V_V
+i ð > j / [+syl,+prim] __ [+syl]
+$ IDX42.1.1.1.1-20: lð rð → lː rː
+{l ð;r ð} > {lː;rː}
+$ IDX42.1.1.1.1-21 UNCONVERTED (contains '!'): ð → ∅ / ! ”V(X)_
+$ IDX42.1.1.1.1-22: ɣ → j / C_e
+ɣ > j / [-syl] __ e
+$ IDX42.1.1.1.1-23 UNCONVERTED (class letter U has no fixed definition): ɣ → ʋ / U_U
+$ IDX42.1.1.1.1-24 UNCONVERTED (contains '!'): ɣ → ʔ / VV0_V0 ! V0 = U
+$ IDX42.1.1.1.1-25 UNCONVERTED (environment without exactly one _): ɣ → ∅ / else
+$ IDX42.1.1.1.1-26 UNCONVERTED (feature not mapped: [-stress]): h → ∅ / V[-stress](X)_V
+$ IDX42.1.1.1.1-27 UNCONVERTED (variable outcome {..} in output): AO → {A,O,U}ː / unstressed
+$ IDX42.1.1.1.1-28 UNCONVERTED (environment without exactly one _): e → i / A_, when unstressed
+$ IDX42.1.1.1.1-29 UNCONVERTED (class letter U has no fixed definition): Ue → eː / unstressed
+$ IDX42.1.1.1.1-30 UNCONVERTED (class letter U has no fixed definition): VU → Vː / _#
+$ IDX42.1.1.1.1-31 UNCONVERTED (class letter U has no fixed definition): iU OU → Uː Oː
+$ IDX42.1.1.1.1-32 UNCONVERTED (contains '…'): æ → a / e(C…)_(C…)o
+$ IDX42.1.1.1.1-33 UNCONVERTED (contains '…'): e → ø / #(C…)_y
+$ IDX42.1.1.1.1-34 UNCONVERTED (contains '…'): i → y / #(C…)l_y
+$ IDX42.1.1.1.1-35 UNCONVERTED (contains '…'): i → y / #(C…)_væ
+$ IDX42.1.1.1.1-36 UNCONVERTED (contains '~'): θ(ː) ð → ts d (this latter does have some highly sporadic exceptions; additionally, in some dialects these may become {t(ː),h~t} and {r,∅}, respectively)
+
+~Standard-Finnish

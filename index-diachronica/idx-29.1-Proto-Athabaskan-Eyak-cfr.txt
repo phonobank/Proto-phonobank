@@ -1,0 +1,18 @@
+$= Proto-Na-Dene
+$ idx-29.1-Proto-Athabaskan-Eyak-cfr.txt
+$ DiaSim minicascade: Proto-Na-Dene to Proto-Athabaskan-Eyak
+$ Extracted from: Index Diachronica, section 29.1 "Proto-Na-Dene to Proto-Athabaskan-Eyak" - https://chridd.nfshost.com/diachronica/all#Proto-Athabaskan-Eyak
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2015), “Na-Dene languages”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Na-Dene_languages&oldid=666126262>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 2 in the Index; 2 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX29.1-1: kʲ kʲʼ ɡʲ xʲ → ts tsʼ dz s
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{kʲ;kʲʼ;ɡʲ;xʲ} > {t͡s;t͡sʼ;d͡z;s}
+$ IDX29.1-2: {s,ʃ} → ∅ / _x
+{s;ʃ} > {∅;∅} / __ x
+
+~Proto-Athabaskan-Eyak

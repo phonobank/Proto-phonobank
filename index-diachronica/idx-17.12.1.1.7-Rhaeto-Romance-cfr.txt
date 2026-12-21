@@ -1,0 +1,26 @@
+$= Vulgar Latin
+$ idx-17.12.1.1.7-Rhaeto-Romance-cfr.txt
+$ DiaSim minicascade: Vulgar Latin to Rhaeto-Romance
+$ Extracted from: Index Diachronica, section 17.12.1.1.7 "Vulgar Latin to Rhaeto-Romance" - https://chridd.nfshost.com/diachronica/all#Rhaeto-Romance
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wikipedia contributors (2014), “Rhaeto-Romance languages”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Rhaeto-Romance_languages&oldid=607581179>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 2 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: These are probably very incomplete and too general, but they seem to be the key distinguishing features of Rhaeto-Romance.
+$ IDX17.12.1.1.7-1: ɛ e → ej je
+{ɛ;e} > {e j;j e}
+$ IDX17.12.1.1.7-2 UNCONVERTED (environment without exactly one _): a → e / stressed, usually when Ḱ_
+$ IDX17.12.1.1.7-3 UNCONVERTED (not exactly one arrow (chain or prose)): uː → y (→ i in most descendants, with the exception of Engadine)
+$ IDX17.12.1.1.7-4 UNCONVERTED (contains '?'): a V → e (= /ə/?) ∅ / in final syllables (though Friulian preserves the ending -is)
+$ IDX17.12.1.1.7-5: k ɡ → tʃ dʒ / _a (note the similarity with some varieties of Old Provençal)
+$   NOTE in the Index line, removed from the rule: (note the similarity with some varieties of Old Provençal)
+{k;ɡ} > {t͡ʃ;d͡ʒ} / __ a
+$ NOTE (Index): /pl fl kl/ preserved Germanic loaned /w/ preserved—i.e., it did not become /ɡw/
+$ IDX17.12.1.1.7-6 UNCONVERTED (contains '?'): C[+ voiced] → ∅ / V_V (only for obstruents?)
+$ IDX17.12.1.1.7-7 UNCONVERTED (feature not mapped: []): C[- voiced] → C[+ voiced] / V_V
+$ NOTE (Index): Final /s/ preserved
+
+~Rhaeto-Romance

@@ -1,0 +1,25 @@
+$= Proto-Bantu
+$ idx-30.1.1.1-Sebirwa-cfr.txt
+$ DiaSim minicascade: Proto-Bantu to Sebirwa
+$ Extracted from: Index Diachronica, section 30.1.1.1 "Proto-Bantu to Sebirwa" - https://chridd.nfshost.com/diachronica/all#Sebirwa
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Chebanne, A. (2000), “The Sebirwa language: a synchronic and diachronic account”. Pula: Botswana Journal of African Studies 14(2)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 2 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX30.1.1.1-1 UNCONVERTED (class letter in output): i u VS → j w A / _V[+high +ATR]
+$ IDX30.1.1.1-2 UNCONVERTED (not exactly one arrow (chain or prose)): S → Sʰ → Aʰ
+$ IDX30.1.1.1-3 UNCONVERTED (feature not mapped: [+hig]): V[+high +ATR] → V[+high -ATR]
+$ IDX30.1.1.1-4 UNCONVERTED (class letter in output): NC → C[-voiced] / #_ (in nouns)
+$ IDX30.1.1.1-5 UNCONVERTED (unequal numbers of inputs and outputs): NC → N[+same POA]C / #_ (in verbs)
+$ IDX30.1.1.1-6 UNCONVERTED (unequal numbers of inputs and outputs): t d l → {ʈ,tʲ} {ɖ,dʲ} {ɭ,lʲ,ʎ} (The paper is a bit unclear as to which is meant, as the transcription and the textual aspects of the paper seem to disagree here)
+$ IDX30.1.1.1-7 UNCONVERTED (variable outcome {..} in output): p t d c ɟ k ɡ → ɸ ɹ {d,l} tʰ ∅ h {∅,ɡ}
+$ IDX30.1.1.1-8: ∅ → ɡ / #n_V (in verbs)
+$   NOTE in the Index line, removed from the rule: (in verbs)
+$ IDX30.1.1.1-8 UNCONVERTED (Index note limits where or how regularly the change applies): ∅ → ɡ / #n_V
+$ IDX30.1.1.1-9: l → d / n_
+l > d / n __
+
+~Sebirwa

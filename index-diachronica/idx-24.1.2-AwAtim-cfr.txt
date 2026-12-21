@@ -1,0 +1,23 @@
+$= Proto-Paman
+$ idx-24.1.2-AwAtim-cfr.txt
+$ DiaSim minicascade: Proto-Paman to AwÅtim
+$ Extracted from: Index Diachronica, section 24.1.2 "Proto-Paman to AwÅtim" - https://chridd.nfshost.com/diachronica/all#AwÅtim
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Hale, Kenneth (1964), “Classification of Northern Paman Languages, Cape York Peninsula, Australia: A Research Report”. Oceanic Linguistics Vol. 3, No. 2, 248 – 265
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 2 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX24.1.2-1 UNCONVERTED (contains '!'): iC aC uC → Cj Ca Cw / #_ ! before an identical vowel
+$ IDX24.1.2-2: u i → w j / a_ when this a is a result of the preceding metathesis
+$ IDX24.1.2-2 UNCONVERTED (condition "when this a is a result of the preceding metathesis" not expressible): u i → w j / a_ when this a is a result of the preceding metathesis
+$ IDX24.1.2-3 UNCONVERTED (class letter in output): (N)S → F / #(C)V_
+$ IDX24.1.2-4 UNCONVERTED (contains '!'): ∅ → j / #(C)iː(C)_V ! _i
+$ IDX24.1.2-5 UNCONVERTED (contains '!'): ∅ → w / #(C)uː(C)_V ! _u
+$ IDX24.1.2-6 UNCONVERTED (contains '!'): ∅ → a / #(C)aː(C)_V ! _a
+$ IDX24.1.2-7: C → ∅ / #_
+[-syl] > ∅ / # __
+$ IDX24.1.2-8 UNCONVERTED (environment without exactly one _): Vː → ə / in #U
+
+~AwAtim

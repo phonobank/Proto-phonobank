@@ -1,0 +1,43 @@
+$= Proto-Uto-Aztecan
+$ idx-43.6-Tohono-Oodham-cfr.txt
+$ DiaSim minicascade: Proto-Uto-Aztecan to Tohono O’odham
+$ Extracted from: Index Diachronica, section 43.6 "Proto-Uto-Aztecan to Tohono O’odham" - https://chridd.nfshost.com/diachronica/all#Tohono-O’odham
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Radius Solis, from from Voegelin, Charles F., Florence M. Voegelin, & Kenneth L. Hale (1962), “Typological and Comparative Grammar of Uto-Aztecan: I (Phonology)”. International Journal of American Linguistics 28: Memoir 17
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 16 in the Index; 13 converted to DiaSim rules; 3 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX43.6-1: p → w / {#,Vs}_
+p > w / {#;[+syl] s} __
+$ IDX43.6-2: t → tʃ / _V[+high]
+t > t͡ʃ / __ [+syl,+hi]
+$ IDX43.6-3: ts → s / _i
+t͡s > s / __ i
+$ IDX43.6-4: kʷ → b
+kʷ > b
+$ IDX43.6-5: h → ʔ / #_
+h > ʔ / # __
+$ IDX43.6-6: s ŋ → h n
+{s;ŋ} > {h;n}
+$ IDX43.6-7: n → ɲ / _V[+high]
+n > ɲ / __ [+syl,+hi]
+$ IDX43.6-8 UNCONVERTED (contains '”'): l → ɲ / #_ “(in doubt; initial *l occurs in too few cognates to be sure. Apparently PUA initial *l was rare and is of questionable certainty whether it existed at all.)”
+$ IDX43.6-9: l → ɭ
+l > ɭ
+$ IDX43.6-10: ɭ → ɖ / _a
+ɭ > ɖ / __ a
+$ IDX43.6-11: w → ɡ
+w > ɡ
+$ IDX43.6-12: j → dʒ / _V[+high]
+j > d͡ʒ / __ [+syl,+hi]
+$ IDX43.6-13: j → d / _V[+low]
+j > d / __ [+syl,+lo]
+$ IDX43.6-14 UNCONVERTED (contains '”'): V → ∅ / “when in the first syllable of a bisyllabic morpheme, if after a morpheme boundary in the word (all other first-syllable vowels have non-zero reflexes)”
+$ IDX43.6-15: i → ∅ / ts_#
+i > ∅ / t͡s __ #
+$ IDX43.6-16 UNCONVERTED (contains '“'): l → i / {p,m,k(ʷ),w}_# “in all dialects, and varies by dialect after other consonants”
+$ NOTE (Index): “What happened to PUA */r/ in O’odham is difficult to say. There are only two known cognates, each showing a different reflex: /ɭ/ and /ɖ/”
+
+~Tohono-Oodham

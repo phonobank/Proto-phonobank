@@ -1,0 +1,279 @@
+$= Proto-Norse
+$ idx-17.7.3.1-Old-Norse-cfr.txt
+$ DiaSim minicascade: Proto-Norse to Old Norse
+$ Extracted from: Index Diachronica, section 17.7.3.1 "Proto-Norse to Old Norse" - https://chridd.nfshost.com/diachronica/all#Old-Norse
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Theiling, Henrik, http://www.kunstsprachen.de/s17/rules.sch
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 159 in the Index; 104 converted to DiaSim rules; 55 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.3.1-1: θ → f / _l
+θ > f / __ l
+$ IDX17.7.3.1-2 UNCONVERTED (contains '!'): i → ɪ / _NS[- voice] ! _NS(C){o,i,j}
+$ IDX17.7.3.1-3: i → eː / _ʀ#
+i > eː / __ ʀ #
+$ IDX17.7.3.1-4: b {w,v} d ð ɡ → p f t θ k / _#
+{b;w;v;d;ð;ɡ} > {p;f;f;t;θ;k} / __ #
+$ IDX17.7.3.1-5: j → ∅ / #_
+j > ∅ / # __
+$ IDX17.7.3.1-6: EːBː Eːaː → joː jaː / {v,w}_
+[+syl,+front,+long] [+syl,+back,+long] > j oː / {v;w} __
+[+syl,+front,+long] aː > j aː / {v;w} __
+$ IDX17.7.3.1-7 UNCONVERTED (braces inside a list item): BːB aː{o,a,æ,e} {æ,e}ː{æ,e}ː {æ,e}ːi iːEː → oː aː eː eː iː
+$ IDX17.7.3.1-8: e → i / #(C)(C)(C)_(C)(C)(C){i,j}
+e > i / # ( [-syl] ) ( [-syl] ) ( [-syl] ) __ ( [-syl] ) ( [-syl] ) ( [-syl] ) {i;j}
+$ IDX17.7.3.1-9 UNCONVERTED (contains '!'): e → ja / ! {{h,k,ŋ}n,w,v,l,r}_, _{u,o,i}
+$ IDX17.7.3.1-10 UNCONVERTED (contains '!'): a(i) {e,w{æ,i}} {we,ei} (w)ɪ → ey ø y ʏ / w_ ! hw_
+$ IDX17.7.3.1-11: a → ∅ / C(C)_{ʀ,s,t,θ}#
+a > ∅ / [-syl] ( [-syl] ) __ {ʀ;s;t;θ} #
+$ IDX17.7.3.1-12 UNCONVERTED (contains '!'): VN → Ṽ / _# ! in #U
+$ IDX17.7.3.1-13: u {o,ɒ} a au juː → y ø æ y yː / _(C)(C)(C)j
+{u;o;ɒ;a;a u;j uː} > {y;ø;ø;æ;y;yː} / __ ( [-syl] ) ( [-syl] ) ( [-syl] ) j
+$ IDX17.7.3.1-14: a → ∅ / _{ʀ,s,t,θ}#
+a > ∅ / __ {ʀ;s;t;θ} #
+$ IDX17.7.3.1-15: oː → u / _#
+oː > u / __ #
+$ IDX17.7.3.1-16 UNCONVERTED (unknown character '_'): ʀ → r_n
+$ IDX17.7.3.1-17: ʀ → r / C_n
+ʀ > r / [-syl] __ n
+$ IDX17.7.3.1-18: ʀn → nː
+ʀ n > nː
+$ IDX17.7.3.1-19: w → ∅ / C_o
+w > ∅ / [-syl] __ o
+$ IDX17.7.3.1-20 UNCONVERTED (class letter U has no fixed definition): a → ∅ / CC_U#
+$ IDX17.7.3.1-21 UNCONVERTED (contains '!'): a → u / %u / ! in #U
+$ IDX17.7.3.1-22 UNCONVERTED (contains '%'): waː naː → oː noː / %u in #U
+$ IDX17.7.3.1-23 UNCONVERTED (optional element in output): a(ː) ae → o(ː) ɒø / #(C)(C)(C)_(C)(C)(C)u
+$ IDX17.7.3.1-24 UNCONVERTED (class letter U has no fixed definition): a → ∅ / _U#
+$ IDX17.7.3.1-25 UNCONVERTED (optional element outside the environment): {(j)u,we}ː {o,ɒ}ː aː au → yː øː æː æy
+$ IDX17.7.3.1-26: u {o,ɒ} a → y ø æ / _(C)(C)(C)i
+{u;o;ɒ;a} > {y;ø;ø;æ} / __ ( [-syl] ) ( [-syl] ) ( [-syl] ) i
+$ IDX17.7.3.1-27 UNCONVERTED (contains '!'): {B,E} → ∅ / CC_{ʀ,s,t,θ}# ! B = ɒ
+$ IDX17.7.3.1-28: u {o,ɒ} a au juː → y ø æ æy yː / _(C)(C)(C)i
+{u;o;ɒ;a;a u;j uː} > {y;ø;ø;æ;æ y;yː} / __ ( [-syl] ) ( [-syl] ) ( [-syl] ) i
+$ IDX17.7.3.1-29: E → ∅ / _{ʀ,s,t,θ}
+[+syl,+front] > ∅ / __ {ʀ;s;t;θ}
+$ IDX17.7.3.1-30: u → o / _m#
+u > o / __ m #
+$ IDX17.7.3.1-31: u → ∅ / _({ʀ,s,t,θ})#
+u > ∅ / __ ( {ʀ;s;t;θ} ) #
+$ IDX17.7.3.1-32 UNCONVERTED (contains '!'): {B,E} → ∅ / CC_U# ! B = ɒ
+$ IDX17.7.3.1-33: V → Vː / _l{P,w,k,#}
+[+syl] > [+long] / __ l {[+lab,-syl];w;k;#}
+$ IDX17.7.3.1-34 UNCONVERTED (modifier without base: ː): {a,æ,e}ːhiː → æː
+$ IDX17.7.3.1-35 UNCONVERTED (braces inside a list item): ɒːh{u,a} aːh{u,a} → ɒː aː
+$ IDX17.7.3.1-36 UNCONVERTED (contains '!'): {B,E} → ∅ / _U# ! B = ɒ
+$ IDX17.7.3.1-37: u → o / _m#
+u > o / __ m #
+$ IDX17.7.3.1-38 UNCONVERTED (contains '!'): Vː → V[- long] / ! in #U
+$ IDX17.7.3.1-39: {u,we,wi} {o,ɒ} a au juː → y ø æ æy yː / _(C)(C)(C)i
+{u;w e;w i;o;ɒ;a;a u;j uː} > {y;y;y;ø;ø;æ;æ y;yː} / __ ( [-syl] ) ( [-syl] ) ( [-syl] ) i
+$ IDX17.7.3.1-40: wa we wi → ɒː øː yː / #P_
+{w a;w e;w i} > {ɒː;øː;yː} / # [+lab,-syl] __
+$ IDX17.7.3.1-41: w → ∅ / #P_Vː
+w > ∅ / # [+lab,-syl] __ [+syl,+long]
+$ IDX17.7.3.1-42 UNCONVERTED (contains '!'): e → jɒ / _(C)(C)(C)u ! {{h,k,ŋ}n,w,v,l,r}_
+$ IDX17.7.3.1-43 UNCONVERTED (contains '!'): e → ja / _(C)(C)(C)u ! {{h,k,ŋ}n,w,v,l,r}_
+$ IDX17.7.3.1-44 UNCONVERTED (braces inside a list item): au {ai,ey,ei} æ{y,i} øy Vː → o e æ ø V / #(C)(C)(C)_CC
+$ IDX17.7.3.1-45 UNCONVERTED (feature not mapped: []): V[- long] → ∅ / #U_UU
+$ IDX17.7.3.1-46: u {o,ɒ} a au juː → y ø æ æy yː / _(C)(C)(C)j
+{u;o;ɒ;a;a u;j uː} > {y;ø;ø;æ;æ y;yː} / __ ( [-syl] ) ( [-syl] ) ( [-syl] ) j
+$ IDX17.7.3.1-47: u {o,ɒ} a au juː → y ø æ æy yː / #(C)(C)_ʀ
+{u;o;ɒ;a;a u;j uː} > {y;ø;ø;æ;æ y;yː} / # ( [-syl] ) ( [-syl] ) __ ʀ
+$ IDX17.7.3.1-48: b → ∅ / m_s
+b > ∅ / m __ s
+$ IDX17.7.3.1-49: d → ∅ / {l,m}_{b,ɡ,k,l,m,n,s}
+d > ∅ / {l;m} __ {b;ɡ;k;l;m;n;s}
+$ IDX17.7.3.1-50 UNCONVERTED (contains '!'): ð → ∅ / n_ ! ɡ_
+$ IDX17.7.3.1-51: ð → ∅ / r_{m,l,ɡ,n}
+ð > ∅ / r __ {m;l;ɡ;n}
+$ IDX17.7.3.1-52: {f,β,p} → ∅ / r_n
+{f;β;p} > {∅;∅;∅} / r __ n
+$ IDX17.7.3.1-53: {f,β,p} → ∅ / l_{d,ɡ,n,ð,t}
+{f;β;p} > {∅;∅;∅} / l __ {d;ɡ;n;ð;t}
+$ IDX17.7.3.1-54: {ɡ,ɣ} → ∅ / l_{ð,t}
+{ɡ;ɣ} > {∅;∅} / l __ {ð;t}
+$ IDX17.7.3.1-55: {ɡ,ɣ} → ∅ / r_{d,n,t}
+{ɡ;ɣ} > {∅;∅} / r __ {d;n;t}
+$ IDX17.7.3.1-56: k → ∅ / l_s
+k > ∅ / l __ s
+$ IDX17.7.3.1-57: k → ∅ / r_{m,s,t}
+k > ∅ / r __ {m;s;t}
+$ IDX17.7.3.1-58 UNCONVERTED (environment without exactly one _): k → ∅ / s_l,t
+$ IDX17.7.3.1-59: l → ∅ / ŋ_s
+l > ∅ / ŋ __ s
+$ IDX17.7.3.1-60: l → ∅ / r_{m,s}
+l > ∅ / r __ {m;s}
+$ IDX17.7.3.1-61: l → ∅ / s_t
+l > ∅ / s __ t
+$ IDX17.7.3.1-62: n → ∅ / f_{d,s,t}
+n > ∅ / f __ {d;s;t}
+$ IDX17.7.3.1-63: n → ∅ / l_b
+n > ∅ / l __ b
+$ IDX17.7.3.1-64: n → ∅ / m_{s,b}
+n > ∅ / m __ {s;b}
+$ IDX17.7.3.1-65: n → ∅ / ŋ_{s,w}
+n > ∅ / ŋ __ {s;w}
+$ IDX17.7.3.1-66: n → ∅ / r_{s,t,w}
+n > ∅ / r __ {s;t;w}
+$ IDX17.7.3.1-67: n → ∅ / t_s
+n > ∅ / t __ s
+$ IDX17.7.3.1-68: r → ∅ / {ð,f}_{ɡ,ɣ}
+r > ∅ / {ð;f} __ {ɡ;ɣ}
+$ IDX17.7.3.1-69: r → ∅ / k_{n,s}
+r > ∅ / k __ {n;s}
+$ IDX17.7.3.1-70: r → ∅ / m_m
+r > ∅ / m __ m
+$ IDX17.7.3.1-71: r → ∅ / t_{k,s}
+r > ∅ / t __ {k;s}
+$ IDX17.7.3.1-72: t → ∅ / {ɡ,ɣ}_s
+t > ∅ / {ɡ;ɣ} __ s
+$ IDX17.7.3.1-73: t → ∅ / p_{ɡ,ɣ,n}
+t > ∅ / p __ {ɡ;ɣ;n}
+$ IDX17.7.3.1-74: t → ∅ / r_k
+t > ∅ / r __ k
+$ IDX17.7.3.1-75: t → ∅ / s_{k,l,n,s}
+t > ∅ / s __ {k;l;n;s}
+$ IDX17.7.3.1-76: {s,z} → ∅ / {r,ʀ}_N
+{s;z} > {∅;∅} / {r;ʀ} __ [+nas,-syl]
+$ IDX17.7.3.1-77: {v,w} → ∅ / #_V[+ round]
+{v;w} > {∅;∅} / # __ [+syl,+round]
+$ IDX17.7.3.1-78 UNCONVERTED (braces inside a list item): rː{r,ʀ} sʀ → rː sː
+$ IDX17.7.3.1-79 UNCONVERTED (contains '”'): l(ː)ʀ n(ː)ʀ → lː nː / ”Vː_ (or all V_ ?)
+$ IDX17.7.3.1-80 UNCONVERTED (optional element outside the environment): {l(ː),n}{r,ʀ} → ∅ / V{ː,V}_
+$ IDX17.7.3.1-81: nː lː rː sː → n l r s / C_
+{nː;lː;rː;sː} > {n;l;r;s} / [-syl] __
+$ IDX17.7.3.1-82: {t,θ,d,ð} → ∅ / n_l
+{t;θ;d;ð} > {∅;∅;∅;∅} / n __ l
+$ IDX17.7.3.1-83: {t,θ,d,ð} → ∅ / l_n
+{t;θ;d;ð} > {∅;∅;∅;∅} / l __ n
+$ IDX17.7.3.1-84: lː nː → l n / C_#
+{lː;nː} > {l;n} / [-syl] __ #
+$ IDX17.7.3.1-85 UNCONVERTED (optional element in output): ai wi (w)V → eː weː (w)Vː / _h#
+$ IDX17.7.3.1-86: ɒ → oː / n_h
+ɒ > oː / n __ h
+$ IDX17.7.3.1-87 UNCONVERTED (unequal numbers of inputs and outputs): {æ,e}i ai au w{ɪ,i} wy wV iu Vː → eː aː oː weː woː wVː eː oː V
+$ IDX17.7.3.1-88 UNCONVERTED (variable outcome {..} in output): ey → {jo,æ}ː / _ʀ
+$ IDX17.7.3.1-89: i → eː / _#
+i > eː / __ #
+$ IDX17.7.3.1-90: ðl(ː) ðn(ː) → lː nː
+{ð lː;ð l;ð nː;ð n} > {lː;lː;nː;nː}
+$ IDX17.7.3.1-91: ʏ ɪ → ø e
+{ʏ;ɪ} > {ø;e}
+$ IDX17.7.3.1-92 UNCONVERTED (class letter in output): V{θ,ð} → Vː / #(C)(C)(C)_{l,r}
+$ IDX17.7.3.1-93: ai → aː / _r
+a i > aː / __ r
+$ IDX17.7.3.1-94: ai → aː / _h{C,V}
+a i > aː / __ h {[-syl];[+syl]}
+$ IDX17.7.3.1-95: æ → e
+æ > e
+$ IDX17.7.3.1-96: lθ nθ → lː nː
+{l θ;n θ} > {lː;nː}
+$ IDX17.7.3.1-97 UNCONVERTED (contains '?'): Ṽ → Vː / in #U (maybe only ı̃?)
+$ IDX17.7.3.1-98 UNCONVERTED (unequal numbers of inputs and outputs): Ṽ → V[- nas]
+$ IDX17.7.3.1-99: β ð ɣ → f θ k / _{p,t,k,s}
+{β;ð;ɣ} > {f;θ;k} / __ {p;t;k;s}
+$ IDX17.7.3.1-100: β ð ɣ → b d ɡ / #_
+{β;ð;ɣ} > {b;d;ɡ} / # __
+$ IDX17.7.3.1-101: β ð ɣ → b d ɡ / {m,n,ŋ,l}_
+{β;ð;ɣ} > {b;d;ɡ} / {m;n;ŋ;l} __
+$ IDX17.7.3.1-102: β ɣ → b ɡ / r_
+{β;ɣ} > {b;ɡ} / r __
+$ IDX17.7.3.1-103: ɣ → ɡ / _{r,ʀ,θ,ð}
+ɣ > ɡ / __ {r;ʀ;θ;ð}
+$ IDX17.7.3.1-104 UNCONVERTED (contains '%'): β ɣ → f h / _%
+$ IDX17.7.3.1-105: ɣ → ɡ / _{E,j}
+ɣ > ɡ / __ {[+syl,+front];j}
+$ IDX17.7.3.1-106: β ð ɣ → v θ h
+{β;ð;ɣ} > {v;θ;h}
+$ IDX17.7.3.1-107 UNCONVERTED (optional element in output): (Vː)θt → (V)tː
+$ IDX17.7.3.1-108 UNCONVERTED (modifier without base: ː): Eː{u,o}ː Eːaː → joː jaː / {v,w}_
+$ IDX17.7.3.1-109: θ → t / {p,t,k}_
+θ > t / {p;t;k} __
+$ IDX17.7.3.1-110: θː ðː → tː dː
+{θː;ðː} > {tː;dː}
+$ IDX17.7.3.1-111: θ f → ð v / {V,C[+ voiced]}_{V,C[+ voiced]}
+{θ;f} > {ð;v} / {[+syl];[-syl,+voi]} __ {[+syl];[-syl,+voi]}
+$ IDX17.7.3.1-112: h → ∅ / C_t
+h > ∅ / [-syl] __ t
+$ IDX17.7.3.1-113: ht → tː
+h t > tː
+$ IDX17.7.3.1-114: hw → ∅ / ! #_
+$   "! #_" (not word-initial) encoded as "@ __" (@ = not a word boundary in DiaSim), per Clayton Marr
+h w > ∅ / @ __
+$ IDX17.7.3.1-115 UNCONVERTED (feature not mapped: []): F[- voice] → ∅ / {s,f,x,h,t}_{p,t,k}
+$ IDX17.7.3.1-116: nː → ð / _{r,ʀ}
+nː > ð / __ {r;ʀ}
+$ IDX17.7.3.1-117 UNCONVERTED (contains '%'): woː wøː jæː Vː → wo wøje V[- long] / _%
+$ IDX17.7.3.1-118 UNCONVERTED (feature not mapped: []): NS[- voice] → S[- voice]ː
+$ IDX17.7.3.1-119 UNCONVERTED (optional element outside the environment): {t(ː),ɡː}k → kː
+$ IDX17.7.3.1-120: ts → sː / V_V
+t͡s > sː / [+syl] __ [+syl]
+$ IDX17.7.3.1-121 UNCONVERTED (class letter in output): uN yN iN VN → o øː eː Vː / _{s,f}
+$ IDX17.7.3.1-122 UNCONVERTED (unequal numbers of inputs and outputs): Sː → S[- long] / U[- stress]_
+$ IDX17.7.3.1-123: lθ nθ → lː nː
+{l θ;n θ} > {lː;nː}
+$ IDX17.7.3.1-124: p → f / _{t,k}
+p > f / __ {t;k}
+$ IDX17.7.3.1-125: t → θ / _{p,k}
+t > θ / __ {p;k}
+$ IDX17.7.3.1-126: k → x / _{p,t}
+k > x / __ {p;t}
+$ IDX17.7.3.1-127: m → f / _{n,ŋ}
+m > f / __ {n;ŋ}
+$ IDX17.7.3.1-128: n → θ / _{m,ŋ}
+n > θ / __ {m;ŋ}
+$ IDX17.7.3.1-129: ŋ → x / _{m,n}
+ŋ > x / __ {m;n}
+$ IDX17.7.3.1-130 UNCONVERTED (modifier without base: ː): s → ts / {l,n}ː_
+$ IDX17.7.3.1-131: ∅ → t / s_r
+∅ > t / s __ r
+$ IDX17.7.3.1-132: ɣ → ɡː / _j
+ɣ > ɡː / __ j
+$ IDX17.7.3.1-133: ʀ → r
+ʀ > r
+$ IDX17.7.3.1-134: w → v / #_
+w > v / # __
+$ IDX17.7.3.1-135 UNCONVERTED (unequal numbers of inputs and outputs): Sː → S[- long] / _{r}ː
+$ IDX17.7.3.1-136: ɡ → ∅ / #_n
+ɡ > ∅ / # __ n
+$ IDX17.7.3.1-137: r → ∅ / {p,t,k}_Vr
+r > ∅ / {p;t;k} __ [+syl] r
+$ IDX17.7.3.1-138: rː lː → r l / {p,t,k,f,s}_
+{rː;lː} > {r;l} / {p;t;k;f;s} __
+$ IDX17.7.3.1-139 UNCONVERTED (contains '!'): o {æ,e} → u i / ! in #U
+$ IDX17.7.3.1-140: o → u / V_
+o > u / [+syl] __
+$ IDX17.7.3.1-141: a → e / _i
+a > e / __ i
+$ IDX17.7.3.1-142: ɪʊ → yː
+ɪ ʊ > yː
+$ IDX17.7.3.1-143: ø øː → e æː
+{ø;øː} > {e;æː}
+$ IDX17.7.3.1-144 UNCONVERTED (optional element outside the environment): e(ː){B,i(ː)} → e(ː)u / {v,w}_
+$ IDX17.7.3.1-145 UNCONVERTED (optional element outside the environment): eː{Bː,i(ː)} → joː / _C[+ alveolar]#
+$ IDX17.7.3.1-146 UNCONVERTED (optional element outside the environment): eː{Bː,i(ː)} → juː
+$ IDX17.7.3.1-147 UNCONVERTED (modifier without base: ː): ∅ → j / {y,e}(ː)_a
+$ IDX17.7.3.1-148 UNCONVERTED (unequal numbers of inputs and outputs): N(ː) k k(ː) N(ː)ɡ ɡ(ː) ɣ → ɲc(ː) c(ː) ɲɟ(ː) ɟ(ː) ʝ / _{i,j}
+$ IDX17.7.3.1-149 UNCONVERTED (unknown character 'Ḱ'): j → ∅ / Ḱ_
+$ IDX17.7.3.1-150 UNCONVERTED (unknown character 'Ḱ'): a → e / _{i,j,Ḱ}
+$ IDX17.7.3.1-151 UNCONVERTED (unequal numbers of inputs and outputs): N(ː) k k(ː) N(ː)ɡ ɡ(ː) ɣ → ɲc(ː) c(ː) ɲɟ(ː) ɟ(ː) ɟ / _{i,j}
+$ IDX17.7.3.1-152: f θ → v ð / #_
+{f;θ} > {v;ð} / # __
+$ IDX17.7.3.1-153: f → v / _{p,t,k}
+f > v / __ {p;t;k}
+$ IDX17.7.3.1-154: j → ∅ / {c,ɟ}_
+j > ∅ / {c;ɟ} __
+$ IDX17.7.3.1-155: j → ∅ / _eː
+j > ∅ / __ eː
+$ IDX17.7.3.1-156: au → ɒ / j_
+a u > ɒ / j __
+$ IDX17.7.3.1-157 UNCONVERTED (unknown character 'Ḱ'): eː → e / Ḱ_
+$ IDX17.7.3.1-158: eː j → e ∅ / Cw_
+{eː;j} > {e;∅} / [-syl] w __
+$ IDX17.7.3.1-159: k → h / #_{v,n}
+k > h / # __ {v;n}
+
+~Old-Norse

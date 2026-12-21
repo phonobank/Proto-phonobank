@@ -1,0 +1,46 @@
+$= Proto-Omotic
+$ idx-6.1.1-North-Omotic-cfr.txt
+$ DiaSim minicascade: Proto-Omotic to North Omotic
+$ Extracted from: Index Diachronica, section 6.1.1 "Proto-Omotic to North Omotic" - https://chridd.nfshost.com/diachronica/all#North-Omotic
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 18 in the Index; 11 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.1.1-1: u o → i e
+{u;o} > {i;e}
+$ IDX6.1.1-2: e → i / #N_C
+e > i / # [+nas,-syl] __ [-syl]
+$ IDX6.1.1-3: e → i / #l_{P,C[+voiced]}
+e > i / # l __ {[+lab,-syl];[-syl,+voi]}
+$ IDX6.1.1-4: e → i / #b_
+e > i / # b __
+$ IDX6.1.1-5: e → i / p_r
+e > i / p __ r
+$ IDX6.1.1-6: e → i / #{s,ʃ,tsʼ}_{k(w),ʔ}
+$   k(w) written as [+back,-voi,-cont,-cg] (per Clayton Marr, Dec 2026)
+e > i / # {s;ʃ;t͡sʼ} __ {[+back,-voi,-cont,-cg];ʔ}
+$ IDX6.1.1-7: e o → i u / #C_P
+{e;o} > {i;u} / # [-syl] __ [+lab,-syl]
+$ IDX6.1.1-8: e o → i u / #(ʔ)_C
+{e;o} > {i;u} / # ( ʔ ) __ [-syl]
+$ IDX6.1.1-9: e o → i u / #{k(ʼ),x}_{t(ʼ),tsʼ}
+$   ejective mark defined (+cg) via -diacrit modifier-marks-reference.txt (README E14)
+$   k(ʼ), t(ʼ) expanded to {k;kʼ}, {t;tʼ}
+{e;o} > {i;u} / # {k;kʼ;x} __ {t;tʼ;t͡sʼ}
+$ IDX6.1.1-10 UNCONVERTED (contains '$'): e o → i u / #(ʔ)_C$
+$ IDX6.1.1-11: e o → i u / #P_{tsʼ,tʃʼ}
+{e;o} > {i;u} / # [+lab,-syl] __ {t͡sʼ;t͡ʃʼ}
+$ IDX6.1.1-12: a → o / #{z,dʒ}_P
+a > o / # {z;d͡ʒ} __ [+lab,-syl]
+$ IDX6.1.1-13 UNCONVERTED (optional element in output): e(ː) → i(ː) / #C[+sibilant]_{d,n,r}
+$ IDX6.1.1-14 UNCONVERTED (class letter in output): Cw → C
+$ IDX6.1.1-15 UNCONVERTED (class letter in output (feature removal not expressible)): Vː → V / #K[-voice]_C
+$ IDX6.1.1-16: u → uː / #S[+voice]_P[-voice]
+u > uː / # [-son,-cont,-delrel,+voi] __ [+lab,-syl,-voi]
+$ IDX6.1.1-17 UNCONVERTED (contains '$'): Vː → V / #C_C$ + $(V)C$ suffix
+$ IDX6.1.1-18 UNCONVERTED (feature not mapped: [+sibilant]): N → ∅ / V_{C[+sibilant],p}
+
+~North-Omotic

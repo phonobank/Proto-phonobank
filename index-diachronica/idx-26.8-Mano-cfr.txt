@@ -1,0 +1,26 @@
+$= Proto-Mande
+$ idx-26.8-Mano-cfr.txt
+$ DiaSim minicascade: Proto-Mande to Mano
+$ Extracted from: Index Diachronica, section 26.8 "Proto-Mande to Mano" - https://chridd.nfshost.com/diachronica/all#Mano
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. Mandekan: Bulletin semestriel d’études linguistiques 14/15:139 – 152
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 5 in the Index; 5 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: These changes only deal with consonants.
+$ IDX26.8-1: f → v
+f > v
+$ IDX26.8-2: tʼ kʼ → t k
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+{tʼ;kʼ} > {t;k}
+$ IDX26.8-3: d → l
+d > l
+$ IDX26.8-4: ŋ → ɲ
+ŋ > ɲ
+$ IDX26.8-5: kpʼ → ɡb
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+k pʼ > ɡ b
+
+~Mano

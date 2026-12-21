@@ -1,0 +1,29 @@
+$= Proto-Mande
+$ idx-26.13-Susu-cfr.txt
+$ DiaSim minicascade: Proto-Mande to Susu
+$ Extracted from: Index Diachronica, section 26.13 "Proto-Mande to Susu" - https://chridd.nfshost.com/diachronica/all#Susu
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Dwyer, David J. (1987/1988), “Towards Proto Mande Morphology”. Mandekan: Bulletin semestriel d’études linguistiques 14/15:139 – 152
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 7 in the Index; 7 converted to DiaSim rules; 0 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): NB: These changes only deal with consonants.
+$ IDX26.13-1: p → f
+p > f
+$ IDX26.13-2: tʼ → t
+$   ejective mark now defined (+cg) via -diacrit modifier-marks-reference.txt; rule re-tested and live (README E14)
+tʼ > t
+$ IDX26.13-3: l → d
+l > d
+$ IDX26.13-4: z → s
+z > s
+$ IDX26.13-5: w → x
+w > x
+$ IDX26.13-6: ŋ → j
+ŋ > j
+$ IDX26.13-7: kp ɡb → k b
+{k p;ɡ b} > {k;b}
+
+~Susu

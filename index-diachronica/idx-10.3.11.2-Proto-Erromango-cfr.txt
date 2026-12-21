@@ -1,0 +1,27 @@
+$= Proto-Southern Vanuatu
+$ idx-10.3.11.2-Proto-Erromango-cfr.txt
+$ DiaSim minicascade: Proto-Southern Vanuatu to Proto-Erromango
+$ Extracted from: Index Diachronica, section 10.3.11.2 "Proto-Southern Vanuatu to Proto-Erromango" - https://chridd.nfshost.com/diachronica/all#Proto-Erromango
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   thetha, from Lynch, John (2001), The Linguistic History of Southern Vanuatu
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 4 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX10.3.11.2-1: mʷ pʷ bʷ vʷ → m p b v
+{mʷ;pʷ;bʷ;vʷ} > {m;p;b;v}
+$ IDX10.3.11.2-2: v → p / #_
+v > p / # __
+$ IDX10.3.11.2-3 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): v → f / C[+ sibilant]%
+$ IDX10.3.11.2-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): v → f / %C[+ sibilant]
+$ IDX10.3.11.2-5 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): r → *L (some sort of lateral?) / occasionally
+$ IDX10.3.11.2-6: s {c,*j} → h s
+{s;c;j} > {h;s;s}
+$ IDX10.3.11.2-7: o → a
+o > a
+$ IDX10.3.11.2-8 UNCONVERTED (unequal numbers of inputs and outputs): u i → o e (sporadic)
+$ IDX10.3.11.2-9 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): a → i / _CV[+ high]
+$ NOTE (Index): “many word medial vowels lost”
+
+~Proto-Erromango

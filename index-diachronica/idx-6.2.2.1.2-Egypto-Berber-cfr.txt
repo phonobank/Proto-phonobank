@@ -1,0 +1,76 @@
+$= Proto-Boreafrasian
+$ idx-6.2.2.1.2-Egypto-Berber-cfr.txt
+$ DiaSim minicascade: Proto-Boreafrasian to Egypto-Berber
+$ Extracted from: Index Diachronica, section 6.2.2.1.2 "Proto-Boreafrasian to Egypto-Berber" - https://chridd.nfshost.com/diachronica/all#Egypto-Berber
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Mecislau, from Ehret, Christopher (1995), Reconstructing Proto-Afroasiatic (Proto-Afrasian): Vowels, Tone, Consonants, and Vocabulary (Voices from Asia)
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 34 in the Index; 26 converted to DiaSim rules; 8 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX6.2.2.1.2-1: ə → i
+ə > i
+$ IDX6.2.2.1.2-2: h → ħ / _Vz
+h > ħ / __ [+syl] z
+$ IDX6.2.2.1.2-3: l → ∅ / #{d,tʼ}_VC
+l > ∅ / # {d;tʼ} __ [+syl] [-syl]
+$ IDX6.2.2.1.2-4: ɬ → s / #_VC
+ɬ > s / # __ [+syl] [-syl]
+$ IDX6.2.2.1.2-5: {ʃ,ts,z} dz tʃ {tʼ,tʃʼ} dʒ → s z ts tsʼ dʒ
+{ʃ;t͡s;z;d͡z;t͡ʃ;tʼ;t͡ʃʼ;d͡ʒ} > {s;s;s;z;t͡s;t͡sʼ;t͡sʼ;d͡ʒ}
+$ IDX6.2.2.1.2-6: f → p / #_V{Z,C[-voice],r}
+f > p / # __ [+syl] {[+cont,-syl];[-syl,-voi];r}
+$ IDX6.2.2.1.2-7: pʼ → p
+pʼ > p
+$ IDX6.2.2.1.2-8: p → b / #dlV_
+p > b / # d l [+syl] __
+$ IDX6.2.2.1.2-9: xw → ɣw → ħ
+x w > ɣ w
+ɣ w > ħ
+$ IDX6.2.2.1.2-10: k → ɡ / _{w,j}
+k > ɡ / __ {w;j}
+$ IDX6.2.2.1.2-11 UNCONVERTED (contains '!'): CVʕ → ħʔ / ! C = ɡw
+$ IDX6.2.2.1.2-12: ɡwVq → ʕ
+ɡ w [+syl] q > ʕ
+$ IDX6.2.2.1.2-13: k(w) → tʃ / #_Vt
+{k w;k} > {t͡ʃ;t͡ʃ} / # __ [+syl] t
+$ IDX6.2.2.1.2-14: ɡ(w) → dʒ / #_Vd
+{ɡ w;ɡ} > {d͡ʒ;d͡ʒ} / # __ [+syl] d
+$ IDX6.2.2.1.2-15: xV → k / _h
+x [+syl] > k / __ h
+$ IDX6.2.2.1.2-16 UNCONVERTED (modifier without base: ʷ): Kʷ → K
+$ IDX6.2.2.1.2-17: q → ∅ / _i
+q > ∅ / __ i
+$ IDX6.2.2.1.2-18 UNCONVERTED (feature not mapped: [+dental]): q → i / #_V{Z,C[+dental]}
+$ IDX6.2.2.1.2-19: ʕ → i / #_VR
+ʕ > i / # __ [+syl] [+son,-syl]
+$ IDX6.2.2.1.2-20: qu → w / _{f,s} (sporadic)
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX6.2.2.1.2-20 UNCONVERTED (Index note limits where or how regularly the change applies): qu → w / _{f,s}
+$ IDX6.2.2.1.2-21: ʔ → ʕ / _V{n,r,ɡ}
+ʔ > ʕ / __ [+syl] {n;r;ɡ}
+$ IDX6.2.2.1.2-22: {h,ħ,q} → ʕ / C[+voice]_V
+{h;ħ;q} > {ʕ;ʕ;ʕ} / [-syl,+voi] __ [+syl]
+$ IDX6.2.2.1.2-23 UNCONVERTED (feature not mapped: [+dental]): q → ʔ / _C[+dental]
+$ IDX6.2.2.1.2-24: {h,ħ} → ʔ / KV_
+{h;ħ} > {ʔ;ʔ} / [+cons,+hi,+back,-syl] [+syl] __
+$ IDX6.2.2.1.2-25: q → ʔ / h_
+q > ʔ / h __
+$ IDX6.2.2.1.2-26: qh → ʕħ
+q h > ʕ ħ
+$ IDX6.2.2.1.2-27: ɣ → ʕ / ħ_
+ɣ > ʕ / ħ __
+$ IDX6.2.2.1.2-28: tlʼ → dl / #_Vħr
+t lʼ > d l / # __ [+syl] ħ r
+$ IDX6.2.2.1.2-29 UNCONVERTED (feature not mapped: [+palatal]): O[+lateral] → O[+palatal]
+$ IDX6.2.2.1.2-30: r → l / #_V(V)O[+labial]
+r > l / # __ [+syl] ( [+syl] ) [-son,+lab]
+$ IDX6.2.2.1.2-31 UNCONVERTED (contains '!'): r → ʔ / C_{t,w,j}# ! C = {ɡ,m,n,r,w,ʃ,x}
+$ IDX6.2.2.1.2-32 UNCONVERTED (contains '?'): l → j / #_iC ?
+$ IDX6.2.2.1.2-33: l → r / #nV_C
+l > r / # n [+syl] __ [-syl]
+$ IDX6.2.2.1.2-34: l → n
+l > n
+
+~Egypto-Berber

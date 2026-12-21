@@ -1,0 +1,32 @@
+$= Proto-Chibchan
+$ idx-23.1.1.1.4-Marocacero-cfr.txt
+$ DiaSim minicascade: Proto-Chibchan to Marocacero
+$ Extracted from: Index Diachronica, section 23.1.1.1.4 "Proto-Chibchan to Marocacero" - https://chridd.nfshost.com/diachronica/all#Marocacero
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wheeler, Alva (1972), “Proto-Chibchan”. In Matteson, Esther, ed., Comparative Studies in Amerindian Languages 93 – 108
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 9 in the Index; 5 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX23.1.1.1.4-1 UNCONVERTED (variable outcome {..} in output): s → {ts,ʃ} / _i
+$ IDX23.1.1.1.4-2 UNCONVERTED (variable outcome {..} in output): s → {s,ts}
+$ IDX23.1.1.1.4-3: d(V)j s(V)j → lʲ dʒ
+d [+syl] j > lʲ
+d j > lʲ
+s [+syl] j > d͡ʒ
+s j > d͡ʒ
+$ IDX23.1.1.1.4-4: d → l
+d > l
+$ IDX23.1.1.1.4-5: a → ∅ / _i
+a > ∅ / __ i
+$ IDX23.1.1.1.4-6: e → a
+e > a
+$ IDX23.1.1.1.4-7: i → ə / oC_
+i > ə / o [-syl] __
+$ IDX23.1.1.1.4-8: i → ∅ / C”V(C)_
+i > ∅ / [-syl] [+syl,+prim] ( [-syl] ) __
+$ IDX23.1.1.1.4-9: i → ∅ / _(C)”V
+i > ∅ / __ ( [-syl] ) [+syl,+prim]
+
+~Marocacero

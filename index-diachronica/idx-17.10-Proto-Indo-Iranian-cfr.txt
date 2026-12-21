@@ -1,0 +1,41 @@
+$= Proto-Indo-European
+$ idx-17.10-Proto-Indo-Iranian-cfr.txt
+$ DiaSim minicascade: Proto-Indo-European to Proto-Indo-Iranian
+$ Extracted from: Index Diachronica, section 17.10 "Proto-Indo-European to Proto-Indo-Iranian" - https://chridd.nfshost.com/diachronica/all#Proto-Indo-Iranian
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Tropylium, from Kobayashi, Masato (2004), Historical Phonology of Old Indo-Aryan Consonants
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 20 in the Index; 8 converted to DiaSim rules; 12 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.10-1: e → a / _{h2,h3}
+e > a / __ {χ;xʷ}
+$ IDX17.10-2: e → a / {h2,h3}_
+e > a / {χ;xʷ} __
+$ IDX17.10-3: p → b / _h3
+p > b / __ xʷ
+$ IDX17.10-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): H → ə / “syllabic”
+$ IDX17.10-5: ə → ∅ / #_
+ə > ∅ / # __
+$ IDX17.10-6 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): {h1,h3} → *H
+$ IDX17.10-7 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *H → ∅ / S_
+$ IDX17.10-8 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Kʷ → K
+$ IDX17.10-9 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): s → ʃ / {u,i,l,r,K,Ḱ}
+$ IDX17.10-10 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Ḱ → TŠ
+$ IDX17.10-11 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Bʱ1P2 → B1Bʱ2 / “includes s ʃ > zʱ ʒʱ”
+$ IDX17.10-12 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): BʱBʱ → BBʱ
+$ IDX17.10-13: ptʃ → pʃ
+p t͡ʃ > p ʃ
+$ IDX17.10-14 UNCONVERTED (contains '.'): ttʃ ddʒʱ → t.ʃ d.ʒʱ
+$ IDX17.10-15: t → ∅ / _ʃt
+t > ∅ / __ ʃ t
+$ IDX17.10-16: d → ∅ / _ʒdʱ
+d > ∅ / __ ʒ dʱ
+$ IDX17.10-17: tʃʃ → ʃː
+t͡ʃ ʃ > ʃː
+$ IDX17.10-18 UNCONVERTED (environment without exactly one _): k ɡ ɡʱ → c ɟ ɟʱ / _e,i,j
+$ IDX17.10-19 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): o → aː / _CV, “does not affect o2 < eh3”
+$ IDX17.10-20 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): {e,o,o2,N̊} → a
+
+~Proto-Indo-Iranian

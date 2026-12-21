@@ -1,0 +1,50 @@
+$= Proto-Turkic
+$ idx-8.5.1-Proto-Kypchak-cfr.txt
+$ DiaSim minicascade: Proto-Turkic to Proto-Kypchak
+$ Extracted from: Index Diachronica, section 8.5.1 "Proto-Turkic to Proto-Kypchak" - https://chridd.nfshost.com/diachronica/all#Proto-Kypchak
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Firespeaker.org wiki contributors (2014), “Turkic sound changes”. <http://wiki.firespeaker.org/Turkic_sound_changes>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 24 in the Index; 11 converted to DiaSim rules; 13 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX8.5.1-1 UNCONVERTED (unequal numbers of inputs and outputs): V[- long] → ∅ (shared with Old Turkic)
+$ IDX8.5.1-2 UNCONVERTED (unequal numbers of inputs and outputs): h → ∅ (shared with Old Turkic)
+$ IDX8.5.1-3: nʲ → j
+nʲ > j
+$ IDX8.5.1-4 UNCONVERTED (contains '…'): b…n → m…n
+$ IDX8.5.1-5: d ɣ → t x / _#
+{d;ɣ} > {t;x} / __ #
+$ IDX8.5.1-6 UNCONVERTED (contains '”'): d → t / #_ (“kind of”, something about evidence from borrowings)
+$ IDX8.5.1-7 UNCONVERTED (unequal numbers of inputs and outputs): V → V[- round] / U_
+$ IDX8.5.1-8: b → v / V_
+b > v / [+syl] __
+$ IDX8.5.1-9: v → w
+v > w
+$ IDX8.5.1-10 UNCONVERTED (not exactly one arrow (chain or prose)): ɡm rɡ → mɡ ɡr (this second one is listed as → rɡ but it might be a typo)
+$ IDX8.5.1-11 UNCONVERTED (unequal numbers of inputs and outputs): rd → dr (possibly sporadic and/or confined to Kazakh)
+$ IDX8.5.1-12: ɣ → w / {a,u,i,o}_
+ɣ > w / {a;u;i;o} __
+$ IDX8.5.1-13 UNCONVERTED (braces inside a list item): {e,æ}b ub → ew uw
+$ IDX8.5.1-14: {d,ɡ} → j / ø_
+{d;ɡ} > {j;j} / ø __
+$ IDX8.5.1-15: d → ð → j / V_
+d > ð / [+syl] __
+ð > j / [+syl] __
+$ IDX8.5.1-16: ɡ → w / V_
+ɡ > w / [+syl] __
+$ IDX8.5.1-17 UNCONVERTED (not exactly one arrow (chain or prose)): ew (→ øj) → yj
+$ IDX8.5.1-18: æ → e
+æ > e
+$ IDX8.5.1-19: s → tʃ / _Vtʃ
+s > t͡ʃ / __ [+syl] t͡ʃ
+$ IDX8.5.1-20: s → ç / _Vç
+s > ç / __ [+syl] ç
+$ IDX8.5.1-21 UNCONVERTED (contains '!'): a → æ / ! _B
+$ IDX8.5.1-22: f → w / _V
+f > w / __ [+syl]
+$ IDX8.5.1-23 UNCONVERTED (environment without exactly one _): f → p / else
+$ IDX8.5.1-24 UNCONVERTED (contains '+'/'-' outside feature brackets): ŋ → ɡ / syllable-final
+
+~Proto-Kypchak

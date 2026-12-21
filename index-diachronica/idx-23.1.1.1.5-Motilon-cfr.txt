@@ -1,0 +1,47 @@
+$= Proto-Chibchan
+$ idx-23.1.1.1.5-Motilon-cfr.txt
+$ DiaSim minicascade: Proto-Chibchan to Motilón
+$ Extracted from: Index Diachronica, section 23.1.1.1.5 "Proto-Chibchan to Motilón" - https://chridd.nfshost.com/diachronica/all#Motilón
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Wheeler, Alva (1972), “Proto-Chibchan”. In Matteson, Esther, ed., Comparative Studies in Amerindian Languages 93 – 108
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 18 in the Index; 13 converted to DiaSim rules; 5 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX23.1.1.1.5-1: ɡ → ∅
+ɡ > ∅
+$ IDX23.1.1.1.5-2 UNCONVERTED (contains '~'): s → {s,x,tʃ~ʃ}
+$ IDX23.1.1.1.5-3 UNCONVERTED (variable outcome {..} in output): s → {ʃ,tʃ} / _i
+$ IDX23.1.1.1.5-4: s → x / i_
+s > x / i __
+$ IDX23.1.1.1.5-5: h → ∅
+h > ∅
+$ IDX23.1.1.1.5-6: {w,m} → b
+{w;m} > {b;b}
+$ IDX23.1.1.1.5-7: s(V)d → dʲ
+s [+syl] d > dʲ
+s d > dʲ
+$ IDX23.1.1.1.5-8: d → ∅ / V_s
+d > ∅ / [+syl] __ s
+$ IDX23.1.1.1.5-9: e → a
+e > a
+$ IDX23.1.1.1.5-10 UNCONVERTED (contains ';'): i → ∅ / a_ (usually; sometimes the diphthong is retained or → aj)
+$ IDX23.1.1.1.5-11: a → i / iC_
+a > i / i [-syl] __
+$ IDX23.1.1.1.5-12: u → ∅ / a_
+u > ∅ / a __
+$ IDX23.1.1.1.5-13: u → ∅ / _a
+u > ∅ / __ a
+$ IDX23.1.1.1.5-14: {ue,aja} → ə
+{u e;a j a} > {ə;ə}
+$ IDX23.1.1.1.5-15: {u,i} → ∅ / C”V(C)_
+{u;i} > {∅;∅} / [-syl] [+syl,+prim] ( [-syl] ) __
+$ IDX23.1.1.1.5-16: i → ∅ / _(C)”V
+i > ∅ / __ ( [-syl] ) [+syl,+prim]
+$ IDX23.1.1.1.5-17: e → u / uC_
+e > u / u [-syl] __
+$ IDX23.1.1.1.5-18: e → ∅ / u_C
+e > ∅ / u __ [-syl]
+
+~Motilon

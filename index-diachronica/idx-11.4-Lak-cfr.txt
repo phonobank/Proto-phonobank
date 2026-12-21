@@ -1,0 +1,22 @@
+$= Proto-Northeast Caucasian
+$ idx-11.4-Lak-cfr.txt
+$ DiaSim minicascade: Proto-Northeast Caucasian to Lak
+$ Extracted from: Index Diachronica, section 11.4 "Proto-Northeast Caucasian to Lak" - https://chridd.nfshost.com/diachronica/all#Lak
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from User:Petusek (2010), “User:Petusek/Drafts/Northeast Caucasian”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=User:Petusek/Drafts/Northeast_Caucasian&oldid=351133322>, apparently citing Nichols, Johanna (2003), “The Nakh-Daghestanian Consonant Correspondences”, in Tuite, Kevin, and Dee Ann Holisky, Current Trends in Caucasian, East European, and Inner Asian Linguistics: Papers in Honor of Howard I. Aronson 207 – 251
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 8 in the Index; 1 converted to DiaSim rules; 7 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX11.4-1 UNCONVERTED (contains '”'): b d → {pː,b} {tː,d} (but *b is “[p]rone to change to *m”)
+$ IDX11.4-2 UNCONVERTED (variable outcome {..} in output): {tsː,stː} dz st → sː {tsː,z} ts
+$ IDX11.4-3 UNCONVERTED (variable outcome {..} in output): tʃ tʃː dʒ → {ts,tʃ} {tsʼ,tʃʼ} tʃ(ː)ʼ
+$ IDX11.4-4 UNCONVERTED (variable outcome {..} in output): tɬ tɬː tɬ(ː)ʼ dɮ → xʲ xː kʼ {kː,l}
+$ IDX11.4-5: ɡ → kː
+ɡ > kː
+$ IDX11.4-6 UNCONVERTED (variable outcome {..} in output): qʼ qʼː ɡ → {qʼ,j} qʼ {qː,ɣ}
+$ IDX11.4-7 UNCONVERTED (variable outcome {..} in output): ʃ ɬ ɬː → s {xʲ,ʃ} xː
+$ IDX11.4-8 UNCONVERTED (variable outcome {..} in output): m l → {m,n} {l,∅}
+
+~Lak

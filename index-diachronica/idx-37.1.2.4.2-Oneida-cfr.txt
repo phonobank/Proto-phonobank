@@ -1,0 +1,59 @@
+$= Proto-Mohawk-Oneida
+$ idx-37.1.2.4.2-Oneida-cfr.txt
+$ DiaSim minicascade: Proto-Mohawk-Oneida to Oneida
+$ Extracted from: Index Diachronica, section 37.1.2.4.2 "Proto-Mohawk-Oneida to Oneida" - https://chridd.nfshost.com/diachronica/all#Oneida
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 31 in the Index; 11 converted to DiaSim rules; 20 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2.4.2-1 UNCONVERTED (feature not mapped: [-fallin]): ”Vː[-falling tone]CV → Vː”CV
+$ IDX37.1.2.4.2-2: ”V → ”Vː / _ʔ
+[+syl,+prim] > [+long] / __ ʔ
+$ IDX37.1.2.4.2-3: ʔ → ∅ / ”Vː_
+ʔ > ∅ / [+syl,+long,+prim] __
+$ IDX37.1.2.4.2-4 UNCONVERTED (modifier without base: ʷ): ∅ → i / {V,t}n_k(ʷ)V
+$ IDX37.1.2.4.2-5: ths → tsh
+t h s > t͡s h
+$ IDX37.1.2.4.2-6: hs → sh / _{n,w}
+h s > s h / __ {n;w}
+$ IDX37.1.2.4.2-7: h → ∅ / _Ch
+h > ∅ / __ [-syl] h
+$ IDX37.1.2.4.2-8: h → ∅ / k_{s,ts}
+h > ∅ / k __ {s;t͡s}
+$ IDX37.1.2.4.2-9: h → ∅ / _{sk,st}
+h > ∅ / __ {s k;s t}
+$ IDX37.1.2.4.2-10: h → ∅ / {st,tst}_
+h > ∅ / {s t;t͡s t} __
+$ IDX37.1.2.4.2-11 UNCONVERTED (contains '“'): h → ∅ / ts_r ! “in pre-pausal forms, see also below”
+$ IDX37.1.2.4.2-12 UNCONVERTED (contains '“'): {h,ʔ} → ∅ / _R “in post-tonic syllables”
+$ IDX37.1.2.4.2-13 UNCONVERTED (contains '“'): ʔ → h / _C “in post-tonic syllables”
+$ IDX37.1.2.4.2-14: r → l
+r > l
+$ IDX37.1.2.4.2-15 UNCONVERTED (unequal numbers of inputs and outputs): ”Vː[+falling tone] → ”V[-long -falling tone]
+$ IDX37.1.2.4.2-16 UNCONVERTED (contains '”'): Vː → V[-long] _”C(C)(C)V (“this change happens only in the Ontario dialect”)
+$ NOTE (Index): “In addition, a number of sound changes have applied to words only in the pre-pausal position. Most of these changes are characterized by the devoicing of one or more segments at the end of a word”
+$ IDX37.1.2.4.2-17 UNCONVERTED (class letter H has no fixed definition): — ∅ → e / C_{n,l}V(H)#
+$ IDX37.1.2.4.2-18 UNCONVERTED (class letter H has no fixed definition): — ∅ → o / C_wV(H)#
+$ IDX37.1.2.4.2-19 UNCONVERTED (class letter H has no fixed definition): — ∅ → i / C_jV(H)#
+$ IDX37.1.2.4.2-20 UNCONVERTED (feature not mapped: [+fallin]): — Vː[+falling tone]C(C)V(H) → V̊ː[+falling tone]C̊(C̊)V̊(H̊) / _#
+$ IDX37.1.2.4.2-21 UNCONVERTED (feature not mapped: [+fallin]): — CVː[+falling tone] → C̊V̊ː[+falling tone] / _#
+$ IDX37.1.2.4.2-22 UNCONVERTED (modifier without base: ̊): — CVʔ → C̊V̊ʔ̊ / _#
+$ IDX37.1.2.4.2-23 UNCONVERTED (modifier without base: ̊): — V[-long] → V̊ / R_#
+$ IDX37.1.2.4.2-24 UNCONVERTED (modifier without base: ̊): — OV[-long] → O̊V̊ / _#
+$ IDX37.1.2.4.2-25 UNCONVERTED (class letter H has no fixed definition): — jV → ∅ / Ci_(H)#
+$ IDX37.1.2.4.2-26: — ʔ → h / _C#  [— in the Index: belongs with the preceding note]
+ʔ > h / __ [-syl] #
+$ IDX37.1.2.4.2-27 UNCONVERTED (modifier without base: ̊): — R → R̊ / _#
+$ NOTE (Index): “Allophonic changes:”
+$ IDX37.1.2.4.2-28: ts → tʃ / _{(h)i,(h)j}
+t͡s > t͡ʃ / __ {( h ) i;( h ) j}
+$ IDX37.1.2.4.2-29 UNCONVERTED (optional element in output): t tʃ k(ʷ) → d dʒ ɡ(ʷ) / _{V,R}
+$ IDX37.1.2.4.2-30: s → ʃ / _(h)j
+s > ʃ / __ ( h ) j
+$ IDX37.1.2.4.2-31: s → z / {#,V}_{V,R}
+s > z / {#;[+syl]} __ {[+syl];[+son,-syl]}
+
+~Oneida

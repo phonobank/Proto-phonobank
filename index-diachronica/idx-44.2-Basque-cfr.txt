@@ -1,0 +1,153 @@
+$= Proto-Basque
+$ idx-44.2-Basque-cfr.txt
+$ DiaSim minicascade: Proto-Basque to Basque
+$ Extracted from: Index Diachronica, section 44.2 "Proto-Basque to Basque" - https://chridd.nfshost.com/diachronica/all#Basque
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Egurtzegi, Ander (2013), ”Phonetics and Phonology”, in Basque and Proto-Basque. <https://www.academia.edu/3570162/2013a_-_Basque_and_Proto-Basque_Phonetics_and_Phonology>; Owstrowski, Manfred, “History of the Basque Language” <http://hisp462.tamu.edu/Classes/603/Lects/BasqueHist.pdf>; Wikipedia contributors (2014), “Proto-Basque language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Proto-Basque_language&oldid=605488703>; Wikipedia contributors (2014), “Aquitanian langauge”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Aquitanian_language&oldid=609638407>; Wikipedia contributors (2014), “Basque language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Basque_language&oldid=610796497>; Wikipedia contributors (2014), “Iberian language”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Iberian_language&oldid=601317949>; Wikipedia contributors (2014), “Basque dialects”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Basque_dialects&oldid=595514648>; Wikipedia contributors (2014), “Biscayan dialect”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Biscayan_dialect&oldid=613190357>; Wikipedia contributors (2014), “Gipuzkoan dialect”. Wikipedia, the Free Encyclopedia. <https://en.wikipedia.org/w/index.php?title=Gipuzkoan_dialect&oldid=606871281>; Wikipedia contributors (2014), “Vasconic languages”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Vasconic_languages&oldid=607530415>; Wikipedia contributors (2014), “Navarro-Lapurdian dialect”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Navarro-Lapurdian_dialect&oldid=601150726>; and Campbell, Lyle, “Language Isolates and Their History, or, What’s Weird, Anyway?”. <http://www2.hawaii.edu/~lylecamp/CAMPBELL%20BLS%20isolates.pdf>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 104 in the Index; 12 converted to DiaSim rules; 92 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ NOTE (Index): Pre-Proto-Basque may have had some stuff involving reduplication that ended up dropping the first consonant
+$ NOTE (Index): fortis → aspirated / “in a prominent position” (i.e., word-initially?)
+$ NOTE (Index): fortis → [- voice] / else
+$ NOTE (Index): lenis → devoiced / “in a prominent word-initial position”
+$ NOTE (Index): lenis → voiced fricative (→ approximant, at least by the 12th Century?) / unstressed
+$ NOTE (Index): lenis (voiced) → fricative / {l,r,s̺,s̻,V}_{l,r,s̺,s̻,V}
+$ NOTE (Index): — At least one reconstruction seems to indicate *s and *ś, which may have been an affricate and /s/. Pretty reliably, *-s tends to turn into -ts̺, and *-ś → -ts̻, probably after the below-mentioned affrication. Beyond that, it’s messy. *-tso seems to have become -tʃo/-tʃu, though.
+$ IDX44.2-1 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Sʰ → F → h (→ ∅) / #_
+$ IDX44.2-2 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): S → S[+ voiced] / #_
+$ NOTE (Index): “[T]wo similar vocalic segments” usually contract, though some dialects (especially Biscayan) seem not to exhibit this
+$ IDX44.2-3 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Vn → Ṽ / _# (seems to have been reverted in most dialects, except for Souletin)
+$ IDX44.2-4 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Vn → Ṽ / _V (?)
+$ IDX44.2-5 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): V → Ṽ / _N (Souletin, perhaps in other dialects?)
+$ IDX44.2-6: d → l / #_ (except verbs)
+$   NOTE in the Index line, removed from the rule: (except verbs)
+$ IDX44.2-6 UNCONVERTED (Index note limits where or how regularly the change applies): d → l / #_
+$ IDX44.2-7 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): n →m / u_V
+$ IDX44.2-8 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): n → ɲ / {i,ɪ}_V
+$ IDX44.2-9 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): n → h̃ / V_V
+$ IDX44.2-10: nb → mː → m
+n b > mː
+mː > m
+$ IDX44.2-11 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): N → [+ same POA] / _C
+$ IDX44.2-12 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): b → m / _VN
+$ IDX44.2-13: {ɾ,r} → ∅ / #_
+{ɾ;r} > {∅;∅} / # __
+$ IDX44.2-14 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): l → ɾ / V_V
+$ IDX44.2-15 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ɾ → r / _C
+$ IDX44.2-16: r → ɾ / _#
+r > ɾ / __ #
+$ IDX44.2-17 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): C → ∅ / r_
+$ IDX44.2-18 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Cr → Cɾ → CVɾ (perhaps not a sound change per se, just a historical tendency)
+$ IDX44.2-19 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ɾ → ∅ / V_V (Souletin)
+$ IDX44.2-20 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): *L (fortis) → l (or *lh → lː, which then lost gemination?)
+$ IDX44.2-21 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ð → some sort of tap distinct from ɾ (Biscayan, Guipuscoan, High Navarrese)
+$ IDX44.2-22 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): b → ∅ / #_B (a few exceptions, mostly before _u)
+$ IDX44.2-23 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): F[+ voiced] → ∅ / V_V (sometimes, usually involving “compound surnames”?)
+$ IDX44.2-24 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): S[+ voice] → S[- voice] / F[+ sibilant]_
+$ IDX44.2-25 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Ṽ → Vɲ / _V (not Souletin)
+$ IDX44.2-26 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): Ṽ → Vn or a diphthong (not Souletin)
+$ IDX44.2-27 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): h̃ → h (not Souletin)
+$ IDX44.2-28 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): u ũ → y ỹ / _r(p(ʰ),β,k(ʰ),ɣ,l,s̺,s̻,ʃ,h) (Souletin)
+$ IDX44.2-29 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): u ũ → y ỹ / _{s̻,ts̺,ts̻} (but not _s̺) (Souletin)
+$ IDX44.2-30 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): õ → ũ (Souletin)
+$ IDX44.2-31: ∅ → a / #_{ra,ro} (sporadic)
+$   NOTE in the Index line, removed from the rule: (sporadic)
+$ IDX44.2-31 UNCONVERTED (Index note limits where or how regularly the change applies): ∅ → a / #_{ra,ro}
+$ IDX44.2-32: ∅ → e / #_r
+∅ > e / # __ r
+$ IDX44.2-33 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ∅ → e / #_{s̺,s̻}C
+$ IDX44.2-34 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): i → u / _(C…)u (Roncalese)
+$ IDX44.2-35 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): i → y / _(C…)y (Souletin)
+$ IDX44.2-36 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): e → o / _(C…)o (eastern dialects, Bermeo Biscayan)
+$ IDX44.2-37 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): e → o / o(C…)_ (eastern dialects)
+$ IDX44.2-38 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): a o e → ɛ u i / {i,u}(C…)_ (this [ɛ] is tentatively marked as such; Egurtzegi transcribes it as /e/ but says it’s not as close as /e/)
+$ IDX44.2-39 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): o → u / _n{C,#} (Souletin; some raising occurred elsewhere)
+$ IDX44.2-40 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): a → e / _$a (Biscayan, Alavese, some Guipuscoan)
+$ IDX44.2-41 UNCONVERTED (contains '$'): o e → u i / _$a (raising of *o is less common)
+$ IDX44.2-42 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): e → i / _{n,C[+ sibilant]} (sporadic)
+$ IDX44.2-43 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): e → a / {V,C}_r (“mainly in the western dialects”)
+$ IDX44.2-44 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): u i → o e / _r{C,#}
+$ NOTE (Index): “[S]ome variations between /a/ and /e/ or /e/ and /i/” / _l{C,#}
+$ IDX44.2-45 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ∅ → j / V_{N,s̺,s̻}S
+$ IDX44.2-46 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ∅ → j / u_V (eastern dialects)
+$ IDX44.2-47: {w,y} → ∅ / _ja
+{w;y} > {∅;∅} / __ j a
+$ IDX44.2-48 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ∅ → m / o$_V (Orozko Biscayan)
+$ IDX44.2-49 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ∅ → V / Vk_# (Zeberio Biscayan)
+$ IDX44.2-50 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): e → ∅ / #_ (Navarrese, rare)
+$ IDX44.2-51 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): e → j / #_V (at least a few times?)
+$ IDX44.2-52 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): a → ∅ / _V
+$ IDX44.2-53 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): V → ∅ / Vj_
+$ IDX44.2-54 UNCONVERTED (unequal numbers of inputs and outputs): h → ∅ (western dialects)
+$ IDX44.2-55: {w,β}h → f
+{w h;β h} > {f;f}
+$ NOTE (Index): *h may have metathesized given that it’s only found in the first two syllables of proto-forms
+$ IDX44.2-56 UNCONVERTED (contains '”'): h…h → ∅…h (“affect[s] both the oral /h/ and the nasalized aspiration”)
+$ IDX44.2-57 UNCONVERTED (contains '+'/'-' outside feature brackets): *-ɾ → -h stuff in compounds
+$ IDX44.2-58 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): l n →ʎ ɲ / E_
+$ IDX44.2-59: {ɾ,r} → ʎ / {i,j}_ (eastern dialects)
+$   NOTE in the Index line, removed from the rule: (eastern dialects)
+$ IDX44.2-59 UNCONVERTED (Index note limits where or how regularly the change applies): {ɾ,r} → ʎ / {i,j}_
+$ IDX44.2-60 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): s̻ ts̻ → ʃ tʃ / {E,j}_ (mostly Biscayan)
+$ IDX44.2-61 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): t → c / {E,j}_ (“some areas”)
+$ IDX44.2-62 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): t → tʃ / {E,j}_ (partially spread amongst Biscayan and Guipuscoan)
+$ IDX44.2-63 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): d ð → ɟ ʝ / {E,j}_ ? (“some dialects”)
+$ IDX44.2-64 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): d ð → ɟ ʝ / {ʎ,ɲ}_ (Guipuscoan, High Navarrese)
+$ IDX44.2-65 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): {ɡ,ɣ} → {ɟ,ʝ} / {E,j}_
+$ IDX44.2-66 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ɡ → dʒ / {E,j}_ (“in some Biscayan areas”)
+$ IDX44.2-67 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): j → ʝ → j (northern High Navarrese, most Labourd, some Biscayan)
+$ IDX44.2-68 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): j → ʝ → ʒ (Souletin, sporadic in northwestern Biscayan)
+$ IDX44.2-69 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): j → ʝ (some Biscayan and Navarrese)
+$ IDX44.2-70 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): j → ʝ → ɟ (typical of Low Navarrese)
+$ IDX44.2-71 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): j → ʝ → ʒ → dʒ (northwestern Biscayan)
+$ IDX44.2-72 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): j → ʝ → ʒ → ʃ (Aescoan, Salazarese, Roncalese, most southern High Navarrese)
+$ IDX44.2-73 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): j → ʝ → ʒ → ʃ → x (Guipuscoan, northwestern High Navarrese, eastern Biscayan)
+$ IDX44.2-74 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): j → χ (probably through intermediates like above, Wikipedia doesn’t go into particulars of how and where)
+$ IDX44.2-75 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): ʎ ɲ → jl jn (“common in Low Navarrese, Labourdin, and is even regular in the High Navarrese of Sakana”)
+$ NOTE (Index): Vowel syncope:
+$ IDX44.2-76 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — V → ∅ / S_{ɾ,l} (more common in Roncalese and Salazarese, but also in Navarrese and Aescoan?)
+$ IDX44.2-77 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — V → ∅ / C[+ sibilant]_ɾ (Roncalese and Salazarese)
+$ IDX44.2-78 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): — V → ∅ / {O,ɾ,r}_O (Roncalese, Salazarese, Navarrese, Aescoan)
+$ IDX44.2-79 UNCONVERTED (feature bracket on a specific phone): n[+ fortis] → n
+$ NOTE (Index): Something about final devoicing of stops and initial stops losing voicing as a result of vowel deletion
+$ IDX44.2-80 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): e → ∅ / #Ur_
+$ IDX44.2-81 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): a → ∅ / V_# (Guipuscoan; happens because of reanalysis of the definite article)
+$ IDX44.2-82 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): V → ∅ / _#, in trisyllables
+$ IDX44.2-83 UNCONVERTED (environment without exactly one _): i → ∅ / _#, in disyllables
+$ IDX44.2-84 UNCONVERTED (environment without exactly one _): u {o,e} → ∅ a / _#, in disyllables (eastern dialects)
+$ NOTE (Index): “-a or -e from the definite article” is dropped Markina Biscayan and Getxo Biscayan Some vowel metathesis only when vowels are matched in height
+$ IDX44.2-85 UNCONVERTED (more than one slash): hu hi → ʊ ɪ / {o,e}_ (also happened with /a/ sometimes, but usually such sequences just dropped one vowel)
+$ NOTE (Index): Something about diphthongs occurring where intervocalic /n/ was lost
+$ IDX44.2-86 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): VɪC → VCʲ
+$ NOTE (Index): Glide dissimilation if the homorganic vowel was in the following syllable, but usually the glide just deleted
+$ IDX44.2-87 UNCONVERTED (not exactly one arrow (chain or prose)): aɪ → eɪ → e (rare)
+$ IDX44.2-88 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): aʊ → aɪ / !_{ɾ,r,s̺,s̻} (Souletin, Roncalese)
+$ IDX44.2-89 UNCONVERTED (variable outcome {..} in output): eʊ → {e,eɡu}
+$ IDX44.2-90: eɪ → e / #_
+e ɪ > e / # __
+$ IDX44.2-91 UNCONVERTED (unequal numbers of inputs and outputs): oɪ → uɪ (rare)
+$ IDX44.2-92 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): eð (→ e ?) → j / #_V
+$ IDX44.2-93: e → j / #_a
+e > j / # __ a
+$ IDX44.2-94: e → ∅ / #_e
+e > ∅ / # __ e
+$ IDX44.2-95 UNCONVERTED (contains '“'): ʊa → o “especially after a velar stop”
+$ IDX44.2-96: ʊe → e
+ʊ e > e
+$ IDX44.2-97 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): C[- voice] → C[+ voice] / {l,N}_ (not Roncalese or Souletin)
+$ NOTE (Index): Some speakers (Labourd and Low Navarrese?) have ʀ for r, and a few have ɢ̆ for ɾ l gets a velar(ized?) articulation in Souletin (possibly only in the coda?) Souletin preserves something involving historical aspiration in pretonic position, apparently Souletin keeps initial ʃ- and tʃ- distinct; Labourdin only has ʃ-, and the rest apparently only have tʃ-?
+$ IDX44.2-98 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): C[+ sibilant] → C[+ affricate] / _#
+$ IDX44.2-99 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): s̻ ts̺ → s̺ ts̻ (Biscayan, partially in Guipuscoan, Donostia, San Sebastián, though these latter two may be varieties of Guipuscoan)
+$ IDX44.2-100 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): s̻ → s̺ / _{C,#} (sometimes)
+$ NOTE (Index): From the Wikipedia article on Biscayan: “Convergence of sibilants: z, x and s > x, s and tz, tx and ts > tz.” I’m not sure what this means. 〈s z〉 are apparently s̻ s̺, and 〈x〉 is ʃ.
+$ IDX44.2-101 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): its̺ → tʃ / _# (Biscayan)
+$ IDX44.2-102 UNCONVERTED (optional element in output): oa ea → u(e) i(e) / _#
+$ NOTE (Index): Beterri Guipuscoan has VjV# where Biscayan has VɲV# and regular Basque has VV#
+$ IDX44.2-103 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): s̺ → tʃ / #_ (Guipuscoan)
+$ IDX44.2-104 UNCONVERTED (capital letter in a list that uses starred capitals as proto-phonemes (e.g. *D, *R) - not a class): s̺ → ʃ̺ “for most French Basque speakers (Trask 1997:84), due to French influence” according to Campbell
+$ NOTE (Index): Accentual changes: — Navarrese and Labourdin seem to have gotten rid of phonemic accent; High Navarrese typically stresses the penult, while Low Navarrese and Labourdin are claimed to lack stress on the word level. — Guipuscona, southeastern Biscayan, and western varieties of Navarrese stress the second syllable (unless it is a disyllable, in which case the first syllable gets the accent, though a few varieties don’t do this). — North Biscayan does something with roots and affixes marked for prosody; ”[m]ost native roots and almost all singular affixes are unaccented”; loans, ”compounds and plural affixes” tend to be accented. Stress is typically assigned to the syllable immediately before the accent, but a few areas accent the penult or the antepenult. — Souletin does its own thing with accent. Stress usually falls on the penult, but contractions can mess with this (one of the examples given in the paper is “alhába ‘daughter’ + abs. sg. -a > alhabá ‘the daughter”’). Something similar is posited for “older… Salazarese”. Roncalese was much the same, but the stress was stem-oriented as opposed to word-oriented unless contraction occurred, and there’s some stuff about proparoxytones that Souletin didn’t have.
+
+~Basque

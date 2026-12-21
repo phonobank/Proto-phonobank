@@ -1,0 +1,55 @@
+$= Proto-Mohawk-Oneida
+$ idx-37.1.2.4.1-Mohawk-cfr.txt
+$ DiaSim minicascade: Proto-Mohawk-Oneida to Mohawk
+$ Extracted from: Index Diachronica, section 37.1.2.4.1 "Proto-Mohawk-Oneida to Mohawk" - https://chridd.nfshost.com/diachronica/all#Mohawk
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   cedh audmanh, from Julian, Charles (2010), “A History of the Iroquoian Languages”, University of Manitoba, Winnipeg
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 22 in the Index; 18 converted to DiaSim rules; 4 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX37.1.2.4.1-1 UNCONVERTED (index digit): V0 → ∅ / ”VC(C)(C)V0ʔ_C(C)(C)#
+$ IDX37.1.2.4.1-2: ∅ → e / {tsh,s,n}_r
+∅ > e / {t͡s h;s;n} __ r
+$ IDX37.1.2.4.1-3: w → ∅ / _jh
+w > ∅ / __ j h
+$ IDX37.1.2.4.1-4: h → ∅ / w_j
+h > ∅ / w __ j
+$ IDX37.1.2.4.1-5: jh → hj
+j h > h j
+$ IDX37.1.2.4.1-6: ∅ → e / w_j
+∅ > e / w __ j
+$ IDX37.1.2.4.1-7 UNCONVERTED (modifier without base: ʷ): ∅ → e / n_k(ʷ)
+$ IDX37.1.2.4.1-8: ∅ → e / {t,k}_{r,n}
+∅ > e / {t;k} __ {r;n}
+$ IDX37.1.2.4.1-9: ∅ → e / {#,V}s_n
+∅ > e / {#;[+syl]} s __ n
+$ IDX37.1.2.4.1-10: ∅ → e / t_w
+∅ > e / t __ w
+$ IDX37.1.2.4.1-11: ∅ → e / {#,V}s_w
+∅ > e / {#;[+syl]} s __ w
+$ NOTE (Index): “Dialectal changes include:”
+$ IDX37.1.2.4.1-12: — r → l  [— in the Index: belongs with the preceding note]
+r > l
+$ IDX37.1.2.4.1-13: — t → k / _j  [— in the Index: belongs with the preceding note]
+t > k / __ j
+$ IDX37.1.2.4.1-14: — k → t / _j  [— in the Index: belongs with the preceding note]
+k > t / __ j
+$ IDX37.1.2.4.1-15: — wə̃ → ũ / {h,s}_  [— in the Index: belongs with the preceding note]
+w ə̃ > ũ / {h;s} __
+$ IDX37.1.2.4.1-16: — j → ∅ / ts_  [— in the Index: belongs with the preceding note]
+j > ∅ / t͡s __
+$ IDX37.1.2.4.1-17: — t → tʃ / _(h)j  [— in the Index: belongs with the preceding note]
+t > t͡ʃ / __ ( h ) j
+$ IDX37.1.2.4.1-18: — wh → f  [— in the Index: belongs with the preceding note]
+w h > f
+$ NOTE (Index): “Allophonic changes:”
+$ IDX37.1.2.4.1-19: — ts → tʃ / _{(h)i,(h)j}  [— in the Index: belongs with the preceding note]
+t͡s > t͡ʃ / __ {( h ) i;( h ) j}
+$ IDX37.1.2.4.1-20 UNCONVERTED (optional element in output): — t tʃ k(ʷ) → d dʒ ɡ(ʷ) / _{V,R}
+$ IDX37.1.2.4.1-21: — s → ʃ / _(h)j  [— in the Index: belongs with the preceding note]
+s > ʃ / __ ( h ) j
+$ IDX37.1.2.4.1-22 UNCONVERTED (contains '!'): — s → z / {#,V}_{V,R} ! R = j
+
+~Mohawk

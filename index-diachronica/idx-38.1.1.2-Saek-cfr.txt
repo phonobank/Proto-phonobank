@@ -1,0 +1,31 @@
+$= Proto-Tai
+$ idx-38.1.1.2-Saek-cfr.txt
+$ DiaSim minicascade: Proto-Tai to Saek
+$ Extracted from: Index Diachronica, section 38.1.1.2 "Proto-Tai to Saek" - https://chridd.nfshost.com/diachronica/all#Saek
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Li, Fang Kuei (1977). “A Handbook of Comparative Tai”. Oceanic Linguistics Special Publications (15), i – 389
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 12 in the Index; 6 converted to DiaSim rules; 6 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX38.1.1.2-1: ɲ̊ → j
+ɲ̊ > j
+$ IDX38.1.1.2-2 UNCONVERTED (feature not mapped: []): N[- voice] → N[+ voice]
+$ IDX38.1.1.2-3: w → ∅ / m_
+w > ∅ / m __
+$ IDX38.1.1.2-4 UNCONVERTED (braces inside a list item): pr b{l,r} vr → v bj d
+$ IDX38.1.1.2-5 UNCONVERTED (unknown character 'ɗ'): {l,r} → ∅ / {n,ɗ}_
+$ IDX38.1.1.2-6 UNCONVERTED (unknown character 'ɗ'): d ɗ → t d
+$ IDX38.1.1.2-7 UNCONVERTED (variable outcome {..} in output): t → {p,t} / _r
+$ IDX38.1.1.2-8: l → ∅ / tʰ_
+l > ∅ / tʰ __
+$ IDX38.1.1.2-9: d → t / _{l,r}
+d > t / __ {l;r}
+$ IDX38.1.1.2-10: {ɡ,x} → kʰ
+{ɡ;x} > {kʰ;kʰ}
+$ IDX38.1.1.2-11: k → t / _l
+k > t / __ l
+$ IDX38.1.1.2-12 UNCONVERTED (contains '%'): V → Vː / _%
+
+~Saek

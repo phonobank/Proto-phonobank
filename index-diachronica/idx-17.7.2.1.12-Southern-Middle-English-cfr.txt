@@ -1,0 +1,46 @@
+$= Old English
+$ idx-17.7.2.1.12-Southern-Middle-English-cfr.txt
+$ DiaSim minicascade: Old English to Southern Middle English
+$ Extracted from: Index Diachronica, section 17.7.2.1.12 "Old English to Southern Middle English" - https://chridd.nfshost.com/diachronica/all#Southern-Middle-English
+$   (compiled by Pogostick Man et al.; licensed CC BY-NC-SA 3.0; page fetched 2026-12-12).
+$ Index attribution (contributor, then the source(s) the Index cites; NOT consulted for this file):
+$   Pogostick Man, from Moore, Samuel (1919), Historical Outlines of English Phonology and Midd le English Grammar for Courses in Chaucer, Middle English, and the History of the English Language; and Wikipedia contributors (2011), “Middle English phonology”. Wikipedia, the Free Encyclopedia. <http://en.wikipedia.org/w/index.php?title=Middle_English_phonology&oldid=456896605>
+$ Conversion conventions and executive decisions: README-index-diachronica.md in this folder.
+$ Rules: 20 in the Index; 11 converted to DiaSim rules; 9 kept as UNCONVERTED comments.
+$ Order = the Index order (the Index does not always claim chronological order).
+$
+$ IDX17.7.2.1.12-1 UNCONVERTED (contains '“'): Vː → V[-long] / _C{ː,C} ! _st{#,V} or when preceding a cluster which had triggered a vowel to become long in Old English; the book gives “Christ” vs. “Christmas” as an example
+$ IDX17.7.2.1.12-2: eɑ eːɑ eo eːo → ɑ ɛː e eː
+{e ɑ;eː ɑ;e o;eː o} > {ɑ;ɛː;e;eː}
+$ IDX17.7.2.1.12-3: æj → aj → ej
+æ j > a j
+a j > e j
+$ IDX17.7.2.1.12-4 UNCONVERTED (optional element outside the environment): {æːj,e(ː)j} → ej
+$ IDX17.7.2.1.12-5: ɑɣ → ɑw
+ɑ ɣ > ɑ w
+$ IDX17.7.2.1.12-6: {eɑh,eɑç,eɑx,eɑʝ,eɑɣ} → ɑw
+{e ɑ h;e ɑ ç;e ɑ x;e ɑ ʝ;e ɑ ɣ} > {ɑ w;ɑ w;ɑ w;ɑ w;ɑ w}
+$ IDX17.7.2.1.12-7: eːɑw iːw → ew ju
+{eː ɑ w;iː w} > {e w;j u}
+$ IDX17.7.2.1.12-8: {ɑːw,ɑːɣ,oːw} → ɔːw
+{ɑː w;ɑː ɣ;oː w} > {ɔː w;ɔː w;ɔː w}
+$ IDX17.7.2.1.12-9: oɣ → ɔːw / _V
+o ɣ > ɔː w / __ [+syl]
+$ IDX17.7.2.1.12-10 UNCONVERTED (optional element outside the environment): {ɑːht,o(ː)ht} → ow
+$ IDX17.7.2.1.12-11: ɑː → ɔː
+ɑː > ɔː
+$ IDX17.7.2.1.12-12 UNCONVERTED (contains '!'): ɑ e o → ɑː ɛː oː / in U[+open] ! in #U with the following U containing /iː/ or ending in one of /m n r l/
+$ IDX17.7.2.1.12-13 UNCONVERTED (optional element in output): y(ː) → i(ː)
+$ IDX17.7.2.1.12-14 UNCONVERTED (more than one slash): Vː → V[-long] / in #U before a U with /iː/
+$ IDX17.7.2.1.12-15 UNCONVERTED (not exactly one arrow (chain or prose)): m → n → ∅ / _# when unstressed
+$ IDX17.7.2.1.12-16: hn {wl,hl} hr → w l r
+{h n;w l;h l;h r} > {w;l;l;r}
+$ IDX17.7.2.1.12-17: f θ s ɣ → v ð z ɡ / #_
+{f;θ;s;ɣ} > {v;ð;z;ɡ} / # __
+$ IDX17.7.2.1.12-18: ɣ → w / C_V
+ɣ > w / [-syl] __ [+syl]
+$ IDX17.7.2.1.12-19: {e,ɑ,o} → ə / _#
+{e;ɑ;o} > {ə;ə;ə} / __ #
+$ IDX17.7.2.1.12-20 UNCONVERTED (more than one slash): e → ∅ / if another /e/ one syllable previous
+
+~Southern-Middle-English
