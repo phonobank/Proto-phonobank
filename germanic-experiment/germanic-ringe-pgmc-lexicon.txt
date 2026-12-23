@@ -1,0 +1,117 @@
+=Proto-Indo-European , Proto-Germanic
+$ germanic-ringe-pgmc-lexicon.txt - design set for dec26-germanic-ringe-cfr.txt.
+$ Ringe 2006, ch. 3.2: his PIE / pre-PGmc forms and his PGmc reflexes, regular-sound-change items only (forms he
+$ marks with ">!" (analogical) are left out unless the input given is his post-analogy preform). PIE accent as he
+$ writes it (unaccented where he gives the form unaccented, E1). Gold notation per E2: ɸ θ x xʷ = *f *þ *h *hw;
+$ β ð ɣ (b d ɡ where Ringe's allophony makes them stops); ːː = trimoric; ã etc. = nasalized; PGmc initial stress.
+$ Stems (no ending) are marked "stem". EXPECTED MISS (-s/-z): oxytone o-/i-/u-stems keep the regular *-s after the
+$ accented ending; Ringe's *-z is the analogical generalization of p. 104 (E4).
+bʰ r ˈe χ t eː r , b r ˈoː θ eː r $ p.96 *bhre´h2te¯r > *bro¯þe¯r 'brother'.
+p χ t ˈeː r , ɸ ˈa ð eː r $ pp.79,102 *ph2te¯´r > *pəte¯´r > *fade¯r 'father'.
+m e χ t ˈeː r , m ˈoː ð eː r $ p.102 *meh2te¯´r > *ma¯þe¯´r > *mo¯de¯r 'mother'.
+h d ˈo n t , t ˈa n θ $ pp.70,98 *h1do´nt- > *tanþ- 'tooth' (stem).
+c m̩ t ˈo m , x ˈu n d ã $ pp.81,103 *k´m̥to´m > *hunþo´n > *hunda˛ 'hundred'.
+d ˈe c m̩ d , t ˈe x u n $ pp.87,142 *de´k´m̥d > *de´kund > *te´hunt > *tehun 'ten'.
+j u ɡ ˈo m , j ˈu k ã $ p.86 *yugo´m > *yugo´n > *juka˛ 'yoke'.
+χ w ˈl̩ h n e χ , w ˈu l l oː $ pp.82,139,147 *h2wl̥´h1neh2 > *wulna¯ > *wullo¯ 'wool'.
+p l̩ h n ˈo s , ɸ ˈu l l a z $ pp.82,139 *pl̥h1no´s > *pulnos > *fullaz 'full'. EXPECTED MISS (-s/-z).
+ɟ r̩ χ n ˈo m , k ˈu r n ã $ p.82 *g´r̥h2no´m > *kurna˛ 'grain'.
+w r̩ h t ˈo m , w ˈu r ð ã $ pp.82,103 *wr̥h1to´m > *wurþo´n > *wurda˛ 'word' (*d after *r: fricative, E2).
+ɟ n̩ h t ˈo s , k ˈu n d a z $ pp.82,99 *g´n̥h1to´s > *kundaz 'born'. EXPECTED MISS (-s/-z).
+d l̩ h ɡʰ ˈo s , t ˈu l ɣ a z $ pp.82,102 *dl̥h1gho´s > *tulgaz 'firm'. EXPECTED MISS (-s/-z).
+w ˈe dʰ s t i s , w ˈi s s i z $ p.88 *we´dhstis > *(ga)wissiz 'joint'.
+k ˈa j d s t i s , x ˈa j s i z $ p.88 pre-Gmc *ka´ydstis > *haisiz 'command'.
+ɟʰ ˈa n s , ɣ ˈa n s $ pp.90,101 *g´ha´ns > *gans 'goose'.
+ɟʰ ˈo s t i s , ɣ ˈa s t i z $ pp.90,97 *gho´stis > *gastiz 'guest'.
+w ˈe ɟʰ e t i , w ˈi ɣ i ð i $ pp.90,102 *we´g´heti > *wigidi '(s)he moves'.
+xʷ m ˈe j ɟʰ e t i , m ˈiː ɣ i ð i $ pp.90,102 *h3me´yg´heti > *mi¯gidi '(s)he urinates'.
+s t ˈe j ɡʰ e t i , s t ˈiː ɣ i ð i $ pp.90,97 *ste´ygheti > *sti¯gidi '(s)he climbs'.
+ˈe c w o s , ˈe xʷ a z $ pp.90,96 *e´k´wos > *e´kwos > *ehwaz 'horse'.
+l ˈe j kʷ e t i , l ˈiː xʷ i ð i $ pp.90,107 *le´ykweti > *li¯hwidi '(s)he lends'.
+ɡʷ i xʷ w ˈo s , kʷ ˈi kʷ a z $ pp.69,91 *gwih3wo´s > *kwikwo´s > *kwikwaz 'alive' (Cowgill). EXPECTED MISS (-s/-z).
+n̩ xʷ w ˈe , ˈu n k $ pp.69,92 *n̥h3we´ > *ungwe´ > *unkwe´ > *unk 'us two' (Cowgill).
+ɡʷʰ ˈn̩ t i s , ɣ ˈu n θ i z $ p.92 *gwhn̥´tis > *gwhu´ntis > *gunþiz 'battle' (input = his accent-shifted form).
+n ˈo kʷ t , n ˈa x t $ pp.93,97 *no´kwt- > *no´kt- > *naht- 'night' (stem).
+p ˈo r c o s , ɸ ˈa r x a z $ pp.89,95 *po´rk´os > *farhaz 'piglet'.
+l ˈo w k o s , l ˈa w x a z $ pp.89,96 *lo´wkos > *lauhaz 'clearing'.
+c ˈo j m o s , x ˈa j m a z $ p.95 *k´o´ymos > *haimaz 'settlement'.
+k ˈa t u s , x ˈa θ u z $ pp.89,95 *ka´tus > *haþuz 'battle'.
+k ˈo r j o s , x ˈa r j a z $ pp.95,119 *ko´ryos > *harjaz 'army'.
+kʷ ˈo t e r o s , xʷ ˈa θ e r a z $ p.95 *kwo´teros > *hwaþeraz 'which of two'.
+s w ˈe p n o s , s w ˈe ɸ n a z $ p.96 *swe´pnos > *swefnaz 'sleep'.
+n ˈi t j o s , n ˈi θ j a z $ pp.96,119 *ni´tyos > *niþjaz 'kinsman'.
+ˈa n t e r o s , ˈa n θ e r a z $ pp.96,125 *a´nteros > *anþeraz 'other' (*e before *r not raised).
+p ˈe c u , ɸ ˈe x u $ p.96 *pe´k´u > *fehu 'cattle'.
+s w ˈe c u r o s , s w ˈe x u r a z $ p.96 *swe´k´uros > *swehuraz 'father-in-law'.
+o c t ˈoː w , ˈa x t oː w $ p.96 *ok´to¯´w > *ahto¯u 'eight'.
+h ˈe s t i , ˈi s t i $ pp.71,97 *h1esti > *isti '(s)he is'.
+xʷ ˈo s d o s , ˈa s t a z $ pp.71,100 *h3o´sdos > *o´sdos > *astaz 'branch'.
+χ ˈe ɟ r o s , ˈa k r a z $ p.99 *h2e´g´ros > *akraz 'field'.
+χ ˈe ɟ e t i , ˈa k i ð i $ pp.71,99 *h2e´g´eti > *akidi '(s)he drives'.
+χ ˈo w i s , ˈa w i z $ p.71 *h2o´wis > *awiz 'sheep'.
+ˈa l j o s , ˈa l j a z $ pp.71,119 *a´lyos > *aljaz 'other'.
+ˈo r s o s , ˈa r s a z $ p.72 *o´rsos > *arsaz 'arse'.
+ɟ ˈo m bʰ o s , k ˈa m b a z $ pp.89,99 *g´o´mbhos > *kambaz 'comb'.
+dʰ ˈo h m o s , d ˈoː m a z $ pp.72,101 *dho´h1mos > *do¯maz 'judgment'.
+s w ˈe χ d u s , s w ˈoː t u z $ pp.72,99,147 *swe´h2dus > *swa¯tuz > *swo¯tuz 'sweet'.
+w r ˈe χ d , w r ˈoː t $ pp.72,99 *wre´h2d- > *wra¯d- > *wro¯t- 'root' (stem).
+s ˈe h m oː , s ˈeː m oːː $ pp.72,74 *se´h1mo¯ > *se¯mō̄ 'seed' (trimoric *-ō̄ < *-o¯#).
+xʷ ˈe r oː , ˈa r oːː $ p.74 *h3e´ro¯ > *arō̄ 'eagle'.
+xʷ ˈe n ɡʷ oː , ˈa n kʷ oːː $ p.100 *h3e´ngwo¯ > *ankwō̄ 'butter'.
+bʰ ˈe r e t i , b ˈi r i ð i $ pp.101,127 *bhe´reti > *beridi > *biridi '(s)he carries'.
+bʰ ˈe r e s i , b ˈi r i z i $ p.127 *bhe´resi > *berizi > *birizi 'you carry'.
+bʰ ˈe j d e t i , b ˈiː t i ð i $ p.101 *bhe´ydeti > *bi¯tidi '(s)he bites'.
+bʰ ˈe j dʰ o n t i , b ˈiː ð a n d i $ p.127 *bhe´ydhonti > *bi¯dandi 'they wait'.
+xʷ m ˈe j ɟʰ o n t i , m ˈiː ɣ a n d i $ p.127 *h3me´yg´honti > *mi¯gandi 'they urinate'.
+m ˈe dʰ j o s , m ˈi ð j a z $ pp.101,127 *me´dhyos > *midjaz 'middle'.
+u p ˈe r , ˈu β e r $ pp.102,118 *upe´r > *ufe´r > *uber 'over'.
+u p ˈe r i , ˈu β i r i $ pp.102,118 *upe´ri > *ufe´ri > *ubiri 'over'.
+χ u p ˈe l o s , ˈu β i l a z $ p.102 *h2upe´los > *ufe´los > *ubilaz 'evil'.
+t e w t ˈe χ , θ ˈe w ð oː $ p.103 *tewte´h2 > *þeuþa¯´ > *þeudo¯ 'people'.
+χ c χ o w s i ˈe t i , x ˈa w z iː θ i $ pp.71,119,131 *h2k´-h2ows-ie´ti > *kowsie´ti > *hauzi¯þi '(s)he hears'.
+w r̩ ɟ j ˈe t i , w ˈu r k iː θ i $ pp.120,131 *wr̥g´ye´ti > *wurgie´ti > *wurkijiþi > *wurki¯þi '(s)he works'.
+t r ˈe j e s , θ r ˈiː z $ pp.128,131 *tre´yes > *þre´jes > *þrejiz > *þrijiz > *þri¯z 'three'.
+ɟʰ ˈo s t e j e s , ɣ ˈa s t iː z $ p.131 *gho´steyes > *gostijiz > *gasti¯z 'guests'.
+n ˈe w i o s , n ˈi w j a z $ pp.121,127 *ne´wios > *niwjaz 'new' (converse of Sievers' Law).
+k χ p i ˈe t i , x ˈa β i θ i $ pp.79,121,130 *kh2pie´ti > *kapye´ti > *habjiþi > *habiþi '(s)he lifts'.
+χ e n t ˈi o s , ˈa n d i j a z $ pp.119,131 post-PIE *h2enti´os > *andijaz 'end'.
+o r bʰ i o m , ˈa r β i j ã $ pp.120,131 post-PIE *orbhiom (unaccented in Ringe) > *arbija˛ 'inheritance'.
+ˈa j e r i , ˈa j r i $ p.134 *a´yeri > *ajiri > *airi 'early'.
+m ˈe l i d , m ˈi l i $ pp.127,142 *me´lid > *melit > *mili 'honey'.
+n̩ s w ˈe , ˈu n s $ pp.104,117 *n̥swe´ > *unswe´ > *u´ns > *uns 'us'.
+t ˈo s j o , θ ˈa s $ p.117 *to´syo > *þas 'of that'.
+kʷ ˈe s j o , xʷ ˈe s $ p.117 *kwe´syo > *hwes 'whose'.
+w ˈe d w o , w ˈe t $ p.117 *we´dwo > *wet 'we two'.
+w ˈo j d e , w ˈa j t $ pp.99,116 *wo´yde > *wait '(s)he knows'.
+a p o , ˈa β $ pp.104,116 *apo > *ab 'away' (destressed, then Verner).
+e t i , ˈi ð i $ p.104 *e´ti > *eþi > *edi > *idi (destressed before Verner's Law).
+h e s m i , ˈi m m i $ p.141 *h1esmi (unaccented alternant) > *ezmi > *immi 'I am'.
+h s e n t i , s ˈi n d i $ p.141 *h1senti > *senþi > *sendi > *sindi 'they are'.
+kʷ ˈo d , xʷ ˈa t $ pp.99,143 *kwo´d > *hwat 'what'.
+t ˈo d , θ ˈa t $ p.142 *to´d > *þat 'that'.
+ˈa d , ˈa t $ pp.99,142 *a´d > *at 'at'.
+ˈe n , ˈi n $ pp.71,149 *en > *in 'in'.
+d u s , t ˈu z $ p.103 *dus- > *tuz- 'bad' (prefix).
+w ˈe bʰ t i s , w ˈi ɸ t i z $ p.113 ?PIE *we´bhtis > *wiftiz 'act of weaving'.
+ˈo m s o s , ˈa m s a z $ p.141 *o´msos > *amsaz 'shoulder'.
+m eː m s ˈo m , m ˈi m z ã $ pp.103,141,149 *me¯mso´m > (Osthoff) *memso´m > *mimza˛ 'meat'.
+s ˈo n ɡʷʰ o s , s ˈa n ɡʷ a z $ p.106 *so´ngwhos > *sangwaz 'song'.
+s n ˈo j ɡʷʰ o s , s n ˈa j w a z $ p.107 *sno´ygwhos > *snaiwaz 'snow'.
+kʷ ˈe kʷ l o s , xʷ ˈe xʷ l a z $ p.108 *kwe´kwlos > *hwehwlaz 'wheel'.
+kʷ e kʷ l ˈe χ , xʷ ˈe w l oː $ p.108 collective *kwekwle´h2 > *hweula- 'wheel' (stem *hweula-, with *-o¯ < *-eh2).
+s e kʷ n ˈi s , s ˈi w n i z $ p.108 post-PIE *sekwni´s > *segwni´s > *siuniz 'sight'. EXPECTED MISS (-s/-z).
+s ˈo χ w l̩ , s ˈoːː l $ pp.72,136,147 *so´h2wl̥ > *so¯wul > ?*sō̄l 'sun' (TENTATIVE in Ringe).
+p χ u ˈoː r , ɸ ˈoː r $ pp.122,137 *ph2uo¯´r > *puwo¯r > *pwo¯r > *fo¯r 'fire' (direct-case stem).
+s u h iː n o m , s w ˈiː n ã $ p.122 *suHi¯nom > *suwi¯nom > *swi¯na˛ 'pig'.
+ɟ ˈe n w u s , k ˈi n n u z $ pp.139,149 pre-PGmc *genwu- > *kinnuz 'cheek'.
+χ j u h n̩ c ˈo s , j ˈu n ɡ a z $ pp.83,103 *h2yuHn̥k´o´s > *yuunko´s > *yu¯nko´s > *yunko´s > *jungaz 'young'. EXPECTED MISS (-s/-z).
+s ˈa m χ dʰ o s , s ˈa m ð a z $ pp.101,137 *sa´mh2dhos > *sa´mədhos > *samdaz 'sand' (*d after *m: fricative, E2).
+ˈe ɟ χ , ˈe k $ pp.99,137 *e´g´h2 > *ek 'I'.
+k χ p t ˈo s , x ˈa ɸ t a z $ p.96 *kh2pto´s > *haftaz 'captive'. EXPECTED MISS (-s/-z).
+s t χ t ˈi s , s t ˈa ð i z $ pp.79,97 *sth2ti´s > *stadiz 'place'. EXPECTED MISS (-s/-z).
+p ˈoː d , ɸ ˈoː t $ pp.73,94 *po¯´d- > *fo¯t- 'foot' (stem).
+c l ˈe w t r o m , x l ˈe w θ r ã $ p.89 *k´le´wtrom > *hleuþra˛ 'noise'.
+w ˈe r ɟ o m , w ˈe r k ã $ pp.90,99 *we´rg´om > *werka˛ 'work'.
+t ˈo r m o s , θ ˈa r m a z $ p.95 *to´rmos > *þarmaz 'intestine'.
+ɡʷ ˈe m e t i , kʷ ˈi m i ð i $ p.99 *gwe´meti > *kwimidi '(s)he comes'.
+h r ˈe ɡʷ o s , r ˈe kʷ a z $ pp.91,100 *h1re´gwos > *rekwaz 'darkness'.

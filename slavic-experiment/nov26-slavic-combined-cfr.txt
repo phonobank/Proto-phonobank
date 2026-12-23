@@ -1,0 +1,573 @@
+$ nov26-slavic-combined-cfr.txt
+$ DiaSim cascade: Proto-Indo-European > Proto-Slavic > Middle Common Slavic 1 > Middle Common Slavic 2 >
+$   Late Common Slavic 1 > Proto-East-Slavic > Medieval East Slavic > Russian
+$ Sources (combined):
+$   Collins, Daniel. 2018. "81. The phonology of Slavic." Handbook of Comparative and Historical Indo-European
+$     Linguistics, vol. 3, pp. 1414-1531. Rule ids Co-; page flags = printed pages.
+$   Nichols, Johanna. 2018. "86. The evolution of Slavic." Same volume, pp. 1600-1621. Rule ids Ni-.
+$   (PDF page = printed - 1386 for both.)
+$ Built from nov26-slavic-collins-cfr.txt (PIE > end of LCSl, East Slavic line) and nov26-slavic-nichols-cfr.txt
+$ (LCSl > Russian); see those files for each source's executive decisions (Collins E1-E8, Nichols E1-E4),
+$ which carry over unchanged.
+$ Test lexica: slavic-combined-psl-lexicon.txt (Collins's PSl forms > the Russian forms he cites),
+$   slavic-combined-lcsl-lexicon.txt (LCSl1 forms of Collins and Nichols > Russian), plus every Collins lexicon
+$   (same rules up to ~Proto-East-Slavic).
+$
+$ HOW THE TWO SOURCES WERE COMBINED
+$ C1. PIE > Late Common Slavic is Collins's (Nichols only summarizes it, p.1601, deferring to Collins). Collins's
+$     dialect-split changes follow the East Slavic outcome (his E2) so that they feed Nichols's Russian line.
+$ C2. Changes stated by both for LCSl/ESl: secondary softening (Collins 5.4 "{P, T} > {Pj, Tj}" vs Nichols
+$     "front vowels ... palatalized a preceding consonant") and denasalization (Collins 5.2.2 gives the ESl
+$     outcomes, Nichols only the date) - Collins's more specific versions are used; Nichols's ę > 'a inference
+$     from zajac agrees with Collins's *æ̃ > a.
+$ C3. Jer shift: Havlík's Law as both state it (Collins's encoding). For jers next to liquids, Nichols's
+$     statement ("A jer adjacent to r or l is strong in East Slavic ... regardless of the following syllable")
+$     replaces Collins's narrower Co5.8a (only *ɪr *ʊr *ɪl *ʊl before a consonant); Collins himself reports the
+$     wider Russian outcome (5.9: krovi, slëz, sleza) but ascribes it to a morphological rule.
+$ C4. Russian e/o: Nichols's e/o merger and Collins's Ru/BR bifurcation of strong *ɪ (5.8.1) are the same
+$     change; one rule (Ni-d) is encoded after the jer shift.
+$ C5. Notation: Collins's u̯ = Nichols's v [w] > Russian v; Collins's lˠ = Russian hard l (INFERRED notational
+$     rules at the end). Collins's ESl LCSl1 vowels (ɪ ʊ ɛ ɔ æ ɨ ɛ̃ ɔ̃) are the Nichols cascade's input symbols.
+$ C6. Stage ~Proto-East-Slavic (Collins's P-ESl) is scored; Nichols's Medieval stage is a black stage here
+$     (=Medieval East Slavic), because the combined lexica have no medieval golds.
+$
+$ CONVENTIONS: $$PG: = printed page(s); ORDER: lines give feeding/bleeding reasons; COMMENT-ONLY items are not
+$ encoded. INPUT: PIE as in Collins E1, or (via the header) Collins's PSl / LCSl1 forms.
+$
+$ COLLINS EXECUTIVE DECISIONS (carried over)
+$ E1. PIE (Collins's "PreSl") input conventions follow nov26-balto-slavic-kim-cfr.txt / DiaCLEA18: h1 = h,
+$     h2 = χ, h3 = xʷ (unspecified *H = h, which colours nothing); i̯ u̯ = j w; palatovelars k̑ g̑ g̑h = c ɟ ɟʰ;
+$     labiovelars kʷ ɡʷ ɡʷʰ; r̩ l̩ m̩ n̩; g is always written ɡ (U+0261). Input is unaccented.
+$ E2. DIALECT LINE. From MCSl on, many of Collins's changes have dialectally split outcomes (2VP *x, *t̠ *d̠,
+$     *tl *dl, initial and internal vowel-liquid diphthongs, nasal and jat reflexes, the jer-shift ...). This
+$     cascade follows the EAST SLAVIC outcome throughout, because it is meant to feed Nichols's Russian line
+$     (nov26-slavic-nichols-cfr.txt, nov26-slavic-combined-cfr.txt). Where ESl itself splits, the outcome of
+$     the central/standard-Russian area is chosen (no *g lenition, 5.11; no tensing of jers before j, 5.7).
+$     South and West Slavic and Novgorodian outcomes are comment-only.
+$ E3. ACUTE / INTONATION ARE NOT ENCODED. Collins marks the acute (˝) only in 2.2, 4.9 and ch. 6 (1.3.2:
+$     "Intonations are only reconstructed when suprasegmental phonology is discussed specifically"). It is a
+$     prosodic feature (later a CSl tone, 6.1), so it is comment-only here and is omitted from gold forms;
+$     laryngeal LENGTHENING (segmental) is encoded. Consequence: the acute-conditioned lengthening in 4.9
+$     (*a˝RC > *Ra:C in the northern zone) cannot be encoded; only the non-acute outcome (*aRC > *RaC) is.
+$ E4. Collins's subscript numerals mark different origins/outcomes, not different sounds: *ɛ:2 = ɛː, *e:2 = eː,
+$     *u:2 = uː, *i:2 = iː. *a2 (as in *-a2s, the o-stem NOM.SG) is phonologically *a; its divergent outcome
+$     (*-u) is "more probably analogical" (3.8) and is NOT encoded (see COMMENT-ONLY), so o-stem nominatives
+$     and *-aN accusatives/genitives are expected mismatches at MCSl1 and later.
+$ E5. VOWELS. PSl *a(:) = a(ː) (note: DiaSim a is [+front,+lo,+tense]; "front vowel" contexts below are
+$     [+syl,+front,-lo]); *ɛ/*ε (both spellings occur) = ɛ; Collins's fronted *u̟(:) = ʉ(ː); MCSl1 nasals
+$     ã: ũ: ɛ̃: ĩ: = ãː ũː ɛ̃ː ĩː; MCSl2 ɔ̃ː; LCSl1 ɪ (front jer), æ (jat), ɨ (y), ɛ̃ ɔ̃. Collins writes the
+$     LCSl1 back jer as *ǝ or *ʊ ("*ʊ/ǝ", 5.1.1); its rounded value ʊ is kept in ESl, so it is written ʊ
+$     here AND in gold forms (his ǝ transcribed ʊ). His occasional v in reconstructions (*slava) = w (u̯).
+$ E6. CONSONANTS. Collins's retraction diacritic (underlined R, T; lost in the text layer, checked on the page
+$     images, e.g. pp. 1438, 1453, 1456, 1486): R̠ (< *li̯ *ni̯ *ri̯ and labial + *i̯) = lʲ nʲ rʲ (in ESl these
+$     merge with the new soft lʲ nʲ rʲ, 5.4.1); T̠ (< *ti̯ *di̯ and *kt before front vowels) = c ɟ (his
+$     "primary (alveo)palatal articulation (*c̟, *ɟ)", 3.6). 1VP and *si̯ *zi̯ reflexes t͡ʃ ʒ ʃ (ʒ d͡ʒ after
+$     *z). 2VP1 / PVP1 palatalized velars ("*kj") = kʲ ɡʲ xʲ; their ESl end points t͡s zʲ sʲ (LCSl1 *tsæna;
+$     P-ESl *kunæ̃zja, *u̯ɪsja, 5.4). Velarized l = lˠ.
+$ E7. PSl INPUTS. A lexicon whose header's first column names a stage of the cascade (=Proto-Slavic) is
+$     entered by DiaSim at that stage, so PSl inputs do NOT pass the PIE-level rules (verified by testing:
+$     PSl inputs are untouched by RUKI and Co2.4.3). Collins's PSl forms are therefore entered as written.
+$ E8. TRIMORAIC SHORTENING (Co2.2e) is placed before ~Proto-Slavic, following Collins's statement "I will
+$     assume that trimoraic diphthongs shortened" and his usual PSl notation (*-tεi̯); the 2.2 table, which by
+$     his own account "includes acuted trimoraic glide and sonorant diphthongs", is therefore an expected
+$     mismatch for those words.
+
+$ ===================================================================================================
+$ PRE-SLAVIC (PIE > PSl), Collins section 2
+$ ===================================================================================================
+
+$ Co2.2a Laryngeal colouring  $$PG: 1424
+$ "PIE *e was centralized to *a (4) before or after *H2, and backed and rounded to *o before or after *H3 (5)."
+e > a / χ __
+e > a / __ χ
+e > o / xʷ __
+e > o / __ xʷ
+
+$ Co2.2b Laryngeals > *a between consonants in initial syllables  $$PG: 1424
+$ "In PreSl, the PIE laryngeals became *a between consonants in initial syllables (1)" (*spH2ros > *spara2s).
+$ NOTE: "initial syllable" read as: only consonants precede the laryngeal in the word (it is the first nucleus).
+{h;χ;xʷ} > {a;a;a} / # ([-syl])* [-syl] __ [-syl]
+
+$ Co2.3 PIE syllabic sonorants > *iR  $$PG: 1425-1428
+$ "the PIE syllabic sonorants were replaced by vowel-sonorant sequences ... The anaptyctic vowel could be *i
+$ (2−4) or *u (*5−7)". *iR is encoded as the default reflex: "roots with *iR are much more common" (73 % in
+$ Andersen's sample); "Some scholars posit that *iR was the only regular reflex"; Collins's own account (2.3.3)
+$ makes *i vs *u a lexeme-by-lexeme reanalysis. *uR is COMMENT-ONLY (lexical).
+$ ORDER: before Co2.2c, so that *pr̥H3u̯os, *gwl̥HneH2 lengthen the new *i (PSl *pi:ru̯a2s).
+{r̩;l̩;m̩;n̩} > {i r;i l;i m;i n}
+
+$ Co2.2c Lengthening before laryngeals  $$PG: 1424, 1505 (6.3.1)
+$ "Vowels, syllabic sonorants, and diphthongs were lengthened before laryngeals (3)" - "if their nuclei directly
+$ preceded tautosyllabic laryngeals ... VH > V˝:/__C" (6.3.1). Word-final H counts (*H3nogheH2 > *naga˝:).
+$ The accompanying /+acute/ is not encoded (E3).
+[+syl] h > [+long] ∅ / __ {[-syl];#}
+[+syl] χ > [+long] ∅ / __ {[-syl];#}
+[+syl] xʷ > [+long] ∅ / __ {[-syl];#}
+[+syl] [-syl,+son] h > [+long] [-syl,+son] ∅ / __ {[-syl];#}
+[+syl] [-syl,+son] χ > [+long] [-syl,+son] ∅ / __ {[-syl];#}
+[+syl] [-syl,+son] xʷ > [+long] [-syl,+son] ∅ / __ {[-syl];#}
+
+$ Co2.2d Laryngeals lost elsewhere  $$PG: 1424
+$ "They were lost in other positions (2)" (*dhugH2term̥ > *duktɛrim; *H1esmi > *ɛsmi).
+{h;χ;xʷ} > {∅;∅;∅}
+
+$ Co2.4.1 Loss of aspiration  $$PG: 1428
+$ "the voiced aspirate stops lost their distinctive phonation feature and merged with the voiced series: Dh > D".
+[-son,+voi,+sg] > [-sg]
+
+$ Co2.4.2 Delabialization of the labiovelars  $$PG: 1429
+$ "the PIE labiovelars merged with the plain velars: Kw > K".
+{kʷ;ɡʷ} > {k;ɡ}
+
+$ Co2.7.1 Voicing assimilation  $$PG: 1435
+$ "voiced obstruents were regularly devoiced before voiceless ones and vice versa (1). This rule, inherited from
+$ PIE, persisted throughout the CSl period."
+$ ORDER: placed before RUKI because RUKI's velar trigger "subsumed ... by devoicing (see 2.7.1), *g(h)" (2.5).
+[-son,+voi] > [-voi] / __ [-son,-voi]
+[-son,-voi] > [+voi] / __ [-son,+voi]
+
+$ Co2.5 RUKI: *s > *x after *i, *u, *r, *k  $$PG: 1430-1432
+$ "After *i, *u, *r, *k, (the 'RUKI' environment), it developed back allophones (RUKI1) (2); these later became
+$ the voiceless velar fricative *x (RUKI2)." Triggers include "both syllabic and non-syllabic *i, *u, and *r";
+$ "In PSl, the *s2 reflex did not occur before consonants (5)"; word-final *-s after i/u is kept (PSl *gastis,
+$ *su:nus, *u̯irxus). RUKI1 and RUKI2 are collapsed into one rule (s > x).
+$ ORDER: after Co2.4.2 ("it may have followed the delabialization of labiovelars"); before Co2.4.3 ("In PreSl,
+$ as shown in (3), RUKI ceased operating before *k̑ became *s").
+s > x / {[+hi,-cons];r;k} __ [+syl]
+
+$ Co2.4.3 Assibilation of the palatovelars  $$PG: 1429
+$ "In PreSl, *k̑ > *s, and *g̑(h) > *z." Gutturalwechsel (velar outcomes in ca. 40 roots) is COMMENT-ONLY.
+{c;ɟ} > {s;z}
+
+$ Co2.7.2 Double dental rule  $$PG: 1435-1436
+$ "PIE *tt, *dd became *st, *zd" (*kwit+ti- > *kistis; *u̯edh+te:i̯ > *u̯ɛstεi̯).
+$ ORDER: after Co2.7.1 (*dh+t > *tt).
+t > s / __ t
+d > z / __ d
+
+$ Co2.7.3 Degemination of sibilants  $$PG: 1436
+$ "*ss became *s (1). This change recurred in the new *ss, *zz clusters (2) that developed by satem
+$ assibilation" (*ak̑sis > *asis). ORDER: after Co2.4.3.
+s > ∅ / __ s
+z > ∅ / __ z
+
+$ Co2.7.4 Sibilant + *r clusters  $$PG: 1436-1437
+$ "Inherited *sr became *str ... also applied to *sr from *k̑r ... and there was a parallel change *g̑hr > *zdr".
+$ ORDER: after Co2.4.3.
+∅ > t / s __ r
+∅ > d / z __ r
+
+$ Co2.7.5 Lidén's Law: initial *u̯ lost before non-syllabic *r, *l  $$PG: 1437
+$ "initial *u̯ was lost before non-syllabic *r and *l (1)"; "it must have followed the rise of the new ablaut
+$ grade" (zero grades *u̯r-, *u̯l- had become *u̯ir-, *u̯il-). Internal *u̯r, *u̯l unaffected.
+$ ORDER: after Co2.3 (*u̯r̥ > *u̯ir is not affected).
+w > ∅ / # __ {r;l}
+
+$ Co2.1.1 PreSl *ei̯e > PSl *ii̯ɛ  $$PG: 1423
+$ "The PreSl sequence *ei̯e was reflected as PSl *ii̯ɛ (4). PreSl *e:i̯e developed as expected" (*trei̯es > *trii̯ɛs).
+$ ORDER: before Co2.1b (written on PreSl e).
+e > i / __ j e
+
+$ Co2.1a Merger of *o(:) and *a(:) as *a(:)  $$PG: 1422
+$ "*o(:) and *a(:) had merged as open unrounded *a(:) (1)".
+$ ORDER: after Co2.2c (*eH3 > *o: > PSl *a:, *deH3te:i̯ > *da:tɛ:i̯).
+{o;oː} > {a;aː}
+
+$ Co2.1b PSl *ɛ(:)  $$PG: 1422
+$ "(near-)open front *ɛ(:) remained distinct from *a(:) (2)". Notational: PreSl e(:) = PSl ɛ(:).
+{e;eː} > {ɛ;ɛː}
+
+$ Co2.2e Trimoraic shortening (TENTATIVE; see E8)  $$PG: 1424
+$ "It has been hypothesized that the vocalic nuclei in such diphthongs were shortened at an early stage, perhaps
+$ as a shared BaSl development ... in final syllables V:R and VR had different outcomes (see 3.1.3−3.1.4). For
+$ present purposes, I will assume that trimoraic diphthongs shortened, but I will indicate long vowels in the final
+$ syllables that had distinct outcomes."
+$ Encoded: long vowel + tautosyllabic glide (incl. word-final: *-te:i̯ > *-tεi̯, Collins's usual PSl form),
+$ + liquid + consonant, + nasal + consonant. Word-final V:N and V:R keep their length (*sɛ:mɛ:n, *gɛna:m,
+$ *ma:te:r: the "distinct outcomes" of 3.1.4-3.1.5).
+[+syl,+long] > [-long] / __ {j;w} {[-syl];#}
+[+syl,+long] > [-long] / __ {r;l} [-syl]
+[+syl,+long] > [-long] / __ [-syl,+nas] [-syl]
+
+~Proto-Slavic
+
+$ ===================================================================================================
+$ EARLY COMMON SLAVIC (ECSl), Collins section 3
+$ ===================================================================================================
+
+$ Co2.7.1' Voicing assimilation, persisting  $$PG: 1435
+$ "This rule, inherited from PIE, persisted throughout the CSl period." Re-applied here so that it also covers
+$ Collins's PSl forms with unassimilated spellings (*lɛgtεi̯ > *lɛt̠e:2, p. 1460).
+$ ORDER: placed before Co3.6.1 (found by DiaSim testing: *lɛgtεi̯ must have *kt for the *t̠ outcome).
+[-son,+voi] > [-voi] / __ [-son,-voi]
+[-son,-voi] > [+voi] / __ [-son,+voi]
+
+$ Co3.6.1 *kt before front vowels > *kt̠  $$PG: 1451-1452
+$ "in *kt clusters the velar was lost, while the dental had bifurcating reflexes. It persisted before non-front
+$ vowels (1), but became t̠ (see 3.6) before front vowels (2)" (*tɛktεi̯ > *tɛt̠e:2, *naktis > *nat̠i). "*t
+$ developed a non-anterior allophone [t̠] in assimilation to the surrounding non-anterior segments ... When the
+$ preceding velar was elided, the conditioning of *t became unpredictable."
+$ ORDER: moved before Co3.1.1 because the velar is part of the conditioning (Collins's own account above).
+$ NOTE: restricted to V__ (INFERRED): after *n the *t stays (*pɛnktis > MCSl1 *pɛ̃:ti, no underline, p. 1476).
+t > c / [+syl] k __ [+syl,+front,-lo]
+
+$ Co3.1.1 Syncope of stops in non-canonical clusters  $$PG: 1438-1439
+$ (a) "stops were elided before obstruents in onsets (1) and codas (2)" (*dsutad > *suta; *u:psakad >
+$ *u̯u:saka; *(is)plɛkstɛi̯ > *plɛste:2; *kxau̯da2s > *xɔ:du).
+$ NOTE: not in word-final clusters (found by DiaSim testing): Collins lists final *-ts among the PSl final
+$ obstruents lost by 3.1.3; deleting its *t here would turn *-nts into *-ns and wrongly feed Co3.8a
+$ (*u̯εi̯dints must give *u̯e:2dĩ:, *rɛkants ESl *rɛka:, *ka:zi̯ants *ka:ʒɛ̃:).
+[-son,-cont] > ∅ / __ [-son] ([-son])* [+syl]
+$ (b) "Before nasals, velar stops were preserved (4), but labial and dental stops were elided (5)" (*supna2s >
+$ *sunu; *u:dmɛ:n > *u̯u:mɛ̃:). *tl, *dl "were permitted in ECSl (3)" (see Co4.8).
+[-son,-cont,+ant] > ∅ / __ [+nas]
+$ (c) "In the clusters *stl and *skn, the stops were lost in all dialects" (*ma:stlad > *ma:sla; *prɛ:skna2s >
+$ *prɛ:snu).
+t > ∅ / s __ l
+k > ∅ / s __ n
+
+$ Co3.1.2 Syncope in nasal + nasal clusters  $$PG: 1439-1440
+$ "Coda nasals were elided before onset nasals (1)" (*au̯smnii̯ad > *ɔ:snii̯ɛ; *inmɛ:n > *i̯imɛ̃:). "the change
+$ followed the reinterpretation of syllabic sonorants" (Co2.3) and Co3.1.1b (*plɛdmɛ:n > *plɛmɛ̃:).
+[-syl,+nas] > ∅ / __ [-syl,+nas]
+
+$ Co3.8a *-Vns after non-palatals > long vowel (TENTATIVE)  $$PG: 1454-1455
+$ "*-Vns (o-stem and ā-stem ACC.PL) had different outcomes, depending on the preceding consonant. After
+$ nonpalatals, the vowel was lengthened without being nasalized (7): *-ins > *-i:, *-uns > *-u:, and *ans > *-u:
+$ (with raising). If this was a sound change, the lengthening was compensatory ... (If the final *s had
+$ disappeared before the nasal, **VN > **Ṽ would be expected ...)". TENTATIVE: "If this was a sound change".
+$ NOTE: "after non-palatals" = after a true consonant; the only palatal at this stage is *i̯ (*zɛmi̯ans), which
+$ is [-cons]. For the palatal outcome see Co3.8b.
+$ ORDER: before Co3.1.3 (final *s), per the quotation; before Co3.1.4.
+{i n s;u n s;a n s} > {iː;uː;uː} / [+cons] __ #
+
+$ Co3.1.5 Loss of final liquids, *e: > *i:  $$PG: 1442
+$ "The sole relics were 'mother' and 'daughter' (9). Here the final *r was lost, and the preceding *e: raised to
+$ *i:" (*ma:te:r > *ma:ti:; *dhugHte:r > *dukti:). "The elision may be PreSl". Other r-/l-stems were remade as
+$ thematics (morphological, comment-only).
+ɛː r > iː ∅ / __ #
+
+$ Co3.2 First Regressive Palatalization of Velars (1VP)  $$PG: 1442-1444
+$ "velars were fronted before front vowels (1) and *i̯ (2); their ultimate reflexes were alveopalatal: *k > *tʃ,
+$ *g > *ʒ, *x > *ʃ"; "Before the fronted velars, sibilants underwent assimilatory backing (3): *sk > *ʃtʃ,
+$ *zg > *ʒdʒ"; "the reflex of *gj lost its closure except in the cluster *zgj". The intermediate phases
+$ (1VP1 *kj, 1VP2 *c̟) are collapsed.
+$ ORDER: "The change ended before the monophthongization of glide diphthongs, since it was not triggered by *ɛ:2
+$ from *ai̯ (4.1)"; it precedes Co3.3 and Co3.4 (which presuppose the alveopalatals).
+{s k;z ɡ} > {ʃ t͡ʃ;ʒ d͡ʒ} / __ {[+syl,+front,-lo];j}
+{k;ɡ;x} > {t͡ʃ;ʒ;ʃ} / __ {[+syl,+front,-lo];j}
+
+$ Co3.3 Vowel fronting ("First Umlaut")  $$PG: 1444-1445
+$ "Back vowels developed advanced allophones after *i̯ and the alveopalatals (1−2): *a > *a̟ ... *u(:) > *u̟(:)
+$ ... Over time, *a̟ was reinterpreted as /ɛ/"; "Unlike *a, *a: was not rephonologized as a front vowel."
+$ ORDER: "Vowel fronting preceded the monophthongization of glide-diphthongs (4.1)" (*i̯ai̯xu > *i̯εi̯xu > ixъ).
+[+syl,+lo,-long] > [-lo,-tense] / [-syl,+front] __
+[+syl,+hi,+back] > [-back] / [-syl,+front] __
+
+$ Co3.4 Merger of *ɛ: with *a: after palatals  $$PG: 1445
+$ "In ECSl, *ɛ: merged with *a: after *i̯ (1) and the alveopalatal reflexes of the 1VP (2)" (*kɛ:sa2s >
+$ *tʃa:su; *stai̯ɛ:tεi̯ > *stai̯a:te:2).
+ɛː > aː / [-syl,+front] __
+
+$ Co3.5 Glide prothesis  $$PG: 1446-1449
+$ "on-glides developed before word- and syllable-initial *u(:), *i(:), and *ɛ(:) (1−3) ... rounded before *u(:),
+$ and palatal before *i(:) and *ɛ(:)" (*unεi̯dɛti > *u̯une:2dɛti; *ɛsti > *i̯ɛsti; *paimɛti > *pai̯i(:)mɛ).
+$ ORDER: "It followed the backing of *ɛ: to *a: after palatals (3.4), since anlaut *ɛ: ... had a different
+$ outcome" (*ɛ:stεi̯ > *i̯ɛ:ste:2, not *i̯a:-); u̯-prothesis "ended before monophthongization (4.1)".
+$ Prothesis before *a: (3.5.1) is "probably not sound change proper" - COMMENT-ONLY.
+∅ > j / {#;[+syl]} __ [+syl,+front,-lo]
+∅ > w / {#;[+syl]} __ [+syl,+hi,+back]
+
+$ Co3.6 Dental palatalizations  $$PG: 1450-1451
+$ "PSl *si̯ and *zi̯ became *ʃ and *ʒ (1) ... PSl *li̯ and *ni̯ became either palatal *ʎ, *ɲ or palatalized dental
+$ *lj, *nj (2); *ri̯ (3) became *rj or post-alveolar *r̠"; "*ti̯ and *di̯ (4) ... (*t̠, *d̠)"; "The clusters *sti̯,
+$ *zdi̯ merged with *skj, *zgj from the 1VP (3.2)". ESl values: lʲ nʲ rʲ (E6); T̠ = c ɟ (E6).
+{s t;z d} > {ʃ t͡ʃ;ʒ d͡ʒ} / __ j
+{s;z} > {ʃ;ʒ} / __ j
+{t;d} > {c;ɟ} / __ j
+{l;n;r} > {lʲ;nʲ;rʲ} / __ j
+
+$ Co3.7.1 Elimination of homorganic glides  $$PG: 1452
+$ "After conditioning the 1VP (3.2) and dental palatalization (3.6), *i̯ was reinterpreted as an off-glide of the
+$ new palatals ... There was a parallel reanalysis of *u̯ after labial consonants" (*bu̯ɛ:st > *bɛ:).
+j > ∅ / [+cons,+front] __
+w > ∅ / [+cons,+lab] __
+
+$ Co3.8b *-ɛns after palatals > *-ɛ: (East and West Slavic)  $$PG: 1455
+$ "When *ans followed a palatal, the loss of the nasal was delayed ... The vowel was fronted to *ɛ, as expected
+$ (3.4). In WSl and ESl, *-ɛns > *ɛ:, parallel to the development of *-ins." (*zɛmi̯ans > *zɛml̠ɛ:, OESl zemljě.)
+$ ORDER: after Co3.3 (fronting), before Co3.1.3 (final *s). SSl -ɛ̃: is COMMENT-ONLY.
+ɛ n s > ɛː / __ #
+
+$ Co3.8c *-ants after non-palatals > *-a: (East and West Slavic)  $$PG: 1455
+$ "The outcome of *-ants# (PRAP.M/N.NOM) also bifurcated ... After non-palatals, the vowel was lengthened, and the
+$ nasal was lost before the development of nasal monophthongs in MCSl1. It was raised to *-u: in SSl but remained
+$ low *a: in WSl and ESl (6). After palatals ... all dialects show the expected fronting, then lengthening and
+$ nasalization (7)" (*ka:zi̯ants > *ka:ʒɛ̃:, via Co3.1.3 and Co4.2a).
+a n t s > aː / [+cons,-front] __ #
+
+$ Co3.1.4 Loss of final nasals after short vowels  $$PG: 1441-1442
+$ "Final nasals were lost after short vowels (1−3), but preserved after long vowels (4)" (*agnim > *agni;
+$ *bu:xum > *bu:xu; vs *sɛ:mɛ:n > *sɛ:mɛ̃:, *gɛna:m > *ʒɛnã:). The *-u of *grabam > *grabu, *lɛ:tam > *lɛ:tu
+$ is the 3.8 analogical/morphological ending - COMMENT-ONLY.
+$ ORDER (INFERRED): before Co3.1.3, because "The sequence *-Vnt ... developed like internal *VN-C (6); the vowel
+$ and nasal monophthongized as Ṽ" (*a:gnɛnt > *a:gnɛ̃:): the nasal of *-ɛnt, *-ints must not become final
+$ before this rule has applied.
+[-syl,+nas] > ∅ / [+syl,-long] __ #
+
+$ Co3.1.3 Loss of final obstruents  $$PG: 1440-1441
+$ "Obstruents were subject to elision in word-auslaut (1) ... The only final obstruents in PSl were *t, *d, *s,
+$ *z ... and the clusters *st, *ts" (*mari̯ad > *mar̠ɛ; *u̯εi̯dints > *u̯e:2dĩ:; *ɛst > *i̯ɛ). Applied twice for
+$ final two-obstruent clusters.
+[-son] > ∅ / __ #
+[-son] > ∅ / __ #
+
+$ ===================================================================================================
+$ MIDDLE COMMON SLAVIC (MCSl), Collins section 4
+$ ===================================================================================================
+
+$ Co4.1a Monophthongization of glide diphthongs, MCSl1 values  $$PG: 1456-1457
+$ "These tautosyllabic diphthongs became long/tense monophthongs"; MCSl1: "[eˑi̯] > /*e:/; [*æˑi̯] > /ɛ:/,
+$ merging with inherited *ɛ: ...; and [a̹ˑu̯] > /ɔ:/"; "*ɛ̹ˑu̯ > *i̯a̹ˑu̯ ... The front on-glide conditioned dental
+$ palatalization (3.6) ... After labials, it became *l (3.7.2)." Heterosyllabic sequences are unchanged.
+$ (*kai̯na: > *k'ɛ:2na:; *sɛi̯tad > *se:2ta; *rɛu̯i̯ɛna2s > *r̠ɔ:i̯ɛnu; *bɛu̯i̯ɛti > *bl̠ɔ:i̯ɛti.)
+$ ORDER: after the ECSl changes (4.1.1: the reflex of *ai̯ did not trigger the 1VP; that of *ɛu̯ "was not yet a
+$ close vowel at the time of Vowel Fronting").
+[+syl,+lo,-long] j > [-lo,-tense,+long] ∅ / __ {[-syl];#}
+[+syl,+front,-hi,-lo,-long] j > [+tense,+long] ∅ / __ {[-syl];#}
+∅ > j / __ [+syl,+front,-hi,-lo,-long] w {[-syl];#}
+[+syl,+front,-hi,-lo,-long] w > [-front,+back,+round,+lab,+long] ∅ / __ {[-syl];#}
+[+syl,+lo,-long] w > [-lo,-tense,-front,+back,+round,+lab,+long] ∅ / __ {[-syl];#}
+
+$ Co4.1-iot Dental palatalization and glide elimination re-applied to the new on-glide  $$PG: 1457
+$ (Collins: the on-glide from *ɛu̯ "conditioned dental palatalization (3.6) ... Afterwards, it was reinterpreted
+$ as an off-glide of the preceding consonant, in accordance with the general CSl pattern (see 3.3, 3.6, 3.7.1)".)
+$ Repeats of Co3.6 and Co3.7.1.
+{s t;z d} > {ʃ t͡ʃ;ʒ d͡ʒ} / __ j
+{s;z} > {ʃ;ʒ} / __ j
+{t;d} > {c;ɟ} / __ j
+{l;n;r} > {lʲ;nʲ;rʲ} / __ j
+j > ∅ / [+cons,+front] __
+
+$ Co3.7.2 Labial + *i̯ > labial + *l (epenthetic l)  $$PG: 1452-1453
+$ "CSl *i̯ became *l after labials (1−2). This affected not only inherited *i̯ (1−2) but also the *i̯ on-glide that
+$ developed in the monophthongization of *ɛu̯ (see 4.1). It is unclear whether the change began before or after
+$ the monophthongization." MCSl1 forms are written with the retraction diacritic (*zɛml̠ã:, *tʃa:pl̠a:, p. 1453),
+$ hence lʲ (E6).
+$ ORDER: placed after Co4.1a so that the on-glide of *bɛu̯i̯ɛti (> *bl̠ɔ:i̯ɛti) is included; inherited Pi̯ was
+$ not touched by any intervening rule, so the result is the same as an earlier placement.
+j > lʲ / [+cons,+lab] __
+
+$ Co4.2a Monophthongization of vowel-nasal diphthongs, MCSl1 values  $$PG: 1459-1460
+$ "tautosyllabic vowel-nasal diphthongs became unitary nasal vowels"; "First, the vowels underwent assimilatory
+$ nasalization: /VN/ → [ṼN]/__{C, #}. Second, the nasals were reinterpreted as the closing phases of the vowels
+$ ... The new nasal vowels were redundantly long" (*ranka:m > *rã:kã:; *galumbis > *galũ:bi; *pa:mintis >
+$ *pa:mĩ:ti; *zɛntis > *zɛ̃:ti).
+$ NOTE: "tautosyllabic" = nasal before an obstruent or #, not before a liquid with which it forms an onset
+$ (found by DiaSim testing: *zɛmi̯a: > MCSl1 *zɛml̠ã:, not *zɛ̃:l̠-; *tirpl̠ã:). INFERRED from the ECSl onset
+$ canon (3.1).
+[+syl] [-syl,+nas] > [+nas,+long] ∅ / __ {[-son];#}
+
+$ Co4.5a Ku̯ clusters palatalized (central SSl and non-peripheral ESl)  $$PG: 1464-1465
+$ "in some dialects, palatalization seems to have proceeded without hindrance in Ku̯ clusters. This took place in
+$ SSl and non-peripheral ESl ... The change was conditioned not only by *ɛ:2 (2) but also by inherited *i (3)
+$ and *i:2 from *εi̯ (4) ... However, if the target velar was preceded by *s, the palatalization was blocked in
+$ all dialects (5)" (OESl cvětъ, zvězda, cvьtetь; skvьrna).
+$ NOTE: "not after *s" is encoded by listing the left contexts that occur (word-initial, after a vowel or a
+$ sonorant). Collins's posited fronting *u̯ > *ɥ in this environment is a phonetic hypothesis - not encoded.
+{k;ɡ} > {kʲ;ɡʲ} / {#;[+syl];[+son]} __ w [+syl,+front,-lo]
+
+$ Co4.4a Second Regressive Palatalization of Velars, phase 2VP1  $$PG: 1462-1463
+$ "The Second Palatalization of Velars (2VP) was conditioned by the reflexes of PSl *ai̯ (see 4.1) − MCSl1 *ɛ:2
+$ (1−2)"; "In 2VP1, velars developed fronted allophones, probably with palatal coarticulation: *k > *kj, *g >
+$ *gj, *x > *xj." (MCSl1 *k'ɛ:2na:, p. 1456.) At this stage every *ɛ: after a velar is *ɛ:2 (inherited *ɛ:1
+$ had triggered the 1VP and become *a:, Co3.4). The 2VP of *i: < *ai̯C# and of loanword *i(:) is COMMENT-ONLY.
+{k;ɡ;x} > {kʲ;ɡʲ;xʲ} / __ ɛː
+
+$ Co4.6a Progressive Palatalization, phase PVP1  $$PG: 1465-1470
+$ "triggered by the reflexes of PSl syllabic *i(:)1 (1) and *in (2)"; "velars were regularly affected only before
+$ *a(:)"; "no palatalization at all occurs before PSl *u(:) (4)"; not triggered by *u̟(:) (5), by *ɛ̃ < *ɛn (6),
+$ or by the reflex of *εi̯ (7). PVP1: "*k > *kj > *c̟" (*li:kad > *li:c̟a; *mɛ:sinka:d > *mɛ:sĩ:c̟a:).
+$ ORDER: Collins's argued chronology (4.6.2): PVP1 after monophthongization (Co4.1a, Co4.2a: *in = ĩ: is a trigger,
+$ *e:2 is not) and before MCSl2 ("PVP1 took place before MCSl2"; *u̟ still distinct from *i).
+{k;ɡ;x} > {kʲ;ɡʲ;xʲ} / [+syl,+hi,+front] __ [+syl,+lo]
+
+$ Co4.6.3 Vowel fronting after the PVP  $$PG: 1470
+$ "Following the PVP reflexes, *a was fronted to *ɛ: PSl *li:cad > PVP1 *li:kja > OCS ... lice ... it probably was
+$ a new manifestation of a phonotactic constraint introduced after the 'first' Vowel Fronting". The
+$ substitution of *-i(-) for *-u(:) in endings is "morphological" - COMMENT-ONLY.
+[+syl,+lo,-long] > [-lo,-tense] / [-syl,+front] __
+
+~Middle Common Slavic 1
+
+$ Co4.7 Reflexes of *t̠, *d̠ in East Slavic  $$PG: 1471-1473
+$ "In P-ESl, *t̠ and *d̠ became alveopalatal affricates *tʃ (3) and *ʒ (4) in all environments. Thus they merged
+$ completely with the 1VP reflexes of *k, *g (see 3.2). This suggests that the development of fricative release
+$ was completed prior to the onset of the 2VP in P-ESl." (*su̯ai̯ti̯a: > OESl svěča; *naktis > nočь; *mɛdi̯a: >
+$ meža.) WSl ts dz, SSl št žd / ć đ / k' g' are COMMENT-ONLY (E2). *sti̯ *zdi̯ > *ʃtʃ *ʒdʒ: Co3.6.
+c > t͡ʃ
+ɟ > ʒ
+
+$ Co4.4b / Co4.6b 2VP and PVP, later phases, East Slavic reflexes  $$PG: 1462-1464, 1465
+$ 2VP: "*k > ts, *g > (d)z, but *x > ʃ in WSl, xj in Novg, and s elsewhere"; "In 2VP3 ... in P-ESl and P-SSl,
+$ *ç > *sj ... The voiced affricate was preserved as such in E-SSl, Slk, and Lech; otherwise it was lenited to
+$ *zj"; PVP: "The attested reflexes are the same as those of the 2VP"; "a less controversial position is that PVP2
+$ and 2VP2 were a single change". ESl *skj, *zgj: "the evidence points to *skj as the pan-ESl - not just Novg -
+$ reflex of *skj. In ESl, as in WSl, the preceding sibilant evidently arrested the coronalization process."
+$ NOTE: "not after a sibilant" encoded by listing the left contexts that occur, as in Co4.5a.
+{kʲ;ɡʲ;xʲ} > {t͡s;zʲ;sʲ} / {#;[+syl];[+son]} __
+
+$ Co4.3 Delabialization of *u(:)1, fronting of *u̟(:)  (MCSl2)  $$PG: 1460-1461
+$ "*u̟(:), which had arisen after palatals (see 3.3), moved into the front vowel space and eventually merged with
+$ *i(:) (3)"; "*u:1 centralized and delabialized ... *u: > (*ɯ >) *ɨ: (Slavistic y). Short *u underwent a
+$ parallel centralization (2): *u > MCSl2 *ʊ or *ɵ" (*magu:la: > *magɨ:la:; *supna2s > *sʊnʊ).
+$ ORDER: *u:1 delabializes before *ɔ: rises into its space (Co4.1b): "*ɔ: encroached on the space of inherited
+$ *u:1, which moved into the central vowel space (see 4.3); *ɔ: then occupied the vacated close back space".
+[+syl,+hi,-back,+round] > [+front,-round,-lab]
+[+syl,+hi,+back,+long,-nas] > [-back,-round,-lab]
+[+syl,+hi,+back,-long,-nas] > [-tense]
+
+$ Co4.1b MCSl2 raising of the new mid monophthongs  $$PG: 1457
+$ "The final stage, designated MCSl2, the mid- or close-mid monophthongs rose one cardinal position. Thus *e:
+$ merged with the reflex of inherited *i:. In rising, *ɔ: encroached on the space of inherited *u:1 ... *ɔ: then
+$ occupied the vacated close back space as *u:2."
+[+syl,+back,+round,-hi,-lo,+long,-nas] > [+hi,+tense]
+[+syl,+front,-hi,-lo,+tense,+long,-nas] > [+hi]
+
+$ Co4.2b MCSl2 merger of the nasal vowels  $$PG: 1459-1460
+$ "In the next phase, MCSl2, *ã: and *ũ: merged as mid-back rounded *ɔ̃: (Slavistic ǫ), and *ĩ: and *ɛ̃: as
+$ (open-)mid-front ɛ̃: (Slavistic ę)."
+{ãː;ũː;ĩː} > {ɔ̃ː;ɔ̃ː;ɛ̃ː}
+
+~Middle Common Slavic 2
+
+$ Co4.8 *tl, *dl > *l (SSl and non-peripheral ESl)  $$PG: 1473-1474
+$ "the clusters were preserved in WSl, but lost in most of SSl and in non-peripheral ESl: *tl > *dl > l;
+$ *dl > l" (OESl plelъ, vela, krylo, molitь). Pskovian gl, Novgorodian tl are COMMENT-ONLY.
+{t;d} > {∅;∅} / __ l
+
+$ Co4.9 Initial vowel-sonorant diphthongs: metathesis (northern zone incl. ESl)  $$PG: 1474-1475
+$ "Initial tautosyllabic *aR underwent metathesis"; "In the northern zone (Sorb, CzSlk, non-peripheral Lech, and
+$ ESl), the vowel was only lengthened (1) if it bore an acute accent ... Elsewhere, it remained short (2): *a˝RC >
+$ *Ra:C, *aRC > *RaC. In all dialects, *Ra:C was reflected as RaC, and *RaC as RoC, once quantitative differences
+$ yielded to qualitative ones" (OESl rovьno, rozumъ, loni; acute: ralo, lakomъ).
+$ Only the non-acute branch is encodable (E3); OESl ralo, lakomъ will come out with ro-, lo-. "R" = r, l in
+$ Collins's examples. ORDER: after MCSl2 (*albu:n- > Labin, MCSl2 *arsʊ > Rasь), before QD (Co5.1).
+{a r;a l} > {r a;l a} / # __ [-syl]
+
+$ ===================================================================================================
+$ LATE COMMON SLAVIC (LCSl), Collins section 5 (East Slavic line, E2)
+$ ===================================================================================================
+
+$ Co5.1 Qualitative Differentiation (QD)  $$PG: 1476-1478
+$ "The MCSl2 short vowels became lax and non-peripheral (1): *i > ɪ; *ʊ > ʊ or ǝ (see 5.1.1); *ɛ > ɛ; and *a > ɔ
+$ ... The MCSl2 long vowels became tense and peripheral (2): *i: > i; *ɨ: > ɨ; ɔ: > u ('u2'); *ɛ: > æ ...; and
+$ *a: > a ... In the nasal subsystem (3) ... *ɛ̃: > *ɛ̃ or *æ̃; and *ɔ̃: > ɔ̃". (The MCSl2 *u: < *ɔ: is already
+$ uː here.) One simultaneous rule, so that *a > ɔ and *a: > a do not feed each other.
+{i;a;iː;ɨː;uː;ɛː;aː;ɛ̃ː;ɔ̃ː} > {ɪ;ɔ;i;ɨ;u;æ;a;ɛ̃;ɔ̃}
+
+~Late Common Slavic 1
+
+$ Co5.2.1 LCSl1 *æ > e in East Slavic  $$PG: 1479-1480
+$ "Elsewhere in Slavic (5), *æ rose to *e"; "By the historical period (beginning in the 11th c.), OESl had close
+$ mid e for LCSl1 *æ"; "In peripheral areas (NW Sln, Slk, and ESl), *æ̃ denasalized after *æ rose to
+$ mid-position, which preempted the merger." Later Ek/Jek/Ik and Ru/Uk splits are COMMENT-ONLY here.
+$ ORDER: before Co5.2.2 (quoted).
+æ > e
+
+$ Co5.5 Pleophony (internal *TORT, East Slavic)  $$PG: 1486-1488
+$ "In the northeastern zone, comprising ESl, there was neither lengthening nor metathesis; instead, a matching
+$ vowel was added after the sonorant: *ar > *ɔrɔ (10); *ɛr > *ɛrjɛ (11); *al > *ɔlˠɔ (12); and *ɛl > *ɛl(ˠ),
+$ with bifurcating reflexes: *ɛl(ˠ) > *ɛl(ˠ)ɔ after palatals (13), but *ɔl(ˠ)ɔ elsewhere (14)" (*u̯arta: >
+$ vorota; *bɛrga2s > beregъ; *galu̯a: > golova; *xɛlma2s > šelomъ; *mɛlkad > moloko). "The change ... postdated
+$ [QD] elsewhere", so it operates on LCSl1 ɔ and ɛ; "tautosyllabic" = before a consonant or glide.
+$ ORDER: before Co5.4, which supplies the softness of *ɛrjɛ.
+∅ > ɔ / ɔ r __ [-syl]
+∅ > ɛ / ɛ r __ [-syl]
+l > lˠ / {ɔ;ɛ} __ [-syl]
+∅ > ɔ / {ɔ;ɛ} lˠ __ [-syl]
+ɛ > ɔ / [-syl,-front] __ lˠ ɔ
+
+$ Co5.6 East Slavic coda *l velarized; *ɪ > *ʊ before it  $$PG: 1490
+$ "In ESl, coda *l developed velarized articulation [lˠ] ... Then *ɪ backed to *ʊ before *lˠ (like *ɛ to *ɔ, see
+$ 5.5). The backing was blocked when the *ɪ followed palatals" (*u̯ilka2s > P-ESl *u̯ʊlˠkʊ; *giltai̯ad >
+$ *ʒɪlˠtoi̯ɛ). Novgorodian "Second Pleophony" is COMMENT-ONLY.
+$ ORDER: before Co5.4 (P-ESl *u̯ʊlˠkʊ has an unsoftened u̯ before the backed vowel).
+l > lˠ / [+syl] __ [+cons]
+$ NOTE: the left context is [-syl,-front] (any non-palatal consonant incl. the glide u̯): found by DiaSim
+$ testing, *u̯ilka2s > *u̯ʊlˠkʊ.
+ɪ > ʊ / [-syl,-front] __ lˠ
+
+$ Co5.4 Secondary softening  $$PG: 1484-1485
+$ "labial and dental consonants developed secondary softening (palatal coarticulation) before front vowels:
+$ {P, T} > {Pj, Tj}/__ V[+front], where V[+front] = {*i, *ɪ, *e, *ɛ, *æ, *ɛ̃/æ̃}" (LCSl1 *polʊdɪnʊ > *polʊdjɪnʊ;
+$ *krʊu̯ɪ > OESl krъvjь). ESl keeps the soft series (Ru: "the archaic system is best preserved").
+$ ORDER: "prior to the loss of weak jers (see 5.8)"; before Co5.2.2 (the softness of *mjaso, *desjatь comes from
+$ the front nasal).
+{p;b;m;w;t;d;s;z;n;l;r} > {pʲ;bʲ;mʲ;wʲ;tʲ;dʲ;sʲ;zʲ;nʲ;lʲ;rʲ} / __ [+syl,+front,-lo]
+
+$ Co5.2.2 Denasalization in East Slavic  $$PG: 1481-1483
+$ "In a vast central territory (Što, CzSlk, Sorb, and ESl) ... *ɔ̃ rose to merge with LCSl1 *u2. In the same zone,
+$ *ɛ̃ became tense near-open *æ̃"; "In ESl, *æ̃ merged with *a" (OESl desjatь, mjaso, jastrjabъ; ruka, dubъ). "By
+$ the early 10th c., denasalization had evidently taken place in ESl."
+{ɛ̃;ɔ̃} > {a;u}
+
+~Proto-East-Slavic
+
+$ ===================================================================================================
+$ JER SHIFT (Collins 5.8 + Nichols Ni-c; see C3)
+$ ===================================================================================================
+
+$ Ni-c(1) / Co5.8a Jers next to liquids are strong in East Slavic  $$PG: Nichols 1606; Collins 1490, 1495-1496
+$ Nichols: "A jer adjacent to r or l is strong in East Slavic ... regardless of the following syllable".
+$ Collins: "the vowels in tautosyllabic *ɪr, *il, *ʊr, *ʊl sequences developed like ordinary strong jers" (5.6);
+$ for *rɪ, *lɪ, *rǝ, *lǝ "The outcomes in Ru differ from those in other ESl languages in that the strong-jer
+$ reflexes developed even in weak position" (5.9: krovi, slëz, sleza). C3: Nichols's formulation (which covers
+$ both of Collins's statements) is encoded; Collins's 5.9 attribution of the Ru outcome to a morphological rule
+$ (Isačenko) is noted, not encoded.
+{ɪ;ʊ} > {ɛ;ɔ} / [+cons] {r;l;rʲ;lʲ;lˠ} __
+{ɪ;ʊ} > {ɛ;ɔ} / __ {r;l;rʲ;lʲ;lˠ} [+cons]
+
+$ Co5.8b / Ni-c(2) Havlík's Law; ESl strong *ɪ > ɛ, *ʊ > ɔ  $$PG: Collins 1492-1494; Nichols 1604-1606
+$ (Collins's encoding; both authors' statements quoted in the component cascades.)
+[+syl,+hi,-tense] > ə / __ ([-syl])* {[+syl,+tense];[+syl,-hi,-lo,+front];[+syl,+lo];[+syl,+back,-hi]}
+[+syl,+hi,-tense] > ə / __ ([-syl])* #
+{ɪ;ʊ} > {ɛ;ɔ} / __ ([-syl])* ə
+[+syl,+hi,-tense] > ə / __ ([-syl])* {[+syl,+tense];[+syl,-hi,-lo,+front];[+syl,+lo];[+syl,+back,-hi]}
+{ɪ;ʊ} > {ɛ;ɔ} / __ ([-syl])* ə
+[+syl,+hi,-tense] > ə / __ ([-syl])* {[+syl,+tense];[+syl,-hi,-lo,+front];[+syl,+lo];[+syl,+back,-hi]}
+ə > ∅
+
+=Medieval East Slavic
+
+$ ===================================================================================================
+$ MEDIEVAL EAST SLAVIC > RUSSIAN (Nichols, with Collins's Russian remarks)
+$ ===================================================================================================
+
+$ Ni-d East Slavic e/o merger (TENTATIVE)  $$PG: Nichols 1604-1605; Collins 1494 (5.8.1)
+$ Nichols: "the mid vowels *e and *o (with which the strong jers had merged) merged into a single vowel phoneme,
+$ their phonetic [e] vs. [o] quality entirely conditioned by the preceding and following consonants" (p'os).
+$ Collins: in BR and Ru strong *ɪ "bifurcated into ɔ before hard consonants and e before soft" (pës, den').
+$ C4: one rule for both (Nichols's covers inherited *e as well). Russian limits it to stressed syllables -
+$ stated by neither author (E4 of the Nichols cascade).
+ɛ > ɔ / [-syl,+front] __ [+cons,-front]
+
+$ Ni-e Merger of *ě with [e]  $$PG: Nichols 1605
+$ "Only some centuries later, when length was lost and *ě merged with the [e] allophone of the mid vowel ...".
+$ In this cascade *ě is already e (Collins Co5.2.1: "OESl had close mid e for LCSl1 *æ"); it now merges with
+$ ɛ. (Length: no long vowels survive QD, Co5.1, so Nichols's loss of length needs no rule here.)
+$ ORDER: after Ni-d (quoted), so *ě never becomes o.
+e > ɛ
+
+$ C5 Notational adjustments to the Russian transliteration (INFERRED; stated as changes by neither author)
+$ - *u̯ > v: Collins writes the glide u̯ throughout CSl; Nichols writes "v [w]" for late Proto-Slavic (Tab. 86.1);
+$   Russian has v.
+$ - lˠ > l: Collins's velarized coda/pleophonic lˠ (5.5-5.6) is the hard (non-palatalized) l of Russian, which
+$   Nichols's transliteration writes l ("the hard consonants may have been redundantly velarized", Collins 5.4).
+{w;wʲ} > {v;vʲ}
+lˠ > l
+
+$ COMMENT-ONLY (combined): see the lists in nov26-slavic-collins-cfr.txt and nov26-slavic-nichols-cfr.txt.
+$ In particular: the analogical o-stem *-a2s > *-u (E4), the Russian loss of palatalization before consonants
+$ (psa, dnja), Russian hardening of c, the infinitive -ti > -t', stress-dependent e > ë and akanje.
+$ OUTPUT: Russian (no stage flag at the end of the cascade).

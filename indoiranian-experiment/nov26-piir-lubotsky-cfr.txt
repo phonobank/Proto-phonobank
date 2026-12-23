@@ -1,0 +1,232 @@
+$ nov26-piir-lubotsky-cfr.txt
+$ DiaSim cascade: Proto-Indo-European > Proto-Indo-Iranian (> undated late PIIr cluster changes)
+$ Source: Lubotsky, Alexander. 2018. "110. The phonology of Proto-Indo-Iranian." In Klein, Joseph & Fritz (eds.),
+$   Handbook of Comparative and Historical Indo-European Linguistics, vol. 3, pp. 1875-1888 (printed pages).
+$ Test lexicon (Lubotsky's own PIE > PIIr pairs): piir-lubotsky-lexicon.txt (PIE input, ~Proto-Indo-Iranian gold).
+$
+$ CONVENTIONS
+$ - Identifiers: Lb + Lubotsky's section number, e.g. Lb6.2 = his 6.2. His relative chronology (9, pp. 1885-1886)
+$   numbers the major changes A, B (Dialectal IE, "satəm") and 1-10 (PIIr); these numbers are given as "chron."
+$   in each rule head. $$PG: = printed page, vol. 3.
+$ - The chapter is thematic (vowels, resonants, stops, sibilants, laryngeal, clusters). Rules are therefore
+$   ordered by his chronology (9), as with Maiden. Changes he does not place in 9 are inserted where their own
+$   statements or feeding require; each such placement is marked ORDER (INFERRED) with the reason.
+$
+$ EXECUTIVE DECISIONS
+$ E1. PIE input conventions as in the other Nov 2026 cascades: h1 h2 h3 = h χ xʷ; i̯ u̯ = j w; k̑ g̑ g̑h = c ɟ ɟʰ;
+$     kʷ ɡʷ ɡʷʰ; r̩ l̩ m̩ n̩. Unlike the Kobayashi and Cantera lexica, the inputs are UNACCENTED: Lubotsky's PIE
+$     and PIIr forms are mostly cited without accent, and none of his rules is accent-conditioned (the accent
+$     shift, 8, is comment-only, E6). Where he writes PIE *H (laryngeal of unknown quality) the input uses h.
+$ E2. PIIr symbols: H = ʔ (Lubotsky 6, p.1881: "most probably, it was a glottal stop [ʔ]"; 9.5 "merger of the
+$     three laryngeals in PIIr. *ʔ"). ć ȷ́ ȷ́h = t͡s d͡z d͡zʰ (4.3: "something like palato-alveolar ... [tś dź
+$     dźh]"); č ǰ ǰh = c ɟ ɟʰ (4.3: "*č ǰ ǰh were palatal stops"); a ā = a aː; i̯ u̯ = j w; š ž = ʃ ʒ; aspirated
+$     sibilant zh žh = zʰ ʒʰ; vocalic r = r̩ (he writes *r without a syllabicity mark, 3). The traditional
+$     notation (D, Dh) is used for the stop series, as Lubotsky does (4: "I shall stick to the traditional
+$     notation"); his glottalic interpretation is not encoded as a feature.
+$ E3. Notational order of the palatal series (as Kobayashi E3): PIE k̑ g̑ g̑h and PIIr č ǰ ǰh are both palatal
+$     stops c ɟ ɟʰ in IPA. To keep them apart, the fronting of the old palatals to t͡s d͡z d͡zʰ is applied
+$     immediately BEFORE palatalization (chron. 3). Lubotsky (4.3) describes it as a push-chain reaction to
+$     palatalization ("When Indo-Iranian palatalization led to the rise of new palatal stops *č ǰ ǰh, the old
+$     palatals had to move more to the front in order to remain distinct").
+$ E4. Laryngeal vocalization (chron. 1) precedes aspiration (chron. 6), yet in *maȷ́hi < *meg̑h2, *sadhis <
+$     *sedh1-s the same laryngeal both aspirates the stop and is vocalized: "the laryngeal was not lost in the
+$     process of aspiration, but was later vocalized" (6.2, p.1882). To let both happen in his order, the
+$     vocalized laryngeal is written as glottalized iˀ (i +cg; ˀ = +cg in DiaSim's modifier marks) until
+$     aspiration has applied, and then becomes plain i (Lb6.3c). iˀ is a modelling device, not a claim.
+$ E5. RUKI: Lubotsky (5) calls the retraction "a phonetic feature ... phonemicized in the separate branches", but
+$     lists it first in his chronology (A) and writes š/ž in many PIIr forms (*ȷ́uš-, *daćš-, *-ghždh-,
+$     *Ha(H)ughžha). It is encoded as s > š, and re-run after laryngeal vocalization (5: RUKI "operative ... also
+$     after *i < *H̥"). Forms he writes with s in a RUKI context (*krau̯is-, *sadhis-, *u̯āks) are EXPECTED
+$     MISMATCHES of notation. Since RUKI was also operative "after ... *r < *l" (karṣ- < *kwels-), l counts as a
+$     trigger (INFERRED: he keeps PIIr /l/, 3.3, so the trigger is stated by its PIE value).
+$ E6. Comment-only: the laryngeal accent shift (8, chron. 7; morphologically conditioned: i-/u-stems from seṭ
+$     roots); restoration of intervocalic laryngeals at morpheme boundaries (6.4; analogical); resonant
+$     allophony and Sievers' Law (3; subphonemic, inputs are written already syllabified); the sporadic
+$     vocalization of laryngeals in initial and medial syllables (6.3: "the conditions are unclear": *p(i)tar-,
+$     *ćiša-, duhitár-); the assimilation of initial *s- in 'six' (5, conditional: "if ..."); analogical -m in
+$     *-tāram (2.2.2), analogical *-ǰāni- (2.2.2).
+$ E7. No voiceless aspirates: Lubotsky rejects PIIr *Th from T + H (4, p.1879: "In my opinion, PIIr. did not
+$     have a fourth series of voiceless aspirates Th"), so unlike the Cantera and Kobayashi cascades there is
+$     no T + h2 > Th rule; T + H stays a cluster (*patHas).
+$ E8. Stage: ~Proto-Indo-Iranian is the gold stage. The cluster developments of 7 (ćt > śt, ćs and tć > tš) are
+$     placed after it: his PIIr citations still show the unchanged clusters (*prać-tar-, *i̯aćti-, *daćš-i-na-,
+$     *tatćan-), and Kellens's point (7) shows ćt still distinct from št in Proto-Iranian. Only *sč > *sć, whose
+$     output he cites as PIIr (*sćid-, *ga-sća-), is placed before the stage.
+
+$ ===================================================================================================
+$ LATE PIE AND DIALECTAL INDO-EUROPEAN ("SATƏM")
+$ ===================================================================================================
+
+$ Lb4.2a Depalatalization of palatovelars after *s (late PIE)  $$PG: 1880
+$ The PIIr velars continue "the late-PIE velars *k *g *gh, which primarily are the result of depalatalization of
+$ palatovelars in the position after *s (for which see below, 7)".
+$ ORDER (INFERRED): late PIE, so before the satəm changes.
+{c;ɟ;ɟʰ} > {k;ɡ;ɡʰ} / s __
+
+$ Lb4.2b Delabialization of labiovelars after *u (late PIE)  $$PG: 1880
+$ "... and of delabialization of labiovelars in the position after (and, possibly, also before) *u", e.g. PIIr
+$ *lauk- < PIE *leuk-. Only the stated position (after u) is encoded.
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ} / [+hi,+back,-cons] __
+
+$ Lb5 RUKI (chron. A)  $$PG: 1881, 1886
+$ "PIIr. had only one sibilant phoneme /s/, which was retracted to š after *r, u, K, i (the so-called
+$ RUKI-rule)". u, i = [+hi,-cons] (vowels and glides, incl. iˀ of E4); r = [+son,+cons,-nas] (r, r̩, and l, l̩
+$ per E5); K = [-son,+cons,+hi,-cont] (velars, labiovelars, palatovelars; -cont excludes h3 = xʷ).
+s > ʃ / {[+hi,-cons];[+son,+cons,-nas];[-son,+cons,+hi,-cont]} __
+
+$ Lb4.2c Weise's Law: depalatalization of palatovelars before r (chron. B)  $$PG: 1880, 1886
+$ "the PIE palatovelars *k̑ *g̑ *g̑h which were depalatalized in Indo-Iranian in the position before consonantal
+$ r (Weise's Law ...)": *kruH-ra- < *k̑ruh2-ro-, *krau̯is- < *k̑reuh2-s-, *gras- < *g̑res-.
+$ RESTRICTION (INFERRED from his examples): all three examples are word-initial, while his own medial examples
+$ keep the palatal before r: *Haȷ́ra- < *h2eg̑-ro- (2.1.1), *paȷ́ra- < *peh2g̑-ro- (6.1). Encoded word-initially.
+{c;ɟ;ɟʰ} > {k;ɡ;ɡʰ} / # __ r
+
+$ ===================================================================================================
+$ PROTO-INDO-IRANIAN (Lubotsky's chronology 1-10)
+$ ===================================================================================================
+
+$ Lb6.3a Vocalization of laryngeals in the final syllable (chron. 1)  $$PG: 1882, 1877, 1886
+$ "In the final syllable between two consonants (and in absolute auslaut -CH#), the laryngeal was vocalized to
+$ *i": *ǰani- < *gwenh2-, *-madhi < *-medhh2, *krau̯is- < *k̑reu̯h2-s-. Chron. 1 is "anterior to Brugmann's
+$ Law" (2.2.2: *-gwonh2- > *-gwoni- > *-gāni-). Written iˀ until aspiration (E4). "Final syllable between two
+$ consonants" = after a nonsyllabic and followed only by nonsyllabics up to the word end.
+{h;χ;xʷ} > {iˀ;iˀ;iˀ} / [-syl] __ ([-syl])* #
+
+$ Lb5b RUKI re-applied after *i < *H̥  $$PG: 1881
+$ RUKI "was operative in Indo-Iranian also after *i < *H̥", e.g. Skt. kravíṣ-, OAv. təuuiš- < *-uh2-s-.
+s > ʃ / [+hi,-cons] __
+
+$ Lb2.2.2 Brugmann's Law (chron. 2)  $$PG: 1876, 1877, 1886
+$ "PIIr. *ā reflects PIE *o in an open syllable, except for absolute auslaut ... (PIE *o > PIIr. *ā /__CV)".
+$ A laryngeal still counts as C: "the laryngeal in the sequence *oCHV closed the preceding syllable"; it applies
+$ before intervocalic laryngeals (*doh3-i > Skt. dāyi). It did not apply to PIE *h3e (2.2.2); inputs write
+$ *h3e with e (E1), so the restriction is automatic. Final *-o stays (*pro, *so).
+[+syl,-cons,+back,-hi,-lo,-long] > [+long] / __ [-syl] [+syl]
+
+$ Lb4.3a Fronting of the old palatals (E3)  $$PG: 1880, 1881
+$ PIIr *ć ȷ́ ȷ́h "continue the PIE palatal stops *k̑ g̑ g̑h"; pronounced "something like palato-alveolar ...
+$ [tś dź dźh]".
+$ ORDER (INFERRED): immediately before Lb4.3b (E3).
+{c;ɟ;ɟʰ} > {t͡s;d͡z;d͡zʰ}
+
+$ Lb4.3b Palatalization of velars (chron. 3)  $$PG: 1880, 1881, 1886
+$ PIIr velars continue PIE velars and labiovelars "if they did not stand before /ē˘/ and /i/"; *č ǰ ǰh "are the
+$ reflex of PIIr. palatalization of velars" (*čarman- < *(s)ker-men-, *ǰani- < *gwenh2-, *ǰhanti < *gwhenti).
+$ /i/ = the phoneme /i̯/ with its allophones i, i̯ (2). Target matrix: [+son,-cons,-back,-lo] = e ē i ī j (and iˀ);
+$ [+son] keeps ʔ/h out. Labiovelars are included (*ǰani-, *ǰhanti).
+$ ORDER: 9 notes "palatalization as a phonemic process is simultaneous with the merger of e, o in PIIr. *a [i.e.
+$ 3=4]"; encoded as 3 immediately before 4.
+{k;kʷ;ɡ;ɡʷ;ɡʰ;ɡʷʰ} > {c;c;ɟ;ɟ;ɟʰ;ɟʰ} / __ [+son,-cons,-back,-lo]
+
+$ Lb4.2d Merger of labiovelars with velars  $$PG: 1880
+$ "First, they [the PIIr velars *k *g *gh] continue the PIE labiovelars *kw *gw *gwh": *kad < *kwod,
+$ *gati- < *gwm̥ti, *ghnanti < *gwhnenti.
+$ ORDER (INFERRED): after Lb4.3b, which also palatalizes labiovelars.
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ}
+
+$ Lb2.1.1 / Lb2.2.1 PIE *e, *o > *a; *ē, *ō > *ā (chron. 4)  $$PG: 1876, 1886
+$ "PIIr. *a ... reflects PIE *e (including *h2e and *h3e) in all positions and *o in closed and word-final
+$ syllables"; "PIIr. *ā reflects PIE *ē, *ō" (and *o lengthened by Brugmann's Law).
+[+syl,-cons,-hi,-lo] > [+lo,-back,+front,-round,-lab]
+
+$ Lb6 Merger of the three laryngeals (chron. 5)  $$PG: 1881, 1886
+$ "PIIr. had one laryngeal phoneme /*H/, which is the result of the merger of the three Indo-European
+$ laryngeals"; 9: "5. Merger of the three laryngeals in PIIr. *ʔ ... [POST 4, ANTE 6]".
+{h;χ;xʷ} > {ʔ;ʔ;ʔ}
+
+$ Lb6.1 Laryngeal loss before a voiced unaspirated stop + consonant (chron. 6, first half)  $$PG: 1881, 1882
+$ "The laryngeal was dropped in the position before a cluster of a voiced unaspirated stop D plus any consonant
+$ (*H > Ø /_DC ...)": *paȷ́ra- vs. *paHȷ́as- < *peh2g̑-; *su̯ad-ti < *su̯eh2d-ti; 9: "ʔʔDC > ʔDC".
+ʔ > ∅ / __ [-son,-cont,+voi,-sg,+cons] [-syl]
+
+$ Lb6.2 Aspiration of a voiced unaspirated stop before the laryngeal (chron. 6, second half)  $$PG: 1882, 1886
+$ "In the position after a voiced unaspirated stop D, the laryngeal causes 'aspiration' of the preceding stop":
+$ *maȷ́hi < *meg̑h2, *sadhis- < *sedh1-s, *dhughHdhar- < *dhugh2ter-; 9: "ʔDʔ > Dhʔ" (the laryngeal stays).
+$ The trigger includes the vocalized laryngeal iˀ (E4), written as the matrix [+syl,+cg].
+[-son,-cont,+voi,-sg,+cons] > [+sg] / __ {ʔ;[+syl,+cg]}
+
+$ Lb6.3c End of the E4 device: vocalized laryngeal > plain *i  $$PG: 1882
+iˀ > i
+
+$ Lb4 Bartholomae's Law (still operative in PIIr)  $$PG: 1879
+$ "Bartholomae's Law, which is most probably of IE date ..., was still operative in PIIr., so that PIIr.
+$ clusters Dh+T and Dh+s were voiced and aspirated (i.e. DhDh, Dhzh ...)"; "Also the clusters where Dh and T
+$ are separated by s or a laryngeal (DhsT, DhHT) undergo Bartholomae's Law, cf. PIIr. *-ghždh < PIE *-ghst-
+$ ...; PIIr. *dhughHdhar- ... < *dhughHtar- (see 6.2)". The intervening sibilant is written voiced and
+$ unaspirated in *-ghždh, the cluster-final sibilant aspirated in *Ha(H)ughžha, *dhi[dh]bhzha-; sub-rules:
+$   (a) T after Dh + s/š/H;  (b) s, š between Dh and the new Dh;  (c) T after Dh;  (d) s, š after Dh.
+$ ORDER: after Lb6.2, which creates the Dh of *dhughHdhar-. "+cons" keeps ʔ (a voiceless [-son,-cont]
+$ segment in symbolDefs) out of the targets.
+[-son,-cont,-voi,+cons] > [+voi,+sg] / [-son,-cont,+voi,+sg] {s;ʃ;ʔ} __
+{s;ʃ} > {z;ʒ} / [-son,-cont,+voi,+sg] __ [-son,-cont,+voi,+sg]
+[-son,-cont,-voi,+cons] > [+voi,+sg] / [-son,-cont,+voi,+sg] __
+{s;ʃ} > {zʰ;ʒʰ} / [-son,-cont,+voi,+sg] __
+
+$ Lb5c Voicing of the sibilant before voiced stops  $$PG: 1881
+$ "Before voiced stops, PIIr. */s/ was realized as [z] or, in the RUKI context, as [ž]" (allophonic).
+$ ORDER (INFERRED): after Bartholomae's Law, which creates new voiced stops.
+{s;ʃ} > {z;ʒ} / __ [-son,-cont,+voi,+cons]
+
+$ Lb8 Laryngeal accent shift (chron. 7) -- COMMENT-ONLY (E6)  $$PG: 1885
+$ "an Indo-Iranian accent shift from the root to the suffix" in i- and u-stems of roots with a final (or medial
+$ full-grade) laryngeal (kav-í-, gir-í-, ...). Morphologically conditioned; inputs are unaccented.
+
+$ Lb6.5 Laryngeal metathesis (chron. 8)  $$PG: 1884, 1886
+$ "In the sequences CHiC and CHuC, the laryngeal swapped places with the resonant": *piHta- < *ph3i-to-,
+$ *suHr < *sh2ul-, *bhuHta- < *bhh2u-to-. "In a similar way, *C1iHuC2 > *C1i̯uHC2 (C2 ≠ i̯)": *si̯uHta- <
+$ *siHuto-. The C1iHuC2 case is applied first (in it, the i is not preceded by H). C2 ≠ i̯: [+cons].
+{i ʔ u} > {j u ʔ} / [-syl] __ [+cons]
+{ʔ i;ʔ u} > {i ʔ;u ʔ} / [-syl] __ [-syl]
+
+$ Lb6.4 Loss of intervocalic laryngeals (chron. 9)  $$PG: 1883, 1884, 1886
+$ "In intervocalic position (i.e. aHa, aHi, aHu), the laryngeal was phonologically lost in PIIr., but if there
+$ was a transparent morpheme boundary, the laryngeal could be restored" (restoration: E6). Not before *n̥:
+$ "at the time of the loss of intervocalic laryngeals, n̥ had not yet coincided with a" (*maHas- < *meh1n̥s-,
+$ *HuaHata- < *h2ueh1n̥to-); [-cons] excludes n̩, m̩. No contraction is stated (Skt. pā́nti is Indic).
+ʔ > ∅ / [+syl,-cons] __ [+syl,-cons]
+
+$ Lb2.1.2 Syllabic nasals > *a (chron. 10)  $$PG: 1876, 1886
+$ "PIIr. *a reflects PIE *n̥, *m̥ (i.e. *n, *m between two consonants CNC; a word boundary is counted as a
+$ consonant ...)" via nasalized schwa; "The nasalization of [ə˜] was realized as oral occlusion if *n̥, *m̥ were
+$ followed by a resonant or a laryngeal, i.e. PIE *n̥R, *m̥R > PIIr. anR, *amR": *mani̯atai < *mn̥i̯e-, *-tamHa- <
+$ *-tm̥Ho-. "There is one exception: *m remains consonantal in word-initial position before resonants" -- a
+$ syllabification fact, respected in the input (*mleh2-to-, written with m).
+$ ORDER: 9: "10. n̥ > a (2.1.2) [POST 9]". The laryngeal is a consonant here, hence [-syl] (ʔ is [-cons]).
+{n̩;m̩} > {a n;a m} / __ {[+son,-syl];ʔ}
+{n̩;m̩} > {a;a} / {[-syl];#} __ {[-syl];#}
+
+$ Lb7a *sč > *sć word-initially and after a vowel  $$PG: 1885
+$ "PIIr. *sč > *sć in word-initial position and after a vowel (Lubotsky 2001)": *sćid- < *sčid- < *skid-,
+$ *ga-sća- < *ga-sča- < *gwm̥-ske-. "In the position after a stop, the development *sč > *sć did not take
+$ place": *udsčā.
+$ ORDER (INFERRED): after Lb4.3b (creates č) and after Lb2.1.2 (*ga-sča- has its vowel from *m̥).
+c > t͡s / {#;[+syl,-cons]} s __
+
+~Proto-Indo-Iranian
+
+$ ===================================================================================================
+$ CLUSTER CHANGES OF SECTION 7, AFTER THE CITED PIIr FORMS (E8)
+$ ===================================================================================================
+
+$ Lb7b *ćt > *śt  $$PG: 1884
+$ "PIIr. *-ćt- [*-tśt-] > *-śt- (≠ -št-) > Iranian -(x)št-, Skt. *-ṣt- > -ṣṭ-". ś = ɕ.
+t͡s > ɕ / __ t
+
+$ Lb7c *ćs > *tš; *tć > *tš  $$PG: 1885
+$ "PIIr. *-ćs- [*-tśs-] > *-tśś- > *-tśš- > *-tš- and then > Iranian *š, Skt. ... -kṣ-"; "PIIr. *-tć- [*-ttś-] >
+$ *-tśś- > *-tśš- > *-tš- (thus merging with the reflex of PIIr. *-ćs-)". *ćs is already *ćš by RUKI (K).
+$ Intermediate steps are not encoded separately.
+{t͡s ʃ;t t͡s} > {t ʃ;t ʃ}
+
+$ ===================================================================================================
+$ COMMENT-ONLY
+$ ===================================================================================================
+$ - 2.2.2 Hale's lengthening of final *-o in particles (rejected by Lubotsky).
+$ - 3 Resonant allophony, Sievers' Law; daughter-language outcomes of *aiuV, *auiV, *Cur# (not PIIr).
+$ - 3.3 The distribution of Skt. r/l ("remains an unsolved problem"); Iranian l-words.
+$ - 4 Glottalic interpretation of D; aspiration of Dh possibly an Indic innovation (notation kept).
+$ - 4 Later Sanskrit restoration of Bartholomae clusters (dhatté, ps, ts, kṣ).
+$ - 5 Initial *š in *šu̯aćš 'six' (conditional).
+$ - 6.3 Sporadic vocalization in initial and medial syllables (*p(i)tar-, *ćiša-, duhitár-).
+$ - 6.4 Restoration of intervocalic laryngeals; RV hiatus as a metrical device.
+$ - 8 Accent shift (chron. 7).

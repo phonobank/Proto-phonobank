@@ -1,0 +1,131 @@
+$ nov26-slavic-nichols-cfr.txt
+$ DiaSim cascade: Late Common Slavic (Nichols's "late Proto-Slavic" / "Common Slavic") > Medieval East Slavic
+$   > Russian
+$ Source: Nichols, Johanna. 2018. "86. The evolution of Slavic." In Klein, Joseph & Fritz (eds.), Handbook of
+$   Comparative and Historical Indo-European Linguistics, vol. 3, pp. 1600-1621 (printed pages; PDF page =
+$   printed - 1386). Phonology = section 2 "Medieval Slavic sound changes", pp. 1603-1610. Sections 3-4
+$   (morphology, Balkan developments) are not used.
+$ Test lexica (Nichols's own examples): slavic-nichols-lexicon.txt (LCSl input, Russian gold),
+$   slavic-nichols-medieval-lexicon.txt (LCSl input, gold = Nichols's "Medieval Slavic" forms, Tab. 86.6).
+$
+$ CONVENTIONS
+$ - Identifiers: Ni + a letter in source order within Nichols's section 2 (Ni-a ... Ni-h). $$PG: = printed page.
+$ - Nichols gives no explicit relative chronology except: palatalization by front vowels operated until the weak
+$   jers were lost; the e/o merger came with the jer shift; *ě merged with [e] "only some centuries later, when
+$   length was lost"; nasality "survived for at least a century or two after the CS dispersal in East Slavic".
+$   Other orderings are by feeding and are stated in ORDER: lines.
+$
+$ EXECUTIVE DECISIONS
+$ E1. LANGUAGE LINE: RUSSIAN. Of the 14 languages in Nichols's tables, Russian appears in every example table
+$     (Tab. 86.4 'dog', 'day', 'sleep', 'house'; 86.6 'shoemaker', 'day', 'today'; 86.7 'belt', 'stand',
+$     'hare') and is the language for which he states the most changes explicitly (palatalization made
+$     phonemic by weak-jer loss, "the most far-reaching in Russian"; the ESl jer outcomes and the e/o merger,
+$     with p'os; *i/*y allophony; retention of *j; loss of length and of nasality; strong jers next to r/l;
+$     unstressed-vowel reduction). Czech has as many forms but its distinctive changes (ř, g > h, contraction
+$     with new long vowels, depalatalization) are stated without Czech examples or need length/tone data.
+$ E2. INPUT = late Proto-Slavic / Common Slavic forms as Nichols cites them: LPS (Tab. 86.4, quantity
+$     notation: ĭ ŭ = short, macron = long) and Slavistic CS (Tab. 86.6, 86.7: ь ъ). Transcription: ĭ, ь = ɪ;
+$     ŭ, ъ = ʊ (the jers: "Proto-Slavic short *i and *u had, by later Common Slavic times, become schwa-like
+$     vowels"); e = ɛ; o = ɔ; ě = æ (Tab. 86.2: "ě [ɛː] or [æː]"); y = ɨ; ę ǫ = ɛ̃ ɔ̃ (Tab. 86.2 "[ɛːn]",
+$     "[ɔːn]"); a = a; i = i; u = u; ū = uː. Consonants: v = v (Tab. 86.1 "v [w]"; Russian has v, and no
+$     w > v change is stated, so Nichols's letter is kept), c = t͡s, č = t͡ʃ, š = ʃ, ž = ʒ, j = j. The same
+$     vowel symbols as nov26-slavic-collins-cfr.txt (LCSl1) are used, so the combined cascade can feed this one.
+$ E3. RUSSIAN GOLD = Nichols's transliteration, read phonemically: ’ = palatalized consonant (Cʲ); ’o, ’a
+$     (Cyrillic ё, я) = Cʲ + ɔ, a; a consonant before e or i is palatalized (Russian orthographic convention;
+$     Nichols writes d'en' in Tab. 86.4 but den' in 86.6), except š ž c (always hard: ʃ ʒ t͡s); č = t͡ʃ;
+$     o = ɔ, e = ɛ (no quality change is stated); y = ɨ. Stress, unstressed-vowel reduction, final devoicing and
+$     assimilative softening are not transcribed (Nichols's forms are transliterations).
+$ E4. STRESS. Nichols states no stress conditions; inputs are unaccented. Russian e > ë (Ni-d) and akanje are
+$     stress-dependent in Russian, which Nichols does not say: forms where this matters are expected mismatches.
+
+$ ===================================================================================================
+$ LATE COMMON SLAVIC > MEDIEVAL EAST SLAVIC
+$ ===================================================================================================
+
+$ Ni-a Palatalization of consonants before front vowels  $$PG: 1604-1605
+$ "Especially in the more northerly parts of the Slavic range, front vowels, including the front jer,
+$ phonetically palatalized a preceding consonant. In the most extreme outcome, when weak jers were lost the
+$ palatalization was isolated, unconditioned, and therefore became phonemic. This effect is the most
+$ far-reaching in Russian"; "In East Slavic the two jers remained distinct (and the front jer remained capable of
+$ palatalizing a consonant) until the weak jers were lost."
+$ Front vowels: i, ɪ, ɛ, æ (ě), ɛ̃ (ę). Consonants: labials, dentals, velars. The palatoalveolars ʃ ʒ t͡ʃ and j
+$ are already palatal.
+$ NOTE (INFERRED): c (t͡s) is excluded - Russian keeps it hard before an original front jer (zajac < *zajęcь,
+$ švec < šьvьcь, Tab. 86.6-86.7).
+$ ORDER: before Ni-b (the palatalized consonant before *ę survives as 'a) and before Ni-c (weak jer loss).
+{p;b;m;v;t;d;s;z;n;l;r;k;ɡ;x} > {pʲ;bʲ;mʲ;vʲ;tʲ;dʲ;sʲ;zʲ;nʲ;lʲ;rʲ;kʲ;ɡʲ;xʲ} / __ {[+syl,+front,-lo];æ}
+
+$ Ni-b Loss of nasalization (East Slavic)  $$PG: 1608-1609
+$ "CS had two nasal vowels, *ę and *ǫ ... in modern Slavic languages they survive only in Cashubian and Polish";
+$ "Nasalization survived for at least a century or two after the CS dispersal in East Slavic".
+$ The OUTCOMES are not stated: *ę > 'a is INFERRED from Russian zajac < *zajęcь (Tab. 86.7); *ǫ > u is INFERRED
+$ from Collins, ch. 81 §5.2.2 (same handbook: ESl *ɔ̃ "rose to merge with LCSl1 *u2"); Nichols has no example.
+$ ORDER: before Ni-c (TENTATIVE; Nichols gives no date relative to the jer shift beyond the quotation).
+{ɛ̃;ɔ̃} > {a;u}
+
+$ Ni-c The jer shift (fall of jers; Havlík's law), East Slavic outcomes  $$PG: 1603-1606
+$ "the universal tendency of high vowels to be phonetically shorter than non-high vowels began to be
+$ exaggerated in late Common Slavic ... the jer itself lost all of its audible duration and was reanalyzed as
+$ zero; a jer before this lost jer was lengthened enough to be reanalyzed as a mid vowel"; "Havlík's law ...
+$ every other jer was weak and eventually lost: a final jer was weak, the one before it strong, the one before
+$ that weak, and so on"; "In East Slavic the two jers remained distinct ... the mid vowels *e and *o (with which
+$ the strong jers had merged)" (pĭsŭ > p'os, dĭnĭ > d'en', sŭnŭ > son; šьvьcь > švec, dьnьsь > dnes').
+$ (1) "A jer adjacent to r or l is strong in East Slavic ... regardless of the following syllable, i.e.
+$ independent of compensatory lengthening." Read as: a jer between a consonant and a liquid (C_R) or between a
+$ liquid and a consonant (_RC) - the configurations Nichols contrasts with the syllabic sonorants of Czech,
+$ Slovak and BCS ("A weak jer adjacent to a sonorant yields a modern syllabic sonorant").
+{ɪ;ʊ} > {ɛ;ɔ} / [+cons] {r;l;rʲ;lʲ} __
+{ɪ;ʊ} > {ɛ;ɔ} / __ {r;l;rʲ;lʲ} [+cons]
+$ (2) Havlík's law. Weak jers (final; before a syllable with a non-jer vowel) are marked ə (scratch symbol,
+$ not otherwise used here), strong jers (before a weak jer) become ɛ, ɔ; the steps alternate three times.
+[+syl,+hi,-tense] > ə / __ ([-syl])* {[+syl,+tense];[+syl,-hi,-lo,+front];[+syl,+lo];[+syl,+back,-hi]}
+[+syl,+hi,-tense] > ə / __ ([-syl])* #
+{ɪ;ʊ} > {ɛ;ɔ} / __ ([-syl])* ə
+[+syl,+hi,-tense] > ə / __ ([-syl])* {[+syl,+tense];[+syl,-hi,-lo,+front];[+syl,+lo];[+syl,+back,-hi]}
+{ɪ;ʊ} > {ɛ;ɔ} / __ ([-syl])* ə
+[+syl,+hi,-tense] > ə / __ ([-syl])* {[+syl,+tense];[+syl,-hi,-lo,+front];[+syl,+lo];[+syl,+back,-hi]}
+$ (3) loss of the weak jers
+ə > ∅
+
+~Medieval East Slavic
+
+$ ===================================================================================================
+$ MEDIEVAL EAST SLAVIC > RUSSIAN
+$ ===================================================================================================
+
+$ Ni-d East Slavic e/o merger: [o] after a palatalized consonant before a hard one (TENTATIVE)  $$PG: 1604-1605
+$ "At the same time the mid vowels *e and *o (with which the strong jers had merged) merged into a single vowel
+$ phoneme, their phonetic [e] vs. [o] quality entirely conditioned by the preceding and following consonants
+$ (Andersen 1978)" (Russian p'os < pĭsŭ, vs d'en' < dĭnĭ). The conditioning is not spelled out; encoded from
+$ the examples (and Collins ch. 81 §5.8.1: in Russian, strong *ɪ "bifurcated into ɔ before hard consonants and e
+$ before soft"): ɛ > ɔ between a palatal(ized) and a non-palatalized consonant. Russian restricts this to
+$ stressed syllables (not stated; E4).
+ɛ > ɔ / [-syl,+front] __ [+cons,-front]
+
+$ Ni-e Merger of *ě with the [e] allophone; loss of length  $$PG: 1605, 1608
+$ "Only some centuries later, when length was lost and *ě merged with the [e] allophone of the mid vowel, did
+$ front vs. back mid vowels become phonemically distinct again"; "The peripherally located languages no longer
+$ have length: Lechitic, Sorbian, East Slavic, Macedonian, Bulgarian."
+$ ORDER: after Ni-d (quoted: "some centuries later"), so *ě never undergoes e > o.
+æ > ɛ
+[+syl,+long] > [-long]
+
+$ ===================================================================================================
+$ COMMENT-ONLY (Nichols section 2, not encoded)
+$ ===================================================================================================
+$ - Compensatory lengthening and vowel-quality/quantity alternations (Tab. 86.4, 86.5; Cashubian, Polish,
+$   Czech, BCS, Slovene); Russian has none (dom, son), so nothing is encoded for Russian.
+$ - West Slavic strong-jer merger as /e/; Lechitic backing of e > o, ě > a, ę > ǫ before hard dentals; Polish
+$   and Czech palatal series; Czech depalatalization; South Slavic jer mergers (BCS a, Bulgarian e/ǝ).
+$ - Status of *i and *y (p.1606-1607): "in East Slavic *i and *y are phonemically merged but phonetically
+$   distinct since [i] follows a palatalized consonant while [y] follows a non-palatalized consonant" - an
+$   allophonic statement; the Russian transliteration keeps y vs i, so nothing is encoded. Ukrainian i < ě, o, e.
+$ - West Slavic *ř (p.1607); lenition of *g > ɣ > h/ɦ (p.1607: Ukrainian, southern Russian, Belarusian, Slovak,
+$   Czech, Upper Sorbian; standard Russian keeps g).
+$ - Prosody: tones, stress paradigms, BCS stress shift, fixed stress (p.1607-1608); loss of length in finals,
+$   pretonic syllables, etc. in individual languages.
+$ - Loss of intervocalic *j and contraction (p.1608, Tab. 86.7): "stronger in some languages than others";
+$   Russian keeps j (pojas, stojat').
+$ - Positional vowel neutralizations (p.1609-1610): Russian/Belarusian unstressed reduction (akanje/ikanje),
+$   Bulgarian, Polabian - stress-conditioned, inputs are unaccented (E4).
+$ - Russian infinitive -ti > -t' (stojat' < *stojati) is not discussed by Nichols.

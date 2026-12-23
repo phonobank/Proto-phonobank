@@ -1,0 +1,223 @@
+$ nov26-tocharian-a-hackstein-cfr.txt
+$ DiaSim cascade: Proto-Indo-European > Common Tocharian > Tocharian A
+$ Source: Hackstein, Olav. "75. The phonology of Tocharian", in Klein, Joseph & Fritz (eds.) 2017, Handbook of
+$   Comparative and Historical Indo-European Linguistics, vol. 2, pp. 1304-1329 (printed pages; vol. II PDF).
+$   Also read: "79. The dialectology of Tocharian" (Widmer, Paul; pp. 1389-1394): Tocharian B internal layering only,
+$   no A/B sound laws - see the COMMENT-ONLY notes of the B branch. Test data: Hackstein's own examples (the lexicon
+$   chapter 78 cites few PIE preforms).
+$ Sister cascade with the IDENTICAL PIE > Common Tocharian core: nov26-tocharian-b-hackstein-cfr.txt.
+$ Test lexicon: tocharian-a-lexicon.txt.
+$
+$ RESULTS (local DiaSim, gamma; every mismatch is annotated in its lexicon)
+$   PIE > Tocharian B, design (tocharian-b-lexicon.txt, Hackstein's examples)    20/24
+$   PIE > Tocharian A, design (tocharian-a-lexicon.txt)                          10/15
+$   PIE > Tocharian B, HELD-OUT blind (tocharian-b-adams-heldout-lexicon.txt, Adams ch. 78)  3/5
+$   All design misses were flagged before the first run: outcomes Hackstein shows but does not state as rules
+$   (*mb > m in keme/kam, ly in ṣalype, loss of n in piś, A cluster outcomes rtär, wkäṃ, ysār, päñ). Held-out
+$   misses: yap (input is a bare root), lāre (unexplained). One rule was fixed after the first design run (*ei, *eu
+$   outputs re-centralized; see H3.2.7 part 2); none after the held-out run.
+$   No A held-out set: the lexicon chapter gives almost no PIE > A pairs.
+$
+$ CONVENTIONS
+$ - Identifiers: H + Hackstein's section number; branch rules HB- (Tocharian B), HA- (Tocharian A). $$PG: = printed page.
+$ - Rules are NOT in page order (the chapter is organized by PIE segment); see E6 for the orderings he states.
+$
+$ EXECUTIVE DECISIONS
+$ E1. PIE input conventions as in the Baltic/Italic cascades: h1 = h, h2 = χ, h3 = xʷ; i̯ u̯ = j w; k̑ g̑ g̑h = c ɟ ɟʰ;
+$     kʷ ɡʷ ɡʷʰ; syllabic resonants r̩ l̩ m̩ n̩. Inputs are unstressed (Hackstein's B accent rules 2.1.1.2-2.1.1.4
+$     count syllables; they do not need the PIE accent).
+$ E2. Common Tocharian vowels: *ä = ɨ (Hackstein: "[i] <ä>", a central high vowel), *æ = æ, *a = a, *ā̊ = ɒ,
+$     *e (< *ē, "*je") = e, *ē̤ (< final *-oi) = ɪ (a label only), *ō = oː (kept apart until the branches), *i, *u.
+$ E3. PALATALIZATION. Hackstein writes CToch palatalized consonants with superscript j (*t jer, *k jäna). They
+$     are encoded as Cʲ (pʲ tʲ kʲ t͡sʲ sʲ mʲ nʲ lʲ rʲ); palatalized *w = ɥ; palatalized *kʷ goes straight to ʃ
+$     (4.1.4g). Palatalization is triggered by the front vowels *e *ē *i *ī and *ei before they are centralized
+$     (3.2.2, 3.2.4, 4.1); only the immediately preceding consonant is palatalized (clusters like *s jt jär
+$     are not modelled). Word-initial *e-, *i- > *jä- is encoded by inserting j.
+$ E4. Branch gold transcription (both languages, orthography read phonemically after Hackstein's table p. 1309):
+$     ā = a, a = ʌ, ä = ɨ, e o i u as written (ī ū = i u), c = t͡ʃ, ś = ʃ, ṣ = ʂ, ñ = ɲ, ly = ʎ, ts = t͡s, y = j,
+$     w = w, ṃ (anusvāra) = n, ṅ = ŋ, B ai au = a j, a w. B accent marks in Hackstein's transliteration are not
+$     part of the gold (they are recoverable from a/ā/ä, 2.1.1.1).
+$ E5. Morphology is not modelled; inputs carry the ending of the attested form (E5 of the other cascades).
+$ E6. Hackstein's chapter is organized by PIE segment (3 Syllabics, 4 Non-syllabics) with reflexes, not by
+$     chronology. Stated orderings: *d > ts before deaspiration/devoicing (4.1); palatalization before the
+$     centralization of *e *i (implied by *k jäna, *m jätä); u-umlaut before *u > ä (*æru > *ọru > *ọrä, 3.2.10.4);
+$     the stem-vowel weakening of 2.1.1.5 "applies to both Tocharian languages". All else is ORDER (INFERRED).
+
+$ ===================================================================================================
+$ PIE-LEVEL PRELIMINARY
+$ ===================================================================================================
+
+$ P0 Laryngeal colouring  $$PG: 1310-1314
+$ Not stated as a rule; presupposed (*h2ént- > *h2ánto-, *bhreh2tēr > *bhrātēr, *dhoHnah2 > *dhōnā, *h2eg̑- >
+$ ak-). Copied from the Baltic/Italic cascades.
+[+syl,-hi,-lo,+front,-long] > [+lo] / χ __
+[+syl,-hi,-lo,+front,-long] > [+lo] / __ χ
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / xʷ __
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / __ xʷ
+
+$ ===================================================================================================
+$ PIE > COMMON TOCHARIAN (Hackstein, "75. The phonology of Tocharian")
+$ ===================================================================================================
+
+$ H4.1a Centum merger of palatovelars and velars  $$PG: 1322
+$ "first by the centum-type merger of PIE palatals and velars".
+{c;ɟ;ɟʰ} > {k;ɡ;ɡʰ}
+
+$ H3.2.8.2 Word-initial laryngeals lost  $$PG: 1317
+$ "Word-initial laryngeals before nonsyllabics and /i, u/ are lost" (star, ścirye, räk-); before a vowel the
+$ laryngeal is likewise absent after colouring (ak- < *h2eg̑-, yásar < *h1ésh2ōr) - extended to all positions
+$ word-initially (INFERRED).
+{h;χ;xʷ} > {∅;∅;∅} / # __
+
+$ H3.2.6 Vowel + laryngeal > long vowel (before a consonant or #)  $$PG: 1313-1314
+$ Not formulated; presupposed throughout 3.2.6 ("PIE *eh2 /_C, *ā", "*eh1 and *ē", "*eh3, *oH, *ō",
+$ "*ih1, *ī", "*uh1, *ū").
+[+syl] h > [+long] ∅ / __ {[-syl];#}
+[+syl] χ > [+long] ∅ / __ {[-syl];#}
+[+syl] xʷ > [+long] ∅ / __ {[-syl];#}
+
+$ H3.2.8.1 Laryngeals between non-syllabics and after a consonant word-finally > *a  $$PG: 1316
+$ (B-mane < *-mh1no-; pācer < *ph2tēr; śana < *gʷenh2, 3.2.8.9: "reflected as Toch. B -a/ā but ... lost in
+$ Toch. A due to word-final apocope").
+{h;χ;xʷ} > {a;a;a} / [-syl] __ {[-syl];#}
+
+$ H3.2.8-REST Remaining laryngeals (before a vowel) lost  $$PG: 1310, 1317
+$ (*h1ésh2ōr > *jäsar; *kʷolh1o- > kele). (INFERRED)
+{h;χ;xʷ} > {∅;∅;∅}
+
+$ H3.2.9.3 Word-initial *n̥ > *æn  $$PG: 1319
+n̩ > æ n / # __
+
+$ H3.2.9.1-2 Syllabic liquids and nasals > *är *äl *äm *än  $$PG: 1319
+$ "PIE *r, *l between non-syllabics and in auslaut > CToch. *är, *äl"; "*m, *n between non-syllabics >
+$ CToch. *äm, *än" (śtarte, palkäṃ, kante, kantwo).
+{r̩;l̩;m̩;n̩} > {ɨ r;ɨ l;ɨ m;ɨ n}
+
+$ H3.2.9.2b *m > n before a dental  $$PG: 1319
+$ Not stated; Hackstein derives "*dk̑m̥-t-óm > CToch. *käntæ". (INFERRED)
+m > n / __ t
+
+$ H4.1.3.1.3 *d > *ts before a vowel, except next to a nasal  $$PG: 1323-1324
+$ "PIE *d before vowel > ABts" (tswetär, tsäk-, śak 'ten'); 4.1.3.1.5: "Affrication of PIE *d fails to occur,
+$ when *d is adjacent to nasals" (spänt-, plānt-).
+$ ORDER: before H4.1b - Hackstein: "deaspiration and devoicing postdate the affrication of PIE *d".
+d > t͡s / # __ [+syl]
+d > t͡s / [-nas] __ [+syl]
+
+$ H4.1.3.1.6 *dy > y  $$PG: 1324
+$ "PIE -di̯ - > AB-y-" (sya- 'sweat' < *su̯id-i̯e/o-). ORDER: after H4.1.3.1.3 (d before j is not before a vowel).
+d j > j
+
+$ H4.1b Collapse of the three stop series into voiceless unaspirated stops  $$PG: 1322
+$ "the collapse of the three PIE manners of articulation ... into deaspirated voiceless articulation".
+{b;bʰ;d;dʰ;ɡ;ɡʰ;ɡʷ;ɡʷʰ} > {p;p;t;t;k;k;kʷ;kʷ}
+
+$ H3.2.2.1 / H3.2.4.1 / H3.2.5.1 Word-initial *e-, *(H)i- > *jä-; *(H)u- > *wä-  $$PG: 1310, 1312
+$ (yásar, yacer; wär 'water', wäs-). The glide is inserted here; the vowel is centralized below.
+∅ > j / # __ {e;i}
+∅ > w / # __ u
+
+$ H3.2.7 Diphthongs (part 1)  $$PG: 1315-1316
+$ 3.2.7.1.2b "*oi, *ai ... word-finally in polysyllabics > CToch. *ē̤ > Bi, Ae" (yákwi); ORDER: before the next
+$ rule. 3.2.7.1.2a "*oi, *ai before consonant, word-initially and internally in polysyllabics > CToch. *ai̯"
+$ (maiwe). 3.2.7.2.4 "*ou̯ > Bau/eu, Ao"; 3.2.7.2.3 "*au̯ > Bau, Ao" - *ou merged with *au (INFERRED; the
+$ B eu variant is archaic, Tab. 79.1).
+{o j;a j} > {ɪ;ɪ} / [+syl] ([-syl])* __ #
+o j > a j
+o w > a w
+
+$ H4.1 Palatalization before front vowels  $$PG: 1310-1312, 1321-1322, 1325-1326
+$ "As a result of the palatalization before mid and high front vowels, the Tocharian obstruents and
+$ sonorants exhibit palatalized allophones" (table p. 1322); *e > *jä, *ē > *je, *i > *(j)ä, *ei > *jäi.
+$ Exceptions stated by Hackstein: *i after *u̯ ("except after u̯", 3.2.4.2; *u̯iso- > *u̯äsæ-, 4.1.5.2) and
+$ *si- > *sä- (3.2.4.3, laks < *luk-si-) - so w and s are palatalized only before *e, *ē.
+$ 4.1.4g: "Delabialization of palatalized CToch. *ku̯ j > ABś".
+$ ORDER (INFERRED): after H4.1b, H4.1.3.1.3 (palatalized *ts > ś, śak < *dek̑m̥).
+{p;t;k;t͡s;m;n;l;r} > {pʲ;tʲ;kʲ;t͡sʲ;mʲ;nʲ;lʲ;rʲ} / __ [+syl,+front,-lo]
+kʷ > ʃ / __ [+syl,+front,-lo]
+{w;s} > {ɥ;sʲ} / __ {e;eː}
+
+$ H3.2.7 Diphthongs (part 2)  $$PG: 1315
+$ 3.2.7.1.1 "PIE *ei > CToch. *jäi > AB ji" (ṣiko); 3.2.7.2.1 "PIE *eu̯ > CToch. *jäu̯ > AB ju" (lyuś-);
+$ 3.2.7.2.2 "PIE *ēu̯ > B jau, A jo" (lyauksa; encoded as CToch *au after the palatalized consonant).
+$ NOTE: output as *ī *ū (merging with the old long vowels), so that H3.2's *i > *ä and *u > *ä do not
+$ re-centralize them (found by DiaSim testing: ṣiko came out *ṣako).
+e j > iː
+e w > uː
+eː w > a w
+
+$ H3.2.3.1 Word-final *-or > *-är  $$PG: 1311
+$ (*-tor > -tär). ORDER: before H3.2.3.
+o r > ɨ r / __ #
+
+$ H3.2 Short and long vowels  $$PG: 1310-1314
+$ *e > *ä (3.2.2), *i > *ä (3.2.4.2), *o > *æ (3.2.3), *ā (*eh2) > *ā̊ (3.2.6.1), *ē (*eh1) > *e (3.2.6.2),
+$ *ō absolute word-final > u (3.2.6.3b), *ī > i (3.2.6.4), *ū > u (3.2.6.5). *a stays (3.2.1.1). Word-final *-o
+$ (3.2.3.2) is the same *æ.
+$ NOTE: *u > *ä is done after the u-umlaut (below).
+{e;i;o} > {ɨ;ɨ;æ}
+{aː;eː} > {ɒ;e}
+oː > u / __ #
+
+$ H3.2.10.4 u/w-umlaut: *æ, *e > *o before *u in the next syllable  $$PG: 1321
+$ "CToch (a) *æ (< PIE *o) and (b) *je (< PIE *ē) undergo raising to *ọ > ABo if followed by *u or *ū"
+$ (or < *æru > *ọru > *ọrä, mot, yok, ṣont-).
+{æ;e} > {o;o} / __ ([-syl])* {u;uː}
+
+$ H3.2.5 *u > *ä; then *ī *ū > i u  $$PG: 1312, 1314
+$ "PIE *(H)u between non-syllabics > CToch. *ä" (ratre, tápre). ORDER: after H3.2.10.4.
+u > ɨ
+{iː;uː} > {i;u}
+
+$ H3.2.10.1 a-umlaut: *æ, *e > *a before *a in the next syllable  $$PG: 1320
+$ "CToch. *æ and *je (< PIE *o, *ē) undergo umlaut to *a (> ABā) before *a in the following syllable"
+$ (piśāka, pratsā´ko). Hackstein: in Tocharian A it affected only unaccented vowels (A pratsak) - not modelled.
+{æ;e} > {a;a} / __ ([-syl])* a
+
+$ H4.1.4 Labiovelars  $$PG: 1325
+$ (b) "CToch. *ku̯ä > Aku, Bku-" (kursär, pikul); (e) "Delabialization of CToch. *ku̯ before PIE *-o-" (kele);
+$ (f) "before consonant and in auslaut" (piṅkte, wek).
+kʷ ɨ > k u
+kʷ > k / __ {æ;[-syl];#}
+
+$ H4.1.7.2 Loss of word-final consonants other than r, l  $$PG: 1327-1328
+$ "With the exception of laryngeals, -r, and -l, all PIE word-final consonants were lost by Common Tocharian.
+$ Note that word-final consonants that arose later ... were exempt" (lac < *h1ludhet, lateṃ < *h1ludhont,
+$ śak < *dek̑m̥, -je < *-ēn). Nasals first, then obstruents, so that *-nt keeps its n (lateṃ). (INFERRED)
+{m;n;mʲ;nʲ} > {∅;∅;∅;∅} / __ #
+[-son,-syl] > ∅ / __ #
+
+~Common-Tocharian
+
+$ ===================================================================================================
+$ COMMON TOCHARIAN > TOCHARIAN A (East Tocharian)
+$ ===================================================================================================
+
+$ HA4.1.7.3 Apocope of final short vowels  $$PG: 1318, 1328
+$ "Word-final laryngeals after consonants are reflected as Toch. B -a/ā but are lost in Toch. A due to word-final
+$ apocope" (śäṃ vs B śana); likewise A kam, ket, wäs, ṣik, ānt vs B keme, kete, wase, ṣiko, ānte. Final *u, *ē̤
+$ stay (āmpu-k, A -e). (Range of vowels INFERRED from the examples.)
+$ ORDER: before HA3.2 (CToch *æ *a *ä *ā̊ are still distinct from A's e/o/u).
+{æ;a;ɨ;ɒ} > {∅;∅;∅;∅} / [-syl] __ #
+
+$ HA3.2 Branch vowel reflexes  $$PG: 1310-1316
+$ *a > Aā (3.2.1.1; = a, E4), *æ > Aa (3.2.3), *je > A(y)a (3.2.6.2), *ā̊ > Aa (3.2.6.1), *ō > Aā, a (3.2.6.3a),
+$ *ai > Ae (3.2.7.1.2a), *au > Ao (3.2.7.2.3-4), *ē̤ > Ae (3.2.7.1.2b).
+a j > e / __ {[-syl];#}
+a w > o / __ {[-syl];#}
+{æ;e;ɒ;oː;ɪ} > {ʌ;ʌ;ʌ;a;e}
+
+$ HA4.1 Phonetic values of the palatalized consonants in Tocharian A  $$PG: 1322
+$ As in B except palatalized w > A w (table p. 1322: "A <w> [wj]").
+{tʲ;kʲ;t͡sʲ;sʲ;nʲ;lʲ;ɥ} > {t͡ʃ;ʃ;ʃ;ʂ;ɲ;ʎ;w}
+{pʲ;mʲ;rʲ} > {p;m;r} / __ [+syl,+front,-lo]
+{pʲ;mʲ;rʲ} > {p;m;r} / __ #
+
+$ COMMENT-ONLY (Tocharian A, not encoded)
+$ - 2.1.2.1 vowel weakening (second-syllable ā > a in disyllables, ā/a > ä/Ø in trisyllables after ā a e o):
+$   Hackstein calls it "a productive rule", but its conditions refer to the A vowel of the first syllable and to
+$   morphological stems (pāṣäntāñ, artmār); the examples are verb forms not derivable without morphology.
+$ - a-umlaut restricted to unaccented vowels in A (3.2.10.1) - A accent is not described.
+$ - Unstated A cluster outcomes (rtär < *rätræ, tpär < *täpræ, ckācar, ysār) - annotated as misses.
+
+~Tocharian-A

@@ -1,0 +1,337 @@
+$ nov26-italic-latin-cfr.txt
+$ DiaSim cascade: Proto-Indo-European > Proto-Italic > Latin
+$ Sources (Klein, Joseph & Fritz (eds.) 2017, Handbook of Comparative and Historical Indo-European Linguistics,
+$   vol. 2; printed pages, text = vol. II PDF):
+$   M = Meiser, Gerhard. "47. The phonology of Italic", pp. 743-751 (main source; identifiers M + his section).
+$   F = Fortson, Benjamin W. IV. "51. The dialectology of Italic", pp. 835-858 (F + his section).
+$   B = Bossong, Georg. "52. The evolution of Italic", pp. 858-874 (B + his section; almost no phonology).
+$   Test data also from Lindner, Thomas. "50. The lexicon of Italic", pp. 828-835.
+$ Sister cascade with the IDENTICAL PIE > Proto-Italic core (through ~Proto-Italic and the two Common Italic
+$   rules after it): nov26-italic-oscan-cfr.txt.
+$ Test lexica: italic-pi-lexicon.txt (PIE > the authors' PI forms), italic-latin-lexicon.txt (PIE > Latin,
+$   design), italic-latin-piinput-lexicon.txt (Fortson's PI lexemes, 51 sec. 1.3.1 > Latin; not used in design).
+$
+$ RESULTS (local DiaSim, gamma; every mismatch is annotated in its lexicon)
+$   PIE > Proto-Italic (italic-pi-lexicon.txt, authors' PI forms)        13/14 (miss: *ambi - Fortson's apocope
+$       of unstressed *-i vs. Meiser's PI *ambi)
+$   PIE > Latin, design (italic-latin-lexicon.txt)                      18/38
+$   PI > Latin, Fortson's PI lexemes, blind (italic-latin-piinput-lexicon.txt) 10/18
+$       Nearly all Latin misses are Latin changes the three chapters never state: 13 of the 28 are -os/-om >
+$       -us/-um alone (with that one change: 29/38 and 12/18); the rest are final-vowel shortening, e > i,
+$       vowel-before-vowel shortening, anaptyxis, *-esn- > -ēn-, *āi > ae, *rts > rs. Only currō (or/ur) is a
+$       miss inside a stated rule.
+$   PIE > Oscan, design (italic-oscan-lexicon.txt)                      13/17 (misses: n-loss in saahtúm,
+$       anaptyxis in kulupu, fangvam's sporadic f-, patir's -ir - none stated as rules)
+$   PI > Oscan (italic-oscan-piinput-lexicon.txt)                       8/10 (ACTUD's k, contrud's -ud)
+$   Blind runs: the Fortson-list items were first run after the design fixes. One later fix (the Latin
+$   diphthong context, restoring a glide that an earlier fix had wrongly excluded) changed no held-out score.
+$
+$ CONVENTIONS
+$ - Identifiers: M/F/B + the author's section number (+ letter). Branch rules: L- (Latin), S- (Sabellic/Oscan).
+$ - Meiser arranges secs. 2-7 "according to their relative chronology and diffusion" (PI-specific, other PI,
+$   Common Italic, Proto-Sabellic, Latin-Umbrian), but gives few orderings inside PI. Stated orderings:
+$   Thurneysen-Havet before *ew > *ow (2.5); accent fixation before syncope (5.2); Umbrian palatalization
+$   before syncope (5.3); syncope before *r̥ > er (5.4); final syncope after *-ns > -f (5.5, Sabellic);
+$   Fortson: Thurneysen-Havet before initial stress, apocope before initial stress (1.1.1.3, 1.1.2.4), *-ā >
+$   *-ā̊ before Umbrian *-d loss (2.2.2). Everything else is by feeding/bleeding, marked ORDER (INFERRED).
+$
+$ EXECUTIVE DECISIONS
+$ E1. PIE input conventions as in the Baltic/Balto-Slavic cascades: h1 = h, h2 = χ, h3 = xʷ; syllabic laryngeal
+$     (Meiser's h̥1, h̥3) = the same symbol between consonants; i̯ u̯ = j w; palatovelars k̑ g̑ g̑h = c ɟ ɟʰ;
+$     labiovelars kʷ ɡʷ ɡʷʰ; syllabic resonants r̩ l̩ m̩ n̩. The Proto-Italic fricative xʷ never arises (initial
+$     *gʷh > f directly, M2.1a), so h3 = xʷ does not collide with any Italic phone; all laryngeals are gone
+$     before M2.1 in any case.
+$ E2. PROTO-ITALIC FRICATIVES. Meiser 2.1 / 4.2: word-initial MA > voiceless fricatives (bʰ dʰ gʷʰ > f; gʰ > x),
+$     word-internal MA > voiced fricatives β ð ɣʷ ɣ (his *β *δ *γʷ *γ). Fortson's list (51, 1.3.1) writes PI
+$     fricatives "as voiceless throughout for convenience"; inputs taken from that list are re-voiced word-
+$     internally by etymology (his *ifei = *iβei etc.), and his PI *s is written z where Meiser's M3.10 voices it
+$     (*tersā = *terzā): Fortson (51, 1.1.4.1) dates *s > z after PI, Meiser (47, 3.10) in PI; Meiser is followed. Meiser's own PI citations write a stop after a nasal
+$     (*ambi, *ombel-); by his 7.2 the post-nasal hardening is post-PI (Latin and Umbrian only, Oscan keeps
+$     anafríss), so the PI stage here has *amβi, *omβel-.
+$ E3. PI *ẽ (Meiser 4.1 note, 6.5) is written ẽ PLUS the nasal consonant that both branches show after it
+$     (Lat. inter / dengwā, decem; O. anter, fangvam, U. iuengaf), i.e. *n̥ > ẽ n, *m̥ > ẽ m. DiaSim needs the
+$     consonant to keep m vs n; Meiser's single-segment *ẽ cannot carry it.
+$ E4. STRESS. Inputs are unstressed except where Meiser or Fortson cite a PIE accent that a rule needs:
+$     Dybo's Law (M3.3, "liquid + stressed vowel"), Thurneysen-Havet (F1.1.1.3, unstressed *o only), apocope
+$     of unstressed *-i (F1.1.2.4). M5.2 then puts stress on every first syllable (Sabellic M6.5 uses it).
+$     Stress is removed at the end of each branch.
+$ E5. Morphology is not modelled. Inputs carry the ending of the attested form (O. húrz < *xortos: input
+$     ends in *-os). Analogical forms are not used, or are kept as annotated mismatches.
+$ E6. Laryngeal colouring is not stated by Meiser but presupposed by every example (frāter < *bhreh2tr-,
+$     datus < *dh̥3-tó-, fēstus < *dheh1s-); P0 below is copied from the Baltic cascades.
+$ E7. M3.7 Sievers' Law, F1.1.1.6 syncope of *-Ci̯e-, F1.1.2.1 *-ei̯e- > *-ii̯e- are stated by the authors as
+$     sources of the conjugation classes (morphology) - COMMENT-ONLY. Likewise sporadic/lexical items
+$     (*kʷe(n)kʷ- > *kʷo(n)kʷ-, *dhg̑h > *g̑h in 'earth', *-ōu̯- > *-āu̯- in octāvus).
+
+$ ===================================================================================================
+$ PIE-LEVEL PRELIMINARY (implicit in the authors' derivations)
+$ ===================================================================================================
+
+$ P0 Laryngeal colouring: h2 colours an adjacent short *e to *a, h3 to *o.  $$PG: 744-746
+$ Not stated as a rule; presupposed by frāter < *bhreh2-tr-, datus < *dh̥3-tó-, māter (Lindner 829 *meh2ter-),
+$ Lat. pater < *ph2ter-. (Copied from nov26-baltic-petit-*-cfr.txt.)
+[+syl,-hi,-lo,+front,-long] > [+lo] / χ __
+[+syl,-hi,-lo,+front,-long] > [+lo] / __ χ
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / xʷ __
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / __ xʷ
+
+$ ===================================================================================================
+$ PIE > PROTO-ITALIC (Meiser ch. 47 secs. 2-3, Fortson ch. 51 sec. 1.1)
+$ ===================================================================================================
+
+$ M4.2 Merger of the palatovelars with the plain velars (centum)  $$PG: 747
+$ Not formulated as a change; Meiser's late-PI consonant inventory (4.2) has k kw g gw and no palatals, and he
+$ derives caleō from *k̑el-, hortārī from *g̑her-, vehō from *weg̑h-.
+{c;ɟ;ɟʰ} > {k;ɡ;ɡʰ}
+
+$ F1.1.2.8 Thorn clusters > *ks  $$PG: 838
+$ "Development of thorn clusters to *ks (> s in Latin) is widely regarded as diagnostic of Italic" (ursus,
+$ texō). Only *tk̑ is encoded (*gʷhdh in sitis has no input form in the text). TENTATIVE (Fortson: "no clear
+$ Sabellic evidence").
+$ ORDER: before M4.2 would also work; written after it, so the input is t k.
+t k > k s
+
+$ F1.5.1 *p ... kʷ > *kʷ ... kʷ  $$PG: 845
+$ "the Italic or pre-Italic change of *p ... kw to *kw ... kw" (*kwenkwe 'five'). One example.
+p > kʷ / # __ [+syl] ([-syl]) kʷ
+
+$ M3.4 Word-initial laryngeal + syllabic resonant > a / o + resonant ("Rix's law")  $$PG: 746
+$ amb- < *h2m̥bhi-, umbilīcus < PI *ombel- < *h3m̥bhel-. No *h1 example: h1 is not encoded.
+$ ORDER: before M2.2 and M3.6 (the laryngeal must still be there).
+{χ m̩;χ n̩;χ r̩;χ l̩;xʷ m̩;xʷ n̩;xʷ r̩;xʷ l̩} > {a m;a n;a r;a l;o m;o n;o r;o l} / # __
+
+$ M3.5 CR̥HC > CRāC  $$PG: 746
+$ "Vocalization of syllabic resonants preceding a sequence of laryngeal + consonant: CR̥HC > CRāC" ((g)nātus,
+$ Pael. CNATOIS < *g̑n̥h1to-). No laryngeal colouring of the ā (his formula).
+$ COMMENT: Fortson 1.1.2.2 would add stressed CR̥HC > *CaRaC (caluus, palma) - "strongly doubted by Schrijver",
+$ contradicts M3.5 - NOT encoded.
+$ ORDER: before M2.2 (else *r̥ + laryngeal-before-consonant would give *orHC).
+{r̩ h;r̩ χ;r̩ xʷ;l̩ h;l̩ χ;l̩ xʷ;m̩ h;m̩ χ;m̩ xʷ;n̩ h;n̩ χ;n̩ xʷ} > {r aː;r aː;r aː;l aː;l aː;l aː;m aː;m aː;m aː;n aː;n aː;n aː} / [-syl] __ [-syl]
+
+$ M2.2 Vocalization of *r̥ *l̥  $$PG: 744
+$ "Vocalization of *r̥, *l̥ to or(/ur), ol(/ul) before consonant, to ar, al before a (sequence of laryngeal
+$ plus) vowel" (mortuus, fortūna, fulgeō, *kolpom; carō, caleō). The ur/ul variants are not predictable from
+$ the text - not encoded (currō, fulgeō will be mismatches).
+{r̩;l̩} > {a r;a l} / __ ({h;χ;xʷ}) [+syl]
+{r̩;l̩} > {o r;o l}
+
+$ F1.1.1.5 *m̥mV > *omV  $$PG: 837
+$ "*m̥mV > *omV and secondary *m̥ > om, as in homō". The secondary (post-syncope) case is Latin-internal.
+m̩ > o / __ m [+syl]
+
+$ M3.1-PRE A syllabic resonant after a vowel becomes non-syllabic  $$PG: 746
+$ Not stated; presupposed by ventus < *wēnto- < *h2wéh1-n̥t-o- (M3.1). (INFERRED)
+{r̩;l̩;m̩;n̩} > {r;l;m;n} / [+syl] ({h;χ;xʷ}) __
+
+$ M4.1n PIE *n̥ *m̥ > PI *ẽ (+ nasal, E3)  $$PG: 747, 749, 750
+$ "The reconstruction of a nasalized vowel ẽ is based on the fact that the outcomes of PIE *n̥ and *m̥ are
+$ different in Latin and Sabellic" (O. anter, Lat. inter < *n̥-ter; *dn̥γwā- > O. fangvam, Lat. *dengwā-).
+{n̩;m̩} > {ẽ n;ẽ m}
+
+$ M2.5 / F1.1.1.3 Thurneysen-Havet's Law: (unstressed) *ow > *aw before a vowel  $$PG: 744, 836
+$ Meiser: "Lowering of *ow to aw before vowels ... (preceding the PI rounding of ew to ow [3.2.])" (caueō <
+$ *kowh1-eye/o-). Fortson: "Unstressed *o in the sequence *ou̯(H)V > *a ... operated before the shift to word-
+$ initial stress" (U. sauitu, Lat. cauus < *kouH-ó-).
+$ ORDER: before M3.2 (Meiser); before M3.6 (the "(H)" of Fortson's formula); before M5.2 (Fortson).
+o > a / __ w ({h;χ;xʷ}) [+syl]
+
+$ M3.8 Loss of intervocalic *y  $$PG: 747
+$ (trēs, O. trís < *tréyes). The contraction of the identical vowels that follows is not stated (INFERRED from
+$ trēs; only identical vowels are contracted).
+$ ORDER (INFERRED): before M3.6 - PI *pīyo- (M2.4) and O. piíhiúí keep the *y of *puh2yo-, which was not yet
+$ intervocalic. (Found by DiaSim testing: placed after M3.6, the rule deleted it.)
+j > ∅ / [+syl] __ [+syl]
+{e e;a a;o o;i i;u u;ˈe e;ˈa a;ˈo o;ˈi i;ˈu u} > {eː;aː;oː;iː;uː;ˈeː;ˈaː;ˈoː;ˈiː;ˈuː}
+
+$ M3.6a Laryngeal loss after a vowel, with compensatory lengthening before a consonant (or #)  $$PG: 746
+$ "Loss of laryngeals in all positions, after vowels with compensatory lengthening before consonants"
+$ (fēstus, O. fíísnú < *dheh1s-). Word-final: *-eh2 > *-ā (O. touto, 6.3) - included.
+[+syl] h > [+long] ∅ / __ {[-syl];#}
+[+syl] χ > [+long] ∅ / __ {[-syl];#}
+[+syl] xʷ > [+long] ∅ / __ {[-syl];#}
+
+$ M3.6b Syllabic laryngeal > a  $$PG: 746
+$ "Laryngeals in syllabic position, h̥, change to a" (datus < *dh̥3-tó-; faciō < *dhh̥1k-).
+{h;χ;xʷ} > {a;a;a} / [-syl] __ [-syl]
+
+$ M3.6c Remaining laryngeals lost ("in all positions")  $$PG: 746
+{h;χ;xʷ} > {∅;∅;∅}
+
+$ M3.3 Dybo's Law: long vowel shortened before liquid + stressed vowel  $$PG: 746
+$ "Shortening of long post-PIE vowels preceding a sequence of liquid + stressed vowel" (vir, U. UEIRO <
+$ PI *wiro- < PIE *wih-ró-). Needs the PIE accent (E4).
+[+syl,+long] > [-long] / __ {r;l} [+syl,+stres]
+
+$ M2.4 The 'pius-law': *ūy > *īy  $$PG: 744
+$ "Fronting of *ūy (*-uhy-) to īy" (pius, O. piíhiúí < *pīyo- < *puh2yo-).
+$ ORDER: after M3.6a (which makes *uH > *ū).
+[+syl,+long,+hi,+back] > [-back,+front,-round,-lab] / __ j
+
+$ M2.6 Word-internal *gy (and *dy?) > yy  $$PG: 745
+$ "Assimilation of word-internal *gy (and also *dy?) to yy" (aiō /ayyō/ < *ag-ye/o-; peius < *ped-yos).
+$ *dy: TENTATIVE (Meiser's "?").
+{ɡ;d} > {j;j} / [+syl] __ j
+
+$ M2.7 Word-internal *sw > rw  $$PG: 745
+$ "Word-internal PIE *sw > rw: Lat. Minerva < *menes-wah2-". Fortson 1.1.3.2 regards it as post-Italic (U.
+$ mersus) and the etymology as insecure - TENTATIVE.
+s > r / [+syl] __ w
+
+$ M2.8 Word-final *-t > *-d  $$PG: 745
+$ "Voicing of *-t in word-final position" (OL feced, O. deded < *-et).
+t > d / __ #
+
+$ F1.1.2.4 Apocope of (unstressed) final *-i  $$PG: 837
+$ "Apocope of *-i ... Meiser's suggestion (1998: 73-74) that *-i was lost when unstressed (at a time before
+$ stress-retraction to initial syllables) may work better, whence e.g. *éti > et but loc. sg. *pedí > pede".
+$ TENTATIVE ("The limits of this change for Italic are disputed").
+$ ORDER: after M2.8 (*esti > est keeps -t; only original final *-t is voiced); before M5.2.
+i > ∅ / [-syl] __ #
+
+$ M3.1 Osthoff's Law  $$PG: 746
+$ "Shortening of long vowels preceding a sequence of resonant/semivowel + consonant" (ventus < *wēnto-;
+$ O. -úís < *-ōys).
+[+syl,+long] > [-long] / __ [+son,-syl] [-syl]
+
+$ M3.2 Rounding of *e to o before w  $$PG: 746
+$ (novus < *néwo-, ūrō < *h1ews-, O. LOUFIR). ORDER: after M2.5 (Meiser).
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / __ w
+
+$ M3.9 Dental + dental > ss  $$PG: 747
+$ "Assibilation of dental geminates PIE *tst < *t-t,*d-t to ss" (sessus < *sed-to-, O. ϝερσορει < *wert-tor-).
+{t t;d t} > {s s;s s}
+
+$ M3.10 *s > z intervocalically or adjacent to a liquid  $$PG: 747
+$ "Voicing of *s to z in intervocalic position or adjacent to liquids" (Fal. carefo < *kazēbō; -ārum, O. -AZUM
+$ < *-āzom). Fortson 1.1.4.1 holds it post-PI ("einzelsprachlich"); kept in PI with Meiser.
+$ NOTE: "intervocalic" is taken to include after a diphthong (ūrō < *h1ews-: *ows-).
+s > z / {[+syl];j;w;r;l} __ [+syl]
+s > z / [+syl] __ {r;l}
+
+$ M2.1 Spirantization of the PIE voiced aspirates  $$PG: 744, 745
+$ (a) "in word-initial position they become voiceless fricatives ... A further peculiarity is the merger of
+$ the outcomes of word-initial PIE *gwh *bh *dh in f" (faciō, frāter, faveō; hortārī with *gh > x).
+$ (b) "in word internal position, however, at least originally voiced fricatives" (*β *δ *γʷ *γ, 4.2).
+$ ORDER: after M4.2 (*g̑h > *gh first).
+{bʰ;dʰ;ɡʷʰ} > {f;f;f} / # __
+ɡʰ > x / # __
+{bʰ;dʰ;ɡʷʰ;ɡʰ} > {β;ð;ɣʷ;ɣ}
+
+$ M2.3 Lengthening of vowels before (former) spirants  $$PG: 744
+$ "Lat. sānctus, O. saahtúm /sāhtom/ ... < *sānxto- < *sankto-". Only *-nkt- is exemplified; the spirant stage
+$ *x (which Latin does not show) is not encoded - the lengthening is put before -nkt-. TENTATIVE.
+[+syl] > [+long] / __ n k t
+
+$ F1.1.2.6 Dissimilation *l ... l > *l ... r  $$PG: 838
+$ (Lat. mīlit-āris, Vest. Flusare 'Floralis'). At least one segment between the two l's is required (geminate
+$ ll as in olle, sollo- is not affected - INFERRED). TENTATIVE (no conditions stated).
+l > r / l [-lat] ([-lat])* __
+
+~Proto-Italic
+
+$ ===================================================================================================
+$ COMMON ITALIC (post-PI, all branches; Meiser 5.1-5.2)
+$ ===================================================================================================
+
+$ M5.1 *tl > kl  $$PG: 748
+$ "The sound change tl > kl is common to all Italic languages" (pōculum < *pōtlom, O. sakaraklúm); post-PI
+$ (Etr. putlumza).
+t l > k l
+
+$ M5.2 Fixation of the accent on the first syllable  $$PG: 748
+$ "it precedes the syncope of word-internal short vowels". Any earlier stress is removed first.
+[+syl,+stres] > [-stres]
+[+syl] > [+stres,+prim] / # ([-syl])* __
+
+$ ===================================================================================================
+$ PROTO-ITALIC > LATIN (Meiser 2.1b, 5.5, 7.1-7.2; Fortson 3.2; Bossong 3.4)
+$ ===================================================================================================
+$ WARNING - COVERAGE. The three chapters give the PIE > PI changes and the Sabellic changes in detail, but state
+$ very few Latin-internal changes. NOT stated anywhere in them, hence NOT encoded (each shows up as a test
+$ mismatch, annotated in the lexica): vowel weakening in non-initial syllables; o > u in final syllables
+$ (-os > -us, -om > -um); e > i before ŋ (inter, lingua); shortening of a vowel before a vowel (pius, caleō),
+$ of final -ā (terra) and before final -m/-t/-r; *oi > ū, *gn- > n-, *dw- > b-, *-ros > -er, anaptyxis
+$ (pōculum), the regular Latin outcome of *dh next to r/u (ruber, verbum). The Latin stage is therefore a
+$ partial Latin: what these chapters licence, applied to PI.
+$
+$ E8 (Latin). Gold = Classical Latin, phonemic: c = k, qu = kʷ, gu (after n) = ɡʷ, v = w, consonantal i = j
+$     (intervocalic i = j j: aiō, peius), x = k s, ae = a e̯, au = a w, long vowels as macra.
+
+$ L-E4 Removal of stress (E4). No Latin rule here is stress-conditioned, so it is removed first (explicit
+$ symbols in the rules below then match the initial syllable too).
+[+syl,+stres] > [-stres]
+
+$ L7.2 Voiced fricatives > voiced stops after a nasal (Latin and Umbrian, independently)  $$PG: 750
+$ "After a nasal a voiced fricative develops to a voiced stop in Latin and Umbrian, but not in Oscan"
+$ (offendīcēs, amb-, fingō, ninguit).
+$ ORDER: before L2.1b and the other Latin fricative changes (ninguit keeps the labiovelar).
+{β;ð;ɣ;ɣʷ} > {b;d;ɡ;ɡʷ} / [+nas] __
+
+$ L3.2.2 *χu- > fu-  $$PG: 852
+$ Fortson: *ghu- "becomes fu- in Latin (fundō)"; "the labialization of *χu- to fu- is a Latin-specific change,
+$ as usually assumed". ORDER: before L3.2.2b.
+x > f / # __ u
+
+$ L3.2.2b *χ, *γ > h  $$PG: 852, 744
+$ Fortson: "the weakening of *χ/*γ > h was independent in Latin and Faliscan (*χ > h was probably not Proto-
+$ Italic ...)"; Meiser's examples hortārī (initial), vehō (internal).
+{x;ɣ} > {h;h}
+
+$ L2.1b Word-internal *β *δ > b d  $$PG: 744, 745
+$ "the change of *bh and *dh to voiced stops - obviously through an intermediate stage *β/*δ - is peculiar to
+$ Latin" (albus, medius).
+$ COMMENT: Fortson 3.2.1: *-δ- > -β- "only some of the time in Latin" - sporadic, not encoded.
+{β;ð} > {b;d}
+
+$ L2.1c Word-internal *γʷ > w  $$PG: 745
+$ Not formulated; Meiser's example voveō < *wogʷh- (*γʷ intervocalic). (INFERRED)
+ɣʷ > w
+
+$ L6.1c *gʷ > w initially and between vowels; > g before a consonant  $$PG: 749, 844
+$ Not formulated; vīvus beside O. bivus (Meiser 6.1); grātēs < *gʷrāt- (Fortson's list). After a nasal it stays
+$ (unguen, ninguit, L7.2). (INFERRED)
+ɡʷ > w / {#;[+syl]} __ [+syl]
+ɡʷ > ɡ / __ [-syl]
+
+$ L4.1n PI *ẽ > e (Latin)  $$PG: 747, 749
+$ Meiser derives "Lat. lingua < OLat. dingua < *dengwā-" and inter from *n̥-ter, i.e. Latin *ẽ > e (the later
+$ e > i before ŋ is not stated).
+ẽ > e
+
+$ L7.1 Rhotacism  $$PG: 750, 747
+$ "the rhotacism of intervocalic s (i.e. /z/, cf. 3.10)" in Latin, Faliscan and Umbrian; Latin "4th c. BCE".
+z > r
+
+$ L5.5 Final-syllable syncope in Latin: nom. sg. of i-stems after a long syllable ending in t or r  $$PG: 748
+$ "In Latin syncope occurs only in a few cases after t and r (regularly in the nom.sg. of i-stems, if the
+$ preceding syllable is long, cf. pars < *part-i-s 'part' vs. sitis 'thirst')".
+$ "Long syllable" = long vowel, or vowel + consonant before the t/r.
+i > ∅ / [+syl] [-syl] {t;r} __ s #
+i > ∅ / [+syl,+long] {t;r} __ s #
+
+$ B3.4a Monophthongization of *ei, *ou  $$PG: 863
+$ Bossong: "diphthongs are monophthongized, final consonants vanish (Iovei → Iovī, ioudicatod → iūdicātō)".
+$ Only these two examples of monophthongization are given: *ei > ī, *ou > ū.
+$ NOTE: only a tautosyllabic diphthong (before a consonant or #); not e + the geminate yy of peius /peyyus/, aiō
+$ /ayyō/ (found by DiaSim testing).
+{e j;o w} > {iː;uː} / __ {[+cons];w;h;#}
+
+$ B3.4b *ai > ae  $$PG: 863
+$ Not formulated; Bossong's Gnaivōd → Gnaeō. (INFERRED)
+a j > a e̯ / __ {[+cons];w;h;#}
+
+$ B3.4c Loss of final *-d after a long vowel  $$PG: 863
+$ "final consonants vanish (... ioudicatod → iūdicātō)", Gnaivōd → Gnaeō. Both examples have a long vowel;
+$ after a short vowel -d stays (quod, OL feced; M2.8). (INFERRED restriction)
+d > ∅ / [+syl,+long] __ #
+
+$ COMMENT-ONLY (Latin, not encoded)
+$ - M5.3 / M5.4 word-internal syncope (pergō < *per-regō; agellus < *agerlo- < *agr̥lo- < *agrolo-): for Latin
+$   Meiser calls it a "tendency" and gives two examples; Latin keeps most such vowels (populus, familia) -
+$   sporadic in Latin, not encoded. (Regular in Sabellic: see the Oscan cascade.)
+$ - Bossong 3.4: "final -m disappears before consonant", loss of nominative -s (Manlio), cosol < consul,
+$   poplo < populo - colloquial/sandhi variants, not Classical Latin.
+$ - Bossong 3.5: loss of vowel quantity in colloquial Latin (Pompeii) - post-Classical, not modelled.
+$ - Fortson 3.2.1: Faliscan keeps the internal fricatives; Faliscan f- > h- (4th c.) - Faliscan, not Latin.
+
+~Latin

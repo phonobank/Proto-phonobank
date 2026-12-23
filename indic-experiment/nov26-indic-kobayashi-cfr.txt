@@ -1,0 +1,237 @@
+$ nov26-indic-kobayashi-cfr.txt
+$ DiaSim cascade: Proto-Indo-European > Proto-Indo-Iranian > Old Indic (Vedic)
+$ Source: Kobayashi, Masato. 2017. "26. The phonology of Indic." In Klein, Joseph & Fritz (eds.), Handbook of
+$   Comparative and Historical Indo-European Linguistics, vol. 1, pp. 325-344 (printed pages).
+$ Test lexicon (Kobayashi's own examples): indic-kobayashi-lexicon.txt (PIE input, Old Indic gold).
+$
+$ CONVENTIONS
+$ - Identifiers: Kb + Kobayashi's section (+ letter), e.g. Kb3.4b = his "3.4 b)". $$PG: = printed page, vol. 1.
+$ - Kobayashi describes Vedic phonology and the ORIGIN of each phoneme (1.2, 1.3, 2.2, 3.2, 3.3), and lists
+$   explicitly "changes that took place after Proto-Indo-Iranian" (3.4 a-i). PIE > PIIr changes are taken from
+$   his origin statements (he refers to Lubotsky, ch. 110, for details); they precede the stage ~Proto-Indo-
+$   Iranian. Within the post-PIIr block his order a-i is kept except where feeding requires otherwise (ORDER:).
+$
+$ EXECUTIVE DECISIONS
+$ E1. PIE input conventions as in the other Nov 2026 cascades: h1 h2 h3 = h χ xʷ; i̯ u̯ = j w; k̑ g̑ g̑h = c ɟ ɟʰ;
+$     kʷ ɡʷ ɡʷʰ; r̩ l̩ m̩ n̩; accent ˈ (Vedic udātta; Kobayashi's forms are accented).
+$ E2. The merged PIIr laryngeal *H (3.2) is written ʔ, a placeholder: Vedic h [ɦ] (from *ȷ́h, *ǰh) must stay
+$     distinct from it.
+$ E3. Old Indic transcription = Kobayashi's IPA (Tab. 26.1-26.3): c j = c ɟ (his [c/tɕ], [ɟ/dʑ]);
+$     ch jh = cʰ ɟʰ; ṭ ḍ ṇ = ʈ ɖ ɳ; ś ṣ = ɕ ʂ; h = ɦ; aspirates = Cʰ; r̥ = r̩; e o = eː oː ([eː] [oː]);
+$     ai au = a j, a w (short a, 1.3); y = j; v = w. Short a is phonetically [ə] (1.1) but is written a.
+$     PIIr secondary palatals *č *ǰ *ǰh are palatal STOPS (3.4: "palatal stops *č, *ǰ, *ǰh") and are written
+$     c ɟ ɟʰ from the start, i.e. the same symbols as Vedic c j. To keep them apart from the PIE palatovelars
+$     (also c ɟ ɟʰ in the input), the PIIr affrication of the primary palatals (*ć *ȷ́ *ȷ́h = t͡s d͡z d͡zʰ)
+$     is applied FIRST; the order of these two independent PIIr changes is not stated.
+$ E4. Dialect: Kobayashi describes "primarily the R̥gveda", whose dialect merged *l with *r (2.2: "*l merged
+$     with *r only in Vedic dialects, especially in the dialect of the R̥gveda"). The cascade follows the
+$     R̥gvedic dialect (l > r, l̥ > r̥). Later-Vedic and Classical l-words are not modelled.
+$ E5. Synchronic sandhi (4.2-4.4: word sandhi, pausa forms -ḥ, final-cluster reduction, palatal sandhi
+$     c > k etc.), accent rules (5) and syllable rules (6) are comment-only, except the morpheme-internal
+$     regressive voicing assimilation 4.4a, which creates lexical forms (vik-tá-). Test forms are cited as
+$     stems or as forms not affected by pausa.
+
+$ ===================================================================================================
+$ PIE > PROTO-INDO-IRANIAN (origin statements; Kobayashi refers to Lubotsky ch. 110)
+$ ===================================================================================================
+
+$ Kb1.2a Brugmann's Law: *o > *ā in a non-final open syllable  $$PG: 327
+$ "/ā/ comes from ... PIE *o in non-final open syllables such as Skt. cá-kāra < PIE *kwé-kwor-e (Brugmann's
+$ Law)". Written here as o > ō (> ā by Kb1.2c).
+$ ORDER: before Kb3.2a, while a laryngeal after a consonant still closes the syllable (cf. jána- < *g̑ónh1o-,
+$ 3.2: the laryngeal still made the syllable heavy).
+[+syl,-cons,+back,-hi,-lo,-long] > [+long] / __ [-syl] [+syl]
+
+$ Kb3.2a *h2 aspirates a preceding voiceless stop  $$PG: 332
+$ "*h2 has left its trace by aspirating a preceding voiceless stop ... pr̥thú- < PIE *pl̥th2ú-"; 3.3b "/kh/, /th/
+$ and /ph/ originate from combinations of PIE *k/*kw ..., *t and *p plus *h2". Prevocalic only: *ph2tér- >
+$ pitár- (1.2) has no aspirate.
+{p χ;t χ;k χ;kʷ χ} > {pʰ;tʰ;kʰ;kʰ} / __ [+syl]
+
+$ Kb3.2b Merger of the laryngeals into *H  $$PG: 332
+$ "The three laryngeals ... have merged to *H, except that *h2 has left its trace" (E2).
+{h;χ;xʷ} > {ʔ;ʔ;ʔ}
+
+$ Kb3.3a-i "Thorn" cluster *tk̑ > kṣ (TENTATIVE)  $$PG: 332
+$ "The cluster kṣ can come from ... the 'thorn' cluster *tk̑ etc. as in ŕ̥kṣa- 'bear' < PIE *h2r̥t́k̑o-".
+$ Encoded as *tk̑ > *kš (> kṣ by Kb3.4f). ORDER: before Kb3.4-0 (affrication of k̑).
+{t c} > {k ʃ}
+
+$ Kb2.2a (E4) R̥gvedic merger of *l with *r  $$PG: 327, 330
+$ "/r̥/ is the usual outcome from PIE *r̥ and *l̥"; *l "merged with *r only in Vedic dialects, especially in the
+$ dialect of the R̥gveda".
+{l;l̩;ˈl̩} > {r;r̩;ˈr̩}
+
+$ Kb1.2b *r̥ + H before a vowel > ir, after a labial ur  $$PG: 327
+$ "*r̥ > ir/_HV as in tirás 'through' from PIE *tr̥h2ós"; "PIE *r̥ > ur/_HV after a [+labial] consonant of PIE
+$ such as guru 'heavy' < PIE *gwr̥h2ú-". PIE labiovelars count as labial (guru), so ORDER: before Kb3.3c
+$ (velar merger).
+{r̩ ʔ;ˈr̩ ʔ} > {u r;ˈu r} / [+lab,-syl] __ [+syl]
+{r̩ ʔ;ˈr̩ ʔ} > {i r;ˈi r} / __ [+syl]
+
+$ Kb1.2c *r̥ + H before a consonant > īr, in a labial context ūr  $$PG: 327
+$ "/ī/ comes ... from PIE *r̥H, *l̥H/_C > īr, as in kīrtí-"; "/ū/ comes ... from PIE *r̥H, *l̥H > ūr/_C,
+$ typically in a labial context as in pūrṇá- < PIE *pl̥h1-nó-".
+{r̩ ʔ;ˈr̩ ʔ} > {uː r;ˈuː r} / [+lab,-syl] __ [-syl]
+{r̩ ʔ;ˈr̩ ʔ} > {iː r;ˈiː r} / __ [-syl]
+
+$ Kb1.2d PIIr *r̥ > ur before final s  $$PG: 327
+$ "PIIr. *r̥ > ur /_s# as in pitúr abl.-gen.sg. ... from PIIr. *pitŕ̥-s".
+{r̩;ˈr̩} > {u r;ˈu r} / __ s #
+
+$ Kb1.2e *r̥ + i̯ > ri  $$PG: 327
+$ "ri instead of r̥ resulted from medial sequences of PIIr. *r̥ and *i̯, e.g. mriya- < PIIr. *mr̥-i̯a-".
+{r̩;ˈr̩} > {r i;r ˈi} / __ j [+syl]
+
+$ Kb3.4-0 PIIr affricates from the primary palatals (E3)  $$PG: 333
+$ "Proto-Indo-Iranian had affricates *ć, *ȷ́, and *ȷ́h" (from PIE *k̑ *g̑ *g̑h, 3.3).
+{c;ɟ;ɟʰ} > {t͡s;d͡z;d͡zʰ}
+
+$ Kb3.3b Secondary palatalization of velars and labiovelars before a front vocoid  $$PG: 332, 333
+$ "/c/ comes from Proto-Indo-Iranian secondary palatal *č, which in turn goes back to PIE *k and *kw before a
+$ front vocoid, namely *e, *ē, *i or the glide *i̯"; likewise /j/ < *ǰ < *g, *gw; *ǰh (3.3d, 3.4e).
+{k;kʷ;ɡ;ɡʷ;ɡʰ;ɡʷʰ} > {c;c;ɟ;ɟ;ɟʰ;ɟʰ} / __ {[+syl,-cons,-back,-lo];j}
+
+$ Kb3.3c Merger of velars and labiovelars  $$PG: 332, 333
+$ "/k/ has its origin in PIE *k or *kw in a non-palatalizing context"; /g/, /gh/ likewise.
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ}
+
+$ Kb1.2f PIE *e, *o > *a; *ē, *ō > *ā  $$PG: 327
+$ "/a/ goes back to PIIr. *a < PIE *e and *a as well as PIE *o when not lengthened by Brugmann's Law";
+$ "/ā/ comes from PIIr. *ā < PIE *ē, *ō".
+[+syl,-cons,-hi,-lo] > [+lo,-back,+front,-round,-lab]
+
+$ Kb2.2b Syllabic nasals before a sonorant consonant > aN  $$PG: 330
+$ "/n/ comes ... from *n̥ followed by a sonorant consonant, e.g. ta-tanvás- < *-tn̥-u̯-, and from *m̥ followed by a
+$ labial sonorant consonant as well, e.g. ja-gan-vás- < *-gm̥-u̯-"; "/m/ comes ... from *m̥ followed by a
+$ non-labial sonorant consonant, e.g. gam-yā́t < PIE *gwm̥-i̯ḗt". The a of tatanvás, jaganvás, gamyā́t is
+$ supplied with the nasal (TENTATIVE reading). ORDER: before Kb1.2g.
+{m̩;ˈm̩} > {a m;ˈa m} / __ [+son,-syl,-lab]
+{m̩;ˈm̩} > {a n;ˈa n} / __ [+son,-syl,+lab]
+{n̩;ˈn̩} > {a n;ˈa n} / __ [+son,-syl]
+
+$ Kb1.2g Syllabic nasals > a  $$PG: 327
+$ "from the PIE syllabic sonorants *m̥ and *n̥ when they occur between consonants other than laryngeals or
+$ between consonants and word boundaries, as in Skt. dáśa < PIE *dék̑m̥, apád- < PIE *n̥-pód-, *tatá- <
+$ PIE *tn̥-tó-". ʔ (laryngeal) and the glides are [-cons], so [+cons] excludes them. (*N̥H is not treated by
+$ Kobayashi; not encoded.)
+{m̩;n̩;ˈm̩;ˈn̩} > {a;a;ˈa;ˈa} / {[+cons];#} __ {[+cons];#}
+
+$ Kb3.4g-0 *s > *z before a voiced obstruent  $$PG: 334
+$ "*z, which comes from *s in a voicing context" (medhā́ < PIE *mn̥z-dheh1).
+s > z / __ [-son,+cons,+voi]
+
+$ Kb3.4-1 RUKI  $$PG: 333, 334
+$ "Change of PIE *s to *š after a high vowel, *r/*r̥ or a dorsal stop ('RUKI' rule ...) continues to be
+$ active in Proto-Indo-Iranian and Old Indic"; 3.4f "after a front vowel, *r/*r̥ or a palatal/dorsal stop".
+$ z behaves alike (*ž, 3.3c). Rerun after Kb3.4a (i from H also triggers it).
+{s;z} > {ʃ;ʒ} / {[+hi,-cons];r;r̩;ˈr̩;k;ɡ;ɡʰ;kʰ;c;ɟ;ɟʰ;t͡s;d͡z;d͡zʰ} __
+
+$ Kb3.4-2 Bartholomae's Law  $$PG: 333, 334
+$ "In the sequence of a voiced aspirate and a dental obstruent, the aspiration and voicing of the root-final
+$ stop are spread to the dental obstruent to its right, e.g. vr̥ddhá- *vr̥dh-tá-".
+{bʰ t;dʰ t;ɡʰ t;d͡zʰ t} > {b dʰ;d dʰ;ɡ dʰ;d͡z dʰ}
+
+$ Kb3.3b-ii *sć > ch [cch]  $$PG: 332
+$ "/ch/ comes from PIIr. *sć < PIE *sk̑ ... gácchasi < PIE *gwm̥-sk̑é-si. Because of its origin as a cluster,
+$ this sound is a geminate [cch]".
+{s t͡s} > {c cʰ}
+
+=Proto-Indo-Iranian
+
+$ ===================================================================================================
+$ CHANGES AFTER PROTO-INDO-IRANIAN (Kobayashi 3.4 a-i)
+$ ===================================================================================================
+
+$ Kb3.4a Loss of the laryngeal *H  $$PG: 332, 334
+$ "*H lost its segmental status in Indic. It lengthened a preceding syllable nucleus, but left no trace if it
+$ was between a consonant and a vowel. Between consonants or in pausa after a consonant, it developed to /i/";
+$ 1.2 "/ā/ ... also comes from contraction of two /ă/'s, e.g. pā́nti < *paHánti".
+$ ORDER: H > i first (a following consonant may be another H: *C-H-C).
+ʔ > i / [-syl] __ {[-syl];#}
+[+syl,-cons,-long] ʔ > [+long] ∅ / __ {[-syl];#}
+[+syl,+lo,-long] ʔ [+syl,+lo,-long] > [+long] ∅ ∅
+ʔ > ∅
+
+$ Kb3.4-1b RUKI, second application (i < H)  $$PG: 334
+$ "*i originating from a Proto-Indo-European laryngeal between consonants also triggers it" (śíṣat <
+$ *k̑Hs-).
+{s;z} > {ʃ;ʒ} / {[+hi,-cons];r;r̩;ˈr̩;k;ɡ;ɡʰ;kʰ} __
+
+$ Kb3.4b Deaffrication of the primary palatals  $$PG: 334
+$ "PIIr. *ć, *ȷ́, and *ȷ́h were deaffricated and first became fricatives ś, *ź and *źh".
+{t͡s;d͡z;d͡zʰ} > {ɕ;ʑ;ʑʰ}
+
+$ Kb3.4c Loss of *s, *z between stops  $$PG: 334
+$ "*s or *z between stops, including the Proto-Indo-European 'intrusive' *s inserted between two
+$ heteromorphemic dental stops, was lost, e.g. vit-tá- < PIE *vid-s-tó-".
+{s;z} > {∅;∅} / [-son,-cont] __ [-son,-cont]
+
+$ Kb3.3c-ii Grassmann's Law  $$PG: 333
+$ "Voiced unaspirated stops also result from deaspiration of PIE *gh, *gwh, *dh, and *bh when another
+$ aspirate occurs at the onset of the following syllable", e.g. da-dhr-é < *dhe-dhr-.
+$ ORDER: before Kb3.4e (the *ǰh, *ȷ́h that become h still trigger it).
+[-son,-cont,+voi,+sg] > [-sg] / __ ([-syl])* [+syl] ([-syl])* [-son,-cont,+sg]
+
+$ Kb4.4a Regressive voicing (and deaspiration) in obstruent clusters  $$PG: 337
+$ "Voicing and aspiration, or the laryngeal features, of an obstruent cluster, spread regressively from the
+$ rightmost segment, e.g. á-vr̥k-ta"; exception: Bartholomae's Law (already applied). Morpheme-internal
+$ application only (E5).
+[-son,-cont] > [qvoi] / __ [-son,-cont,qvoi]
+[-son,-cont,+sg] > [-sg] / __ [-son,-cont,-sg]
+
+$ Kb3.4e *ȷ́h, *ǰh > h  $$PG: 334
+$ "PIIr. *ȷ́h and *ǰh, and sporadically other voiced aspirates as well, were debuccalized and became /h/,
+$ e.g. hán-ti < PIIr. *ǰhán-ti < PIE *gwhénti".
+{ʑʰ;ɟʰ} > {ɦ;ɦ}
+
+$ Kb3.4f *š > ṣ; *ć, *ȷ́ before a voiceless dental stop > ṣ  $$PG: 334
+$ "PIIr. *š ... or the outcome of *ć and *ȷ́ before voiceless dental stops, became retroflex /ṣ/, e.g. júṣṭa-".
+ʃ > ʂ
+{ɕ;ʑ} > {ʂ;ʂ} / __ {t;tʰ}
+
+$ Kb3.4g Elimination of the voiced sibilants  $$PG: 333, 334
+$ "*z ... was lost as in medhā́"; "*ź/ž and *źh/žh became /ṣ/ before a voiceless stop as in iṣ-ṭá-, zero
+$ before a voiced stop as in mīḍhá- < *miždhá-"; 3.3c "/ḍ/ comes from PIIr. *žd < PIE *sd after *i, *u and
+$ *r/*r̥"; 3.3d "/ḍh/ comes from PIIr. *ždh" (mīḍhá-, á-rīḍha- < *áriźh-t-a-).
+$ NOTE (INFERRED): the lengthening of the preceding vowel (mīḍhá-, á-rīḍha-) is not stated, only shown by his
+$ examples; the retroflexion of the stop is stated (3.3c-d).
+$ NOTE (INFERRED): Vedic j < primary *ȷ́ (3.3c "/j/ has two origins, Proto-Indo-Iranian primary palatal *ȷ́")
+$ implies *ź > j where it is not before an obstruent.
+[+syl,-long] > [+long] / __ {ʒ;ʑ} {d;dʰ}
+{ʒ d;ʒ dʰ;ʑ d;ʑ dʰ} > {ɖ;ɖʰ;ɖ;ɖʰ}
+{ʑ;ʒ} > {ʂ;ʂ} / __ [-son,-voi]
+{ʑ;ʒ;z} > {∅;∅;∅} / __ [-son,+voi]
+z > ∅
+ʑ > ɟ
+
+$ Kb3.3a-ii ṭ, ṭh after ṣ  $$PG: 332
+$ "/ṭ/ ... is mostly a conditioned allophone of /t/ when immediately preceded by /ṣ/"; /ṭh/ likewise; 4.4e.
+{t;tʰ} > {ʈ;ʈʰ} / ʂ __
+
+$ Kb3.4h Retroflexion of n (nati)  $$PG: 330, 334
+$ "/n/ changes to /ṇ/ when immediately followed by a retroflex stop. Non-final /n/ also becomes /ṇ/ when it is
+$ not immediately followed by a dental stop and is preceded by /r/, /r̥/, /r̥̄/ or /ṣ/, even if vowels and
+$ consonants other than coronal non-continuants ... intervene". Interveners: [-cor] (vowels, glides, labials,
+$ dorsals, h); following: a vowel or a non-coronal.
+n > ɳ / __ {ʈ;ʈʰ;ɖ;ɖʰ}
+n > ɳ / {r;r̩;ˈr̩;ʂ} ([-cor])* __ {[+syl];[-cor]}
+
+$ Kb1.3 Monophthongization of the short diphthongs; shortening of the long ones  $$PG: 328
+$ "/e/ [eː] and /o/ [oː] from PIE *ei̯/*oi̯ and *eu̯/*ou̯ had become long monophthongs by the time of the native
+$ grammarians"; "/ai/ and /au/ originate from PIE *ēi̯/*ōi̯ and *ēu̯/*ōu̯ ... reconstructed as PIIr. *āi̯ and
+$ *āu̯ with long *ā, they are pronounced in Sanskrit with short /a/". Diphthong = vowel + glide before a
+$ consonant or pause (before a vowel the glide stays: -ay-, -av-, 4.2e).
+$ ORDER: monophthongization before the shortening of *āi̯, *āu̯.
+[+syl,+lo,-long] j > [-lo,+long] ∅ / __ {[-syl];#}
+[+syl,+lo,-long] w > [-lo,+back,-front,+round,+lab,+long] ∅ / __ {[-syl];#}
+[+syl,+lo,+long] > [-long] / __ {j;w} {[-syl];#}
+
+$ COMMENT-ONLY
+$ Kb1.1 pluta vowels; Kb1.4a-c diaeresis, orthoepic normalization, metrical shortening/lengthening; Kb1.4d
+$   Sievers' Law (/kártuva-/ written kártva-: pronunciation, not spelling) and i-epenthesis in perfect stems.
+$ Kb2.1 l vs. r distribution; anusvāra/anunāsika (4.3b); Kb3.1 RV ḍ(h) > ḷ(h) between vowels (text of the RV).
+$ Kb3.3b voiceless aspirates after initial *s (Klingenschmitt): "might have been allophones".
+$ Kb3.4d deletion of the first of three obstruents: "the exact condition is hard to formulate".
+$ Kb3.4i pre-Vedic aspiration spreading to s ("Aspiration Throwback"): relics only.
+$ Kb3.4g sandhi -s > -r before voiced sounds; 4.2-4.4 sandhi; 5 accent; 6 syllable.

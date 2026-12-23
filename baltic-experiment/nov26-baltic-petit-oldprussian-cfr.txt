@@ -1,0 +1,230 @@
+$ nov26-baltic-petit-oldprussian-cfr.txt
+$ DiaSim cascade: Proto-Indo-European > Proto-Baltic > Old Prussian (Enchiridion)
+$ Source: Petit, Daniel. 2018. "88. The phonology of Baltic." In Klein, Joseph & Fritz (eds.), Handbook of
+$   Comparative and Historical Indo-European Linguistics, vol. 3, pp. 1640-1650 (printed pages; text = vol. III PDF).
+$ The PIE > Proto-Baltic core (through ~Proto-Baltic) is copied verbatim from nov26-baltic-petit-lithuanian-cfr.txt;
+$   see that file's header for RESULTS (all three cascades) and CONVENTIONS (identifiers, ordering policy). Executive decisions are repeated below.
+$ Test lexica: baltic-petit-opr-pbinput-lexicon.txt (Petit's PB forms > Old Prussian).
+$
+$ EXECUTIVE DECISIONS
+$ E1. PIE input conventions as in nov26-balto-slavic-kim-cfr.txt (after Clayton's DiaCLEA18): h1 = h, h2 = χ,
+$     h3 = xʷ; Petit's unspecified *H = h (non-colouring, so no colour is assumed); i̯ u̯ = j w; palatovelars
+$     k̑ g̑ g̑h = c ɟ ɟʰ; labiovelars kʷ ɡʷ ɡʷʰ; syllabic resonants r̩ l̩ m̩ n̩. Bracketed laryngeals in Petit's
+$     forms (*[h2]u̯eh1-) are entered (they are lost word-initially anyway).
+$ E2. The Proto-Baltic acute is encoded as [+cg] on the nucleus, written ˀ (Petit 4.4 cites Kortlandt's view of
+$     the acute as "originally glottalized"; DiaSim has no tone feature). Circumflex = plain. Petit's PB citation
+$     forms do not write tone; ˀ is assigned only where he states that a change produces acute (laryngeal
+$     lengthening 2.3/4.4, Winter's Law 5.3). [+cg] is removed at the end of each branch (tone/intonation, the
+$     accentual paradigms, metatony and de Saussure's Law, 4.1-4.6, are NOT modelled).
+$ E3. STRESS: inputs are unstressed except that a stressed *ei is written ˈe j. Reason: the only segmental rule
+$     Petit states with a stress condition is Stang's (3.5): "preservation of *ei̯ was regular in (originally)
+$     unstressed syllables". Stress position = the stressed syllable of the Lithuanian form Petit cites (4.1:
+$     stress "still well preserved in the Lithuanian standard language"). Stress is removed at the end.
+$ E4. PB *ś *ź = ɕ ʑ (Petit's "palatal sibilants"); Lithuanian š ž = ʃ ʒ; č dž = t͡ʃ d͡ʒ.
+$ E5. Gold transcription of Lithuanian is phonemic-orthographic: a e i u short; y į = iː; ū ų = uː; ė = eː;
+$     ę = ɛː; ą = aː; o = oː; ie, uo = two segments (i e, u o); ai au ei = a j, a w, e j; v = v; the softness
+$     letter i (kiáutas, svẽčias) = j before a back vowel after a plain consonant, nothing after č/dž.
+$     Lithuanian pronunciation detail that the spelling does not show (regressive voicing: dègti [-kt-],
+$     lengthening of stressed a/e) is not modelled.
+$ E6. Petit's two-step Lithuanian nasalization (nasal diphthong > nasal vowel; "after the 18th century" nasal
+$     vowel > long oral vowel) is collapsed into one rule, since DiaSim needs no nasal-vowel stage for the target.
+$ E7. Morphology is not modelled. Where an attested form has an ending that Petit's PIE citation lacks (his
+$     PIE stem *sth2-tom for Lith. stãtas), the input carries the ending of the attested form (*-os for -as,
+$     *-ti for infinitives). Analogical forms are kept as annotated mismatches.
+
+$ ===================================================================================================
+$ PIE-LEVEL PRELIMINARY (implicit in Petit's derivations)
+$ ===================================================================================================
+
+$ P0 Laryngeal colouring: h2 colours an adjacent short *e to *a, h3 to *o.  $$PG: 1641
+$ Not stated as a rule; presupposed by his derivations "PIE *ak̑s- < *h2ek̑s-", "PIE *oku̯- < *h3eku̯-" (2.2) and
+$ *dō- < *deh3-, *stā- < *steh2- (2.2). Long vowels are not coloured (standard; no counter-evidence in Petit).
+[+syl,-hi,-lo,+front,-long] > [+lo] / χ __
+[+syl,-hi,-lo,+front,-long] > [+lo] / __ χ
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / xʷ __
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / __ xʷ
+
+$ ===================================================================================================
+$ PIE > PROTO-BALTIC (Petit)
+$ ===================================================================================================
+
+$ P3.8 Vocalization of PIE syllabic resonants > /i + resonant/  $$PG: 1644
+$ "Vocalization of PIE resonants in Baltic usually produces a sequence /i + resonant/" (mirtìs < *mr̥-ti-,
+$ vi̇̃lkas < *u̯l̥ku̯-o-, šim̃tas < *k̑m̥tom, mintìs < *mn̥-ti-). The /u + resonant/ outcome (gurklỹs, giñti vs.
+$ OPr. guntwei; "often ... in expressive words") is LEXICAL - not encoded.
+$ ORDER (INFERRED): before P2.3d, so that *gu̯r̥h3-to- gets the /iR/ + laryngeal sequence (Lith. gìrtas).
+{r̩;l̩;m̩;n̩} > {i r;i l;i m;i n}
+
+$ P2.3a Word-initial laryngeals are lost  $$PG: 1641, 1642
+$ Not stated as a rule; presupposed by his derivations: *aś- < *h2ek̑s-, *ak- < *h3eku̯-, *vētrā < *[h2]u̯eh1-,
+$ miglà < *h3mighleh2 (pp. 1641-1643, 1648). (INFERRED)
+$ ORDER: after P0 (colouring first).
+{h;χ;xʷ} > {∅;∅;∅} / # __
+
+$ P2.3b PIE *ə (*H in a vocalization context) > PB *ă in a word-initial syllable  $$PG: 1641
+$ "Proto-Baltic *ă may also come from PIE *ə (i.e. *H in a vocalization context), but only in a word-initial
+$ syllable (e.g. Lith. stãtas ... < PIE *sth2-tom)".
+{h;χ;xʷ} > {a;a;a} / # ([-syl])* [-syl] __ [-syl]
+
+$ P2.3c Vowel + laryngeal before a consonant or # > long acute vowel  $$PG: 1641, 1646
+$ Petit 4.4: "acute intonation has to be connected with original PIE laryngeals in tautosyllabic position"
+$ (gáuti < *gou̯H-ti-); examples throughout: *dō- < *deh3-, *stā- < *steh2-, *bū- < *bhuH-, *dē- < *dheh1-,
+$ *gīva- < *gu̯ih3-u̯o-, NSg *-ā´ < *-eh2, 1sg *-úo < *-oH (2.2, 2.4, 2.7).
+[+syl] h > [+long,+cg] ∅ / __ {[-syl];#}
+[+syl] χ > [+long,+cg] ∅ / __ {[-syl];#}
+[+syl] xʷ > [+long,+cg] ∅ / __ {[-syl];#}
+
+$ P2.3d Vowel + resonant + laryngeal: the laryngeal disappears "with compensatory lengthening and acute tone
+$       after a resonant"  $$PG: 1641
+$ (árklas < *ārtlan < *arHtlom < *h2erh3-tlom). Resonants = m n l r i̯ u̯ (Petit 3.1), so *gou̯H- / *[h2]i̯eu̯-h3n-
+$ belong here too (gáuti; PB *jāunas, 3.2).
+$ NOTE: the lengthened vowel is later shortened by Osthoff's Law (EB-P2.3, below the Proto-Baltic stage).
+$ NOTE: only before a consonant or #: before a vowel the laryngeal is simply lost (P2.3f; *gu̯olH-o- > *galas).
+[+syl] [+son,-syl] h > [+long,+cg] [+son,-syl] ∅ / __ {[-syl];#}
+[+syl] [+son,-syl] χ > [+long,+cg] [+son,-syl] ∅ / __ {[-syl];#}
+[+syl] [+son,-syl] xʷ > [+long,+cg] [+son,-syl] ∅ / __ {[-syl];#}
+
+$ P2.7-PRE Intervocalic laryngeal lost; identical vowels contract to a circumflex long vowel  $$PG: 1642
+$ Not stated as a rule; presupposed by GSg *źiemā˜s (circumflex) < PIE *-eh2es (2.7). (INFERRED; only the
+$ identical-vowel case, *a-h2-a after P0, is evidenced, so only identical vowels are contracted.)
+{h;χ;xʷ} > {∅;∅;∅} / [+syl] __ [+syl]
+{a a;e e;i i;o o;u u} > {aː;eː;iː;oː;uː}
+
+$ P2.3e Remaining laryngeals (after a consonant, outside the initial syllable) disappear  $$PG: 1641
+$ "elsewhere, it disappears ... completely after a consonant (e.g. Lith. duktė˜ ... < *dug-tē < PIE *dhug̑h2-tēr)".
+$ Also covers C_V (*gu̯olH-o- > *galas, p. 1647).
+{h;χ;xʷ} > {∅;∅;∅}
+
+$ P5.3a Winter's Law: vowels lengthened, with acute, before a PIE (plain) voiced stop  $$PG: 1648
+$ "vowels were lengthened (with the acute tone) before a PIE voiced stop, but not before a PIE voiced aspirated
+$ stop" (ė́sti < *ēd-ti- < *h1ĕd-; ū́dra < *ūd-rā < *ŭd-reh2). "the evidence ... still remains controversial,
+$ since there is a large number of counter-examples" (dubùs < *dhub-) - TENTATIVE.
+$ ORDER: before P5.3b (Petit: Winter's Law "implies their merger to be a recent process"); before P5.2b
+$ (the plain voiced palatal *g̑ is one of the triggers, 5.3) and before P5.9 (*ēd-ti still has d).
+[+syl] > [+long,+cg] / __ [-son,-cont,+voi,-sg]
+
+$ P2.2 Merger of PIE short *ŏ and *ă as PB *ă; long *ō and *ā stay distinct  $$PG: 1640, 1641
+$ "the preservation of the inherited distinction between *ō and *ā ... as opposed to the merger of PIE *ŏ and *ă
+$ to *ă" (akìs < *oku̯-).
+$ ORDER (INFERRED): after P0 (h3-coloured *o > *a: akìs) and after P5.3a (Winter-lengthened *ō stays *ō).
+[+syl,-hi,-lo,+back,-long] > [+lo,-back,+front,-round,-lab]
+
+$ P5.3b Merger of PIE voiced and voiced aspirated stops  $$PG: 1647, 1648
+$ "the merger of voiced (PIE *b, *d, *g̑, *g, and *gu̯) and voiced aspirated stops (PIE *bh, *dh, *g̑h, *gh, and
+$ *gu̯h) to a single series of voiced stops".
+[-son,+voi,+sg] > [-sg]
+
+$ P5.2a Satem: merger of velars and labiovelars  $$PG: 1647
+$ "the fusion of PIE velars (*k, *g, *gh) and labiovelars (*ku̯, *gu̯, *gu̯h) to velars stops (> *k, *g)".
+{kʷ;ɡʷ} > {k;ɡ}
+
+$ P5.2b Satem: palatals > palatal sibilants *ś, *ź  $$PG: 1647
+$ "the development of PIE palatals (*k̑, *g̑, *g̑h) to spirants (> palatals *ś, *ź)".
+$ COMMENT: the "Gutturalwechsel" (centum-like *k, *g from palatals: klausýti, akmuõ beside ašmuõ) has no
+$ explanation ("is still lacking") - lexical, not encoded.
+{c;ɟ} > {ɕ;ʑ}
+
+$ P5.2c *ś + *s > *ś  $$PG: 1641
+$ Not stated as a rule; presupposed by "Proto-Baltic *aś- < PIE *ak̑s-" (2.2). (INFERRED)
+s > ∅ / ɕ __
+
+$ P5.6 The ruki rule: *s > *ś after r, u, k, i  $$PG: 1649
+$ "a PIE sibilant *s after r, u, k, or i, yielded in Proto-Baltic a palatal spirant *ś that merged with the
+$ outcome of PIE *k̑" (viršùs < *u̯r̥s-; jū́šė < *i̯ūs-; maĩšas < *moi̯so-). "less regular in Baltic"; counter-examples
+$ ausìs, vìsas (left as mismatches); "We do not have any reliable example after k" (k kept as a trigger since
+$ the rule is stated with it).
+$ NOTE: i, u include the non-syllabic j, w and long ī, ū ([+hi,-cons]).
+$ NOTE: NOT word-finally - INFERRED from Petit's own forms with final *-is, *-us that keep s (ašìs, akìs,
+$ medùs, sūnùs).
+$ ORDER: after P3.8 (viršùs: *r̥ > ir); "In chronological order, one might first mention the so-called
+$ 'ruki-rule'" among the palatal spirant developments (5.6).
+s > ɕ / {r;[+hi,-cons];k} __ {[+syl];[-syl]}
+
+$ P5.5 *s has a voiced allophone [z] before voiced consonants  $$PG: 1649
+$ "A voiced counterpart exists only as an allophone, e.g. Lith. lìzdas 'nest' (< *nizdo- < PIE *ni-sd-o-)".
+s > z / __ [-son,+voi]
+
+$ P5.9 Dental + dental > s + dental  $$PG: 1650
+$ "a sequence of /dental+dental/ as a rule yields /s+dental/ in Baltic" (ė́sti < *ēd-ti-).
+$ ORDER: after P5.3a.
+{t;d} > {s;s} / __ {t;d}
+
+$ P5.10 *sk (*śk) before a consonant > *ks (*kś)  $$PG: 1650
+$ "a sequence *sk (or *šk) is not tolerated in Baltic before a consonant, where it yields *ks (or *kš)" (trókšti).
+$ COMMENT: the "epenthetic *k" before sibilants (tū́kstantis, bókstas) "is by no means a phonetic rule" - not
+$ encoded.
+{s k;ɕ k} > {k s;k ɕ} / __ [-syl]
+
+$ P3.2a PIE *u̯ > v when consonantal  $$PG: 1642, 1643
+$ "the only change worth mentioning is that of PIE *u̯ to the fricative v" (vė́tra; Proto-Baltic *v < PIE *u̯).
+$ NOTE: "When they act as consonants" = before a vowel; as the second element of a diphthong (laũkas, deivas >
+$ diẽvas: *dei̯u̯-o-) the glide stays.
+w > v / __ [+syl]
+
+$ P3.2b *j disappears in non-initial position before front vowels  $$PG: 1643
+$ "the Proto-Baltic resonant *j (< PIE *i̯) usually disappears in non-initial position before front vowels (*e or
+$ *i)" (ger-èsnis < *-i̯es-); kept word-initially (jėgà).
+$ NOTE: a is [+front] in symbolDefs, hence [-lo].
+j > ∅ / [-syl] __ [+syl,+front,-lo]
+j > ∅ / [+syl] __ [+syl,+front,-lo]
+
+$ P3.3 Word-final *-m > *-n  $$PG: 1643
+$ "PIE *-m in word-final position became *-n in Proto-Baltic" (OPr. ASg. deiwan < *-om).
+m > n / __ #
+
+$ COMMENT-ONLY (Proto-Baltic, not encoded)
+$ - 2.6 alternative reconstruction *ō1/*ō2, *ē1 (Kazlauskas, Mažiulis) - "remains, however, controversial".
+$ - 3.1 resonants as intonable diphthong members - phonological analysis, no change.
+$ - 4.1-4.6 free mobile stress, accent paradigms, acute/circumflex realization, de Saussure's Law, metatony -
+$   prosodic, see E2/E3.
+$ - 5.4 no PB *f; /f/ in old loans > p (arpas, pastauton) - loanword adaptation.
+
+~Proto-Baltic
+
+$ ===================================================================================================
+$ PROTO-BALTIC > OLD PRUSSIAN (Enchiridion, 1561) (Petit)
+$ ===================================================================================================
+$ Target: the language of the Enchiridion (Third Catechism), the variety for which Petit states most changes.
+$ Elbing Vocabulary (EV) developments (*ā > ō: brote, mothe; open *ē written <e>/<ea>) are NOT encoded.
+$ None of the East Baltic rules apply (3.5: diphthongs "well preserved in Old Prussian"; 3.4 nasal diphthongs
+$ "remain unchanged"; 3.7 *eu̯ vs *au̯ "usually preserved"; 5.7 *tj, *dj "remained unchanged").
+
+$ OP-P5.2 PB palatal sibilants merge with the dental sibilants  $$PG: 1647
+$ "In Latvian and Old Prussian ... merged with original dental sibilants to s and z" (seyr, posinnat).
+{ɕ;ʑ} > {s;z}
+
+$ OP-P2.5a *ō and *ā fall together as *ā  $$PG: 1641
+$ "In Old Prussian ... it seems that PIE *ā and *ō had fallen together as *ā. The Enchiridion presents <ā> for
+$ both inputs, e.g. brāti ... (< *brātē) and dāt ... (< *dō-t-)".
+{oː;oːˀ} > {aː;aːˀ}
+
+$ OP-P2.5b *ā > *ū after a labial  $$PG: 1641
+$ "After a labial, this *ā gave *ū, e.g. mūti 'mother' (< *mātē) and pūton 'to drink' (< *pā-t- < PIE *pō-t-)".
+$ ORDER: after OP-P2.5a (*pō-t- > *pā-t- > pūt-).
+{aː;aːˀ} > {uː;uːˀ} / {p;b;m;v} __
+
+$ OP-P2.5c PB *ē > ī (Catechisms: closed */eː/; Enchiridion <ī>)  $$PG: 1641
+$ "in the Catechisms it was probably a closed vowel */e:/, which gave */i:/, written <ī>, in the Enchiridion
+$ (e.g. turrītwey 'to have' < *turē-t-)".
+{eː;eːˀ} > {iː;iːˀ}
+
+$ OP-P2.7 Final short vowels "tend to disappear"  $$PG: 1642
+$ "In Old Prussian, final long vowels seem to have been preserved (e.g. menso, mensā 'flesh' with -o, -ā < *-ā),
+$ while final short vowels tend to disappear (e.g. deiws 'god' < *deivas, but note deywis in the EV)".
+$ NOTE: restricted to a short vowel before final -s in polysyllables - INFERRED from his examples: every one of
+$ his Enchiridion/Catechism nouns shows it there (deiws, wilks, labs, laucks, penckts, dessimts, soūns), while
+$ ASg deiwan, naktin keep the vowel before -n and kas (monosyllable) keeps it. TENTATIVE ("tend to").
+{a;aˀ;u;uˀ} > {∅;∅;∅;∅} / [+syl] ([-syl])* [-syl] __ s #
+
+$ OP-E2/E3 Removal of the acute ([+cg]) and of stress (prosody not modelled; see E2, E3)
+[+syl,+cg] > [-cg]
+[+syl,+stres] > [-stres]
+
+$ COMMENT-ONLY (Old Prussian, not encoded)
+$ - 2.1 unstressed vowels possibly short in the Enchiridion (saddinna vs. Lith. sodìna) - "it is possible".
+$ - 2.5 PIE *ă, *ŏ sometimes <o> (enkopts) - sporadic.
+$ - 2.5 Enchiridion "tendency for diphthongization" *ī > ei (geīwan beside gijwan), *ū > ou (soūns) - a
+$   tendency with variant spellings, not a regular change.
+$ - 4.2 free stress in OPr. ("much debated") - prosodic.
+
+~Old-Prussian

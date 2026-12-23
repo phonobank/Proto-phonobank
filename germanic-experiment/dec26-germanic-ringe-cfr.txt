@@ -1,0 +1,565 @@
+$ dec26-germanic-ringe-cfr.txt
+$ DiaSim cascade: Proto-Indo-European > Proto-Germanic
+$ Source: Ringe, Don. 2006. From Proto-Indo-European to Proto-Germanic (A Linguistic History of English, vol. I).
+$   Oxford: OUP. Chapter 3.2 "Regular sound changes", pp. 68-150, with the chronology chart Fig. 3.1 (p. 152);
+$   PIE allophony from 2.2.4 (p. 14). PDF = DON_RINGE_2006_From_Proto-Indo-European_to_Proto-Germanic.pdf
+$   (born-digital; printed page = PDF page - 11). $$PG: = printed page.
+$ Identifiers: R + Ringe's own section number (R3.2.1(i) = Cowgill's Law, ...); a, b, c ... where one section
+$   yields several rules. Fig. 3.1 labels are quoted in the ORDER notes as Ringe writes them.
+$
+$ RESULTS (local DiaSim, gamma branch, run with -diacrit modifier-marks-reference.txt -symbols
+$ symbolDefs-index-diachronica.csv; Dec 2026)
+$   Design set germanic-ringe-pgmc-lexicon.txt (Ringe's own PIE > PGmc examples, ch. 3.2): 101/109. All 8 misses
+$     are the flagged EXPECTED MISS (-s/-z) items: oxytone *-o´s / *-i´s end in regular *-s, Ringe's *-z is
+$     analogical (E4). 101/101 on the items that involve regular change only.
+$   Blind set germanic-ringe-stiles-heldout-lexicon.txt (Stiles 2015 ch. 54 forms, his f respelled ɸ; scored
+$     before any change to the cascade): 8/20. Misses, by cause:
+$     - analogical *-z after an accent (E4): *stadiz, *de¯diz; *su¯z (Ringe marks *bru¯z < *h3bhru´Hs with "!",
+$       analogical, and gives *mu¯s with *-s, p. 104);
+$     - forms Ringe calls irregular (E5): *sunuz, *wiraz (the cascade gives *su¯nus, *wi¯ras);
+$     - different reconstruction or morphology in Stiles's input: *fadar (Stiles *-ter, Ringe *-te¯´r > *fader);
+$       *keusan, *sti¯gan (Stiles cites the stem *-on, Ringe's infinitive is *-ana˛ < *-onom); *duhtar (Stiles's
+$       own EXPECTED MISS);
+$     - changes Stiles states and Ringe does not: *mn > *bn (*ebnaz; the cascade gives *imnas), delabialization
+$       of *kw before *o (*kalbaz; the cascade gives *kwalbaz);
+$     - *hwundaz: by Ringe's rules *k´wn̥to´s > *kwunto´s > *kʷunto´s > *kunto´s (delabialization next to *u,
+$       p. 92) > *hundas; Ringe does not discuss the word.
+$
+$ ORDERING
+$ Ringe's section is "arranged partly thematically and partly chronologically" (p. 68), so the rules below are NOT
+$ in page order: they follow the relative chronology of Fig. 3.1 (p. 152) and the ordering statements in the text,
+$ each cited in an ORDER note. Where Fig. 3.1 and the text leave two rules unordered, the order chosen is marked
+$ ORDER (INFERRED) with the reason (usually: the order needed to derive Ringe's own intermediate forms).
+$
+$ EXECUTIVE DECISIONS
+$ E1. PIE input notation as in the other Indo-European cascades: *h1 *h2 *h3 = h χ xʷ; Ringe's *H (laryngeal of
+$     unknown identity, p. 8 n. 4) = h; *k´ *g´ *g´h = c ɟ ɟʰ (palatals as true palatals, README policy); *kw *gw
+$     *gwh = kʷ ɡʷ ɡʷʰ; breathy-voiced stops bʰ dʰ ɡʰ; *y = j; syllabic sonorants r̩ l̩ m̩ n̩; PIE prevocalic syllabic
+$     *i (Ringe writes e.g. *ne´wios) = i. The PIE accent is written ˈ on the vowel (or syllabic sonorant) that
+$     Ringe accents; forms he cites unaccented (*h1esmi, *h1senti, *e´ti destressed, *apo) are input unaccented,
+$     as he derives them from unaccented alternants (pp. 104, 141).
+$ E2. PGmc output notation. Ringe uses the traditional spellings *f *þ *h *hw *b *d *g but says they are "not
+$     intended to be representations of the actual phonetics" (p. 94). Following his phonetic statements:
+$     *f = ɸ (the change was *[p] > *[ɸ]; "fairly likely Gothic f was still bilabial", p. 94), *þ = θ, *h = x,
+$     *hw = xʷ, *z = z; *b *d *g *gw = β ð ɣ ɣʷ with stop allophones b d ɡ ɡʷ only where Ringe says they were
+$     stops (R3.2.4(i)e, p. 100). Initial *h- = x (Ringe: initial [h] "can have occurred already in PGmc" - not
+$     encoded). Long ː; Ringe's trimoric ("overlong", two macrons) vowels = ːː (+splng; README E21 convention);
+$     nasalized vowels (his subscript hook) = vowel + combining tilde U+0303; *ə = ə. Diphthongs *ai *au *eu *iu =
+$     a j, a w, e w, i w (Ringe himself analyses their second element as a glide, p. 136).
+$ E3. Stress. The PIE accent is carried as [+stres,+prim] (ˈ) through Verner's Law, then removed and replaced by
+$     initial stress (R3.2.4(ii)b). Later rules that Ringe conditions on stress (unstressed *e > *i, *ew > *ow,
+$     *-t loss, *w loss) use the initial stress; it is written in the gold.
+$ E4. Morphology is not modelled (Ringe's ">!" changes, p. x). In particular Ringe states that "*-z was
+$     generalized at the expense of *-s in the endings of polysyllabic nominals in PGmc" (p. 104): that is
+$     analogical, so the cascade gives the regular *-s after an accented vowel (oxytone *-o´s > *-as), and the gold
+$     keeps Ringe's *-az; such items are flagged EXPECTED MISS (-s/-z) in the lexicon.
+$ E5. Ringe's doubtful or rejected changes are comment-only: Kluge's Law (p. 115, "doubtful at best"),
+$     labiovelar > labial after *w (p. 116, "suspend judgment"), unstressed *e > *a before *r (p. 125, "insecure"),
+$     laryngeal > *u in final syllables (p. 80, one example), the post-Verner fate of *gw after *l / *r (p. 112,
+$     "must remain uncertain"), and the irregular / sporadic items he names as such (*wiraz, *sunuz short vowels,
+$     p. 79; *fimf, *wulfaz labials; *fedwōr f-).
+$ E6. Grimm's-Law OCP: Ringe says *atto¯ escaped Grimm's Law "because of the Obligatory Contour Principle (since
+$     the second *t could not undergo the change)" (p. 98). DiaSim has no negative context, so geminate voiceless
+$     stops are written long (tː) for the duration of Grimm's Law part 1 and restored afterwards (R3.2.4(i)a0/a2).
+$ E7. "Sonorant" in Ringe's statements of Cowgill's Law ("between a sonorant and *w") is [+son] (his examples have
+$     *n *y *i before the laryngeal); in Osthoff's Law ("followed by a sonorant which was in turn followed by
+$     another consonant") it is a NONSYLLABIC sonorant [+son,-syl].
+$ E8. Ringe's PGmc allophony of *b *d *g *gw is a surface filter that "could have preexisted Verner's Law" (p. 100).
+$     It is encoded once, as the last rule block, after every change that creates or moves these segments
+$     (Verner's Law, loss of *ə, the *gw changes); outputs are the same as a constantly-applying filter.
+$ E9. Laryngeals after syllabic sonorants (*pl̥h1no´s > *fullaz, p. 82): Ringe considers the scenario "syllabic
+$     sonorants > *uR first, then *ə epenthesis next to the stranded laryngeal, then loss of non-initial *ə" the
+$     one that explains the loss "without a trace" (pp. 82-83) but says it cannot be proved. It is the scenario
+$     encoded here (R>uR first in the cascade), because it is the only one of his that derives the forms with the
+$     rules he states; *ln > *ll and *nw > *nn are therefore placed after the loss of *ə, as he says they would be
+$     on that scenario (p. 140).
+$ E10. 'young' (pp. 83, 103): with R>uR first, *h2yuHn̥k´o´s gives *yuunko´s, and Ringe's derivation contracts
+$     *uu to *u¯ before Osthoff's Law (*yu¯nko´s > *yunko´s). That contraction is encoded (R3.2.2(i)c) - TENTATIVE.
+
+$ ===================================================================================================
+$ PIE ALLOPHONY (input to the Germanic changes)
+$ ===================================================================================================
+
+$ R2.2.4(i) Colouring of short *e next to *h2 and *h3  $$PG: 14
+$ "The short e-grade vowel *e, but not any of the other vowels in the ablaut system, had distinctive allophones
+$ when adjacent to the second and third laryngeals. Next to *h2 it was *[a] ...; next to *h3 it was *[o]". These
+$ allophones "became contrastive" when the laryngeals were lost (p. 71). Short *e only (not *o, not *e¯).
+[+syl,-hi,-lo,+front,-long] > [+lo] / χ __
+[+syl,-hi,-lo,+front,-long] > [+lo] / __ χ
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / xʷ __
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / __ xʷ
+
+$ ===================================================================================================
+$ PIE > PRE-PGMC: SONORANTS, CORONAL CLUSTERS, DORSALS, LARYNGEALS
+$ ===================================================================================================
+
+$ R3.2.2(i)a Syllabic sonorants > *u + nonsyllabic sonorant  $$PG: 81-85
+$ "*m̥ > *um, *n̥ > *un, *l̥ > *ul, and *r̥ > *ur. This change cannot be shown to have followed any other regular
+$ sound change" (*de´k´m̥d > *tehun, *k´m̥to´m > *hunda˛, *wr̥h1to´m > *wurda˛). The accent of an accented
+$ FORMAT: DiaSim does not read the stress mark ˈ inside rules, so the change is written in three steps: insert
+$ *u before a syllabic sonorant, give the *u the accent of an accented sonorant, then make the sonorant
+$ nonsyllabic (DiaSim then prints it as the plain sonorant).
+$ ORDER: Fig. 3.1 top row ("R̥ > uR"); before C: > C, ln > ll, nw > nn, Kw > K / u, w > ∅ in rnd envv., Vn > V̨ /
+$ __#. First in this cascade by E9. (The accent of an accented syllabic sonorant passes to the *u.)
+∅ > u / __ [+syl,+cons,+son]
+[+syl,+hi,+back,-cons] > [+stres,+prim] / __ [+syl,+cons,+son,+stres]
+[+syl,+cons,+son] > [-syl]
+
+$ R3.2.5(ii)a Sievers' Law reapplies to *y after the new heavy syllables  $$PG: 120
+$ "The resolution of nonvocalic syllabic sonorants into *uR-sequences created new heavy syllables, and Sievers'
+$ Law reapplied at least to *y immediately following those syllables" (*wr̥g´ye´ti > *wurgie´ti > *wurki¯þi);
+$ "Sievers' Law probably reapplied ... as soon as syllabic sonorants had become *uR-sequences"; it "became a rule
+$ applicable only to *j". Heavy syllable = long vowel + C, or vowel + two consonants.
+$ ORDER: immediately after R3.2.2(i)a (p. 120).
+∅ > i / [+syl,+long] [-syl] __ j [+syl]
+∅ > i / [+syl] [-syl] [-syl] __ j [+syl]
+
+$ R3.2.6(iii)c Assimilation of *m to a following coronal stop  $$PG: 140, 141-142
+$ "A number of forms exhibit assimilation of a nasal to an immediately following stop" (*de´k´m̥d > *tehunt >
+$ *tehun; *k´m̥to´m > *hunda˛). Fig. 3.1: "m > n / __T" (T = coronal stop). It "does not depend on syllable
+$ structure"; for 'ten' "the assimilation of the nasal to the stop occurred before the stop was lost" (p. 142).
+$ COMMENT: 'around' (*h2n̥tbhi´ ?> *h2m̥bhi´ > *umbi) is marked "?>" and may predate Germanic - not encoded.
+$ ORDER: Fig. 3.1: before t > ∅ / V`__# and before ə > ∅ / C__C (*samdaz keeps *md). ORDER (INFERRED): early.
+m > n / __ {t;d;dʰ}
+
+$ R3.2.3(i)a Coronal clusters: *TsT > *ss  $$PG: 87-88
+$ "The PIE surface cluster *tst, reflecting underlying */T+t/ ..., appears in PGmc as *ss" (*widsto´s > *wissaz,
+$ *we´dhstis > *wissiz). Fig. 3.1: "TsT > ss". "They are difficult to date and could have occurred indefinitely
+$ early".
+$ FORMAT: written as two rules (DiaSim refuses the one-step sequence rule with a matrix input and phone output).
+[-son,-cont,+cor,+ant] > s / __ s [-son,-cont,+cor,+ant]
+[-son,-cont,+cor,+ant] > ∅ / s s __
+
+$ R3.2.3(i)b *ss > *s after a long vowel, a diphthong, or a consonant  $$PG: 88
+$ "The outcome of this sound change was simplified to *s when a long vowel, a diphthong, or a consonant
+$ immediately preceded" (*ka´ydstis > *haisiz, *pn̥tsto´s > *funsaz, *weydstos > *wi¯saz). Fig. 3.1: "C: > C
+$ /C, V:__". Encoded for *ss only, the only case in the text (a general degemination would wrongly hit *hawwana˛,
+$ *wajjuz, p. 136).
+$ ORDER: Fig. 3.1: after TsT > ss and after R̥ > uR (*funsaz: the *n must be nonsyllabic).
+s > ∅ / [-syl] __ s
+s > ∅ / [+syl,+long] __ s
+
+$ R3.2.3(ii)a Palatals merge with velars  $$PG: 88-90
+$ "The PIE 'palatal' and 'velar' stops ... merged as velars" (*k´m̥to´m > *hunda˛, *g´ha´ns > *gans). "It could
+$ have occurred indefinitely early in pre-Gmc; it preceded the change discussed in the next paragraph" (R3.2.3(ii)b).
+{c;ɟ;ɟʰ} > {k;ɡ;ɡʰ}
+
+$ R3.2.1(ii)a Word-initial laryngeals lost  $$PG: 70-71, 79
+$ "Word-initial laryngeals immediately followed by consonants were lost" (*h1do´nt- > *tanþ-); before nonhigh
+$ vowels "whether word-initial or not" (p. 71), before high vowels (p. 78) and before syllabic sonorants (p. 79)
+$ likewise. Fig. 3.1: "H > ∅ / #__".
+$ ORDER: Fig. 3.1: before Cowgill's Law ("it would be much more natural if the loss of word-initial laryngeals
+$ ... had already occurred", p. 70).
+{h;χ;xʷ} > {∅;∅;∅} / # __
+
+$ R3.2.1(ii)b Prevocalic laryngeals lost  $$PG: 71, 78
+$ "Laryngeals immediately followed by nonhigh vowels, whether word-initial or not, were also lost" (*h2e´g´eti >
+$ *akidi); before high vowels "When the vowel followed, the laryngeal was lost" (*pe´lh1u > *felu, *gwr̥h2u´s >
+$ *kuruz, p. 78). Fig. 3.1: "H > ∅ / __V".
+{h;χ;xʷ} > {∅;∅;∅} / __ [+syl]
+
+$ R3.2.1(ii)c Contraction of vowels in hiatus: trimoric long vowels  $$PG: 73-74
+$ "When a laryngeal was lost between nonhigh vowels, the initial result must have been two vowels in hiatus ...
+$ contraction of the adjacent vowels followed. In Germanic, however, the results ... were ... 'overlong' or
+$ 'trimoric' vowels" (gen. pl. *-oHom > *-ǭ̄, *-eh2es > *-ō̄z; also *-oes > *-ō̄z without a laryngeal). The
+$ quality is that of the first vowel in all his examples. Fig. 3.1: "3moric contraction".
+$ ORDER: Fig. 3.1: after H > ∅ / __V; before "late contraction of vowels in hiatus".
+[+syl,-hi] [+syl,-hi] > [+long,+splng] ∅
+
+$ R3.2.2(i)c *uu > *u¯ ('young')  $$PG: 83
+$ "*yuunko´s > *yu¯nko´s (with loss of the laryngeal and vowel contraction) > *yunko´s (by Osthoff's Law)".
+$ TENTATIVE (E10): Ringe presents this order as one possible scenario ("none of these arguments is watertight").
+[+syl,+hi,+back,-long] [+syl,+hi,+back,-long] > [+long] ∅
+
+$ R3.2.1(ii)d Word-final PIE *-o¯ > trimoric *-ō̄  $$PG: 74
+$ "Very surprisingly, PIE *-o¯ in absolute word-final position yielded not bimoric *-o¯ but trimoric *-ō̄ in
+$ PGmc" (*h3e´ro¯ > *arō̄, *se´h1mo¯ > *se¯mō̄). Fig. 3.1: "ō > ō̄ / __#".
+$ ORDER: Fig. 3.1: before VH > V: (word-final *-oH stays bimoric, p. 74).
+[+syl,+long,-hi,+back,+round] > [+splng] / __ #
+
+$ R3.2.1(ii)e Tautosyllabic laryngeal after a nonhigh vowel lost with lengthening  $$PG: 72-73
+$ "Laryngeals immediately preceded by a nonhigh vowel in the same syllable were likewise lost ... but in these
+$ cases the vowel was also lengthened" (*dho´h1mos > *do¯maz, *bhre´h2te¯r > *bro¯þe¯r); word-final *-VH gives
+$ bimoric long vowels (p. 74). Fig. 3.1: "VH > V:". Same syllable = before a consonant or word-finally (before a
+$ vowel the laryngeal is prevocalic, R3.2.1(ii)b).
+$ ORDER: Fig. 3.1: after ō > ō̄ / __#; before Cowgill and Osthoff.
+[+syl,-hi] h > [+long] ∅ / __ {[-syl];#}
+[+syl,-hi] χ > [+long] ∅ / __ {[-syl];#}
+[+syl,-hi] xʷ > [+long] ∅ / __ {[-syl];#}
+
+$ R3.2.1(iii) Osthoff's Law  $$PG: 75-78
+$ "rules that shortened long vowels when they were followed by a sonorant which was in turn followed by another
+$ consonant. (Osthoff's Law usually did not apply before word-final sonorants ...)". "Osthoff's Law probably
+$ applied in Germanic as well, but cogent examples are surprisingly few" ('name' *no¯mn- > *nomn-, 'heel',
+$ 'wind', 'young'). TENTATIVE. "It follows that Osthoff's Law operated after tautosyllabic *VH had become long
+$ vowels" (p. 76). Fig. 3.1: VH > V: above Osthoff.
+[+syl,+long] > [-long,-splng] / __ [+son,-syl] [-syl]
+
+$ R3.2.1(i) Cowgill's Law: *h2, *h3 > *g between a sonorant and *w  $$PG: 68-70, 91
+$ "at least *h3 became PGmc *k when between a sonorant and *w ...; a reasonable case can be made for the
+$ suggestion that *h2 underwent the same development" (*n̥h3we´ > *unkwe´ 'us two'; *gwih3wo´s > *kwikwaz
+$ 'alive'; *dayh2we¯´r > *taikwe¯´r). Its output "must therefore have been *g, which Grimm's Law shifted to *k"
+$ (p. 70). "I therefore tentatively accept Cowgill's Law" - TENTATIVE. Not *h1 (no example).
+$ ORDER: Fig. 3.1: after H > ∅ / #__ and VH > V: ("I tentatively accept that relative chronology", p. 70);
+$ before Kw > Kʷ ("Cowgill's Law occurred before the merger of *Kw with labiovelars", p. 70), before nw > nn
+$ ('thin', p. 69), before H > ə / C__C ("which it bleeds", p. 70) and hence before Grimm's Law.
+{χ;xʷ} > {ɡ;ɡ} / [+son] __ w
+
+$ R3.2.1(iv)a Tautosyllabic laryngeal after a high vowel lost with lengthening  $$PG: 78-79
+$ "Usually the laryngeal was lost with compensatory lengthening of the preceding vowel" (*we´lih1s > *wili¯z;
+$ *-ih2 > *-i¯; *bhuh2-ye/o- > *bu¯ana˛; *h3bhru´Hs > *bru¯z). COMMENT: the short vowels of *wiraz < *wih1ro´s and
+$ *sunuz < *suHnu´s are "certainly" not from a regular sound change (p. 79) - not encoded.
+$ ORDER (INFERRED): after Cowgill's Law, which needs *ih3 intact before *w in *gwih3wo´s > *kwikwaz ('alive').
+[+syl,+hi] h > [+long] ∅ / __ {[-syl];#}
+[+syl,+hi] χ > [+long] ∅ / __ {[-syl];#}
+[+syl,+hi] xʷ > [+long] ∅ / __ {[-syl];#}
+
+$ R3.2.1(iv)b Epenthetic *ə next to laryngeals not adjacent to any syllabic; the laryngeal then lost  $$PG: 79-80
+$ "An epenthetic *ə seems to have been inserted next to noninitial laryngeals that were not adjacent to any
+$ syllabic; subsequently the laryngeals were lost, leaving the *ə as their effective reflex" (*ph2te¯´r > *pəte¯´r
+$ > *fade¯r; *kh2pie´ti > *habiþi; *sth2ti´s > *stadiz; *sa´mh2dhos > *sa´mədhos). Fig. 3.1: "H > ə / C __C".
+$ Word-final after a consonant too: *e´g´h2 'I' is his example of the later loss of *ə (p. 137).
+$ ORDER: Fig. 3.1: after Cowgill; before Grimm's Law and before the converse of Sievers' Law (*ə made the first
+$ syllable of 'lift' light, p. 80).
+{h;χ;xʷ} > {ə;ə;ə} / [-syl] __ {[-syl];#}
+
+$ R3.2.5(ii)b Prevocalic *i > *ij (the offglide reanalysed as a segment)  $$PG: 120
+$ "the automatic offglide between *i and a following vowel was reanalyzed as a separate segment; thus the
+$ reflexes of PIE prevocalic *y ~ *i are PGmc *j ~ *ij" (*priHo´s > *frijaz, *h2enti´os > *andijaz). Undated
+$ ("At some point ... before the sound changes affecting *j").
+$ R3.2.5(ii)c (INFERRED) the same for *u: Ringe's derivations write *suHi¯nom > *suwi¯nom 'pig' (p. 122) and
+$ *ph2uo¯´r > *puwo¯r 'fire' (p. 122) with the glide *w; encoded in parallel - TENTATIVE.
+$ ORDER (INFERRED): after the prevocalic laryngeal loss that creates new *iV, *uV sequences (*priHo´s).
+∅ > j / [+syl,+hi,+front,-long] __ [+syl]
+∅ > w / [+syl,+hi,+back,-long] __ [+syl]
+
+$ R3.2.5(ii)d Word-initial *Cuw- > *Cw-  $$PG: 122
+$ "To judge from the development of this word, word-initial *Cuw- became PGmc *Cw-" (*suwi¯nom > *swi¯na˛;
+$ *puwo¯r > *pwo¯r 'fire'). Fig. 3.1: "Cuw- > Cw-".
+$ ORDER: Fig. 3.1: after H > ∅ / __V; before w > ∅ in rnd envv. (fire: *pwo¯r > *fo¯r).
+[+syl,+hi,+back,-long] > ∅ / # [-syl] __ w
+
+$ R3.2.3(ii)b Velar + *w > labiovelar  $$PG: 90-91
+$ "Labiovelars and sequences of velar plus *w merged" (*e´k´wos > *e´kwos > *ehwaz; *dn̥g´hwe´h2- > *dunghwa¯- >
+$ *dungwha¯-; Cowgill outputs *ungwe´ > *unkwe´). "the outcomes of this merger were labiovelars rather than
+$ *Kw-sequences" (p. 91). Fig. 3.1: "Kw > Kʷ".
+$ ORDER: Fig. 3.1: after K' > K and after Cowgill's Law.
+{k w;ɡ w;ɡʰ w} > {kʷ;ɡʷ;ɡʷʰ}
+
+$ R3.2.3(ii)c Labiovelars delabialized next to *u  $$PG: 92-93
+$ "Labiovelars were delabialized next to *u" (*gwr̥h2u´s > *gwuru´s > *kuruz; *gwhn̥´tis > *gunþiz), also "when
+$ preceded by the sequence *un" (*dungwha¯- > *dungha¯-, *ungwe´ > *unk, *lungwhro´s > *lungraz) and after *u¯
+$ (*bhru¯gw- > *bru¯kana˛). Fig. 3.1: "Kʷ > K / u".
+$ ORDER: Fig. 3.1: after Kw > Kʷ and after R̥ > uR (the *u from syllabic sonorants); before gʷʰ > b / #__ ("this
+$ change bled, and thus preceded, the change of PIE word-initial *gwh to PGmc *b", p. 93).
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ} / __ [+syl,+hi,+back]
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ} / [+syl,+hi,+back] ([+nas]) __
+
+$ ===================================================================================================
+$ AUSLAUTGESETZE (FIRST SET) AND APOCOPE
+$ ===================================================================================================
+
+$ R3.2.2(ii)a Word-final *-m > *-n  $$PG: 85
+$ "PIE word-final *-m became *-n in PGmc" (*to´m > *to´n > *þano¯˛ - monosyllables keep the *n: Goth. þan).
+$ Fig. 3.1: "m > n / __#".
+$ ORDER: Fig. 3.1: before Vn > V̨ / __# (and after R̥ > uR: *-m̥ > *-um > *-un > *-u˛, p. 85).
+m > n / __ #
+
+$ R3.2.2(ii)b Word-final *-n lost with nasalization of the preceding vowel, in polysyllables  $$PG: 85-87
+$ "word-final *-n was lost with nasalization of the preceding vowel, at least in polysyllables" (*yugo´m >
+$ *yugo´n > *juka˛; *wl̥h1na¯m > *wullo¯˛). Fig. 3.1: "Vn > V̨ / __#".
+$ ORDER: Fig. 3.1: after R̥ > uR and m > n / __#; before t > ∅ / V`__# (the new final *-n of *tehun survives,
+$ p. 87) and before ę̄ > ą̄.
+[+syl] > [+nas] / [+syl] ([-syl])* __ n #
+n > ∅ / [+syl] ([-syl])* [+syl,+nas] __ #
+
+$ R3.2.5(i) Apocope of word-final nonhigh short vowels (polysyllables)  $$PG: 116-118
+$ (a) "The *s of 'us' can be explained only by positing that apocope of the final sequence *-we´ was accompanied
+$ by an automatic shift of stress to the preceding syllable before Verner's Law occurred" (*n̥swe´ > *unswe´ >
+$ *u´ns). (b) "A nonsyllabic vocalic sonorant immediately preceding the final vowel was also lost if a
+$ consonant immediately preceded" (*to´syo > *þas, *kwe´syo > *hwes, *we´dwo > *wet). (c) "Except in
+$ monosyllabic words, PIE word-final nonhigh short vowels were lost" (*wo´yde > *wait, *apo > *ab); "PIE *-i was
+$ not apocopated" (p. 117). The nasalized vowels from R3.2.2(ii)b are not affected (*juka˛).
+$ ORDER: Fig. 3.1: before Verner's Law ("Verner's Law followed the apocope", p. 104); before the raising of
+$ unstressed *e (p. 118) and before the loss of final *-t (p. 144). ORDER (INFERRED): after R3.2.2(ii) (Fig. 3.1
+$ leaves them unordered); after R3.2.1(iv)b so that a final *ə (*e´g´ə 'I') is apocopated.
+[+syl] > [+stres,+prim] / __ ([-syl])* [+syl,-hi,-long,-nas,+stres] #
+[-syl,-cons] > ∅ / [+syl] ([-syl])* [-syl] __ [+syl,-hi,-long,-nas] #
+[+syl,-hi,-long,-nas] > ∅ / [+syl] ([-syl])* __ #
+
+$ ===================================================================================================
+$ GRIMM'S LAW, VERNER'S LAW AND RELATED CHANGES
+$ ===================================================================================================
+
+$ R3.2.4(i)z Loss of any remaining laryngeal before Grimm's Law  $$PG: 93
+$ "Grimm's Law must have followed the changes which eliminated *h2" (p. 93). No laryngeal should survive the rules
+$ above; this catch-all only guarantees it.
+{h;χ;xʷ} > {∅;∅;∅}
+
+$ R3.2.4(iv)a Stops devoiced (and deaspirated) before voiceless obstruents  $$PG: 112-115
+$ "No matter what their manner of articulation was in PIE, labial and dorsal stops appear in PGmc as *f and *h
+$ respectively when followed immediately by *s or *t" (*h3reg´to´s > *rehtaz, *we´bhtis > *wiftiz, *mogh- >
+$ *mahtiz). "The simplest scenario is that all stops were devoiced before voiceless obstruents in pre-Germanic
+$ ... before Grimm's Law occurred and thus underwent Grimm's Law" (p. 115) - that scenario is encoded.
+$ ORDER: before Grimm's Law (p. 115).
+[-son,-cont] > [-voi,-sg] / __ [-son,-voi]
+
+$ R3.2.3(ii)d Labiovelars delabialized before *t  $$PG: 93
+$ "it seems clear that labiovelars were delabialized before *t" (*no´kwt- > *no´kt- > *naht-). COMMENT: "It is
+$ unclear what happened to labiovelars before *s" - not encoded.
+$ ORDER (INFERRED): after R3.2.4(iv)a, so that devoiced *gwh, *gw before *t are included (*linhtaz, p. 113).
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ} / __ t
+
+$ R3.2.4(i)a0 (E6) Geminate voiceless stops protected from Grimm's Law part 1 (OCP)  $$PG: 98
+{p p;t t;k k} > {pː;tː;kː}
+
+$ R3.2.4(i)a Grimm's Law, part 1: voiceless stops > voiceless fricatives  $$PG: 94-98
+$ "PIE voiceless stops became PGmc fricatives, provided that they were not immediately preceded by another
+$ obstruent (usually *s, but sometimes another stop)" (*po¯´ds > *fo¯t-, *pe´k´u > *fehu, *kh2pto´s > *haftaz,
+$ *h1esti > *isti). "there is no reason to believe that this sound change was automatically accompanied by any
+$ change in place of articulation" (*[p] > *[ɸ]).
+$ ORDER: "Grimm's Law must have followed the changes which eliminated *h2" (p. 93); the three parts "counterfed
+$ each other" (p. 94): part 1, then part 2, then part 3.
+{p;t;k;kʷ} > {ɸ;θ;x;xʷ} / {#;[+son]} __
+
+$ R3.2.4(i)a2 (E6) geminates restored
+{pː;tː;kː} > {p p;t t;k k}
+
+$ R3.2.4(i)b Grimm's Law, part 2: voiced stops > voiceless stops  $$PG: 98-100
+$ "PIE voiced stops became PGmc voiceless stops by Grimm's Law. Since this change and the one just described are
+$ in counterfeeding order, they must have occurred either simultaneously or in the chronological order implied by
+$ the order of presentation" (*de´k´m̥d > *tehun, *yugo´m > *juka˛, *gwe´meti > *kwimidi). "Since there seem to
+$ have been no restrictions on this stage". COMMENT: "an *s immediately preceding any of these stops adjusted in
+$ voicing" (*h3o´sdos > *astaz, p. 100): the input writes /s/, so nothing further is needed.
+{b;d;ɡ;ɡʷ} > {p;t;k;kʷ}
+
+$ R3.2.4(i)c Grimm's Law, part 3: breathy-voiced stops > voiced obstruents  $$PG: 100-102
+$ "the breathy-voiced stops of PIE became PGmc voiced obstruents, conventionally written *b, *d, *g, *gw, which
+$ were stops in some environments and fricatives in others" (*bhe´reti > *biridi, *dho´h1mos > *do¯maz,
+$ *g´ha´ns > *gans). Fricatives here; the stop allophones are R3.2.4(i)e (E8).
+{bʰ;dʰ;ɡʰ;ɡʷʰ} > {β;ð;ɣ;ɣʷ}
+
+$ R3.2.4(iii)a Word-initial *gwh > *b  $$PG: 105-106
+$ "In word-initial position PIE *gwh became PGmc *b, except when it had already been delabialized by a following
+$ *u" (*gwhe´dhyeti > *bidiþi, *gwhen- > *bano¯˛). "it would be reasonable to suggest that the shift to labial
+$ articulation followed Grimm's Law, the development being *gwh > *gw > *b" - that alternative is encoded (the
+$ other, *gwh > *bh > *b, gives the same output). Fig. 3.1: "gʷʰ > b / #__".
+$ ORDER: Fig. 3.1: after Kʷ > K / u (bled by it, p. 106).
+ɣʷ > β / # __
+
+$ R3.2.4(ii)a Verner's Law  $$PG: 102-105
+$ "After the PIE voiceless stops had become voiceless fricatives by Grimm's Law, they became voiced by Verner's
+$ Law if they were not word-initial and not adjacent to a voiceless sound and the last preceding syllable nucleus
+$ was unaccented; *s was also affected, and became voiced *z under the same conditions" (*ph2te¯´r > *faþe¯´r >
+$ *fade¯r; *k´m̥to´m > *hunþo´n > *hunda˛; *upe´r(i) > *uber, *ubiri). The labiovelar likewise (*gw by Verner's
+$ Law, p. 105).
+$ ORDER: Fig. 3.1: after Grimm and after apocope (p. 104); before initial stress (p. 105) and before zm > mm.
+{ɸ;θ;x;xʷ;s} > {β;ð;ɣ;ɣʷ;z} / [+syl,-stres] ([+voi,-syl])* __ {[+voi];#}
+
+$ R3.2.6(iii)b *zm > *mm  $$PG: 141
+$ "PGmc exhibits a geminate *mm in a number of forms in which PIE clearly had *sm ... the immediate ancestor of
+$ PGmc *mm was the voiced Verner's Law alternant *zm" (*h1esmi > *ezmi > *immi). Fig. 3.1: "zm > mm".
+$ ORDER: Fig. 3.1: after Verner.
+z m > m m
+
+$ R3.2.4(ii)b Loss of contrastive accent; stress on the initial syllable  $$PG: 105
+$ "after Verner's Law had run its course contrastive accent was lost; stress then fell by default on the initial
+$ syllable of the phonological word". Fig. 3.1: "init. $ stress".
+$ ORDER: Fig. 3.1: after Verner; before èw > ow, ə́ > a, w > ∅ in rnd envv., t > ∅ / V`__#.
+[+syl,+stres] > [-stres,-prim]
+[+syl] > [+stres,+prim] / # ([-syl])* __
+
+$ ===================================================================================================
+$ CHANGES AFTER STRESS FIXATION
+$ ===================================================================================================
+
+$ R3.2.1(iv)c *ə in the initial syllable > *a  $$PG: 79, 81, 135
+$ "When the *ə was in a word-initial syllable, it eventually merged with *a" (*pəte¯´r > *fade¯r). Fig. 3.1:
+$ "ə́ > a". "*ə in initial syllables must have become *a before the loss of intervocalic *j; the most plausible
+$ point for such a development is after the accent became fixed on the first syllables" (p. 135).
+[+syl,-hi,-lo,-back,-front] > [+lo,+front,+tense] / # ([-syl])* __
+
+$ R3.2.5(iii)b Unstressed tautosyllabic *ew > *ow  $$PG: 125-126
+$ "I therefore suggest that the best way to account for the Gmc facts is to posit a regular change of unstressed
+$ tautosyllabic *ew to *ow" (u-stem gen. sg. *-euz > *sunauz, voc. *-au); tautosyllabic = "before consonants and
+$ word-finally". Fig. 3.1: "èw > ow / __C".
+$ ORDER: "it bled the raising of unstressed *e"; "most natural if it preceded the merger of *o with *a"; "must
+$ have followed the fixation of stress on initial syllables" (p. 126).
+[+syl,-hi,-lo,+front,-long,-stres] > [+back,-front,+round,+lab] / __ w {[-syl];#}
+
+$ R3.2.6(i)c Loss of *w in rounded environments  $$PG: 136-137
+$ (1) "It appears that *w was lost between short *o's only when both were unaccented" (1du. *-o-wos > *-oos >
+$ *-o¯s > *-o¯z); (2) "one plausible example of loss of *w between a stressed *o¯ and a following *u" (*so¯wul >
+$ ?*sō̄l 'sun') - TENTATIVE; (3) "one example of the loss of *w between a labial and a round vowel" (*pwo¯r >
+$ *fo¯r 'fire'). The resulting vowel sequences contract: *oo > *o¯ (bimoric, as he writes it), *o¯u > *ō̄
+$ (trimoric; "trimoric vowels resulted ... only when one of the input vowels was long", p. 74).
+$ Fig. 3.1: "w > ∅ in rnd envv.".
+$ ORDER: Fig. 3.1: after Cuw- > Cw- and after init. $ stress; before o > a ("it must have occurred before the
+$ unrounding of *o to *a", p. 136).
+w > ∅ / [+syl,-hi,+back,+round,-long,-stres] __ [+syl,-hi,+back,+round,-long,-stres]
+[+syl,-hi,+back,+round,-long,-stres] [+syl,-hi,+back,+round,-long,-stres] > [+long] ∅
+w > ∅ / [+syl,+long,-hi,+back,+round,+stres] __ [+syl,+hi,+back,-long]
+[+syl,+long,-hi,+back,+round] [+syl,+hi,+back,-long] > [+splng] ∅
+w > ∅ / [-son,+lab] __ [+syl,+round]
+
+$ R3.2.7(i)a Merger of the nonhigh back vowels: *o > *a, *o¯ > *a¯, *ō̄ > *ā̄  $$PG: 145-147
+$ "The short nonhigh nonfront vowels (including those colored by the second and third laryngeals in PIE) appear
+$ straightforwardly as PGmc *a" (*a´tta, *h3o´sdos > *astaz); "the merger at first yielded *a¯ (and therefore
+$ presumably also *ā̄), with rounding occurring only later" (p. 146); "the merger of inherited *a¯ and *o¯ (as
+$ *a¯) probably was part of the same change as the merger of the corresponding short vowels" (p. 147).
+$ Fig. 3.1: "o > a; ō > ā; ō̄ > ā̄". (*ə is central, not back, and is not included.)
+$ ORDER: Fig. 3.1: after w > ∅ in rnd envv. and èw > ow.
+[+syl,-hi,+back,+round] > [+lo,-back,+front,-round,-lab]
+
+$ R3.2.7(i)b Word-final *-ę̄ > *-ą̄  $$PG: 148-149
+$ "the 1sg. unexpectedly ends in PGmc *-o¯˛ ... They are considerably better if *-e¯˛ actually became *-a¯˛ in the
+$ first instance. If that change occurred early enough, the resulting *-a¯˛ can have been shifted to *-o¯˛ by the
+$ late sound change ...; that is the chronology illustrated in the chart" (*dhe´dheh1m > *dede¯˛ > *deda¯˛ >
+$ *dedo¯˛ 'I did'). Fig. 3.1: "ę̄ > ą̄".
+$ ORDER: Fig. 3.1: after Vn > V̨ / __#; before ā > ō.
+[+syl,+long,-hi,-lo,+front,+nas] > [+lo]
+
+$ R3.2.6(iv) Loss of word-final *-t in unstressed syllables  $$PG: 141-144
+$ "I therefore posit loss of word-final *-t after Grimm's Law had occurred"; "Since the loss occurred only in
+$ polysyllables, it makes sense to order it also after the fixation of stress on the initial syllable"; chart:
+$ "loss of word-final *-t in unstressed syllables" (*de´k´m̥d > *tehunt > *tehun, *me´lid > *mili, opt. *-oyd >
+$ *-ai). Only PIE *d reaches this point as *t; PIE *t is *þ by then (*bhe´rete > *birid). Monosyllables keep it
+$ (*þat, *hwat, *at). A sonorant may intervene (*-unt). Fig. 3.1: "t > ∅ / V`__#".
+$ ORDER: Fig. 3.1 / p. 144 chart: after Vn > V̨ / __#, apocope, Grimm's Law, Verner's Law, init. stress, and
+$ m > n / __T.
+t > ∅ / [+syl,-stres] ([+son,-syl]) __ #
+
+$ R3.2.5(iii)a Unstressed *e > *i, except before *r  $$PG: 122-126
+$ "After stress had been shifted to the initial syllables of polysyllabic words ..., unstressed *e was raised to
+$ *i, merging with inherited *i, unless *r followed immediately" (*-es > *-iz, *-eti > *-idi, *-e´teh2 > *-iþo¯,
+$ *ánteros > *anþeraz with *e before *r). "the raising of unstressed *e occurred in more or less the full range of
+$ consonantal environments, except before *r" (p. 124); before *y as well (p. 124). The environment lists every
+$ class except *r (DiaSim has no negative context). COMMENT: the possible PGmc lowering of unstressed *e before *r
+$ to *a is "not secure" (p. 125) - not encoded (E5).
+$ ORDER: Fig. 3.1: after init. $ stress and èw > ow; before i-umlaut of e and ji > i.
+[+syl,-hi,-lo,+front,-long,-stres] > [+hi] / __ {[-son];[+nas];[+lat];[-cons];#}
+
+$ R3.2.5(iv)a i-umlaut of *e  $$PG: 126-128
+$ "After the preceding change had occurred, *e was raised to *i if a high front vocalic followed in the same or
+$ an immediately succeeding syllable" (*se´g´hes- > *sigiz-, *bhe´resi > *birizi, *me´dhyos > *midjaz, *ne´wios >
+$ *niwjaz, *upe´ri > *ubiri). *e before *r is included ("*e clearly remained before *r until after the i-umlaut
+$ of *e had occurred", p. 125).
+$ ORDER: Fig. 3.1: after è > i; "crucially ordered only before the loss of intervocalic *j" (p. 127).
+[+syl,-hi,-lo,+front,-long] > [+hi] / __ ([-syl])* [+hi,+front]
+
+$ R3.2.5(iv)b Tautosyllabic *ey > *i¯  $$PG: 127
+$ "it should also have affected tautosyllabic *ey, giving *i¯. That is the case" (*deywo´s > *Ti¯waz, *bhe´ydhonti
+$ > *bi¯dandi). After R3.2.5(iv)a the input is *ij before a consonant or word-finally.
+[+syl,+hi,+front,-long] j > [+long] ∅ / __ {[-syl];#}
+
+$ R3.2.5(ii)e Converse of Sievers' Law: *ij > *j after a light syllable  $$PG: 121, 125, 130
+$ "in pre-PGmc such a rule did begin to apply before the sound changes affecting *j occurred" (*ne´wios >
+$ *niwjaz; *kh2pie´ti > *kapye´ti > *habiþi); after the raising of unstressed *e it also affects the causatives
+$ (*wose´yeti > *wozijiþi > *wozjiþi, p. 125). Light syllable = short vowel + one consonant before the *i.
+$ ORDER: Fig. 3.1: after H > ə / C__C; before j > ∅ / V__V. ORDER (INFERRED): after R3.2.5(iii)a, because the
+$ input *ij of the causatives arises by the raising (p. 125).
+[+syl,+hi,+front,-long] > ∅ / [+syl,-long] [-syl] __ j [+syl]
+
+$ R3.2.6(i)a-b Loss of *j before *i; contraction of *ii  $$PG: 128-131
+$ "1. *j was lost before *i" (word-internally: *bidjidi > *bidiþi, *sa¯kijiþi > *so¯ki¯þi, *þrijiz > *þri¯z).
+$ "The two *i's then contracted to PGmc *i¯" (p. 131). Fig. 3.1: "ji > i".
+$ ORDER: Ringe's chronology 1.-3. (p. 129); after i-umlaut of e (*þre´jes > *þrijiz, p. 128).
+j > ∅ / {[+syl];[-syl]} __ [+syl,+hi,+front,-long]
+[+syl,+hi,+front,-long] [+syl,+hi,+front,-long] > [+long] ∅
+
+$ R3.2.6(ii) Loss of non-initial *ə between nonsyllabics  $$PG: 129, 137-139
+$ "2. *ə was lost between nonsyllabics" (*sa´mədhos > *samdaz; *sagədaz > *sagdaz; *pulənos > *fullaz, E9).
+$ Fig. 3.1: "ə > ∅ / C__C". "*ə survived beyond the time when Verner's Law occurred" (p. 138).
+$ ORDER: Fig. 3.1: after ji > i and m > n / __T; before j > ∅ / V__V and gʷ > w or g.
+ə > ∅ / [-syl] __ [-syl]
+
+$ R3.2.6(i)c Loss of intervocalic *j unless the preceding vowel was *i  $$PG: 129, 134-136
+$ "3. *j was lost between vowels unless the preceding vowel was *i" (*a´yeri > *ajiri > *airi; *staja- >
+$ *sta¯-; *salba¯jiþi > *salbō̄þi; *we¯ja- > *we¯a-). Not after *w (*niwjaz, *hawja˛): *w is a consonant.
+$ Fig. 3.1: "j > ∅ / V __V".
+$ ORDER: Fig. 3.1: after ə > ∅ / C__C, i-umlaut of e, conv. of Sievers and ə́ > a.
+j > ∅ / {[+syl,-hi];[+syl,-front]} __ [+syl]
+
+$ R3.2.6(i)d *əi > *ai  $$PG: 132-133
+$ "after the sequence *-əye´- had become *-əji- the *j was lost, yielding a diphthong *əi that then merged with
+$ *ai" (*þagəji- > *þagəi- > *þagai-). Fig. 3.1: "əi > ai".
+$ ORDER: Fig. 3.1: after j > ∅ / V__V.
+ə i > a j
+
+$ R3.2.4(iii)b Elimination of *gw (other than word-initially)  $$PG: 106-112, 133
+$ "Immediately following a (homorganic) nasal, *gw survived in PGmc" (*singwana˛). "Elsewhere either the
+$ labialization or the occlusion was lost": intervocalically *w (*snaigwhos > *snaiwaz; *ligwono´s > *liwanaz);
+$ "Immediately before sonorants the PGmc outcome was likewise *w, forming u-diphthongs" (*segwni´s > *siuniz,
+$ *kwekwle´h2 > *hweula-); before *j "*gw was delabialized to *g" (*sogwjo´s > *sagjaz; "the unrounding of *gw
+$ before *j must have followed the loss of *ə", p. 133). After *l and *r: "this point of PGmc historical phonology
+$ must remain uncertain" (p. 112) - unchanged here (E5). Fig. 3.1: "gʷ > w or g".
+$ ORDER: Fig. 3.1: after ə > ∅ / C__C; after Verner ("*gw which arose by Verner's Law were treated in the same
+$ way", p. 105). The *gw after a nasal is left as ɣʷ here and becomes ɡʷ by R3.2.4(i)e. "Intervocalic"
+$ includes the position after a diphthong (*snaigwhos), whose second element is a glide here (E2): the left
+$ context is therefore [-cons] (vowel or glide).
+ɣʷ > ɣ / __ j
+ɣʷ > w / [-cons] __ [+syl]
+ɣʷ > w / [-cons] __ [+son,-syl]
+
+$ R3.2.6(iii)a *nw > *nn, *ln > *ll  $$PG: 139-140
+$ "the change of *nw to *nn and that of *ln to *ll, can be shown to have followed the resolution of syllabic
+$ sonorants" (*þunwi¯ > *þunni¯; *pl̥h1no´s > *fullaz; *h2wl̥h1neh2 > *wullo¯; *kl̥Hni´s > *hulliz; *ol-n- > *allaz).
+$ ORDER: Fig. 3.1: after R̥ > uR (both) and after Cowgill (nw > nn). ORDER (INFERRED, E9): after ə > ∅ / C__C,
+$ "these assimilations would also be ordered after the last of those changes" (p. 140).
+n w > n n
+l n > l l
+
+$ ===================================================================================================
+$ LATE PGMC VOWEL CHANGES
+$ ===================================================================================================
+
+$ R3.2.7(ii)a *e > *i before a tautosyllabic nasal  $$PG: 149
+$ "Late in the development of PGmc inherited *e was raised to *i when followed by a nasal in the syllable coda
+$ (though not before a nasal which was in turn followed by a vowel)" (*en > *in, *memso´m > *mimza˛, *bhendh- >
+$ *bindana˛, *genwu- > *kinnuz). Fig. 3.1: "e > i / __NC".
+$ ORDER: "It preceded only the change discussed in the following paragraph" (R3.2.7(ii)b), which it feeds.
+[+syl,-hi,-lo,+front,-long] > [+hi] / __ [+nas,-syl] {[-syl];#}
+
+$ R3.2.7(i)c Rounding of *a¯ > *o¯ (and *ā̄ > *ō̄)  $$PG: 146-148
+$ "the rounding of *a¯ to *o¯ (and of *ā̄ to *ō̄) was among the latest reconstructable PGmc sound changes"
+$ (*swa¯tuz > *swo¯tuz, *wulla¯˛ > *wullo¯˛, *-a¯z > *-ō̄z). Nasalized long *ą̄ included (*deda¯˛ > *dedo¯˛).
+$ Fig. 3.1: "ā > ō; ā̄ > ō̄".
+$ ORDER: Fig. 3.1: after o > a and ę̄ > ą̄; before Vn > V̨: / __h (which it counterfeeds, p. 150) and before the
+$ late contraction (*staja- > *sta¯-, not *sto¯-, p. 135).
+[+syl,+long,+lo] > [-lo,+back,-front,+round,+lab]
+
+$ R3.2.6(i)e Late contraction of vowels in hiatus  $$PG: 134-135
+$ (1) "the pre-PGmc sequences *a¯ji, *a¯ja, *a¯jai, *a¯jaji, *a¯jaju all eventuated in PGmc trimoric *ō̄" (class II
+$ weak *salba¯jiþi > *salbō̄þi; opt. 1sg. *-a¯jajun > *-ǭ̄) - after the rounding, these are unstressed *o¯ + vowel(s);
+$ the rule is applied twice to absorb a second vowel, and a nasalized absorbed vowel nasalizes the result.
+$ (2) "*staja- ... the contraction product of *aa in this stem is not *o¯" (*sta¯-): two short *a > bimoric *a¯
+$ ("there is no evidence that trimoric vowels resulted from this late contraction when the input was two short
+$ vowels"). (3) *a + *i after the loss of *j forms the diphthong *ai (*ajiri > *airi, *staji- > *stai-, *-ajin >
+$ *-ain). COMMENT: *e¯ and *u¯ + vowel stay in hiatus in his PGmc forms (*we¯a-, *se¯ı¨-, *bu¯a-) - no rule.
+$ Fig. 3.1: "late contraction of vowels in hiatus" (bottom of the chart).
+$ ORDER: Fig. 3.1: after ā > ō, j > ∅ / V__V and 3moric contraction.
+[+syl,+long,-hi,+back,+round,-stres] [+syl,+nas] > [+splng,+nas] ∅
+[+syl,+long,-hi,+back,+round,-stres] [+syl] > [+splng] ∅
+[+syl,+long,-hi,+back,+round,-stres] [+syl,+nas] > [+splng,+nas] ∅
+[+syl,+long,-hi,+back,+round,-stres] [+syl] > [+splng] ∅
+[+syl,+lo,-long] [+syl,+lo,-long] > [+long] ∅
+[+syl,+hi,+front,-long] > j / [+syl,+lo,-long] __
+
+$ R3.2.7(ii)b *VN before *h realized as a long nasalized vowel  $$PG: 149-150
+$ "PGmc *VN-sequences were realized phonetically as long nasalized vowels immediately before *h" (*hanhana˛ =
+$ *[ha¯˛hana˛], *linhtaz = *[li¯˛htaz], *þunhtaz = *[þu¯˛htaz]). Encoded as Ringe's bracketed phonetic forms; "It
+$ was probably the latest phonological innovation shared by all the attested Germanic languages". Fig. 3.1:
+$ "Vn > V̨: / __h".
+$ ORDER: Fig. 3.1: last; after e > i / __NC (which fed it) and ā > ō (which it counterfed).
+[+syl] > [+nas,+long] / __ n x
+n > ∅ / [+syl,+nas] __ x
+
+$ R3.2.4(i)e Allophony of *b *d *g *gw (E8)  $$PG: 100
+$ "All these phonemes were stops immediately after homorganic nasal consonants; *b and *d, but not *g, were also
+$ stops word-initially (see below on *gw); *d was also a stop immediately after *l and *z. The allophony of *d
+$ after *r is unclear" (left fricative here). Fricative elsewhere. Homorganic: m_b, n_d, n_g (n = [ŋ] there).
+β > b / {#;m} __
+ð > d / {#;n;l;z} __
+{ɣ;ɣʷ} > {ɡ;ɡʷ} / n __
+
+~Proto-Germanic

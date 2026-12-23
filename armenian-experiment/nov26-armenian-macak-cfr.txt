@@ -1,0 +1,202 @@
+$ nov26-armenian-macak-cfr.txt
+$ DiaSim cascade: Proto-Indo-European > Proto-Armenian (PA) > Classical Armenian (CA)
+$ Source: Macak, Martin. "61. The phonology of Classical Armenian", in Klein, Joseph & Fritz (eds.) 2017, Handbook of
+$   Comparative and Historical Indo-European Linguistics, vol. 2, pp. 1037-1079 (printed pages; vol. II PDF).
+$   Historical part = secs. 8 (final syllables, stress), 9 (consonantism), 10 (vocalism), pp. 1045-1071.
+$ Also read: "65. The dialectology of Armenian" and "66. The evolution of Armenian" (same vol.). They describe the
+$   post-Classical dialects and Middle/Modern Armenian and add no PIE > CA sound laws; nothing from them is encoded.
+$ Test lexicon: armenian-macak-lexicon.txt (Macak's own examples).
+$
+$ RESULTS (local DiaSim, gamma; every mismatch annotated in the lexicon)
+$   PIE > Classical Armenian, design (armenian-macak-lexicon.txt, Macak's examples)   21/24
+$   Misses (all flagged before the first run): final ł in geł- (ł only stated before a consonant), kʿoyr (*su̯- > kʿ-
+$   not encoded), erekʿ (*Tr- > er- and plural -kʿ not encoded). Three ordering bugs were found and fixed by testing
+$   (ORDER notes at M9.3.12, M8.2a, M9.1.13). No held-out set: ch. 64 (lexicon) cites almost no PIE preforms.
+$   CAVEAT: this design score covers only words whose changes Macak states without reservation; much of the
+$   CA consonantism he discusses (E4) is comment-only, so the cascade will fail on many inherited words.
+$   $$PG: values were located from the running page numbers of the extracted text (accurate to about +-1 page).
+$
+$ CONVENTIONS
+$ - Identifiers: M + Macak's section number (+ letter). $$PG: = printed page.
+$ - Macak's historical part is organized by CA phoneme and its sources ("we shall examine each member of the
+$   phonological inventory of CA from the point of view of its sources", p. 1049), not chronologically. Stated
+$   chronology: (i) PIE final obstruents lost "presumably quite early" (8.1); (ii) the lenition and loss of
+$   intervocalic onsets of final syllables (*s, *i̯, *t) precede the fixation of the stress and the reduction of
+$   final syllables (8.2); (iii) final *-e is lost before the palatalization of *kʷ (Pisani, 8.2: hing < *pénkʷe);
+$   (iv) the merger of *K and *Kʷ is "within the history of PA itself" (9); (v) *o > u before a nasal is later than
+$   the weakening of *s (10.1.8); (vi) tertiary aw/ew (from *-p-, *-bh-, *-t-) postdate the primary diphthong
+$   changes (10.2.8). All other placements are by feeding/bleeding, marked ORDER (INFERRED).
+$
+$ EXECUTIVE DECISIONS
+$ E1. PIE input conventions as in the other Handbook cascades: h1 = h, h2 = χ, h3 = xʷ; k̑ g̑ g̑h = c ɟ ɟʰ; kʷ ɡʷ
+$     ɡʷʰ; i̯ u̯ = j w; syllabic resonants r̩ l̩ m̩ n̩. Inputs carry the ending of the attested form (E5 of the other
+$     cascades) - the CA final-syllable loss (8.1) then removes it.
+$ E2. Macak reconstructs PA *Dh as murmured (*b̤ *d̤ *g̈, 9). They are kept as bʰ dʰ ɡʰ until the end and then
+$     written as CA b d g (the gold is the orthography read phonemically, E3).
+$ E3. CA gold = Macak's transliteration read phonemically: ow = u; ē = eː (a label for /ē/, 3.2); y = j; w = w;
+$     ł = ʁ (traditional uvular, 4.4); r = ɾ, r̄ = r (4.5); c j = t͡s d͡z; č ǰ = t͡ʃ d͡ʒ; ʿ = aspiration (tʿ = tʰ etc.);
+$     š ž = ʃ ʒ; x = χ. The epenthetic schwa (6.1) is not written and not modelled; stress (6.2) is not modelled.
+$ E4. Many of Macak's sources are marked by himself as uncertain ("?", "??", "rejected by", "very uncertain"):
+$     Meillet's law *du̯ > rk, *H- > h-, *i̯- > ǰ-, ruki š, *-dh- > z/r, *gi̯/di̯ > č, the DR > RD metathesis,
+$     i-/u-epenthesis, *ō/*e > a (10.1.12). These are COMMENT-ONLY. Encoded are the regular correspondences he
+$     states without reservation.
+
+$ ===================================================================================================
+$ PIE-LEVEL PRELIMINARY
+$ ===================================================================================================
+
+$ P0 Laryngeal colouring  $$PG: 1056, 1066-1067
+$ Not stated; presupposed (*deh3-ro- > towr like *ō, 10.1.7; *h2érti > ard). Copied from the other cascades.
+[+syl,-hi,-lo,+front,-long] > [+lo] / χ __
+[+syl,-hi,-lo,+front,-long] > [+lo] / __ χ
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / xʷ __
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / __ xʷ
+
+$ ===================================================================================================
+$ PIE > PROTO-ARMENIAN
+$ ===================================================================================================
+
+$ M10.1.10a Word-initial laryngeal before a consonant > a; before a vowel lost  $$PG: 1067, 1045
+$ "a < *H̥": ayr 'man' < PA *anir < *h̥2nḗr; astł < *h̥2stḗl. Before a vowel no reflex (ard < *h2érti; erg <
+$ *h1erkʷo-; ēš < *(h1)ék̑u̯os). The h- of hot, haw (9.3.14) is disputed by Macak - not encoded.
+{h;χ;xʷ} > {a;a;a} / # __ [-syl]
+{h;χ;xʷ} > {∅;∅;∅} / # __
+
+$ M10-VH Vowel + laryngeal > long vowel before a consonant or #  $$PG: 1066-1067
+$ Not formulated; presupposed (mi < *méh1 with *ē > i; towr < *deh3-ro- with *ō > u).
+[+syl] h > [+long] ∅ / __ {[-syl];#}
+[+syl] χ > [+long] ∅ / __ {[-syl];#}
+[+syl] xʷ > [+long] ∅ / __ {[-syl];#}
+
+$ M10.1.10b Interconsonantal laryngeal > a; other laryngeals lost  $$PG: 1067
+$ "a < *H̥": arawr < PA *araθro- < *h2érh̥3-tro-m; cer < *g̑érh̥2-s.
+{h;χ;xʷ} > {a;a;a} / [-syl] __ [-syl]
+{h;χ;xʷ} > {∅;∅;∅}
+
+$ M10.1.11 Syllabic resonants > a + resonant  $$PG: 1062, 1067
+$ "a{R} < *R̥" (mard < *mr̥-tó-); "Original syllabic nasals are realized ... with a preceding prop vowel, i.e.
+$ *N̥ > PA *aN".
+{r̩;l̩;m̩;n̩} > {a r;a l;a m;a n}
+
+$ M9.3.12 / M9.3.13 / M9.5.6 Word-initial *p-, *s- > h-; *s lost before an initial nasal  $$PG: 1059, 1063
+$ (hing < *pénkʷe, het; hin < *sén-o-; now < *snus-ó-, naw).
+$ ORDER: before M9.3.1 - only PIE *s gives h-, not the s < *k̑ (sirt, found by DiaSim testing).
+$ COMMENT: *p- > Ø in otn, owl (Macak "?*ph or *φ > /h/ (or Ø)", 9) - unpredictable, not encoded.
+p > h / # __ [+syl]
+s > h / # __ [+syl]
+s > ∅ / # __ [+nas]
+
+$ M8.2a Lenition and loss of intervocalic *s; *t > y before a front vowel  $$PG: 1047, 1048, 1063, 1066
+$ 8.2: "the fixation of the stress occurred at a period after the lenition and loss of certain consonantal
+$ onsets of inherited final syllables, namely *s, *i̯, and possibly *u̯"; 10.1.8 "the weakening of original *s
+$ (> *h > Ø)" (now < *snusós); 9.6.1 "y < *-{V}t{ī, ē}-" (ber-ē < PA *b̤er-e̍θi̯i < *bhér-e-ti; bay < *bhh̥2-ti).
+$ The *-t- > PA *θu̯ > w before back vowels (9.6.5: -w < *-t-o, hawr) is TENTATIVE in Macak's presentation
+$ (conditioned reflexes "assumed by" several scholars) and is encoded only before a front vowel, where the
+$ examples are numerous.
+$ ORDER: before M8.1 (8.2); before M9.3.1 (s < *k̑ is not lost: tasn).
+s > ∅ / [+syl] __ [+syl]
+t > j / [+syl] __ [+syl,+front,-lo]
+
+$ M9.3.7 *k̑u̯ > š  $$PG: 1057
+$ (šown < *k̑u̯ṓn; ēš < *(h1)ék̑u̯os). ORDER: before M9.3.1 (which would turn *k̑ into s).
+c w > ʃ
+
+$ M9.3.2 / M9.2.2 "Satemization" of velars after *u / *u̯  $$PG: 1053, 1057
+$ "s < *{u/u̯}k" (loys < *léu̯k-o(s)-); "c < *-{u/u̯}g-" (lowc < *i̯ug-ó-m, -boyc < *bhóu̯g-o-).
+$ ORDER: before the merger of *K and *Kʷ (9: "After the merger ... a preceding labial segment 'satemizes' the
+$ velar") - the labiovelar case (*-NKʷ-, 9.6.4) is COMMENT-ONLY (u-epenthesis, E4).
+{k;ɡ} > {s;t͡s} / {u;w} __
+
+$ M9.2.1 / M9.2.8 / M9.3.1 Palatovelars > affricate / sibilant  $$PG: 1047, 1053, 1055, 1057
+$ "*k̑, *g̑, *g̑h > /s/, /c/ [ʦ(ʔ)], /j/ [ʣ̤], respectively" (tasn, cer, mec, jer̄n).
+{c;ɟ;ɟʰ} > {s;t͡s;d͡z}
+
+$ M8.1 Loss of PIE final-syllable rhymes  $$PG: 1045-1046
+$ (i) "PIE obstruents are lost presumably quite early" (e-likʿ < *é-likʷ-e-t). (iv) "nasals are preserved in
+$ final long vowel + nasal sequences (*-v̄N#) and lost in short vowel + nasal sequences (*-v̆N#)"; *-m merges in
+$ *-n (9.5.4: town < *dṓm). The final vowel itself is lost in words of more than one syllable ("The rhymes of
+$ PIE final syllables are generally not preserved"; het < *ped-ó-m, mard < *mr̥-tó-, hing < *pénkʷe). Final
+$ liquids are preserved (iii). Monosyllables keep their vowel (mi < *méh1).
+$ NOTE: the final syllabic resonants preserved "until relatively late" (tasn < *dék̑m̥, (ii)) are not covered: the
+$ inputs with a final syllabic resonant are left out of the test lexicon.
+[-son,-syl] > ∅ / __ #
+{m;n} > {∅;∅} / [+syl,-long] __ #
+m > n / [+syl,+long] __ #
+[+syl] > ∅ / [+syl] ([-syl])* __ #
+[+syl] > ∅ / [+syl] ([-syl])* __ {m;n} #
+
+$ M9.2.18 / M9.2.9 Palatalization of *kʷ and *gʷh before front vowels and *i̯  $$PG: 1056, 1054
+$ "čʿ < *kʷ{e/i/i̯-}" (čʿorkʿ < *kʷet(u̯)or-es); "ǰ < *gʷh{e/i/?i̯-}" (ǰerm < *gʷher-mó-). Plain *gʷ resists
+$ palatalization (kin < *gʷḗnh2-, 9). ORDER: after M8.1 (final *-e lost first: hing, 8.2).
+{kʷ;ɡʷʰ} > {t͡ʃʰ;d͡ʒ} / __ {[+syl,+front,-lo];j}
+
+$ M9-K Merger of the labiovelars with the plain velars  $$PG: 1048
+$ "the merger of *K and *Ku̯ seems to have taken place within the history of PA itself".
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ}
+
+$ M10.1 Long vowels lose their length  $$PG: 1065-1067
+$ "*ē merges with *ī into /i/ (10.1.2) and *ō merges with *ū into ow /u/ (10.1.7)"; *ā > a (10.1.9).
+$ ORDER (INFERRED): before M10.2.1 (whose output /ē/ must not become i).
+{eː;oː;iː;uː;aː} > {i;u;i;u;a}
+
+$ M10.1.3 / M10.1.8 Short *e, *o raised before a nasal  $$PG: 1066-1067
+$ "The original short mid vowels *ĕ and *ŏ are during the PA stage raised before nasals" (hing, hin < *sén-o-,
+$ gind; cowng-kʿ). ORDER: after M8.2a (10.1.8: "later than the weakening of original *s").
+{e;o} > {i;u} / __ [+nas]
+
+$ M10.2.1 *ei̯, *oi̯ > ē; M10.2.4 *eu̯, *ou̯ > oy  $$PG: 1068-1069
+$ (dēz, gēt; loys < *léu̯k-os-, -boyc). ORDER (INFERRED): ē first, so that the oy from *eu is not turned into ē.
+{e j;o j} > {eː;eː} / __ {[-syl];#}
+{e w;o w} > {o j;o j} / __ {[-syl];#}
+
+$ M10.2.7 Secondary ē < *e before palatals  $$PG: 1070
+$ (mēǰ < *médh-i̯ o-; ēš < *(h1)ék̑u̯os).
+e > eː / __ {ʃ;d͡ʒ}
+
+$ M9.1.11 / M9.1.14 Voiceless stops after a resonant merge with the voiced aspirates  $$PG: 1048, 1051
+$ "After liquids and nasals, PIE voiceless stops merge with the inherited voiced aspirates (*-{R/N}T- >
+$ *-{R/N}D̤-)" (ard < *h2érti, mard, erg < *h1erkʷo-, hing).
+{p;t;k} > {bʰ;dʰ;ɡʰ} / {r;l;m;n} __
+
+$ M9.6.6 / M9.6.7 Medial *-p-, *-bh- > w  $$PG: 1064-1065
+$ (ew < *h1epi; ewtʿn < *septm̥; -w Isg. < *-bhi). ORDER: after M10.2.4 (tertiary ew does not become oy, 10.2.8).
+{p;bʰ} > {w;w} / [+syl] __
+
+$ M9 "Armenian consonant shift"  $$PG: 1047-1048
+$ "*p, *t, *k(u̯) become (?*ph or *φ >) /h/ (or Ø), /tʿ/, /kʿ/, respectively (i.e. PIE *T- > CA Th-); *b, *d,
+$ *g(u̯) > /p/, /t/, /k/" (9.1.3 tasn, town; 9.1.6 kin; 9.1.17 tʿaṙam). The *T > Th part is "most cogent in its
+$ word-initial outcomes" - encoded word-initially only.
+{t;k} > {tʰ;kʰ} / # __
+{b;d;ɡ} > {p;t;k}
+
+$ M9.1.13 *u̯ > g  $$PG: 1051
+$ (gorc < *u̯órg̑-o-m; gin < *u̯es-nó-; taygr). Initially and between vowels (INFERRED from the examples; not
+$ in the PA diphthongs, which are already ē / oy).
+$ ORDER: after M9 (the shift), else the new g would be devoiced (gorc came out *korc in DiaSim testing).
+w > ɡ / {#;[+syl]} __ [+syl]
+
+$ M9.4.3 *l > ł before a consonant  $$PG: 1061
+$ "ł < *-lC-" (gełj-kʿ, ołb, ałt).
+l > ʁ / __ [-syl]
+
+$ M4.5 / M9.4.9 r and r̄  $$PG: 1042, 1062
+$ CA r = [ɾ] (4.5); "r̄ < *sr, *rs" (jer̄n, ar̄ow, kʿer̄).
+r > ɾ
+{ɾ s;s ɾ} > {r;r}
+
+$ E2 The murmured series is written b d g in CA (and j = d͡z already).
+{bʰ;dʰ;ɡʰ} > {b;d;ɡ}
+
+$ COMMENT-ONLY (not encoded; see E4)
+$ - 9.1.7 Meillet's law *du̯ > rk (erkow, erkar) - "rejected by Pedersen ... and Kortlandt".
+$ - 9.1.21-22 *su̯-, *tu̯- > kʿ- (kʿown, kʿoyr, kʿo): encodable, but only with the uncertain lenition path; examples
+$   all need further unencoded changes - left out.
+$ - 9.4.7 *Tr- > er- with prothesis (erekʿ < *tréi̯ es); 9.4.5 ł < *r...r; the DR > RD metathesis (ełbayr).
+$ - 9.6.3 / 10.2.5 / 10.2.6 i- and u-epenthesis (ayr, ayl, awj) - variable ("did not materialize in ...").
+$ - 9.2.4-9.2.7, 9.2.12, 9.3.8-9.3.11, 9.3.14 - marked uncertain by Macak.
+$ - 9.1.23 final *-s > -kʿ in plural/1pl./2pl. endings - morphological (the nom. sg. loses *-s: ēš).
+$ - 10.1.12 *o, *e > a (alikʿ, ačʿkʿ, vatʿsown, tasn) - "In some cases"; 10.1.13 *e > o before *u̯ + back vowel.
+$ - 6 Synchronic CA prosody (schwa epenthesis, final stress, pretonic reductions) - not modelled.
+$ - 10.2 aw > ō (ca. 800-1100) - post-Classical.
+
+~Classical-Armenian

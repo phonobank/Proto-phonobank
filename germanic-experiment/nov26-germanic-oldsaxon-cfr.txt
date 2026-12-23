@@ -1,0 +1,356 @@
+$ nov26-germanic-oldsaxon-cfr.txt
+$ DiaSim cascade: Proto-Indo-European > Proto-Germanic > Northwest Germanic > Proto-West-Germanic > Old Saxon
+$ Sources (Klein, Joseph & Fritz (eds.) 2017, Handbook of Comparative and Historical Indo-European Linguistics,
+$   vol. 2; printed pages, text = vol. II PDF):
+$   S = Stiles, Patrick V. "54. The phonology of Germanic", pp. 888-912 (main source; identifiers S + section).
+$   Rübekeil, Ludwig "58. The dialectology of Germanic" (pp. ~985-1000) and Salmons, Joseph "59. The evolution of
+$   Germanic" (pp. ~1003-1015): cited as ch.58 / ch.59 with page. Harðarson "55. The morphology" and Seebold "57. The
+$   lexicon" were searched for sound laws and test data (few of either; see the lexica).
+$ Sister cascades with the IDENTICAL PIE > Proto-Germanic core (and NWGmc / WGmc blocks where shared):
+$   nov26-germanic-{gothic,oldnorse,oldenglish,oldsaxon,oldlowfranconian,oldhighgerman}-cfr.txt - change shared
+$   blocks in all files that contain them.
+$
+$ RESULTS (local DiaSim, gamma; every mismatch is annotated in its lexicon)
+$   Design sets (Stiles ch. 54 examples; misses flagged before the runs unless noted):
+$     PIE > PGmc (germanic-stiles-pgmc-lexicon.txt)                     18/20 (wait: *x2e colouring; *duχtar: χ
+$         from an aspirate before t not derivable)
+$     PIE > Gothic (germanic-stiles-gothic-lexicon.txt)                  11/14 (wait; hunds: delabialization after
+$         PGmc *ƕundaz; taihun: *-m̥# > -un not stated)
+$     PIE > ON 3/4, PGmc > ON 2/3 (-R after n assimilated/lost: jafn, jǫtunn)
+$     PIE > OE 2/3 (giest: ie not stated), PGmc > OE 6/6
+$     PGmc > OS 3/4 (kunnias: ending), PGmc > OLF 1/1 (the only OLF form cited)
+$     PGmc > OHG 3/5 (bruoder short -e-, weiz ai > ei: not stated); OS > OHG consonant shift, Stiles' p.893
+$         table (germanic-stiles-ohg-shift-lexicon.txt) 15/16 (suochen: -jan > -en)
+$   HELD-OUT, blind (Harðarson ch. 55 PGmc forms, not used in design): Gothic 5/7, ON 4/7 (5/7 after one fix),
+$     OE 2/5, OHG 4/6, OS 1/2 - total 16/27 blind. Misses: *-an neuter ending lost (hund, all five languages),
+$     Thurneysen's Law (þaursus), -rR/-nR (þurr, giarn), ja-stem remodelling (þyrre, durri), OE bet.
+$   Fixes after the blind run: ON R-mutation narrowed (kunnr). Fixes found by design testing: stress-blind
+$     symbols (matrices), ON j-loss before breaking, a-umlaut nasal block, OE a-fronting only when stressed,
+$     WGmc loss of *-a(z) (added before the blind run).
+$   COVERAGE: Stiles is a PGmc chapter with "side-glances" at the daughters; chs. 58-59 add only dialect-
+$   grouping isoglosses. Many well-known daughter changes are not stated in these chapters and are therefore
+$   NOT encoded (OE breaking before r/l, palatal diphthongization; ON *eu > jó, *ai > ei; OHG *ai > ei,
+$   *au > ou/ō; WGmc final-syllable losses beyond *-az; OLF almost entirely). The daughter stages are partial.
+$
+$ CONVENTIONS
+$ - Identifiers: S + Stiles' section number for PIE > PGmc; branch rules G- (Gothic), N- (NWGmc), ON-, W- (WGmc),
+$   OE-, OS-, OLF-, OHG- + the section of the source. $$PG: = printed page (ch.58/ch.59 pages from the
+$   extraction of those chapters, +-1).
+$ - Stiles' chapter is organized by sound class. Stated orderings: Kluge's Law after Verner's Law and before the
+$   devoicing phase of Grimm's Law (2.2.4.2; Harðarson ch.55 p.939 agrees); *-γwn- > -wn- between VL and occlusion;
+$   *-mn- > *-ƀn- after Kluge's Law (2.3.3.3); accent fixation after VL (1.2); final stops lost before any vowel
+$   loss (4.1, 4.3.1); delabialization before the a/o merger (2.2.3.3); #*gwh > b- before Grimm's Law (2.2.3.2);
+$   NGmc breaking before labial mutation (3.3.1.3); OHG loss of -i after heavy syllables before i-umlaut (3.3.5);
+$   occlusion of *ƀ *γ before the High German shift (2.2.2.2); Rübekeil: NGmc ai > ā / _h first, NGmc syncope
+$   feeding the mutations; Salmons: OHG primary umlaut before secondary. All else: ORDER (INFERRED).
+$
+$ EXECUTIVE DECISIONS
+$ E1. PIE input conventions as in the other Handbook cascades: h1 h2 h3 = h χ xʷ (Stiles' x1 x2 x3; his X
+$     "unknown" = h), k̑ g̑ g̑h = c ɟ ɟʰ, kʷ ɡʷ ɡʷʰ, syllabic resonants r̩ l̩ m̩ n̩. The PIE accent is written (ˈ) as
+$     Stiles marks it or as in the Vedic/Greek cognate he cites: Verner's Law, Kluge's Law and Dybo's Rule need it.
+$ E2. PGmc symbols: *f *þ *χ/*h *ƕ = f θ x xʷ; *ƀ *đ *γ (*γw) = β ð ɣ (ɣʷ); *z = z; long vowels with ː; nasal
+$     vowels ĩː ãː ũː (DECOMPOSED tilde, as DiaSim requires); diphthongs *ai *au *eu = a j, a w, e w. Initial
+$     stress (S1.2(4)) is carried through the branches (several branch rules refer to unstressed syllables) and
+$     removed at the end of each branch.
+$ E3. Grimm's Law is encoded in Stiles' three parts, with Verner's and Kluge's Laws between part 2 and part 3
+$     (his ordering of KL "earlier than the devoicing phase of GL").
+$ E4. Initial *γ- stays a fricative in PGmc (2.2.1.3). Where no branch rule occludes it (Gothic, ON, OE, OS), the
+$     gold writes initial g as ɣ; OHG occludes it (2.2.2.2).
+$ E5. Daughter gold = the cited spelling read phonemically: þ = θ, ð = ð, h = x (h/ch/hh), ƕ/hw = xʷ, q/qu = kʷ,
+$     ei (Go.) = iː, ai/aú (Go., before h ƕ r) = ɛ ɔ, other Go. ai/au = a j / a w, ē ō = eː oː; ON á = aː,
+$     ǫ = ɔ, f (medial) = β; OE æ = æ, ǣ = æː, ēo = eː o, ēa = æː a, c (palatal) = t͡ʃ, ȝ/g = ɣ (palatal j);
+$     OHG z/tz = t͡s, ʒ/ʒʒ = s / s s, pf/ph = p͡f, ch/hh = x, uo = u o. Medial b d g that the rules leave as
+$     fricatives (Gothic and OS intervocalic) are written β ð ɣ.
+$ E6. Morphology is not modelled; inputs carry the ending of the attested form.
+$ E7. Stiles' "bimoric" vs. "trimoric" long vowels in final syllables (4.4) cannot be predicted from the input
+$     segments ("without there being any apparent conditioning environments"); all final long vowels are treated
+$     as bimoric. Forms with trimoric endings (gen. pl. -ōnō etc.) are not used for testing.
+
+$ ===================================================================================================
+$ PIE > PROTO-GERMANIC (Stiles, "54. The phonology of Germanic", pp. 888-912)
+$ ===================================================================================================
+
+$ P0 Laryngeal colouring  $$PG: 888, 897
+$ Stiles writes laryngeals "x1, x2, and x3 for e-, a-, and o-colouring respectively" (p. 888) and derives
+$ *fađar < *px2tér-, ahtau, *dōmaz < *dhóx2mos with coloured vowels. Copied from the other cascades.
+[+syl,-hi,-lo,+front,-long] > [+lo] / χ __
+[+syl,-hi,-lo,+front,-long] > [+lo] / __ χ
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / xʷ __
+[+syl,-hi,-lo,+front,-long] > [+back,-front,+round,+lab] / __ xʷ
+
+$ S1.2 Centum merger  $$PG: 889
+$ "Germanic is a 'centum-dialect' of Indo-European, thus merging the PIE palatal and plain dorsal stops at a
+$ pre-Germanic (pGmc) stage".
+{c;ɟ;ɟʰ} > {k;ɡ;ɡʰ}
+
+$ S2.3.4.1 Holtzmann's Law (Verschärfung): intervocalic semivowels geminated after a short vowel in an
+$          initial syllable, "mostly resolving a hiatus after the loss of a following laryngeal: *-VWXV- > -VWWV-"  $$PG: 900
+$ (*glawwa-, *twajjôn). Only the laryngeal case is encoded (the "non-laryngeal" geminates of ON egg, *dajjan are
+$ lexical). ORDER: before S2.3.2 (the laryngeal must still be there).
+{j;w} > {j j;w w} / # ([-syl])* [+syl,-long] __ {h;χ;xʷ} [+syl]
+
+$ S3.1.1b Dybo's Rule: laryngeal lost without lengthening, pretonic, before a non-syllabic resonant  $$PG: 901
+$ "with loss of the laryngeal when pre-tonic before a non-syllabic resonant" (*sunuz < *suX-nú-z; *wiraz <
+$ *wiX-ró-s). Not in monosyllables (*sūz). Go. qius / ON kvikr (2.3.2.3) are exceptions - TENTATIVE.
+{h;χ;xʷ} > {∅;∅;∅} / [+syl,-long] __ [+son,-syl] [+syl,+stres]
+
+$ S2.3.2.2a Non-syllabic laryngeals lost word-initially  $$PG: 898
+$ "Non-syllabic laryngeals were lost word-initially, before consonants (PIE *x1dónt- > PGmc *tanþ-) as well as
+$ vowels, where they left only their indirect coloring effects".
+{h;χ;xʷ} > {∅;∅;∅} / # __
+
+$ S3.1.1a Vowel + laryngeal before a consonant > long vowel  $$PG: 898, 901
+$ "between a short vowel and a consonant they caused lengthening of the vowel" (2.3.1; *dōmaz < *dhóx2mos;
+$ *dēđiz < *dhex1-; *brōþēr). Word-final VH is included (the long vowels of 4.4 final syllables).
+[+syl,-long] h > [+long] ∅ / __ {[-syl];#}
+[+syl,-long] χ > [+long] ∅ / __ {[-syl];#}
+[+syl,-long] xʷ > [+long] ∅ / __ {[-syl];#}
+
+$ S2.3.2.1 Syllabic laryngeals > a in initial syllables  $$PG: 898
+$ "In initial syllables, syllabic laryngeals became a: PIE *px2tér- > *fađar-, PIE *stx2tís > *stađiz".
+$ COMMENT: "In final syllables, a development to -u- has been suggested" (*anuđ) - one example, not encoded.
+{h;χ;xʷ} > {a;a;a} / # ([-syl])* [-syl] __ [-syl]
+
+$ S2.3.2.2b Remaining laryngeals lost  $$PG: 898
+$ "In the overwhelming majority of cases they were simply lost" (*duχtar < *dugx2ter-; arðr < *x2erx3trom).
+$ COMMENT: "laryngeal hardening" (*unkw-, *inkw-, *kwikwaz < *gʷix3wós, 2.3.2.3) - "need careful
+$ constraining"; not encoded.
+{h;χ;xʷ} > {∅;∅;∅}
+
+$ S2.3.3.1 Syllabic resonants > uR  $$PG: 899
+$ "*R̥ > *uR, unless in a paradigmatic relationship with a full-grade RV form" (un-, hunda-, OSw. hult). The
+$ analogical *Ru forms (*nus-, lustus) are not encoded.
+{r̩;l̩;m̩;n̩} > {u r;u l;u m;u n}
+
+$ S2.2.4.1 PIE dental + dental > ss  $$PG: 896
+$ "The only PIE 'surface' geminate, /tt/ [tst], developed to -ss- in Gmc, as in Go. (un-)wiss* < *wid-tos".
+{t t;d t} > {s s;s s}
+
+$ S2.2.3.2 Word-initial *gʷh > *b-  $$PG: 895
+$ "the regular outcome of word-initial *#gwh- was Gmc b-"; "#b- as a reflex of PIE #*gwh- is more easily
+$ obtained phonetically from pre-GL *bh- than postGL *γw-" - hence placed before Grimm's Law.
+$ COMMENT: other labiovelar > labial cases (fidwōr, wulfs, fimf, wairpan, ainlif) are "a spontaneous tendency
+$ of the labiovelars" - not encoded.
+ɡʷʰ > bʰ / # __
+
+$ S2.2.3.3 Delabialization  $$PG: 895-896
+$ (1) "word-initially before the rounded vowels u (... extended to u developed from *R̥) and - in at least some
+$ instances - o, before merger with *a" (Go. hunds* < *k̑wn̥tó-; kaurus* < *gwr̥x2ús; hals; ON kálfr < *kalbaz).
+$ The o-case is encoded (hals, kalbaz) - TENTATIVE (Go. ƕas keeps it).
+$ (2) "when preceded by u (with a resonant allowed to intervene)" (tuggō < *tungwō-n-).
+$ (3) "before j" (*sag(w)jaz < *sokwyós).
+$ ORDER: after S2.3.3.1 (u < *R̥); before S3.1.1c (*o still distinct).
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ} / # __ [+syl,+back,+round]
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ} / u ([+son,-syl]) __
+{kʷ;ɡʷ;ɡʷʰ} > {k;ɡ;ɡʰ} / __ j
+$ The PIE sequence *k̑w merged with *kʷ (2.2.3.1(2): aiƕa- < *ek̑wo-).
+k w > kʷ
+
+$ S2.2.1.1(1) Grimm's Law, part 1: voiceless stops > voiceless fricatives  $$PG: 890
+$ "Voiceless stops, when not preceded by an obstruent or s, became voiceless fricatives": *p, *t, *k, *kw >
+$ *f, *þ, *χ, *χw (fōt, þrins, hunda, ƕaþar; but hafts, standan, fisks).
+{p;t;k;kʷ} > {f;θ;x;xʷ} / {#;[+son]} __
+
+$ S2.2.1.1(2) Grimm's Law, part 2: voiced aspirates > voiced fricatives  $$PG: 890
+$ (brōþar, dō, ʒōs/gans; *-γw-).
+{bʰ;dʰ;ɡʰ;ɡʷʰ} > {β;ð;ɣ;ɣʷ}
+
+$ S2.2.1.2 Verner's Law  $$PG: 890-891
+$ "The Gmc voiceless fricative reflexes remained: word-initially, in voiceless clusters, and where the accent
+$ immediately preceded; in other positions they were voiced" (*mōđēr < *mātér- vs. *brōþēr < *bhrā´ter-;
+$ *kuzun). "Word-final fricatives (in effect -s#) seem to have been voiced under all circumstances".
+$ The voiced reflex is encoded after an unaccented vowel (a resonant may intervene, *wurđ-) before a sonorant.
+$ COMMENT: voicing in never-stressed words (ga- < *ko) - not encoded.
+$ ORDER: after S2.2.1.1(1) (it voices the Grimm's-Law fricatives); before S1.2(4) accent shift (Stiles: "The
+$ accent shift ... took place later than Verner's Law").
+s > z / [+syl] ([-syl])* __ #
+{f;θ;x;xʷ;s} > {β;ð;ɣ;ɣʷ;z} / [+syl,-stres] ([+son,-syl]) __ [+son]
+
+$ S2.2.4.2 Kluge's Law  $$PG: 896-897
+$ "Before n immediately followed by the IE word-accent, fricatives (which in this environment had been voiced
+$ by VL) were occluded and geminated. They merged with the PIE voiced stops, which were also geminated by
+$ following n, and were devoiced along with them." "The change must be placed later than VL but earlier than the
+$ devoicing phase of GL". (*lađnés > *lattes; *likkōjan- < *lig̑hnā-; *deup(p)a-.) "Kluge's Law is rejected by
+$ many" - TENTATIVE. Before it: "-γwn- ... became -wn- between VL and Occlusion".
+$ S2.3.3.2 "Gemination of at least l occurred before -n- when the accent followed" (fulls, wulla).
+ɣʷ > w / __ n
+{β n;ð n;ɣ n;b n;d n;ɡ n} > {b b;d d;ɡ ɡ;b b;d d;ɡ ɡ} / __ [+syl,+stres]
+l n > l l / __ [+syl,+stres]
+
+$ S2.2.1.1(3) Grimm's Law, part 3: voiced stops > voiceless stops  $$PG: 890
+$ (appul, taihun, aka, qinō).
+{b;d;ɡ;ɡʷ} > {p;t;k;kʷ}
+
+$ S2.3.3.3 *-mn- > *-ƀn-  $$PG: 900
+$ "(after Cn-gemination, 2.2.4.2, as the outcome is not subject to it)" (ibns, jafn, efen).
+m > β / __ n
+
+$ S2.3.4.3 *-nw- > *-nn-  $$PG: 901
+$ (kinnus*, þunnr).
+n w > n n
+
+$ S2.2.1.3 Voiced fricatives > stops word-initially (except *γ-) and after nasals  $$PG: 891
+$ "The voiced fricatives *ƀ, *đ, *γ as they existed after VL became the stops *b, *d, *g in the following
+$ positions: word-initially (except for *γ-) and after nasals"; *-γw- after a nasal likewise (Go. siggwan).
+{β;ð} > {b;d} / # __
+{β;ð;ɣ;ɣʷ} > {b;d;ɡ;ɡʷ} / [+nas] __
+
+$ S2.2.3.1(1) Root-final *γw simplified, "usually to -w-"  $$PG: 894
+$ (saiws, snaiws < *snaigw-az, siuns). "sometimes to -g-, under unclear conditions" - TENTATIVE (w encoded).
+ɣʷ > w
+
+$ S1.2(4) Fixation of the stress on the initial syllable  $$PG: 889
+$ "The fixation of a stress accent on the initial syllable of the word". ORDER: after Verner's and Kluge's Laws.
+[+syl,+stres] > [-stres]
+[+syl] > [+stres,+prim] / # ([-syl])* __
+
+$ S4.2.1 Sievers' Law  $$PG: 906-907
+$ "pre-vocalic post-consonantal *j was replaced by *ij after a heavy syllable" (waurkeiþ < *wurkijiþ). A heavy
+$ syllable = long vowel or diphthong + C, or short vowel + two consonants. ORDER: after S2.3.3.1 ("had a heavy
+$ first syllable only after vocalic *-r̥- became *-ur-") and after laryngeal loss (ga-tamjan).
+j > i j / [+syl,+long] [-syl] __ [+syl]
+j > i j / [+syl] [-syl] [-syl] __ [+syl]
+
+$ S4.2.2 / S2.3.4.2 Loss of intervocalic *j; *-eye- / *-iji- > *ī  $$PG: 900, 907
+$ "IE *-eye- yielded *-ī- (via *-ije-, ... and virtual *-iji-)" (*gastīz); "Where not geminated in initial
+$ syllables, intervocalic *-j- was lost everywhere in Gmc, except after *i" (aiz < *áyes, frijōn); "*-j- was lost
+$ before *i".
+[+syl,-long,-lo,+front] j [+syl,-long,-lo,+front] > [+hi,+long] ∅ ∅
+j > ∅ / [+syl,-hi] __ [+syl]
+j > ∅ / [+syl] __ i
+
+$ S3.1.1c *ey > *ī  $$PG: 901, 910
+$ "The PIE sequence *ey became long ī (= ij) everywhere" (steigan).
+[+syl,-long,-hi,-lo,+front] j > [+hi,+long] ∅ / __ {[-syl];#}
+
+$ S3.1.1d Short vowel + nasal + χ > long nasalized vowel  $$PG: 901
+$ "In sequences of the type short vowel plus (velar) nasal plus χ, a phonetic long nasalized vowel developed
+$ within PGmc" (*lĩχtaz; Go. brahta, þuhta).
+{i n;a n;u n;o n} > {ĩː;ãː;ũː;ãː} / __ x
+
+$ S4.1 Final consonants  $$PG: 906
+$ "PIE final stops (in effect dentals) were lost except in monosyllables as a single change that took place
+$ before any vowel losses and shortenings." "PIE final *-m# became *-n# in Gmc and then disappeared (except in
+$ light monosyllables), causing nasalization of the preceding vowel".
+[-son,-cont] > ∅ / [+syl] ([-syl])* [+syl] ([-syl])* __ #
+[+syl] > [+nas] / [+syl] ([-syl])* __ m #
+m > ∅ / [+syl] ([-syl])* [+syl,+nas] __ #
+
+$ S4.3.1 Absolute-final short mid vowels lost  $$PG: 907
+$ "Absolute-final mid-vowels were lost in PGmc: Go. 1/3sg. pret. pres. wait (= Gk oîda, -e), Go. 2pl. pres. bairiþ
+$ (= Gk phérete). The examples show that final stops were lost earlier (4.1)." "Nasalized short vowels (4.1) were
+$ retained". ORDER: before S3.1.1e (*o still mid).
+{e;o} > {∅;∅} / [+syl] ([-syl])* __ #
+
+$ S4.3.1b Unaccented *e > *i, except *-er > *-ar  $$PG: 907
+$ "Unaccented *e merged with *i, except in the sequence -er > -ar (although *-eri yielded *-iri)" (ufar,
+$ *-ariz).
+e > a / __ r {#;[-syl]}
+e > i
+
+$ S3.1.1e Merger of *a and *o qualities  $$PG: 901
+$ "The final outcomes were short a and long ō" (ahtau < *oktṓ; *brōþēr < *ā; *dōmaz < *ō).
+[+syl,-long,-hi,-lo,+back,+round] > [+lo,-back,+front,-round,-lab]
+[+syl,+long,+lo,-back,-nas] > [-lo,+back,-front,+round,+lab]
+
+~Proto-Germanic
+
+$ ===================================================================================================
+$ PROTO-GERMANIC > NORTHWEST GERMANIC (Stiles 3.3.1.2, 3.3.2.1, 4.4.3.2, 4.5.3; Rübekeil ch. 58 sec. 3.2)
+$ ===================================================================================================
+
+$ N3.3.2.1 Accented *ē(1) > *ā  $$PG: 903; ch.58 pp.991-992, 995
+$ "Long *ē was retained in Gothic, but became long *ā in NWGmc accented syllables (while retaining its quality
+$ in unaccented syllables)" (ON dáð, máni; OHG tāt, māno). Rübekeil: "cannot be dated before the 3rd century";
+$ runic wajemariz ca. 200.
+[+syl,+long,+stres,-hi,-lo,+front,-nas] > [+lo]
+
+$ N3.3.1.2 "a-umlaut"  $$PG: 903; ch.58 p.991-995, ch.59 p.1006
+$ "lowering of short [u] and lowering and raising of short [i] and [e]. There were three relevant environments:
+$ those that conditioned a high vowel (before i, ī, [iu] and j in the following syllable, and when the
+$ intervening consonantism began with a nasal); a low vowel (before short a, long ō); or were neutral (before u,
+$ ū and ē or Ø)" (gibit / geban, ring, horn, gold / guldīn, hunt).
+$ Encoded: *u > o before a, ō (not before a nasal: hunt); *e > i before i, ī, j and before a nasal + consonant.
+$ The lowering of *i is not encoded: Stiles gives no example and Rübekeil (ch. 58) notes "only u-lowering has
+$ examples" - COMMENT-ONLY.
+$ The first consonant after the vowel must not be a nasal (found by DiaSim testing: *etunaz).
+[+syl,-long,+hi,+back] > [-hi] / __ [-syl,-nas] ([-syl]) [+syl,-hi,-front]
+[+syl,-long,+hi,+back] > [-hi] / __ [-syl,-nas] ([-syl]) [+syl,+lo]
+[+syl,-long,-hi,-lo,+front] > [+hi] / __ ([-syl]) ([-syl]) {i;iː;j}
+[+syl,-long,-hi,-lo,+front] > [+hi] / __ [+nas] [-syl]
+
+$ N4.4.3.2 Absolute-final (bimoric) *-ō > *-u  $$PG: 909
+$ "The North-West-Germanic languages share the change of absolute-final bimoric *-ō# to *-u#" (gibu, biru,
+$ OE giefu). Trimoric *-ô is not modelled (E7), so every final *-ō is treated as bimoric.
+oː > u / [+syl] ([-syl])* __ #
+
+$ N4.5.3 Final *-ai > *-ē, *-au > *-ô  $$PG: 911
+$ "PGmc *-ai monophthongized to long *-ē in NWGmc"; "The NWGmc monophthongization of PGmc *-au yielded
+$ 'trimoric' *-ô" (OHG ahto, Go. ahtau).
+{a j;a w} > {eː;oː} / [+syl] ([-syl])* __ #
+
+~Proto-Northwest-Germanic
+
+$ ===================================================================================================
+$ NORTHWEST GERMANIC > PROTO-WEST-GERMANIC (Stiles 2.2.2.1(2,4,5), 4.1; Rübekeil ch. 58 sec. 3.1)
+$ ===================================================================================================
+
+$ W4.1 Loss of final *-z in polysyllables  $$PG: 906; ch.58 pp.992, 994
+$ "Final *-z ... was lost in WGmc polysyllables (OE earm, fōt). However, in unaccented light monosyllables, *-z was
+$ retained and rhotacized in certain OHG pronominal forms". Rübekeil: "the loss of final -z in unstressed
+$ syllables (OS dag vs. Goth dags)"; its date "remains a topic of debate".
+z > ∅ / [+syl] ([-syl])* [+syl] ([-syl])* __ #
+
+$ W4.1b Loss of *-a- in the final syllable *-az  $$PG: 906; ch.58 p.994
+$ Not formulated; Stiles' and Rübekeil's examples of final -z loss (OE earm, fōt; OS dag < *dagaz) show the *a
+$ lost with it (cf. Gothic G4.4.3.1). Encoded as loss of final *-a after a consonant in polysyllables, after the
+$ *-z is gone. (INFERRED; added before the blind run.)
+a > ∅ / [+syl] ([-syl])* [-syl] __ #
+
+$ W2.2.2.1(2) Rhotacism *z > r  $$PG: 892; ch.58 p.995
+$ (OE māra, OHG mēro beside Go. maiza).
+z > r
+
+$ W2.2.2.1(4) West Germanic gemination before *j (and other resonants except r)  $$PG: 892; ch.58 p.994
+$ "In WGmc, consonants were geminated before resonants, especially *j. (r of whatever origin was unaffected ...)":
+$ bidjan : OS biddian, kunjis : OS kunnias, akrs : OS akkar. Encoded: any consonant except r after a short vowel
+$ before j; obstruents also before r and l (akkar). The gemination of nasals/l before other resonants is not
+$ exemplified and not encoded.
+{p j;t j;k j;b j;d j;ɡ j;β j;ð j;ɣ j;f j;θ j;s j;m j;n j;l j} > {p p j;t t j;k k j;b b j;d d j;ɡ ɡ j;b b j;d d j;ɡ ɡ j;f f j;θ θ j;s s j;m m j;n n j;l l j} / [+syl,-long] __
+{p r;t r;k r;p l;t l;k l} > {p p r;t t r;k k r;p p l;t t l;k k l} / [+syl,-long] __
+
+$ W2.2.2.1(5) *đ > d in all positions  $$PG: 892
+$ "In WGmc, *đ was occluded to *d in all positions: e.g., OE bēodan vs. ON bjóða".
+ð > d
+
+~Proto-West-Germanic
+
+$ ===================================================================================================
+$ PROTO-WEST-GERMANIC > OLD SAXON (Stiles 2.2.1.2, 3.3.2.1, 4.3.2; Rübekeil ch. 58 sec. 3.4)
+$ ===================================================================================================
+$ The Ingvaeonic changes are partial in OS (Rübekeil p. 996-997): ā > ē "even less regularly", a-fronting
+$ "only partially", k/g palatalization "a few times" - none of these encoded. Encoded only the one he calls
+$ "quite consistent in OS".
+
+$ OS3.4-4 Loss of a nasal before f, s, þ with compensatory lengthening  $$PG: ch.58 p.997
+$ "this development is also quite consistent in OS". With *a the output is ō, as in OE (Stiles 3.3.3: Ingvaeonic
+$ *ã joined by *ā before nasals; OS <mono->).
+[+syl,-long,+lo] n > [-lo,+back,-front,+round,+lab,+long] ∅ / __ {f;s;θ}
+[+syl,-long] n > [+long] ∅ / __ {f;s;θ}
+[+syl,+nas,+lo] > [-nas,-lo,+back,-front,+round,+lab]
+[+syl,+nas] > [-nas]
+
+$ OS4.3.2 Final vowels  $$PG: 908
+$ "fronting of WGmc *-a to -æ (spelled <-a> or <-e> in Old Saxon)" - spelling varies; not encoded. Shortened
+$ final -ē, -ō: "an early four-member system, preserved in various instantiations in OS" - final long vowels
+$ shortened (INFERRED from the four short members).
+[+syl,+long,-stres] > [-long] / __ #
+
+$ COMMENT-ONLY (OS)
+$ - 3.3.2.3 ō > uo "in some OS texts" only.
+$ - 2.2.2.3 *þ > d in Low German only "from about 1200" - after the Old Saxon period.
+
+$ Removal of stress
+[+syl,+stres] > [-stres]
+
+~Old-Saxon
